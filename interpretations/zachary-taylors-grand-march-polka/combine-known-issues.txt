@@ -1,0 +1,31 @@
+page omr/001.mxl, page-local measure 1 (piece measure 1): NO real content recovered from OMR in any part -- filled with a whole rest in both staves. Needs a human/vision transcription of this measure.
+page omr/001.mxl, page-local measure 2 (piece measure 2): only one real staff recovered from OMR (avg pitch 74.0); other hand filled with a rest -- needs a human/vision check.
+page omr/001.mxl, page-local measure 3 (piece measure 3): only one real staff recovered from OMR (avg pitch 64.9); other hand filled with a rest -- needs a human/vision check.
+page omr/001.mxl, page-local measure 4 (piece measure 4): only one real staff recovered from OMR (avg pitch 68.7); other hand filled with a rest -- needs a human/vision check.
+page omr/001.mxl, page-local measure 5 (piece measure 5): NO real content recovered from OMR in any part -- filled with a whole rest in both staves. Needs a human/vision transcription of this measure.
+page omr/001.mxl, page-local measure 6 (piece measure 6): only one real staff recovered from OMR (avg pitch 69.0); other hand filled with a rest -- needs a human/vision check.
+page omr/001.mxl, page-local measure 9 (piece measure 9): only one real staff recovered from OMR (avg pitch 49.9); other hand filled with a rest -- needs a human/vision check.
+page omr/001.mxl, page-local measure 13 (piece measure 13): only one real staff recovered from OMR (avg pitch 50.2); other hand filled with a rest -- needs a human/vision check.
+page omr/002.mxl, page-local measure 1 (piece measure 15): only one real staff recovered from OMR (avg pitch 50.7); other hand filled with a rest -- needs a human/vision check.
+page omr/002.mxl, page-local measure 2 (piece measure 16): only one real staff recovered from OMR (avg pitch 54.6); other hand filled with a rest -- needs a human/vision check.
+page omr/002.mxl, page-local measure 3 (piece measure 17): only one real staff recovered from OMR (avg pitch 55.0); other hand filled with a rest -- needs a human/vision check.
+page omr/002.mxl, page-local measure 4 (piece measure 18): only one real staff recovered from OMR (avg pitch 55.0); other hand filled with a rest -- needs a human/vision check.
+page omr/002.mxl, page-local measure 5 (piece measure 19): only one real staff recovered from OMR (avg pitch 49.0); other hand filled with a rest -- needs a human/vision check.
+page omr/002.mxl, page-local measure 6 (piece measure 20): NO real content recovered from OMR in any part -- filled with a whole rest in both staves. Needs a human/vision transcription of this measure.
+page omr/002.mxl, page-local measure 7 (piece measure 21): only one real staff recovered from OMR (avg pitch 51.6); other hand filled with a rest -- needs a human/vision check.
+page omr/002.mxl, page-local measure 8 (piece measure 22): NO real content recovered from OMR in any part -- filled with a whole rest in both staves. Needs a human/vision transcription of this measure.
+page omr/002.mxl, page-local measure 9 (piece measure 23): only one real staff recovered from OMR (avg pitch 67.9); other hand filled with a rest -- needs a human/vision check.
+page omr/002.mxl, page-local measure 10 (piece measure 24): NO real content recovered from OMR in any part -- filled with a whole rest in both staves. Needs a human/vision transcription of this measure.
+page omr/002.mxl, page-local measure 11 (piece measure 25): NO real content recovered from OMR in any part -- filled with a whole rest in both staves. Needs a human/vision transcription of this measure.
+page omr/002.mxl, page-local measure 13 (piece measure 27): only one real staff recovered from OMR (avg pitch 76.5); other hand filled with a rest -- needs a human/vision check.
+page omr/002.mxl, page-local measure 14 (piece measure 28): NO real content recovered from OMR in any part -- filled with a whole rest in both staves. Needs a human/vision transcription of this measure.
+page omr/002.mxl, page-local measure 17 (piece measure 31): only one real staff recovered from OMR (avg pitch 70.5); other hand filled with a rest -- needs a human/vision check.
+page omr/002.mxl, page-local measure 18 (piece measure 32): NO real content recovered from OMR in any part -- filled with a whole rest in both staves. Needs a human/vision transcription of this measure.
+page omr/002.mxl, page-local measure 20 (piece measure 34): only one real staff recovered from OMR (avg pitch 77.7); other hand filled with a rest -- needs a human/vision check.
+page omr/002.mxl, page-local measure 21 (piece measure 35): NO real content recovered from OMR in any part -- filled with a whole rest in both staves. Needs a human/vision transcription of this measure.
+page omr/002.mxl, page-local measure 22 (piece measure 36): NO real content recovered from OMR in any part -- filled with a whole rest in both staves. Needs a human/vision transcription of this measure.
+page omr/002.mxl, page-local measure 23 (piece measure 37): only one real staff recovered from OMR (avg pitch 73.5); other hand filled with a rest -- needs a human/vision check.
+page omr/002.mxl, page-local measure 24 (piece measure 38): only one real staff recovered from OMR (avg pitch 75.8); other hand filled with a rest -- needs a human/vision check.
+page omr/002.mxl, page-local measure 28 (piece measure 42): NO real content recovered from OMR in any part -- filled with a whole rest in both staves. Needs a human/vision transcription of this measure.
+page omr/002.mxl, page-local measure 30 (piece measure 44): only one real staff recovered from OMR (avg pitch 72.6); other hand filled with a rest -- needs a human/vision check.
+page omr/002.mxl, page-local measure 33 (piece measure 47): only one real staff recovered from OMR (avg pitch 68.0); other hand filled with a rest -- needs a human/vision check.

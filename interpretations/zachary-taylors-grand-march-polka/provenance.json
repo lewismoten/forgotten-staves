@@ -1,0 +1,72 @@
+{
+  "title": "Gen. Zachary Taylor's Grand March Polka",
+  "composer": "Samuel Ackerman (arranged for the Piano by Asahel Abbot)",
+  "publisher": "C. Holt Jr., 84 1/2 Fulton St., New York",
+  "publication_year": 1848,
+  "instrumentation": "piano solo",
+  "form": "Through-composed march/polka with a 1st-time/2nd-time repeat ending near the midpoint of page 1; no Trio/D.C. -- ends on a final double bar on page 2.",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023800815-gen-zachary-taylor-s-grand-march-polka",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023800815-gen-zachary-taylor-s-grand-march-polka",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1820-1860 (mirrored to Internet Archive by the Hessel Digital Library)",
+    "pages_used": ["001.jpg", "002.jpg"],
+    "page_count_correction": "docs/research/candidate-pieces.md row #6 and search-log.csv both list this item as '3 pages'. Re-checked directly against archive.org's own /metadata endpoint for this identifier during this pass: the item has only 001.jpg and 002.jpg (no 003.jpg exists). This is a genuinely 2-page scan (title+music on p.1, continuation+ending on p.2), not 3. Both research documents have been corrected in this pass -- see their own changelog note.",
+    "page_scans": "NOT stored in this repo (gitignored). A local working copy was kept outside git at interpretations/zachary-taylors-grand-march-polka/scans/ while transcribing; link to https://archive.org/download/loc-american-sheet-mus-2023800815-gen-zachary-taylor-s-grand-march-polka/001.jpg (and 002.jpg) instead."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1848,
+    "confirmation": "Printed directly on page 001.jpg: 'Entered according to Act of Congress AD 1848 by C. Holt Jr. in the clerk's office of the District Court of the Southern Dis[trict] of New York', plus a handwritten 'Deposited in Clerk's Office, So. Dist. N.Y. June 21 1848' notation at the foot of the page. Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930).' One of the oldest pieces in this project's catalog.",
+    "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1848 publication, 81 years before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data for this item: 10 all-time views before this transcription -- NOTE: this is meaningfully higher than most pieces in this catalog (most show 0), almost certainly because of the 1848 presidential-campaign historical/political subject tag drawing casual interest, not because the music itself is known.",
+      "General web search for 'Gen. Zachary Taylor's Grand March Polka' Samuel Ackerman -- no recordings, performances, or modern re-engravings of this specific piece found.",
+      "IMSLP / Mutopia Project -- no match for this title or composer."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific 1848 arrangement. The elevated (still tiny, 10) view count is itself disclosed rather than hidden or rounded down -- it's the highest of any piece shipped so far."
+  },
+
+  "caution_notes_discrepancy": "This piece's transcription task description referenced '10 logged caution notes' for this candidate in docs/research/search-log.csv. That number does not exist in the log: the CSV row for this piece's 'views_alltime' field is 10 (matching candidate-pieces.md row #6's Views column), and its own reason text is a single short positive note ('Short (3 pages), presidential-campaign novelty hook, good quick-win candidate') with no caution language at all. Flagging this mismatch explicitly rather than fabricating 10 caution items to match a premise that doesn't match the actual repo data.",
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- scans/001.jpg scans/002.jpg (both pages resized to ~19M pixels first; Audiveris's 20-megapixel hard limit rejected the native ~43M-pixel LOC scan resolution outright)",
+    "output_format": "MusicXML (.mxl), one file per page: omr/001.mxl, omr/002.mxl",
+    "result": "Audiveris split each page into 4 exported parts (2 garbled all-rest-or-near-empty 'Voice' parts plus 'P3-Staff1'/'P3-Staff2'), and which of the 4 actually carried real content for a given measure varied measure to measure with unreliable self-reported clefs -- the classic 'part id/clef label is not usable evidence' failure mode this project has seen before, but far more severe here: a pitch-register-based combine script (ocr/combine-musicxml-zachary-taylors-grand-march-polka.py, kept in the repo for provenance) still found NO recoverable content in 8 of 47 measures and only ONE real hand in another 22 -- a ~64% blanket dropout rate across the whole piece. Per docs/pipeline-guide.md section 5's triage rule ('blanket Audiveris warning/dropout across every page is a signal to re-transcribe, not patch measure-by-measure'), this piece was escalated rather than hand-patched."
+  },
+
+  "external_review_replacement_2027_01_01": {
+    "reviewer": "Astra (local codex exec CLI, model gpt-6.3-astra) -- confirmed 2027-01-01 to be a local tool directly invocable via `terminal`, not an external/third-party service.",
+    "method": "Full from-scratch manual transcription, reading scans/001.jpg and scans/002.jpg directly (not using Audiveris's output as a base; the OMR export was offered as optional cross-check material only). Astra's sandbox could not write files directly (read-only filesystem encountered mid-session); it instead printed a complete, self-contained run.py generator script in its own stdout, which this project extracted from the session log and executed locally (~/.venvs/forgotten-staves/bin/python3 -B run.py) to produce the actual output files -- this is the 'reproducible kit' shape the project's review procedure asks for, verified by actually running it, not by reading its description.",
+    "reproducibility_check": "Ran external-review/astra-2027-01-01/run.py fresh in this project's existing music21 venv (10.5.3): it reported 100/100 staff-measures balanced against 4/4, 0 zero-note measures, 0 isolated dropouts, 801 MIDI note-on/pitch pairs matching the unexpanded score. This project independently re-ran its OWN diagnostics (ocr/check_measure_durations.py, ocr/timing_check.py, ocr/score_check.py) against the delivered transcription.musicxml and got matching, independently-derived confirmation: all 50 measures balance, timing_check.py reports 'full' for all 50 staff-measures, score_check.py found exactly one review-level flag (see key_signature_spot_check below).",
+    "spot_check": "The single highest-value claim -- measures 1-2, which Audiveris's own export had ENTIRELY missing (no content in any of its 4 parts) -- was checked directly against scans/001.jpg (vision_analyze, cropped to the opening system). The scan shows a repeated staccato chord figure in the treble with a continuous fast alternating-octave bass pattern underneath, consistent with Astra's transcribed D4+F#4+A4 chords over an alternating D2/D3 bass figure. This is a structural-pattern match (chord repetition + alternating bass), not an exhaustive note-by-note pixel confirmation of every pitch in these measures -- flagging the exact boundary of what was verified rather than overstating it.",
+    "key_signature_spot_check": "Confirmed 2 sharps (D major) printed on every system of both scanned pages by direct vision inspection; matches the key signature encoded throughout the delivered transcription.",
+    "key_check_flag_carried_forward": "score_check.py's key_check found one review-level flag: 'F4 at 0 changes alteration from 1 to 0 without a printed mark' in measure 2. This exact measure is independently marked 'M' (provisional/medium confidence) in Astra's own README ('Crowded F natural and G sharp, worn beat 2, two heads on beat 3') -- i.e. Astra disclosed this uncertainty itself, and this project's own independent checker flags the same spot. Carried forward honestly as the piece's single most likely wrong-note location, not resolved with higher confidence than actually exists.",
+    "repeat_structure_spot_check": "The printed 1st-time/2nd-time ending bracket pair near the bottom of page 1 was confirmed present by direct vision inspection (forward repeat sign, backward repeat sign immediately before the two endings). score_check.py's own boundary scan of the delivered MusicXML independently reports repeat_forward=1, repeat_backward=1, ending_start=2, ending_stop=2 -- matching the visually-confirmed structure count, not just a prose claim.",
+    "editorial_disclosure_carried_forward": "Astra's own README discloses an editorial decision at the repeat boundary: the printed forward-repeat sign falls mid-measure (after beat 3 of what would otherwise be measure 5), so the pickup beat was duplicated across the repeat boundary to keep every measure a full 4/4 bar rather than introducing a short/irregular measure. This was NOT independently re-verified pixel-by-pixel against the scan in this pass (budget reasons) -- flagged here as a genuine open item, not silently accepted.",
+    "music21_version_note": "This project's venv runs music21 10.5.3, which (unlike the version used for earlier pieces in this catalog) expands <repeat> barlines AUTOMATICALLY when writing MIDI directly from a score that still has Repeat barline objects in it -- confirmed with an isolated 2-measure test score. transcription.mid (straight-through, no repeat) was produced by stripping the Repeat barline objects from a deep copy of the score before calling .write('midi'); transcription-repeats-expanded.mid was produced by music21's explicit .expandRepeats() call on a fresh, unmodified parse. The two files were confirmed to differ (200 vs. 228 quarter-note highestTime) before shipping -- this caught a real near-miss where both files were initially produced byte-identical."
+  },
+
+  "diagnostics": {
+    "check_measure_durations.py": "All measures (both parts) balance against their own 4/4 time signature. OK, no flags.",
+    "timing_check.py": "50/50 staff-measures report 'full' (matches declared meter exactly).",
+    "score_check.py": "1 review-level flag: key_check on measure 2 (see key_check_flag_carried_forward above). repeat_forward=1, repeat_backward=1, ending_start=2, ending_stop=2 (matches visually-confirmed structure).",
+    "zero_note_measure_scan": "0 measures flagged (per Astra's own run.py output, independently corroborated by this project's duration/timing checks finding no 'unknown meter' or dropped-measure signal)."
+  },
+
+  "not_done": [
+    "count.py (the geometric bar-counting cross-check) was attempted on scans/001.jpg and raised 'check staff grouping manually (6 complete staves)' -- this page's 4 systems have genuinely irregular staff layouts (the opening fortissimo/ottava passage vs. the later ALLEGRO march material) that the tool's automatic grouping heuristic isn't built for. Per docs/pipeline-guide.md's own fallback guidance, this was substituted with manual vision bar-counting per system instead (2+2+5+7=16 measures counted on page 1, matching Astra's own '1-16' page-1 claim) rather than being silently skipped.",
+    "The editorial pickup-beat-transfer at the repeat boundary (measures 5/6/13/14, see editorial_disclosure_carried_forward above) was not independently re-verified against the scan pixel-by-pixel in this pass.",
+    "Not every one of the 50 measures was individually hand-verified note-by-note against the scan by this project directly -- verification concentrated on: the single highest-value previously-missing passage (measures 1-2), the one automated flag raised (measure 2's F natural), the repeat/ending structure, and the overall page-1/page-2 measure-count split. The remaining measures rely on Astra's own disclosed per-measure confidence (H/M markings in external-review/astra-2027-01-01/README.md) plus this project's independent duration/timing/zero-note re-runs, not a second independent note-by-note vision pass by this project.",
+    "No independent cross-check against a second OMR tool (e.g. homr) was performed."
+  ],
+
+  "workspace_note": "This piece had PARTIAL prior work (scans + 2 incomplete Audiveris runs) in the project's main shared checkout. That entire piece directory was found DELETED mid-session by a concurrent agent's own cleanup in the shared checkout (confirmed via git status/log showing unrelated concurrent edits to other pieces in the same directory) -- this is the exact 'shared workspace, not a private checkout' failure mode documented in the forgotten-staves-omr-pipeline skill. The rest of this transcription (scans re-downloaded, OMR re-run, Astra review, this file) was done from scratch in an isolated git worktree (~/dev/fs-zachary-taylor, branch work/zachary-taylors-grand-march-polka) rather than continuing in the shared checkout."
+}

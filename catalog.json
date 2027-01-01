@@ -118,5 +118,20 @@
     "known_issues": "Audiveris logged blanket 'No target duration for measures' warnings across every system of 3 of the 4 music pages, and the raw OMR-combined file failed an automated duration-balance check on 48 of 112 measures (43%) -- per this project's own triage rule, this was escalated for a full independent review (codex exec, model gpt-6.3-astra, reading the real scans directly) rather than patched measure-by-measure. The reviewed file now passes both duration checkers with zero flags, restored 10 sustain ties and 55 phrase slurs the OMR had dropped entirely, and corrected a genuine printed key-signature change on page 4 (2 flats to 3 flats for ~16 measures, then back) that OMR missed completely -- independently spot-checked against a fresh crop of the real scan before merging, confirmed correct. Several specific passages (the exact key-signature cancellation point at measure 77, a high note at measure 61, a grace note at measure 43, two bass-clef-change passages at measures 66/110, a few slur endpoints) remain the reviewer's own disclosed editorial judgment calls, not independently re-verified by this project beyond the one key-signature spot-check -- see provenance.json's external_review_2027_01_01 block for the complete accounting.",
     "player_url": "player/comrades-waltz.html",
     "cover_thumbnail": "interpretations/comrades-waltz/cover-thumb.jpg"
+  },
+  {
+    "slug": "zachary-taylors-grand-march-polka",
+    "title": "Gen. Zachary Taylor's Grand March Polka",
+    "composer": "Samuel Ackerman (arr. Asahel Abbot)",
+    "year": 1848,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress — Music for the Nation: American Sheet Music, ca. 1820-1860 (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2023800815-gen-zachary-taylor-s-grand-march-polka",
+    "duration_seconds": 100.0,
+    "description": "A presidential-campaign novelty piece tied to Zachary Taylor's 1848 election run — one of the oldest pieces in this catalog (1848). A 2-page scan (title+music on p.1, continuation/ending on p.2; earlier research notes incorrectly logged this as 3 pages, corrected in this pass). Audiveris's own OMR export suffered a blanket ~64% measure dropout rate across the whole piece, so this was escalated for a full independent manual re-transcription rather than patched measure-by-measure — see provenance.json.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "Audiveris's per-page OMR export recovered zero usable content in 8 of 47 measures and only one hand in another 22 (a blanket ~64% dropout, not isolated errors) — escalated to a full independent manual re-transcription (Astra/local codex exec) rather than patched. The replacement was independently re-verified: all 50 measures balance against 4/4 (check_measure_durations.py, timing_check.py both clean), and score_check.py found exactly one review-level flag (an F natural in measure 2, already disclosed as provisional by the reviewer). The printed 1st/2nd-time repeat ending was visually confirmed and independently corroborated structurally. Not independently re-verified: the mid-measure repeat-boundary editorial pickup-transfer, and full note-by-note verification beyond the spots listed above — see provenance.json for the complete accounting.",
+    "player_url": "player/zachary-taylors-grand-march-polka.html",
+    "cover_thumbnail": "interpretations/zachary-taylors-grand-march-polka/cover-thumb.jpg"
   }
 ]

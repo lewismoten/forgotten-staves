@@ -1,0 +1,908 @@
+{
+  "music21": "10.5.3",
+  "checks": [
+    {
+      "hand": "RH",
+      "measure": 1,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 18,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 2,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 17,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 3,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 11,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 4,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 13,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 5,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 6,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 7,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 5,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 8,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 5,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 9,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 5,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 10,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 11,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 5,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 12,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 4,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 13,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 11,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 14,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 9,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 15,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 16,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 17,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 18,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 19,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 20,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 3,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 21,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 22,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 4,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 23,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 24,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 4,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 25,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 26,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 4,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 27,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 28,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 4,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 29,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 30,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 4,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 31,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 4,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 32,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 3,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 33,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 34,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 3,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 35,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 36,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 3,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 37,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 38,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 4,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 39,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 40,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 3,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 41,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 42,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 3,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 43,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 15,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 44,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 15,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 45,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 17,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 46,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 10,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 47,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 48,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 3,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 49,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "RH",
+      "measure": 50,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 3,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 1,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 32,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 2,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 32,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 3,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 32,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 4,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 32,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 5,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 2,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 6,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 7,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 8,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 10,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 9,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 10,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 14,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 11,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 12,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 13,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 7,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 14,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 7,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 15,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 4,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 16,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 4,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 17,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 4,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 18,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 19,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 20,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 21,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 22,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 23,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 24,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 10,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 25,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 26,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 10,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 27,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 28,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 10,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 29,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 30,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 10,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 31,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 32,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 33,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 34,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 35,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 4,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 36,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 5,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 37,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 38,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 39,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 4,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 40,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 5,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 41,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 42,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 5,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 43,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 44,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 45,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 46,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 4,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 47,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 48,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 49,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 6,
+      "passed": true,
+      "dropout": false
+    },
+    {
+      "hand": "LH",
+      "measure": 50,
+      "meter": "4/4",
+      "quarters": 4.0,
+      "notes": 8,
+      "passed": true,
+      "dropout": false
+    }
+  ],
+  "zero": [],
+  "dropouts": [],
+  "midi_note_ons": 801
+}

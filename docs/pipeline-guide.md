@@ -265,10 +265,13 @@ Audiveris log), is a strong candidate for the same treatment. As of
 | devils-blast-galop | 0/68 (0%) | escalated and fixed 2027-01-01 (was 54/67, 81%, the worst backlog shipped -- a fused/missing measure was found) |
 | fame-quickstep | 0/64 (0%) | escalated and fixed 2027-01-01 (was 12/64, 19%; count.py found NO structural defect -- root cause was 38 key_check flags from a stale constant-D-major key assumption across a scan that actually changes key G->D->G->C, fixed by Astra 6.3 and independently verified, including a byte-for-byte kit rebuild and a scan spot-check of the measure-38 C-sharp claim) |
 | sounds-from-the-sea-shore-galop | 2/99 (2%) | escalated and fixed 2027-01-01 (was 32/97, 33%) -- count.py's page-4 defect confirmed and fixed; its page-5 open question resolved: independently vision-recounted the scan, the final system really is 7 measures, not 6, overturning this project's own prior hand-reconstruction; remaining 2 flagged measures are an intentional complementary pickup pair, not errors |
+| zachary-taylors-grand-march-polka | 0/50 (0%) | fully re-transcribed by Astra 2027-01-01 (original OMR-combine attempt had NO content in 8/47 measures and one hand only in another 22, ~64% blanket dropout -- escalated immediately rather than patched) |
 
-All 6 shipped pieces have now had this review run at least once, and as
-of 2027-01-01 all 6 have had Astra's response independently verified and
-merged. Keep this table updated as new pieces get published.
+All 7 shipped pieces have now had this review run at least once, and as
+of 2027-01-01 6 of them have had Astra's response independently verified
+and merged; zachary-taylors-grand-march-polka was added already fully
+re-transcribed by Astra at publish time. Keep this table updated as new
+pieces get published.
 
 ### What to package for Astra
 

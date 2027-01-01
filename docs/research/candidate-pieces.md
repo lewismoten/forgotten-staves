@@ -101,7 +101,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 6. Gen. Zachary Taylor's grand march polka (1848)
+## 6. Gen. Zachary Taylor's grand march polka (1848) (TRANSCRIBED)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023800815-gen-zachary-taylor-s-grand-march-polka`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023800815-gen-zachary-taylor-s-grand-march-polka
@@ -109,10 +109,11 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 - **Publisher/Year:** New York, C. Holt Jr., 1848 (deposit-stamped "June 21, 1848" at foot of last page)
 - **PD status:** Unambiguous — one of the oldest candidates here (1848).
 - **Instrumentation:** Piano solo
-- **Pages:** 3 (short piece — title + music all on a few leaves)
+- **Pages:** 2, not 3 (corrected 2027-01-01 during transcription: archive.org's own `/metadata` endpoint for this identifier lists only `001.jpg`/`002.jpg` — no `003.jpg` exists. Title+music begin on p.1, continuation/ending on p.2.)
 - **Scan quality:** Good overall; music notation starts directly below the title (no separate blank title page), page is slightly aged/toned but legible; a later owner's pencil/ink annotations (checkmark, handwritten date) are present but don't obscure the printed music.
 - **Obscurity:** 10 all-time views — among the higher-traffic items here (still tiny), likely because of the election-year historical-political subject tag drawing casual interest; the music itself is unknown.
 - **Why interesting:** A presidential-campaign novelty piece (1848 election of Zachary Taylor) — historically notable hook ("well-recognized" name attached to an otherwise unheard piece), short and simple enough to be a quick win.
+- **Transcription note (2027-01-01):** Audiveris's own OMR export suffered a blanket ~64% measure-dropout rate across the whole piece (zero recoverable content in 8/47 measures, one hand only in another 22) — escalated to a full independent manual re-transcription rather than patched. See `interpretations/zachary-taylors-grand-march-polka/provenance.json` for the full accounting, including an explicit note that this candidate's task framing referenced "10 caution notes" that do not actually exist in `search-log.csv` (the "10" there is the views-alltime count, not a caution count).
 
 ---
 
@@ -1050,7 +1051,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 | 3 | Climax galop | 1881 | Gaylord B. White | loc-american-sheet-mus-2023839238-climax-galop | 6 | 0 | Piano solo |
 | 4 | Clicquot galop (arr. Maylath) | 1874 | B. Herman | loc-american-sheet-mus-2023821007-clicquot-galop | 9 | 3 | Piano, 4 hands |
 | 5 | Chilperic galop | 1881 | Chas. D. Blake | loc-american-sheet-mus-2023839953-chilperic-galop | 7 | 0 | Piano solo |
-| 6 | Gen. Zachary Taylor's grand march polka | 1848 | Samuel Ackerman | loc-american-sheet-mus-2023800815-gen-zachary-taylor-s-grand-march-polka | 3 | 10 | Piano solo |
+| 6 | Gen. Zachary Taylor's grand march polka (TRANSCRIBED) | 1848 | Samuel Ackerman | loc-american-sheet-mus-2023800815-gen-zachary-taylor-s-grand-march-polka | 2 | 10 | Piano solo |
 | 7 | Key West march [and] Madge's polka | 1883 | Sep. Winner | loc-american-sheet-mus-2023850520-key-west-march-and-madge-s-polka | 5 | 0 | Piano (orchestra accompaniment reduction) |
 | 8 | River-side schottische | 1870 | Phebe A. Little | loc-american-sheet-mus-2023812784-river-side-schottische | 7 | 3 | Piano solo |
 | 9 | Fame quickstep | 1880 | E. Mack | loc-american-sheet-mus-2023838224-fame-quickstep | 5 | 0 | Piano solo |
