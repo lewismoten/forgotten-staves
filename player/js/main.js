@@ -142,6 +142,17 @@ async function loadAndRender() {
     // to the title -- just hide the element again.
     coverThumbEl.onerror = () => { coverThumbEl.hidden = true; };
   }
+  const pdfLinkEl = document.getElementById('pdf-link');
+  if (pdfLinkEl) {
+    // Every catalog piece ships interpretations/<slug>/<slug>.pdf by
+    // convention (ocr/generate_piece_pdf.py); hide the link only if that
+    // fetch genuinely 404s, rather than assuming it always exists.
+    const pdfUrl = `../interpretations/${slug}/${slug}.pdf`;
+    pdfLinkEl.href = pdfUrl;
+    fetch(pdfUrl, { method: 'HEAD' })
+      .then((r) => { pdfLinkEl.hidden = !r.ok; })
+      .catch(() => { pdfLinkEl.hidden = true; });
+  }
   const provEl = document.getElementById('provenance');
   const sourceP = document.createElement('p');
   // Built with textContent/createElement, not innerHTML -- catalog.json is

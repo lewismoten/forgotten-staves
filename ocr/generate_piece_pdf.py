@@ -20,7 +20,7 @@ tuning later -- don't assume they generalize unchanged.
 
 BACK-STORY PAGE (added 2027-01-01): renders provenance.json's
 story.paragraphs in a plain readable body serif (Times-Roman, NOT the
-display 'Rye' title font -- that stays reserved for the cover title only)
+display 'Argus Galop' title font -- that stays reserved for the cover title only)
 followed by a labeled "Sources" list, and -- only where a real, checkable
 public-domain portrait/engraving of the composer could be confirmed (see
 PORTRAITS dict below and ocr/assets/portraits/README.md for the exact
@@ -54,12 +54,24 @@ Third-party tools/assets used by this script, and their license:
   - music21 (BSD-3-Clause) -- used only to read the piece's MusicXML for
     metadata; not used for the final engraving (see REBUILD NOTES below
     for why the lily/midi path through music21 was abandoned for this).
-  - 'Rye' typeface (Sorkin Type Co, 2010) -- SIL Open Font License 1.1,
-    distributed via Google Fonts (github.com/google/fonts/tree/main/ofl/rye).
-    Used for the cover title, matching this project's existing galop
-    category page (category/galop.html, "Argus Galop cover lettering"
-    style). Embedded as a SUBSET (only the glyphs actually used) via
-    reportlab's TTFont embedding, not the full font file.
+  - 'Argus Galop' typeface (Lewis Moten / Type Workshop, 2027, MIT license,
+    github.com/lewismoten/type-workshop, families/argus-galop) -- this
+    project's own house display face for every piece's cover title, not
+    just Argus Galop's. It is a genuine engraved-lettering REVIVAL, reverse-
+    engineered (via OCR/vectorization of the printed letterforms, not hand-
+    drawn from scratch) from the real hand-engraved cover lettering on
+    Argus Galop's own 1874 scan (the same archive.org source this project
+    already cites: loc-american-sheet-mus-2023820085-argus-galop/001.jpg).
+    Letters absent from that one scan are interpolated/interpreted by the
+    type designer; see families/argus-galop/README.md and font.json in the
+    type-workshop repo for full build/rebuild notes. `ArgusGalopTitle.ttf`
+    is the primary cut used here (supports standard ligatures, contextual
+    alternates, kerning; lowercase keys give small capitals; zero tracking
+    recommended). Vendored into ocr/assets/fonts/ArgusGalopTitle.ttf and
+    embedded as a SUBSET (only the glyphs actually used) via reportlab's
+    TTFont embedding, not the full font file. Replaces an earlier
+    placeholder use of Google Fonts' 'Rye' (Sorkin Type Co, SIL OFL 1.1),
+    which this project no longer uses anywhere.
   - Four corner-ornament SVGs, "Corner Ornament Black {Up,Down}_{Left,Right}"
     -- Wikimedia Commons, CC0 1.0 Universal (public domain dedication),
     author unknown / "dingbat fonts", uploaded 2011-10-24. See e.g.
@@ -252,8 +264,8 @@ def build_title_page(slug, provenance, workdir, dpi_for_raster=140):
 
     page_w, page_h = letter  # 612 x 792 pt
 
-    rye_path = os.path.join(FONTS_DIR, "Rye-Regular.ttf")
-    pdfmetrics.registerFont(TTFont("Rye", rye_path))
+    argus_path = os.path.join(FONTS_DIR, "ArgusGalopTitle.ttf")
+    pdfmetrics.registerFont(TTFont("ArgusGalopTitle", argus_path))
 
     out_pdf = os.path.join(workdir, "title_page.pdf")
     c = canvas.Canvas(out_pdf, pagesize=letter)
@@ -301,9 +313,9 @@ def build_title_page(slug, provenance, workdir, dpi_for_raster=140):
     pub_year = provenance.get("publication_year", "")
     dedication = provenance.get("dedication", "")
 
-    # Title, in Rye
+    # Title, in Argus Galop (house display face, engraved-lettering revival)
     c.setFillColorRGB(0.12, 0.08, 0.05)
-    c.setFont("Rye", 46)
+    c.setFont("ArgusGalopTitle", 46)
     c.drawCentredString(page_w / 2, 700, title.upper())
 
     # A small fleuron divider directly under the title, ABOVE the subtitle
@@ -400,7 +412,9 @@ def build_title_page(slug, provenance, workdir, dpi_for_raster=140):
     credit_lines = [
         "Corner flourishes & center fleuron: Wikimedia Commons, CC0 1.0 Universal (public domain) \u2014 "
         "\u201cCorner Ornament Black *.svg\u201d and \u201cFleuron2-mirroredFlowers.svg\u201d.",
-        "Title lettering: \u2018Rye\u2019 by Sorkin Type Co, SIL Open Font License 1.1, via Google Fonts (subset-embedded).",
+        "Title lettering: \u2018Argus Galop\u2019 by Lewis Moten / Type Workshop, MIT license "
+        "(github.com/lewismoten/type-workshop) \u2014 an engraved-lettering revival of the "
+        "real hand-engraved cover lettering on this piece's own 1874 scan (subset-embedded).",
         f"This PDF: Forgotten Staves project, MIT license. See {SITE_BASE}/player/{slug}.html and provenance.json.",
     ]
     yy = 48

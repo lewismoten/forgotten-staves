@@ -51,6 +51,8 @@
   .controls { margin: 1.2rem 0; }
   button { font-size: 1rem; padding: 0.5rem 1.1rem; margin-right: 0.6rem; cursor: pointer; }
   button:disabled { opacity: 0.5; cursor: default; }
+  .pdf-link { display: inline-block; font-size: 0.82rem; padding: 0.5rem 0.7rem; vertical-align: middle; color: #7a3b2e; text-decoration: none; border: 1px solid #d8c9a8; border-radius: 4px; background: #f3f0e6; }
+  .pdf-link:hover { background: #ece4cf; }
   #status, #meta { font-size: 0.85rem; color: #555; }
   #score { overflow-x: auto; background: #fff; border: 1px solid #ddd; padding: 1rem 0; margin-top: 1rem; }
   #score svg { display: block; }
@@ -107,6 +109,7 @@
   <div class="controls">
     <button id="play">▶ Play</button>
     <button id="stop">■ Stop</button>
+    <a id="pdf-link" class="pdf-link" href="#" hidden>📄 Download PDF</a>
   </div>
   <div id="status">Loading…</div>
   <div id="meta"></div>
@@ -145,6 +148,7 @@
     <p>Files for this piece:
     <a href="../interpretations/winchester-storm-march-galop/winchester-storm-march-galop.mid">winchester-storm-march-galop.mid</a> ·
     <a href="../interpretations/winchester-storm-march-galop/winchester-storm-march-galop-combined.musicxml">winchester-storm-march-galop-combined.musicxml</a> ·
+    <a href="https://lewismoten.github.io/forgotten-staves/interpretations/winchester-storm-march-galop/winchester-storm-march-galop.pdf">winchester-storm-march-galop.pdf</a> (title page, back-story + credits, engraved sheet music) ·
     <a href="../interpretations/winchester-storm-march-galop/provenance.json">provenance.json</a> ·
     <a href="../interpretations/winchester-storm-march-galop/notes.md">notes.md</a></p>
   </div>

@@ -64,6 +64,7 @@ def build_head_block(piece):
     page_url = f"{SITE_BASE_URL}/player/{slug}.html"
     midi_url = f"{SITE_BASE_URL}/interpretations/{slug}/{slug}.mid"
     musicxml_url = f"{SITE_BASE_URL}/interpretations/{slug}/{slug}-combined.musicxml"
+    pdf_url = f"{SITE_BASE_URL}/interpretations/{slug}/{slug}.pdf"
     cover_url = (
         f"{SITE_BASE_URL}/{piece['cover_thumbnail']}"
         if piece.get("cover_thumbnail")
@@ -113,16 +114,17 @@ def build_head_block(piece):
         + json.dumps(json_ld, indent=2).replace("</", "<\\/")
         + "</script>"
     )
-    return "\n".join(lines), midi_url, musicxml_url
+    return "\n".join(lines), midi_url, musicxml_url, pdf_url
 
 
-def build_static_files_block(piece, midi_url, musicxml_url):
+def build_static_files_block(piece, midi_url, musicxml_url, pdf_url):
     slug = piece["slug"]
     return f"""
   <div class="static-files" id="static-files">
     <p>Files for this piece:
     <a href="../interpretations/{esc(slug)}/{esc(slug)}.mid">{esc(slug)}.mid</a> ·
     <a href="../interpretations/{esc(slug)}/{esc(slug)}-combined.musicxml">{esc(slug)}-combined.musicxml</a> ·
+    <a href="{esc(pdf_url)}">{esc(slug)}.pdf</a> (title page, back-story + credits, engraved sheet music) ·
     <a href="../interpretations/{esc(slug)}/provenance.json">provenance.json</a> ·
     <a href="../interpretations/{esc(slug)}/notes.md">notes.md</a></p>
   </div>"""
@@ -166,7 +168,7 @@ def main():
     written = []
     for piece in catalog:
         slug = piece["slug"]
-        head_block, midi_url, musicxml_url = build_head_block(piece)
+        head_block, midi_url, musicxml_url, pdf_url = build_head_block(piece)
         new_head = (
             f'<title>{esc(piece["title"])} ({piece["year"]}) — Forgotten Staves</title>\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
@@ -178,7 +180,7 @@ def main():
         # </script>-escaping above).
         page = head_pattern.sub(lambda _m: new_head, template, count=1)
         page = page.replace("<body>", f'<body data-piece="{esc(slug)}">', 1)
-        static_block = build_static_files_block(piece, midi_url, musicxml_url)
+        static_block = build_static_files_block(piece, midi_url, musicxml_url, pdf_url)
         page = page.replace("</body>", static_block + "\n</body>", 1)
 
         out_path = REPO_ROOT / "player" / f"{slug}.html"

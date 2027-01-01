@@ -72,11 +72,12 @@ FEATURED_CSS = """
   .featured-card h3 a:hover { text-decoration: underline; }
   .featured-card .byline { color: #7a3b2e; font-size: 0.82rem; margin-bottom: 0.35rem; }
   .featured-card .reason { font-size: 0.85rem; color: #4a3a10; font-style: italic; margin: 0 0 0.5rem; }
-  .featured-card .links-row { margin-top: 0.4rem; }
+  .featured-card .links-row { margin-top: 0.4rem; display: flex; align-items: center; gap: 0.7rem; }
   .featured-card .links-row button.play-toggle { font: inherit; font-size: 0.85rem; padding: 0.15rem 0.7rem; border: 1px solid #7a3b2e; border-radius: 4px; background: #fff; color: #7a3b2e; cursor: pointer; }
   .featured-card .links-row button.play-toggle:hover { background: #f3e9e4; }
   .featured-card .links-row button.play-toggle.playing { background: #7a3b2e; color: #fff; }
   .featured-card .links-row button.play-toggle:disabled { opacity: 0.6; cursor: wait; }
+  .featured-card .links-row .pdf-link-small { font-size: 0.78rem; color: #7a3b2e; }
 """
 
 
@@ -89,6 +90,7 @@ def featured_card_html(piece, reason, player_href_prefix=""):
             f'onerror="this.remove()">'
         )
     player_href = f"{player_href_prefix}player/{piece['slug']}.html"
+    pdf_href = f"{player_href_prefix}interpretations/{piece['slug']}/{piece['slug']}.pdf"
     return f"""
     <div class="featured-card">
       {thumb}
@@ -98,6 +100,7 @@ def featured_card_html(piece, reason, player_href_prefix=""):
         <p class="reason">{reason}</p>
         <div class="links-row">
           <button type="button" class="play-toggle" data-slug="{piece['slug']}">\u25b6 Play</button>
+          <a class="pdf-link-small" href="{pdf_href}">PDF</a>
         </div>
       </div>
     </div>"""

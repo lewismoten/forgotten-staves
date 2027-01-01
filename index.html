@@ -43,6 +43,7 @@
   .card .links-row button.play-toggle:hover { background: #f3e9e4; }
   .card .links-row button.play-toggle.playing { background: #7a3b2e; color: #fff; }
   .card .links-row button.play-toggle:disabled { opacity: 0.6; cursor: wait; }
+  .card .links-row .pdf-link-small { color: #8a7450; }
   #list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.8rem; }
   #empty { color: #777; font-style: italic; padding: 1rem 0; }
   .repo-links { margin-top: 2.5rem; font-size: 0.85rem; color: #555; border-top: 1px solid #ddd; padding-top: 1rem; }
@@ -60,11 +61,12 @@
   .featured-card h3 a:hover { text-decoration: underline; }
   .featured-card .byline { color: #7a3b2e; font-size: 0.82rem; margin-bottom: 0.35rem; }
   .featured-card .reason { font-size: 0.85rem; color: #4a3a10; font-style: italic; margin: 0 0 0.5rem; }
-  .featured-card .links-row { margin-top: 0.4rem; }
+  .featured-card .links-row { margin-top: 0.4rem; display: flex; align-items: center; gap: 0.7rem; }
   .featured-card .links-row button.play-toggle { font: inherit; font-size: 0.85rem; padding: 0.15rem 0.7rem; border: 1px solid #7a3b2e; border-radius: 4px; background: #fff; color: #7a3b2e; cursor: pointer; }
   .featured-card .links-row button.play-toggle:hover { background: #f3e9e4; }
   .featured-card .links-row button.play-toggle.playing { background: #7a3b2e; color: #fff; }
   .featured-card .links-row button.play-toggle:disabled { opacity: 0.6; cursor: wait; }
+  .featured-card .links-row .pdf-link-small { font-size: 0.78rem; color: #7a3b2e; }
 
     /* FEATURED-CSS:END */
 </style>
@@ -103,6 +105,7 @@
         <p class="reason">Its cover is drawn as a mock newspaper front page of The Evening Star, dated “Thursday, August 3, 1893” — and the Trio carries a cue-size “Variante” line for clarinets, a printed alternate melody.</p>
         <div class="links-row">
           <button type="button" class="play-toggle" data-slug="evening-star-march">▶ Play</button>
+          <a class="pdf-link-small" href="interpretations/evening-star-march/evening-star-march.pdf">PDF</a>
         </div>
       </div>
     </div>
@@ -115,6 +118,7 @@
         <p class="reason">Built around 11 printed “ECHO.” cues — a loud phrase immediately answered at a softer dynamic, usually an octave higher — a call-and-response effect baked directly into the 1872 score.</p>
         <div class="links-row">
           <button type="button" class="play-toggle" data-slug="mountain-echo-galop">▶ Play</button>
+          <a class="pdf-link-small" href="interpretations/mountain-echo-galop/mountain-echo-galop.pdf">PDF</a>
         </div>
       </div>
     </div>
@@ -127,6 +131,7 @@
         <p class="reason">The first piano four-hands piece in this catalog — every other transcription here is a solo piano part, so this one needed its own explicit instrumentation disclosure and combine logic.</p>
         <div class="links-row">
           <button type="button" class="play-toggle" data-slug="clicquot-galop">▶ Play</button>
+          <a class="pdf-link-small" href="interpretations/clicquot-galop/clicquot-galop.pdf">PDF</a>
         </div>
       </div>
     </div>
@@ -139,6 +144,7 @@
         <p class="reason">One of the oldest pieces in this catalog (published 1848, 81 years before the public-domain cutoff) and a presidential-campaign novelty tied to Zachary Taylor's 1848 election run.</p>
         <div class="links-row">
           <button type="button" class="play-toggle" data-slug="zachary-taylors-grand-march-polka">▶ Play</button>
+          <a class="pdf-link-small" href="interpretations/zachary-taylors-grand-march-polka/zachary-taylors-grand-march-polka.pdf">PDF</a>
         </div>
       </div>
     </div>
@@ -167,6 +173,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="argus-galop">▶ Play</button>
             <span class="duration">2:36</span>
+            <a class="pdf-link-small" href="interpretations/argus-galop/argus-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -180,6 +187,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="circus-galop">▶ Play</button>
             <span class="duration">1:52</span>
+            <a class="pdf-link-small" href="interpretations/circus-galop/circus-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -193,6 +201,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="climax-galop">▶ Play</button>
             <span class="duration">4:01</span>
+            <a class="pdf-link-small" href="interpretations/climax-galop/climax-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -206,6 +215,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="fame-quickstep">▶ Play</button>
             <span class="duration">1:20</span>
+            <a class="pdf-link-small" href="interpretations/fame-quickstep/fame-quickstep.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -219,6 +229,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="devils-blast-galop">▶ Play</button>
             <span class="duration">1:24</span>
+            <a class="pdf-link-small" href="interpretations/devils-blast-galop/devils-blast-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -232,6 +243,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="sounds-from-the-sea-shore-galop">▶ Play</button>
             <span class="duration">1:40</span>
+            <a class="pdf-link-small" href="interpretations/sounds-from-the-sea-shore-galop/sounds-from-the-sea-shore-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -245,6 +257,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="chilperic-galop">▶ Play</button>
             <span class="duration">1:20</span>
+            <a class="pdf-link-small" href="interpretations/chilperic-galop/chilperic-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -258,6 +271,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="comrades-waltz">▶ Play</button>
             <span class="duration">2:20</span>
+            <a class="pdf-link-small" href="interpretations/comrades-waltz/comrades-waltz.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -271,6 +285,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="zachary-taylors-grand-march-polka">▶ Play</button>
             <span class="duration">1:40</span>
+            <a class="pdf-link-small" href="interpretations/zachary-taylors-grand-march-polka/zachary-taylors-grand-march-polka.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -284,6 +299,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="gramercy-park-polka">▶ Play</button>
             <span class="duration">1:52</span>
+            <a class="pdf-link-small" href="interpretations/gramercy-park-polka/gramercy-park-polka.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -296,7 +312,8 @@
           <div class="desc">A harmonically adventurous 1880 piano quickstep with an illustrated mountain-valley cover.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="mountain-echo-quickstep">▶ Play</button>
-            <span class="duration">4:00</span>
+            <span class="duration">3:49</span>
+            <a class="pdf-link-small" href="interpretations/mountain-echo-quickstep/mountain-echo-quickstep.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -310,6 +327,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="mountain-echo-galop">▶ Play</button>
             <span class="duration">2:59</span>
+            <a class="pdf-link-small" href="interpretations/mountain-echo-galop/mountain-echo-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -323,6 +341,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="arkansas-traveller-iucho-variations">▶ Play</button>
             <span class="duration">1:39</span>
+            <a class="pdf-link-small" href="interpretations/arkansas-traveller-iucho-variations/arkansas-traveller-iucho-variations.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -336,6 +355,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="river-side-schottische">▶ Play</button>
             <span class="duration">2:04</span>
+            <a class="pdf-link-small" href="interpretations/river-side-schottische/river-side-schottische.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -349,6 +369,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="young-pupils-second-galop">▶ Play</button>
             <span class="duration">2:14</span>
+            <a class="pdf-link-small" href="interpretations/young-pupils-second-galop/young-pupils-second-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -362,6 +383,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="daisy-chain-galop">▶ Play</button>
             <span class="duration">2:40</span>
+            <a class="pdf-link-small" href="interpretations/daisy-chain-galop/daisy-chain-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -375,6 +397,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="el-dorado-polka">▶ Play</button>
             <span class="duration">1:16</span>
+            <a class="pdf-link-small" href="interpretations/el-dorado-polka/el-dorado-polka.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -388,6 +411,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="clicquot-galop">▶ Play</button>
             <span class="duration">1:12</span>
+            <a class="pdf-link-small" href="interpretations/clicquot-galop/clicquot-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -401,6 +425,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="light-fantastic-galop">▶ Play</button>
             <span class="duration">2:03</span>
+            <a class="pdf-link-small" href="interpretations/light-fantastic-galop/light-fantastic-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -414,6 +439,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="magic-polka">▶ Play</button>
             <span class="duration">1:28</span>
+            <a class="pdf-link-small" href="interpretations/magic-polka/magic-polka.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -427,6 +453,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="key-west-march">▶ Play</button>
             <span class="duration">2:17</span>
+            <a class="pdf-link-small" href="interpretations/key-west-march/key-west-march.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -440,6 +467,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="madges-polka">▶ Play</button>
             <span class="duration">1:29</span>
+            <a class="pdf-link-small" href="interpretations/madges-polka/madges-polka.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -453,6 +481,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="picadilly-galop">▶ Play</button>
             <span class="duration">1:50</span>
+            <a class="pdf-link-small" href="interpretations/picadilly-galop/picadilly-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -466,6 +495,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="winchester-storm-march-galop">▶ Play</button>
             <span class="duration">2:33</span>
+            <a class="pdf-link-small" href="interpretations/winchester-storm-march-galop/winchester-storm-march-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -479,6 +509,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="carnival-march-brillante">▶ Play</button>
             <span class="duration">3:06</span>
+            <a class="pdf-link-small" href="interpretations/carnival-march-brillante/carnival-march-brillante.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -492,6 +523,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="fifth-avenue-galop">▶ Play</button>
             <span class="duration">2:17</span>
+            <a class="pdf-link-small" href="interpretations/fifth-avenue-galop/fifth-avenue-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -505,6 +537,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="belles-of-the-kitchen-galop">▶ Play</button>
             <span class="duration">1:41</span>
+            <a class="pdf-link-small" href="interpretations/belles-of-the-kitchen-galop/belles-of-the-kitchen-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -518,6 +551,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="our-watch-galop">▶ Play</button>
             <span class="duration">3:17</span>
+            <a class="pdf-link-small" href="interpretations/our-watch-galop/our-watch-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -531,6 +565,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="night-spirit-polka">▶ Play</button>
             <span class="duration">0:40</span>
+            <a class="pdf-link-small" href="interpretations/night-spirit-polka/night-spirit-polka.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -544,6 +579,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="friendship-galop">▶ Play</button>
             <span class="duration">2:22</span>
+            <a class="pdf-link-small" href="interpretations/friendship-galop/friendship-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -557,6 +593,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="company-b-galop">▶ Play</button>
             <span class="duration">1:26</span>
+            <a class="pdf-link-small" href="interpretations/company-b-galop/company-b-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -570,6 +607,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="vim-galop">▶ Play</button>
             <span class="duration">1:46</span>
+            <a class="pdf-link-small" href="interpretations/vim-galop/vim-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -583,6 +621,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="off-for-school-galop">▶ Play</button>
             <span class="duration">1:20</span>
+            <a class="pdf-link-small" href="interpretations/off-for-school-galop/off-for-school-galop.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -596,6 +635,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="evening-star-march">▶ Play</button>
             <span class="duration">3:56</span>
+            <a class="pdf-link-small" href="interpretations/evening-star-march/evening-star-march.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -609,6 +649,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="bijou-waltz-quadrille">▶ Play</button>
             <span class="duration">4:38</span>
+            <a class="pdf-link-small" href="interpretations/bijou-waltz-quadrille/bijou-waltz-quadrille.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -622,6 +663,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="butterflys-wooing-gavotte">▶ Play</button>
             <span class="duration">4:10</span>
+            <a class="pdf-link-small" href="interpretations/butterflys-wooing-gavotte/butterflys-wooing-gavotte.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -635,6 +677,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="dragoons-march">▶ Play</button>
             <span class="duration">3:58</span>
+            <a class="pdf-link-small" href="interpretations/dragoons-march/dragoons-march.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -648,6 +691,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="mazurka-op-58">▶ Play</button>
             <span class="duration">4:23</span>
+            <a class="pdf-link-small" href="interpretations/mazurka-op-58/mazurka-op-58.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -661,6 +705,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="nestor-march">▶ Play</button>
             <span class="duration">3:48</span>
+            <a class="pdf-link-small" href="interpretations/nestor-march/nestor-march.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -674,6 +719,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="over-the-fence-is-out-waltz">▶ Play</button>
             <span class="duration">1:29</span>
+            <a class="pdf-link-small" href="interpretations/over-the-fence-is-out-waltz/over-the-fence-is-out-waltz.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -687,6 +733,7 @@
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="temple-cup-march">▶ Play</button>
             <span class="duration">4:24</span>
+            <a class="pdf-link-small" href="interpretations/temple-cup-march/temple-cup-march.pdf">PDF</a>
           </div>
         </div>
       </div>
@@ -871,6 +918,11 @@
           durationSpan.textContent = durationText;
           linksRow.appendChild(durationSpan);
         }
+        const pdfLink = document.createElement('a');
+        pdfLink.className = 'pdf-link-small';
+        pdfLink.href = `interpretations/${piece.slug}/${piece.slug}.pdf`;
+        pdfLink.textContent = 'PDF';
+        linksRow.appendChild(pdfLink);
         body.appendChild(linksRow);
 
 

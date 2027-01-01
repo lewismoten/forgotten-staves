@@ -70,6 +70,7 @@ def static_card_html(piece):
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="{piece['slug']}">\u25b6 Play</button>
             {duration_html}
+            <a class="pdf-link-small" href="interpretations/{piece['slug']}/{piece['slug']}.pdf">PDF</a>
           </div>
         </div>
       </div>"""
