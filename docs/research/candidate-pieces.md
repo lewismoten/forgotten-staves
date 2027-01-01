@@ -196,7 +196,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 12. Carnival; March brillante (1884)
+## 12. Carnival; March brillante (1884) — ✅ TRANSCRIBED 2027-01-01 (see interpretations/carnival-march-brillante/)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023852789-carnival-march-brillante`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023852789-carnival-march-brillante
@@ -204,7 +204,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 - **Publisher/Year:** Boston, White, Smith & Co.; LOC copyright-received stamp "JUN 12 1884"
 - **PD status:** Unambiguous.
 - **Instrumentation:** Piano solo ("Solo .50"; a separate "4 Hands .75" edition also existed per the cover, but the scanned print here is explicitly the solo edition)
-- **Pages:** 7
+- **Pages:** 6 (corrected 2027-01-01 at transcription time — re-checked directly against archive.org's own /metadata endpoint: the item has only 001.jpg-006.jpg, no 007.jpg exists. Previously listed as 7, which was wrong.)
 - **Scan quality:** Clean, sharp ornamental title lettering; no fading, skew, or staining observed.
 - **Obscurity:** 0 all-time views.
 - **Why interesting:** Literally titled "Carnival" — the most on-the-nose title match for the carnival/fair-music priority in this search, by a composer with no other presence in modern recordings or IMSLP as far as this search found.
@@ -1671,7 +1671,7 @@ vetted -- see the "what's left" note at the end of this section.
 | 9 | Fame quickstep | 1880 | E. Mack | loc-american-sheet-mus-2023838224-fame-quickstep | 5 | 0 | Piano solo |
 | 10 | Mountain echo quickstep (TRANSCRIBED) | 1880 | J. A. Buxton | loc-american-sheet-mus-2023835681-mountain-echo-quickstep | 5 (4 music pages) | 0 | Piano solo |
 | 11 | Arkansas traveller (Iucho variations) | 1851 | William Iucho | loc-american-sheet-mus-2023803842-arkansas-traveller | 6 | 12 | Piano solo | ⭐ TRANSCRIBED |
-| 12 | Carnival; March brillante | 1884 | Emile De Coen | loc-american-sheet-mus-2023852789-carnival-march-brillante | 7 | 0 | Piano solo |
+| 12 | Carnival; March brillante (TRANSCRIBED) | 1884 | Emile De Coen | loc-american-sheet-mus-2023852789-carnival-march-brillante | 6 | 0 | Piano solo |
 | 13 | Light Fantastic Galop (TRANSCRIBED) | 1870 | Vienna Demorest | loc-american-sheet-mus-2023813620-light-fantastic-galop | 5 | 0 | Piano solo |
 | 14 | Daisy Chain Galop (TRANSCRIBED) | 1870 | J. M. Lander | loc-american-sheet-mus-2023813876-daisy-chain-galop | 6 | 0 | Piano solo |
 | 15 | "Our Watch" Galop | 1871 | Roe Stephens | loc-american-sheet-mus-2023814941-our-watch-galop | 5 | 0 | Piano solo |
