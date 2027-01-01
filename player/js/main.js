@@ -60,11 +60,29 @@ const GLYPH_IDS = [
 
 // Matches ocr/combine-musicxml.py's TEMPO_BPM -- not printed on the
 // source scan, chosen as a reasonable galop tempo. Needed here only to
-// convert WebAudio elapsed seconds into OSMD cursor quarter-note steps.
+// convert WebAudio elapsed seconds into OSMD cursor position steps.
+//
+// BUG FIX (2027-01-01): OSMD's cursor.iterator.currentTimeStamp.RealValue
+// is NOT in quarter-note units -- it's in WHOLE-NOTE units (a quarter
+// note's RealValue is 0.25), confirmed directly against OSMD's own
+// published timing tutorial ("time": iterator.CurrentSourceTimestamp
+// .RealValue * 4, with the comment "a quarter note (0.25) lasts 60/bpm
+// seconds" -- https://github.com/opensheetmusicdisplay/opensheetmusicdisplay
+// /wiki/Tutorial---Extracting-note-timing-for-playing). The previous code
+// here divided elapsed seconds by a QUARTER-note duration and compared the
+// result directly against these WHOLE-note RealValues, i.e. it was
+// comparing numbers in units 4x too large against the real cursor
+// timestamps -- every stop's timestamp looked like it had "already passed"
+// almost immediately after playback started, so the cursor raced through
+// the whole piece in about 1/4 of its real duration. This is exactly the
+// reported symptom ("marker jumping through notes very fast before the
+// first note finishes"). Fixed by converting elapsed seconds into
+// WHOLE-note units instead, matching RealValue's actual unit.
 // (Named distinctly from score-render.js's own SECONDS_PER_QUARTER
 // constant -- both files are loaded as plain, non-module <script> tags
 // sharing one global scope, so identical top-level const names collide.)
 const OSMD_SECONDS_PER_QUARTER = 60 / 120;
+const OSMD_SECONDS_PER_WHOLE_NOTE = OSMD_SECONDS_PER_QUARTER * 4;
 
 let audioCtx = null;
 let parsedSong = null;
@@ -192,10 +210,10 @@ function play() {
 // direct seek.
 function updateCursorForElapsed(elapsedSeconds) {
   if (!osmd || !cursorTimestamps.length || cursorIndex < 0) return;
-  const elapsedQuarters = elapsedSeconds / OSMD_SECONDS_PER_QUARTER;
+  const elapsedWholeNotes = elapsedSeconds / OSMD_SECONDS_PER_WHOLE_NOTE;
   while (
     cursorIndex + 1 < cursorTimestamps.length &&
-    cursorTimestamps[cursorIndex + 1] <= elapsedQuarters
+    cursorTimestamps[cursorIndex + 1] <= elapsedWholeNotes
   ) {
     osmd.cursor.next();
     cursorIndex += 1;
