@@ -463,5 +463,20 @@
     "known_issues": "2027-01-01: Audiveris failed on all 3 scanned music pages -- one page produced zero output (no staff lines detected at all), the other two logged blanket 'No target duration for measures' warnings on every system. Escalated immediately to a full independent manual transcription by a local AI review (codex exec / 'Astra'), verified by an independent byte-identical kit rebuild and a direct scan spot-check of the key signature (which corrected this project's own initial wrong instruction of '4 flats' -- the real reading is 3 flats rising to 4, with a faint, disclosed-as-uncertain possible 5th near the end). This project's own automated checks (duration balance, timing/meter coverage, zero-note dropout, general consistency) all ran clean: 0 of 88 measures flagged for duration, one review-level flag at the D.S. return point (measure 79), already disclosed by the reviewer as an editorial interpretation of a faint printed sign. 12 of 88 measures on the final, most-blurred page remain low-confidence (disclosed in the reviewer's own notes). Neither shipped MIDI plays the D.S. al Coda jump; transcription.mid plays the 88 written measures straight through, and transcription-repeats-expanded.mid additionally expands the piece's three written repeat signs (125 measures) but not the D.S. text instruction.",
     "player_url": "player/company-b-galop.html",
     "cover_thumbnail": "interpretations/company-b-galop/cover-thumb.jpg"
+  },
+  {
+    "slug": "vim-galop",
+    "title": "Vim Galop",
+    "composer": "W. F. Sudds",
+    "year": 1881,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress — Music for the Nation: American Sheet Music (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2023840097-vim-galop",
+    "duration_seconds": 106.1,
+    "description": "An 1881 piano galop, Op. 75, published by White, Smith & Co., Boston. 2/4 throughout: an Introduction/Galop in C major, a repeated strain (with its own first/second endings) modulating to G major, a return to C major, and a closing section in F major. The supplied scan ends at an ordinary barline with a forward repeat left unresolved — no closing double bar or D.C. appears on any page. No existing transcription, recording, or modern edition was found anywhere, and archive.org recorded 0 all-time views for this scan before this transcription.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "2027-01-01: Audiveris's OMR read was unusable for 3 of the 4 music pages — blanket 'No target duration for measures' warnings on every system of pages 003 and 005, and page 004 crashed outright during its own grid-detection step, producing zero MusicXML output at all — so it was escalated immediately to a full independent manual re-transcription (local codex exec / 'Astra') rather than patched measure by measure. The replacement kit was independently rebuilt from scratch and confirmed sha256-identical to Astra's delivered output; its highest-value claim (the C→G→C→F major key-signature scheme) and the first/second-ending repeat location were both independently spot-checked and confirmed against the real scan. This project's own automated checks (duration balance, timing/meter coverage, zero-note dropout, general consistency) flag only 4 of 144 measures (2.8%), all explained as documented intentional pickup/short bars or a single-hand printed rest. The scanned edition's final system ends mid-repeat with no closing double bar, Fine, or D.C./Coda marking — the transcription plays exactly what's on the page once through rather than inventing a conclusion; see provenance.json for the full accounting.",
+    "player_url": "player/vim-galop.html",
+    "cover_thumbnail": "interpretations/vim-galop/cover-thumb.jpg"
   }
 ]

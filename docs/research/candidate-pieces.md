@@ -363,7 +363,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 23. Vim Galop (1881)
+## 23. Vim Galop (1881) — ⭐ TRANSCRIBED (see interpretations/vim-galop/)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023840097-vim-galop`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023840097-vim-galop
@@ -2119,7 +2119,7 @@ This continuation fetched 1896 and 1897's `search_archive_by_year_fielded.py`-fi
 | 20 | Belles of the Kitchen Galop (Brilliant) (TRANSCRIBED) | 1876 | J. S. Knight | loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop | 5 | 0 | Piano solo |
 | 21 | Friendship Galop (TRANSCRIBED) | 1877 | R. L. Apgar | loc-american-sheet-mus-2023828949-friendship-galop | 4 | 0 | Piano solo |
 | 22 | Devil's Blast Galop | 1880 | H. B. Hart | loc-american-sheet-mus-2023836585-devil-s-blast-galop | 6 | 0 | Piano solo |
-| 23 | Vim Galop | 1881 | W. F. Sudds | loc-american-sheet-mus-2023840097-vim-galop | 5 | 0 | Piano solo |
+| 23 | Vim Galop (TRANSCRIBED) | 1881 | W. F. Sudds | loc-american-sheet-mus-2023840097-vim-galop | 5 | 0 | Piano solo |
 | 24 | Company B. Galop (TRANSCRIBED) | 1881 | Jno. P. Dougherty | loc-american-sheet-mus-2023842204-company-b-galop | 4 | 0 | Piano solo |
 | 25 | "Off for School" Galop | 1882 | Thos. P. Westendorf | loc-american-sheet-mus-2023845399-off-for-school-galop | 5 | 0 | Piano solo |
 | 26 | Un de Plus Galop | 1887 | Carrie Uhlmann | loc-american-sheet-mus-2024749157-un-de-plus-galop | 6 | 0 | Piano solo |
