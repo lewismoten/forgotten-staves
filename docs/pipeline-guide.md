@@ -224,7 +224,123 @@ This is the step most tempting to skip or fake. Don't.
   honestly documented as such) or expands the repeat (more "complete" but
   more can go wrong) — either is fine, just say which in `provenance.json`.
 
-## 5. Publishing
+## 5. Escalating to an independent AI review (Astra) when OMR isn't enough
+
+Twice now (Argus Galop, Climax Galop) a piece with **blanket Audiveris
+warnings across every page** (never recognizing the printed time
+signature, logging rhythm-confidence/"Time inconsistency" warnings on
+every system) turned out to have a real, structurally significant defect
+that this project's own automated checks could only indirectly hint at —
+a silently dropped measure and a missing accidental on one piece, a
+completely missing key signature on the other. Both times, Lewis had an
+external AI ("Astra", via ChatGPT) do a full independent manual
+re-transcription (visual reading against the scans + programmatic
+validation, no OMR at all), and both times it was a large, verified
+improvement. This section is how to spot when a piece needs that
+treatment, and — just as important — the checks you can now run
+**yourself, without Astra**, that those two reviews taught this project.
+
+### Triage: which pieces are worth escalating
+
+Run this check against every already-published piece, not just new ones:
+
+```sh
+for piece in <slugs...>; do
+  python3 -c "import json; d=json.load(open(f'interpretations/{piece}/duration-check.json')); print(piece, len(d.get('measures',[])))"
+done
+```
+
+A piece where the duration-balance check flags a large fraction of its
+measures (roughly a quarter or more), especially combined with Audiveris
+logging blanket low-confidence/missing-time-signature warnings on *every*
+page (check `provenance.json`'s `known_uncertain_spots` or the original
+Audiveris log), is a strong candidate for the same treatment. As of
+2027-01-01 the actual counts across shipped pieces are:
+
+| piece | flagged / total | status |
+|---|---|---|
+| devils-blast-galop | 54/67 (81%) | **not yet escalated — top priority** |
+| circus-galop | 32/55 (58%) | **not yet escalated, and this exact count was missing from `catalog.json`'s `known_issues` until this note — check that field actually states the real number before trusting it** |
+| fame-quickstep | 12/64 (19%) | borderline, not yet escalated |
+| argus-galop | 5/111 (4.5%) | escalated and fixed 2027-01-01 |
+| climax-galop | 2/122 (1.6%) | escalated and fixed 2027-01-01 |
+
+Keep this table updated as pieces get escalated or newly published —
+it's the project's actual worklist for this kind of review, not a guess.
+
+### What to package for Astra
+
+Send the piece's scan pages (the real images, not a description) plus the
+current shipped `<slug>-combined.musicxml`, and ask for exactly what
+worked both times: "manual visual reading against the scans, validated
+programmatically, not OMR" plus a rebuildable script kit (the two
+reviews so far arrived as `run.py` + `requirements.txt` + a README
+explaining every editorial choice — ask for that shape, it's what made
+independent verification possible).
+
+### How to verify what comes back — never merge on trust
+
+Both reviews were merged only after this project independently
+reproduced and spot-checked them. Do the same every time:
+
+1. **Rebuild it yourself.** Fresh venv, install the supplied
+   `requirements.txt`, run `python run.py`. If it includes unit tests
+   (the Climax Galop kit shipped 16), they should pass. Confirm the
+   regenerated output hashes match what's in the delivered zip
+   (`sha256sum`) — this proves the kit is genuinely reproducible, not
+   just a one-off result you're trusting blind.
+2. **Pick the single highest-value claim and check it against the real
+   scan image yourself**, not the reviewer's own description of it. Crop
+   the relevant region, vision-inspect it, and compare directly — e.g.
+   for Climax Galop, cropping measure 1 and confirming the printed
+   3-flat key signature directly, then confirming the OLD shipped file's
+   `music21`-parsed key signature was `None` (0 sharps/flats) in both
+   parts. That one check alone was enough to justify the merge.
+3. **Re-run this project's own `ocr/check_measure_durations.py` and
+   `ocr/timing_check.py` against the new file** and confirm the flagged
+   count actually drops, and that any still-flagged measures are ones the
+   reviewer's own notes already explain (e.g. an intentional short bar
+   paired with a pickup at a section boundary — see below).
+4. **Read the reviewer's own notes for explicitly flagged uncertainty**
+   and carry those forward honestly into `provenance.json`'s new
+   `external_review_replacement_<date>` block (see Argus Galop's and
+   Climax Galop's `provenance.json` for the exact shape) — don't present
+   a reviewed-by-someone-else transcription as note-perfect just because
+   it's a big improvement over what it replaced.
+
+### What these two reviews taught this project to check on its own
+
+You don't need Astra for these — run them yourself on every piece,
+new or already-published:
+
+- **Check measure 1's key signature against the real scan image
+  directly, every time, even for pieces that already "passed" Audiveris's
+  own key-signature detection.** The Climax Galop bug was literally a
+  missing key signature (0 sharps/flats where the scan clearly shows 3
+  flats) that survived an entire publish-and-review cycle because nobody
+  had vision-checked that one specific thing. It's a 30-second check:
+  crop the opening system, ask "how many flats/sharps printed here?",
+  compare to what `music21` reports for measure 1 of the shipped file.
+- **Verify every part/staff has its own time AND key signature inserted
+  in the combine script — not just the first one.** The Climax Galop
+  bug's root cause (before Astra's full rewrite) was the combine script
+  inserting a `<time>` element for the treble part's measure 1 but
+  forgetting the bass part's — `ocr/timing_check.py`'s `unknown meter`
+  status is the free, automatic way to catch this on every piece.
+- **A short/irregular measure right before a Trio, Coda, or other named
+  section break is often intentional — a printed short close paired with
+  the next section's pickup — not a transcription error.** Both Argus
+  Galop and Climax Galop's remaining flagged measures after review are
+  exactly this pattern (the two halves sum to a full measure between
+  them). Before "fixing" a flagged measure at a section boundary, check
+  whether the measures immediately before/after it are pickups/short
+  closes on the scan, not just whether the duration check is unhappy.
+- **Blanket Audiveris low-confidence warnings across every page of a
+  piece is now a standing triage signal**, not just a historical note —
+  check it on every already-published piece (see the table above) as
+  well as every new one, and prioritize escalation/review accordingly.
+
+## 6. Publishing
 
 1. `interpretations/<slug>/` gets: `transcription.mid`, `provenance.json`
    (full schema per Argus Galop's — don't drop sections), `notes.md` (prose
