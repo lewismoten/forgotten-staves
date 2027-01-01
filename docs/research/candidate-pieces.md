@@ -429,6 +429,185 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 
 
+## 28. Gramercy Park Polka (1852)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023805224-gramercy-park-polka`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023805224-gramercy-park-polka
+- **Composer:** Giovanni A. Sconcia
+- **Publisher/Year:** New York, S. Pearson, 78 Bleecker Street; "Entered according to Act of Congress A.D. 1852 by Sidney Pearson in the Clerk's Office of the District Court of the Southern District of New York" printed directly below the music on p.1, plus a handwritten deposit stamp "Deposited in Clerk's Office So. Dist. N.Y. Dec. 31, 1852" -- both visible on the same page.
+- **PD status:** Unambiguous -- explicit 1852 printed copyright notice AND handwritten period deposit date, both on the scan itself; LOC hosts as public domain.
+- **Instrumentation:** Piano solo -- confirmed directly: the music itself (2-staff notation, treble+bass) starts immediately below the title on p.1, no separate title page.
+- **Pages:** 2
+- **Scan quality:** Clean, sharp, legible engraving; no damage.
+- **Obscurity:** 1 all-time archive.org view. Web search found only a 2020s-era Gramercy Park neighborhood-history blog post mentioning the piece existed ("the square already had its own parlor dance tune") -- no recordings, no modern edition, no IMSLP entry.
+- **Why interesting:** A hyper-local novelty -- written just 21 years after Gramercy Park itself was laid out in Manhattan, it's a genuine "named after a real place, now completely forgotten" piece with a built-in companion-page hook (the neighborhood's own history blog already references the title without anyone having heard the music).
+
+---
+
+## 29. El Dorado Polka (1852)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023805448-el-dorado-polka`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023805448-el-dorado-polka
+- **Composer:** John H. Hewitt
+- **Publisher/Year:** Baltimore, G. Willig Jr.; "Entered according to Act of Congress in the year 1852 by G. Willig in the Clerk's Office of the District Court of Maryland" printed at the foot of the music page (p.2); cover also carries a handwritten "Copyright secured April 1st 1852 / Publication deposited same day" note.
+- **PD status:** Unambiguous -- two independent period confirmations (printed notice + handwritten deposit note) plus LOC/Sheet Music Plus both list it as 1852.
+- **Instrumentation:** Piano solo -- confirmed on p.2 (plain 2-staff notation); Sheet Music Plus's modern digital reprint explicitly labels it "Piano Solo."
+- **Pages:** 4
+- **Scan quality:** Clean cover, clean music page; no damage observed.
+- **Obscurity:** 6 all-time views -- the highest of this batch, still minimal. Web search found only a modern Sheet Music Plus reprint listing (no recordings) and two academic bibliographies (UT Austin polka-repertoire index) that list the title among hundreds of period polkas with no further discussion.
+- **Why interesting:** Composer John H. Hewitt is a genuinely significant 19th-century American song/poetry figure ("the Father of the American Ballad," wrote the famous Confederate song "All Quiet Along the Potomac Tonight") -- a "well-recognized songwriter name, unknown instrumental piece" case, same pattern as the already-logged Sep. Winner and Westendorf entries. Dedicated to "Dr. Oliver Holmes of San Francisco, California" (not the famous poet Oliver Wendell Holmes -- a different, California-based dedicatee of the same era, worth a footnote so the two aren't conflated).
+
+---
+
+## 30. Magic Polka (1852)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023805450-magic-polka`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023805450-magic-polka
+- **Composer:** Henry G. Thunder
+- **Publisher/Year:** Baltimore, Henry McCaffrey; "Entered according to Act of Congress in the year 1852 by H. McCaffrey in the Clerk's Office of the District Court of Maryland" printed at the foot of the music page (p.2); cover also carries a handwritten "Copyright secured April 26th 1852 / Publication deposited same day" note.
+- **PD status:** Unambiguous -- same double-confirmation pattern as El Dorado Polka above, both on the same LOC 1852 Maryland copyright-deposit volume.
+- **Instrumentation:** Piano solo -- confirmed on p.2, headed "PIANO." with standard 2-staff notation (introduction + polka section with pedal markings).
+- **Pages:** 4
+- **Scan quality:** Clean, legible, no damage.
+- **Obscurity:** 3 all-time views. Web search found only a contemporaneous 1852 Thunder piece ("The Empire Hook & Ladder Polka") with modern LOC/Levy catalog records -- no recordings, discussion, or modern edition of "Magic Polka" itself was found anywhere.
+- **Why interesting:** Dedicated "to Miss Cecelia Cunningham" in ornate period calligraphy -- a good example of the personal-dedication convention of the era; composer has a sliver of modern catalog presence (via the fire-themed companion piece) but this specific polka is a total gap, similar in spirit to the already-logged Vim Galop/Sudds case.
+
+---
+
+## 31. The Night Spirit Polka (1852)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023805325-the-night-spirit-polka`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023805325-the-night-spirit-polka
+- **Composer:** "Mast. Jos. E. Winner" (Joseph Eastburn Winner)
+- **Publisher/Year:** Philadelphia, S. Winner; "Entered according to Act of Congress in the Year 1852 by S. Winner in the Clerk's Office of the District Court of the Eastern District of Penn'a" printed at the foot of the music page; LOC catalog (item 2023805325) independently confirms "Philadelphia : S. Winner, 1852."
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo -- the music (headed "PIANO.", standard 2-staff notation) begins directly on the title page itself (no separate blank title leaf).
+- **Pages:** 2
+- **Scan quality:** Clean, sharp; a period owner's signature/deposit stamp ("Mr 3129... Deposited March 20 [18]5_ ... S. Winner, Pub.") in the top-right margin doesn't obscure the printed music.
+- **Obscurity:** 3 all-time views. Web search found only the LOC catalog entry and a Wikipedia page on Joseph Winner himself (best known for "Little Brown Jug," 1869) -- no recordings or discussion of this specific 1852 piece.
+- **Why interesting:** Joseph E. Winner is the younger brother of Sep. Winner (Septimus Winner), already logged in this document as the composer of "Key West March [and] Madge's Polka" (#7) -- this is an early (the composer's teenage-era "Mast." = "Master," indicating he was still a boy/young man) piece by the *other* Winner brother, published by the family's own Philadelphia firm (S. Winner = Septimus acting as publisher for his younger brother). A genuine family-business tie-in to an entry already in this document.
+
+---
+
+## 32. The Young Pupil's Second Galop (1853)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023806504-the-young-pupil-s-second-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023806504-the-young-pupil-s-second-galop
+- **Composer:** Francis H. Brown
+- **Publisher/Year:** New York, Firth, Pond & Co.; "Entered according to Act of Congress AD 1853 by Firth, Pond & Co in the Clerk's Office of the District Court of the Southern District of New York" printed at the foot of the music page, plus a handwritten "Deposited in Clerk's Office So. Dist. NY Jan. 28, 1853" note.
+- **PD status:** Unambiguous; LOC catalog (item sm1853.210580) independently confirms "Firth, Pond and Co., New York, 1853."
+- **Instrumentation:** Piano solo -- confirmed directly, 2-staff notation with first/second endings and an 8va passage, beginning immediately below the title (no separate title page).
+- **Pages:** 2
+- **Scan quality:** Clean, sharp engraving; ornate period lettering on the title line itself.
+- **Obscurity:** 3 all-time views. Web search found only the LOC catalog record, which also lists three sibling pieces in the same series ("The Young Pupil's First/Third/Fourth Galop," 1852-1855) -- no recordings or modern edition of any of them found.
+- **Why interesting:** Part of a graded pedagogical series for young piano students (same "easy/progressive pieces for learners" marketing angle already noted for Fame Quickstep, #9) -- and its three sibling galops in the same LOC collection are themselves unevaluated candidates for a future search pass if this one is well received.
+
+---
+
+## 33. Light of Other Days Quickstep (1853)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023807888-light-of-other-days-quickstep`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023807888-light-of-other-days-quickstep
+- **Composer:** Adam Stewart
+- **Publisher/Year:** Boston, Geo. P. Reed & Co.; "Entered according to Act of 1853 by Horace Waters in the Clerk's office of the District Court of the Southern District of New York" printed at the foot of the cover (the copyright was evidently held by Waters as an intermediary/agent even though Reed & Co. is the retail publisher named on the cover -- worth noting for citation accuracy).
+- **PD status:** Unambiguous, 1853.
+- **Instrumentation:** Piano solo -- confirmed on p.2 ("LIGHT OF OTHER DAYS. QUICKSTEP. by ADAM STEWART"), standard 2-staff notation including a triplet passage with pedal markings.
+- **Pages:** 3 (ornate engraved title page + 2 music pages)
+- **Scan quality:** Clean, no damage; elaborate calligraphic title-page engraving (good companion-page visual).
+- **Obscurity:** 4 all-time views. Web search found only LOC/Getarchive/PICRYL public-domain-image reuse listings -- no recordings or discussion.
+- **Why interesting:** Title borrows the line "The light of other days" from Thomas Moore's well-known 1813 poem/song "Oft, in the Stilly Night" -- a "familiar-sounding phrase, completely unheard specific piece" angle distinct from this project's usual "well-known tune" hook.
+
+---
+
+## 34. The Waterloo Polka (1857) -- note: cover also lists a piano-with-cornet edition
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023812016-the-waterloo-polka`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023812016-the-waterloo-polka
+- **Composer:** D. Godfrey ("Godfrey's Celebrated Waterloo Polka," formerly titled "Gazelle Polka"), piano arrangement credited to "Bayley" on the cover.
+- **Publisher/Year:** Philadelphia, G. André & Co. (German publisher J. André, Offenbach am Main, operating a Philadelphia branch); "Ent'd acc. to Act of Congress 1857 by G. André & Co in the Clerk's Office of the Dt. Ct. of the Eastern Dt. of Pa." printed at the foot of the cover, plus a handwritten "Dep't Dec. 21st 1857" deposit note.
+- **PD status:** Unambiguous, 1857.
+- **Instrumentation:** Piano solo -- the cover explicitly advertises two separate editions for sale ("Piano solo" and "Piano with Cornet"), and the actual scanned music page (p.2) shows only plain 2-staff piano notation with no cornet part present, confirming **this specific scanned copy is the piano-solo edition**. Flagging the dual-edition cover here the same way Clicquot Galop (#4) flags its duet trap -- always check which edition a multi-edition cover's bound copy actually is before transcribing.
+- **Pages:** 2
+- **Scan quality:** Clean, legible; decorative floral title-page border.
+- **Obscurity:** 1 all-time view. Web search found only modern library-catalog/Levy-collection mentions of a same-titled "Gazelle" piece by a different composer (G. D. Wilson, 1882) -- unrelated, must not be conflated; no recordings or discussion of this specific 1857 Godfrey/Bayley piece.
+- **Why interesting:** An arrangement of a British bandmaster's (Dan Godfrey Sr.'s) polka via a German-American publisher's Philadelphia branch -- an unusually international publication chain for this collection, and a genuine "solo vs. combo edition" verification case worth keeping as a teaching example alongside Clicquot Galop.
+
+---
+
+## 35. The Fire Bell: A Grand Descriptive Galop (1857)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023812021-the-fire-bell-a-grand-descriptive-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023812021-the-fire-bell-a-grand-descriptive-galop
+- **Composer:** Edward L. Walker
+- **Publisher/Year:** Philadelphia, Edward L. Walker (self-published); "Entered according to act of Congress AD 1857 by E.L. Walker at the Clerks office Ea Dis Pa" printed on the cover, plus a handwritten "Dep'd Apr. 26th 1857" note. IMSLP independently lists "First Publication: 1857 -- Philadelphia: Edward L. Walker" with a Public Domain tag.
+- **PD status:** Unambiguous -- two independent confirmations (printed notice + IMSLP's own PD tag sourced from a US-Wc/Library of Congress scan).
+- **Instrumentation:** Piano solo -- confirmed on p.3 (headed "THE FIRE BELL. Composed by Edward L. Walker"), standard 2-staff notation with a notated "State house bell" programmatic effect in the introduction.
+- **Pages:** 6
+- **Scan quality:** Clean, ornate engraved title page (illustrated bell and church/fire tower); sharp, undamaged music pages.
+- **Obscurity:** 3 all-time views on this specific archive.org mirror. IMSLP hosts a scan of the same piece (305 downloads as of this search -- still very low for a 15-year-old IMSLP listing) but no recordings were found anywhere.
+- **Why interesting:** A genuinely "descriptive"/programmatic galop with a notated bell effect built into the score (echoing the already-logged "echo" effects in Mountain Echo Galop, #16) -- strong demonstrative test case, and already independently confirmed PD by IMSLP, giving this candidate an unusually solid paper trail for a piece this obscure.
+
+---
+
+## 36. "Zeta Psi" Galop (1868)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788836-zeta-psi-galop`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788836-zeta-psi-galop
+- **Composer:** Louis Davis
+- **Publisher/Year:** Troy, NY, A. Metzger & Son. The scan's own cover does not carry a fully legible printed copyright year (the "Entered according to Act of Congress..." line is present but only partially legible in this specific digitization); HathiTrust's independent catalog record and Sheet Music Plus's modern reprint both confirm "Published 1868 by A. Metzger & Son in Troy, N.Y." -- used here as the second independent confirmation in place of a fully-legible printed notice.
+- **PD status:** Pre-1929, confirmed via two independent modern catalog sources (HathiTrust + Sheet Music Plus) rather than a fully legible on-scan notice -- flagging this explicitly as a slightly weaker evidence chain than the printed-notice cases above, though still well outside any remaining copyright term.
+- **Instrumentation:** Piano solo -- confirmed on p.3 (headed "'ZETA PSI' GALOP. Louis Davis."), standard 2-staff notation with accent marks; Sheet Music Plus's listing explicitly tags it "Piano Solo."
+- **Pages:** 6
+- **Scan quality:** Clean, ornate fraternity-crest title-page engraving ("Dedicated to the Pi Chapter, Troy N.Y." -- Zeta Psi fraternity); sharp, legible music pages.
+- **Obscurity:** 0 all-time views. Web search found only LOC/HathiTrust/Sheet-Music-Plus/Levy-collection catalog listings -- no recordings or discussion.
+- **Why interesting:** A college-fraternity commission piece (Zeta Psi's Pi Chapter at RPI, Troy NY) -- a different flavor of period dedication/commission (collegiate rather than military, civic, or personal) than most entries in this document, and a genuinely attractive fraternity-crest cover illustration for a companion page.
+
+---
+
+## 37. Sparkle Schottische (1868) -- note: scan carries a later 1896 office stamp, trust the earlier catalog date
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789474-sparkle-schottische`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789474-sparkle-schottische
+- **Composer:** C. T. Lockwood
+- **Publisher/Year:** Cleveland, S. Brainard's Sons. LOC's own catalog record (`loc.gov/item/ihas.100002141`) gives "[S. Brainard's Sons, Cleveland, 1868]" -- the bracketed year indicates LOC's own cataloguers assigned it, not a transcription of an explicit printed date on this copy. The cover of this specific scanned copy instead shows a LIBRARY OF CONGRESS COPYRIGHT OFFICE rubber stamp reading "JUL 6 1896," plus a "COPY DELIVERED TO..." oval stamp -- these are later registration/office-processing stamps from when this particular physical copy was formally deposited/registered, not necessarily the original composition date.
+- **PD status:** Unambiguous either way -- both the 1868 LOC catalog estimate and the 1896 office stamp on the scan itself are comfortably pre-1929. Flagging the date discrepancy explicitly (per this project's "check the scan, don't round to metadata" rule) rather than silently repeating either number as definitive; **1868 is used in the summary table below** since it's LOC's own assigned composition/publication estimate, with the caveat that this copy's actual deposit/registration paperwork is stamped nearly 30 years later.
+- **Instrumentation:** Piano solo -- LOC's own subject heading says "For piano"; confirmed directly on p.3 (headed "SPARKLE SCHOTTISCHE. C.T. Lockwood."), standard 2-staff notation marked "brillante."
+- **Pages:** 6
+- **Scan quality:** Clean; bold sunburst-motif title-page illustration ("dedicated to Minnie Morris & Maggie Crofoot").
+- **Obscurity:** 0 all-time views. Web search found only LOC catalog records (including sibling pieces by the same composer, "Little Stub Toe Polka" and "Shun the Broad Road") -- no recordings or discussion of this piece.
+- **Why interesting:** The date-stamp discrepancy itself is a useful teaching example for this project's sourcing methodology (illustrates exactly why "check the scan, not just the catalog metadata" matters even on an already-PD-safe item) -- beyond that, an attractive illustrated cover and a genre (schottische) already established as a good project fit via River-side Schottische (#8).
+
+---
+
+## 38. "Fly Away" Galop, Op. 154 (1866)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789484-fly-away-galop`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789484-fly-away-galop
+- **Composer:** John M. Loretz, Jr.
+- **Publisher/Year:** Brooklyn, NY, J. W. Smith Jr.; cover carries an "Entered according to Act of Congress..." line (partially legible on this scan) naming dedicatee Charles Carroll Sawyer as the copyright claimant. IMSLP independently confirms "First Publication: 1866 -- Brooklyn: J. W. Smith, Jr." with an explicit Public Domain tag, sourced from a US-Wc (Library of Congress) scan.
+- **PD status:** Unambiguous -- IMSLP's own PD tag plus the (partially legible but consistent) on-scan notice together satisfy the two-source rule.
+- **Instrumentation:** Piano solo -- confirmed on p.3 (headed "'FLY AWAY' GALOP. JOHN M. LORETZ, Jr. Op.154"), standard 2-staff notation with dynamic-contrast markings (ff/p) in the introduction.
+- **Pages:** 7
+- **Scan quality:** Clean, ornate scrollwork title-page border.
+- **Obscurity:** 0 all-time views on this archive.org mirror. IMSLP hosts the same piece with two amateur-submitted synthesized/MIDI "performances" (not real recordings) from 2018 -- worth noting honestly, since this gives it a thin sliver of modern digital presence unlike most entries here, though still no actual recorded performance exists.
+- **Why interesting:** Composer John M. Loretz Jr. was a prolific, French-born American composer (patriotic anthems, waltzes, sacred music) with a real if minor modern IMSLP footprint (41 listed works) -- a "known-to-specialists composer, essentially unperformed piece" case in the same spirit as the already-logged Vim Galop/Sudds entry (#23).
+
+---
+
+## Caution case: The Target Galop (1853) -- likely a piano arrangement of an orchestral original, flagged not promoted
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789287-the-target-galop`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789287-the-target-galop
+- **Composer credited:** "Jullien" -- i.e. Louis-Antoine Jullien, the famous French orchestral bandmaster/showman, not a name that normally denotes a piano-specific composer. LOC's own catalog record lists it as one of twelve numbers collected in "Jullien's Music for the Million" (New York: S. C. Jollie, 1853), alongside quadrilles, another galop, a valse, and songs -- i.e., a piano arrangement/reduction of a piece most likely composed originally for Jullien's famous touring orchestra, not an original piano solo.
+- **PD status:** The 1853 date itself is unambiguous (confirmed by LOC and a separate Oliver Ditson, Boston 1853 edition also catalogued by LOC) -- this is a PD-safe *edition*, same as the already-logged Clicquot Galop.
+- **Instrumentation:** The scanned music page IS plain 2-staff piano notation (no orchestral parts bound in), so by the project's literal "is the scanned print itself piano solo" test it would pass -- but per the Clicquot Galop precedent, **the underlying composition was almost certainly written for Jullien's orchestra and arranged for piano by an uncredited arranger**, which is a meaningfully different case from an original-for-piano galop like the rest of this batch. Flagging this distinction rather than silently promoting it to a full candidate.
+- **Pages:** Not fully counted this pass.
+- **Scan quality:** This specific archive.org mirror's cover image carries a visible PICRYL reuse watermark ghosted across the page -- still legible, but noticeably lower-quality presentation than this batch's other candidates; the LOC-hosted version (`loc.gov` item 2023789287, a different scan of the same piece from the Edison Sheet Music Collection) does not have this watermark and would be the better source copy if this piece is ever pursued.
+- **Obscurity:** 0 all-time views (this mirror). No recordings or discussion found.
+- **Why flagged rather than promoted:** Same spirit as Clicquot Galop (#4) and the Chilperic Galop opera-derivation note (#5) -- a PD-safe edition that nonetheless isn't a clean "composed originally and only for solo piano" case. Worth a future look if the project wants to test OMR against a confirmed piano-reduction-of-orchestral-original, but not counted among this pass's promoted candidates.
+
+---
+
 ## Candidate considered and rejected
 
 **Arion's carnival march (1888)** — `loc-american-sheet-mus-2025702122-arion-s-carnival-march` (https://archive.org/details/loc-american-sheet-mus-2025702122-arion-s-carnival-march). Despite the perfect-sounding title, this was **dropped** after inspection: page 1 is a "Banjorine: Banjo, Mandolin, Guitar and Piano" publisher's catalog cover (Fairbanks & Cole) that merely *lists* "Arion's Carnival March" among dozens of banjo/guitar/piano-combo arrangements available for purchase — it is not the piece's own title page, and the genre/instrumentation (banjo ensemble, not solo piano) is a mismatch for the project. Page 2 of the scan is also a near-blank sheet showing only ink bleed-through from the facing page — a real scan-quality problem. Flagging this rather than silently omitting it, since it surfaced repeatedly in searches for "carnival march."
@@ -466,8 +645,35 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 | 25 | "Off for School" Galop | 1882 | Thos. P. Westendorf | loc-american-sheet-mus-2023845399-off-for-school-galop | 5 | 0 | Piano solo |
 | 26 | Un de Plus Galop | 1887 | Carrie Uhlmann | loc-american-sheet-mus-2024749157-un-de-plus-galop | 6 | 0 | Piano solo |
 | 27 | Artistic Galop Brillante (flag: cover-only verified) | 1884 | Frank Blackett | loc-american-sheet-mus-2023851773-artistic-galop | ? | 0 | Believed piano solo |
+| 28 | Gramercy Park Polka | 1852 | Giovanni A. Sconcia | loc-american-sheet-mus-2023805224-gramercy-park-polka | 2 | 1 | Piano solo |
+| 29 | El Dorado Polka | 1852 | John H. Hewitt | loc-american-sheet-mus-2023805448-el-dorado-polka | 4 | 6 | Piano solo |
+| 30 | Magic Polka | 1852 | Henry G. Thunder | loc-american-sheet-mus-2023805450-magic-polka | 4 | 3 | Piano solo |
+| 31 | The Night Spirit Polka | 1852 | Mast. Jos. E. Winner | loc-american-sheet-mus-2023805325-the-night-spirit-polka | 2 | 3 | Piano solo |
+| 32 | The Young Pupil's Second Galop | 1853 | Francis H. Brown | loc-american-sheet-mus-2023806504-the-young-pupil-s-second-galop | 2 | 3 | Piano solo |
+| 33 | Light of Other Days Quickstep | 1853 | Adam Stewart | loc-american-sheet-mus-2023807888-light-of-other-days-quickstep | 3 | 4 | Piano solo |
+| 34 | The Waterloo Polka (flag: cover also lists piano+cornet edition) | 1857 | D. Godfrey (arr. Bayley) | loc-american-sheet-mus-2023812016-the-waterloo-polka | 2 | 1 | Piano solo (this copy) |
+| 35 | The Fire Bell: A Grand Descriptive Galop | 1857 | Edward L. Walker | loc-american-sheet-mus-2023812021-the-fire-bell-a-grand-descriptive-galop | 6 | 3 | Piano solo |
+| 36 | "Zeta Psi" Galop | 1868 | Louis Davis | loc-historic-sheet-mus-2023788836-zeta-psi-galop | 6 | 0 | Piano solo |
+| 37 | Sparkle Schottische (flag: scan stamped 1896, catalog says 1868) | 1868 | C. T. Lockwood | loc-historic-sheet-mus-2023789474-sparkle-schottische | 6 | 0 | Piano solo |
+| 38 | "Fly Away" Galop, Op. 154 | 1866 | John M. Loretz, Jr. | loc-historic-sheet-mus-2023789484-fly-away-galop | 7 | 0 | Piano solo |
 
-**27 verified candidates** (plus Arion's Carnival March rejected, and 24 further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1870-1888 systematic year-by-year sweep).
+**38 verified candidates** (plus Arion's Carnival March and The Target Galop rejected/flagged as caution cases, and 24+ further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1852-1888 systematic year-by-year sweep).
+
+### 2027-01-01 addition (#28-38): 1852-1868 sweep, Hessel Digital Library collection
+
+Items #1-27 above came from a 1870-1888 year-by-year sweep of the same
+archive.org collection (`hessel-digital-library`, mirroring LOC's "Music for
+the Nation"/"Civil War Sheet Music"/historic-sheet-music sub-collections,
+identifier prefixes `loc-american-sheet-mus-*` and `loc-historic-sheet-mus-*`).
+This pass extended the sweep **earlier**, into the 1852-1868 range, which had
+not yet been searched. All 11 new candidates (#28-38) were opened and
+vision-inspected directly (both cover and at least one music page), cross-
+checked against archive.org's view-count API, and cross-checked against LOC's
+own catalog record / IMSLP / HathiTrust / Sheet Music Plus for an independent
+second confirmation of date and instrumentation, per this project's two-source
+PD-verification standard. One additional item from this same sweep (The Target
+Galop, 1853) is logged as a caution case rather than promoted, for the same
+reason Clicquot Galop (#4) is flagged -- see its write-up above.
 
 ## Recommendation: what to transcribe next
 
