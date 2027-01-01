@@ -1,0 +1,25 @@
+{
+  "name": "forgotten-staves",
+  "version": "1.0.0",
+  "description": "Reading old, public-domain sheet music off scanned pages and turning it back into sound — MIDI you can actually listen to, played through a web player that synthesizes the notes itself (browsers stopped playing MIDI files natively years ago, so \"a web player\" here means a real in-browser synthesizer, not a `<embed>` tag).",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build:player": "esbuild player/js/midi-player-entry.js --bundle --outfile=player/js/vendor-midi-player.bundle.js --format=iife --global-name=AvioweaveMidiPlayer --target=es2020 --sourcemap"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lewismoten/forgotten-staves.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lewismoten/forgotten-staves/issues"
+  },
+  "homepage": "https://github.com/lewismoten/forgotten-staves#readme",
+  "dependencies": {
+    "@avioweave/midi-player": "^0.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

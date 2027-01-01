@@ -48,11 +48,15 @@
     <a href="../interpretations/argus-galop/notes.md">notes.md</a>.</p>
     <p>Notation glyphs: Bravura (SIL OFL 1.1) via
     <code>player/assets/music-symbols/</code> — see that folder's own README for attribution.
-    Synthesis technique citations are in <code>player/js/synth.js</code>.</p>
+    Playback (MIDI parsing + WebAudio oscillator synthesis) uses the real, published
+    <a href="https://www.npmjs.com/package/@avioweave/midi-player">@avioweave/midi-player</a>
+    npm package instead of a from-scratch parser — see
+    <code>player/js/midi-player-entry.js</code> and <code>npm run build:player</code>.
+    The repo's own original <code>midi-parser.js</code>/<code>synth.js</code> are kept
+    but unused by this page pending a decision on whether to delete them.</p>
   </div>
 
-  <script src="js/midi-parser.js"></script>
-  <script src="js/synth.js"></script>
+  <script src="js/vendor-midi-player.bundle.js"></script>
   <script src="js/score-render.js"></script>
   <script src="js/main.js"></script>
 </body>
