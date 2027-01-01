@@ -1,0 +1,4 @@
+old_segment,staff,warning,reviewed_segment,reviewed_fifths,signature_conflict,reviewed_pitches_at_old_onset
+26,2,F3 at 1/2 changes alteration from 1 to 0 without a printed mark,26,2,no,F#3 A3 D4
+27,2,F3 at 0 changes alteration from 1 to 0 without a printed mark,27,2,no,F#2 F#3
+79,2,G3 at 1 changes alteration from 0 to 1 without a printed mark,80,1,no,D3 G3 B3

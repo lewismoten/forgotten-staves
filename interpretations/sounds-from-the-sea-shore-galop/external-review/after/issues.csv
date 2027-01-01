@@ -1,0 +1,3 @@
+severity,code,number,part,detail
+info,rest_only,95,P1,Check against the source
+info,rest_only,97,P1,Check against the source

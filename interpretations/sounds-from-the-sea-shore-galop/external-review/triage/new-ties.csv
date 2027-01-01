@@ -1,0 +1,7 @@
+part,staff,voice,position,onset,step,alter,octave,link,neighbour,result
+P1,1,1,98,0,G,0,3,start,99@0,paired
+P1,1,1,99,0,G,0,3,stop,98@0,paired
+P1,2,2,98,0,G,0,1,start,99@0,paired
+P1,2,2,98,0,G,0,2,start,99@0,paired
+P1,2,2,99,0,G,0,1,stop,98@0,paired
+P1,2,2,99,0,G,0,2,stop,98@0,paired

@@ -16,38 +16,64 @@ ink than most of this project's other sources. It was contrast-corrected
 (autocontrast) and downscaled below Audiveris's pixel limit before OMR --
 see `provenance.json`'s `omr.preprocessing_note` for the exact process.
 
-## Known issues (see `provenance.json` for full detail)
+## 2027-01-01: externally reviewed and replaced
 
-- The final 6 measures were **hand-reconstructed directly from the scan
-  image**, not taken from Audiveris's own OMR output -- its export for that
-  passage (the piece's last, narrow system) merged both hands into one
-  mis-registered staff and could not be trusted. The overall shape (4
-  staccato tonic chords, two accented-chord-plus-rest bars, a final ff tied
-  tonic chord) is clearly legible on the scan; exact inner chord voicing is
-  a best-effort approximation, not a letter-exact certainty.
-- The scan shows a printed 1st/2nd-ending repeat bracket on page 4 (of the
-  piece's own pagination). Audiveris captured a forward-repeat barline but
-  no matching backward-repeat -- rather than guess, the unmatched forward
-  marking was stripped and this transcription plays straight through once,
-  without performing the repeat.
+This piece's transcription, MusicXML and MIDI were rebuilt by an external
+AI reviewer ("Astra 6.3") after this project's own `ocr/count.py` found a
+real structural defect (page 4, system 3/old combined measure 61: the scan
+geometrically shows 5 bars where Audiveris's OMR only captured 4) and
+flagged an open question about this project's own earlier hand-reconstructed
+final system. **Both findings were independently verified before merging,
+not accepted on trust** -- see `external-review/` and
+`provenance.json`'s `external_review_replacement_2027_01_01` block for the
+full writeup, including this project's own fresh rebuild, sha256/determinism
+check, and a direct vision-based recount of the actual scan image for both
+the repeat-ending fusion and the final system's bar count.
+
+Headline outcomes:
+- **The piece's final system is 7 measures, not 6** -- this project's own
+  earlier hand-reconstruction (described below, now superseded) was short
+  one measure. Independently confirmed by re-examining the scan directly:
+  a short G chord, a full-measure rest, a higher-inversion G chord, another
+  full-measure rest, then two G chords tied across the final barline under
+  fermatas -- 7 bars total, matching the reviewer's claim measure-for-measure.
+- The page-4 repeat-ending fusion is fixed: old combined measure 61 (which
+  mixed material from both sides of the repeat barline into one bar) is now
+  correctly split into 4 segments, and **the printed 1st/2nd-ending repeat is
+  now expanded in `transcription.mid`** for the first time (previously it
+  played straight through, unperformed).
+- The duration-balance backlog dropped from 32 of 97 measures to 2 (the
+  remaining 2 -- old measures 24/25 -- are an intentional complementary
+  pickup pair spanning a page/key-signature boundary, explicitly documented
+  in `external-review/astra-review-README.md`, not residual errors).
+- The key-signature handling, previously oscillating confusingly across
+  pages, now reads cleanly G (m1) -> D (m25) -> G (m42) -- confirmed against
+  the new file with this project's own `ocr/triage.py` key-changes check,
+  not just the reviewer's say-so.
+- Tie-continuity flags dropped from 102 individual playback-tie endpoints
+  (in the old file) to 6 (the three sustained pitches tying the final two
+  measures together) -- confirmed with `ocr/tie_audit.py`.
+
+### Previously known issues (now superseded, kept here for history)
+
+- The final 6 measures were previously **hand-reconstructed directly from
+  the scan image** rather than taken from Audiveris's own OMR output for
+  that passage. This has been replaced; see above -- the corrected reading
+  is 7 measures, independently verified against the scan.
+- The printed 1st/2nd-ending repeat on page 4 was previously not performed
+  in the audio at all. It is now expanded in `transcription.mid`.
 - Audiveris logged "Time inconsistency" / "No target duration for measures"
-  warnings on every page. An automated duration-balance check
-  (`ocr/check_measure_durations.py`) flags 32 of 97 measures as not summing
-  to their 2/4 time signature -- independently cross-checked with
-  `ocr/timing_check.py` (a separate, stdlib-only implementation), which
-  flags the exact same 32 measures and confirms every measure in the piece
-  was actually evaluated (no "unknown meter" coverage gaps).
+  warnings on every page, and an automated duration-balance check flagged
+  32 of 97 measures as not summing to their 2/4 time signature. Resolved
+  above (down to 2, both explained).
 - A zero-note-measure scan flagged 7 measures where one hand goes silent for
-  a full bar while the other continues. Only one (bass measure 25) was
-  directly re-verified against the scan -- confirmed as a real printed rest,
-  not a dropout. The rest share the identical pattern (consistent with a
-  deliberate "melody rests over a continuing bass figure" device used
-  repeatedly through the piece) but were not individually re-checked one by
-  one.
-- Page 3's key signature (per Audiveris's own export) oscillates between 2
-  sharps and 1 sharp several times; kept as Audiveris reported it rather than
-  flattened to a guess, but not independently re-verified.
+  a full bar while the other continues; only one (bass measure 25) was
+  directly re-verified against the scan at the time, confirmed as a real
+  printed rest rather than a dropout.
+- Page 3's key signature previously oscillated confusingly across the page;
+  resolved above.
 
 See `provenance.json` for the complete, itemized review (sources, PD basis,
 OMR process, every correction made, and exactly what was and wasn't
-verified).
+verified), and `external-review/` for the reviewer's rebuildable kit, notes,
+and machine-readable before/after diagnostics.

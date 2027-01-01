@@ -1,0 +1,251 @@
+severity,code,number,part,detail
+review,tie_gap,5,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('A', Fraction(0, 1), '4'))"
+review,unmatched_stop,5,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('D', Fraction(1, 1), '5'))"
+review,unmatched_stop,5,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('D', Fraction(1, 1), '6'))"
+error,over,5,P0f8d5f9668665f711ab4efdc671b48ea,4 > 2
+review,tie_gap,6,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('D', Fraction(0, 1), '5'))"
+review,tie_gap,6,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('E', Fraction(0, 1), '6'))"
+error,over,6,P0f8d5f9668665f711ab4efdc671b48ea,5/2 > 2
+error,short,7,P0f8d5f9668665f711ab4efdc671b48ea,3/2 < 2
+error,short,8,P0f8d5f9668665f711ab4efdc671b48ea,3/2 < 2
+review,unmatched_stop,10,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('E', Fraction(0, 1), '4'))"
+review,unmatched_stop,10,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('E', Fraction(0, 1), '5'))"
+error,over,10,P0f8d5f9668665f711ab4efdc671b48ea,5/2 > 2
+info,rest_only,12,P0f8d5f9668665f711ab4efdc671b48ea,Check against the source
+review,tie_gap,16,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '3'), ('B', Fraction(0, 1), '4'))"
+review,tie_gap,16,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '3'), ('B', Fraction(0, 1), '5'))"
+error,over,16,P0f8d5f9668665f711ab4efdc671b48ea,5/2 > 2
+review,unmatched_stop,17,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('G', Fraction(0, 1), '4'))"
+review,unmatched_stop,17,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('G', Fraction(0, 1), '5'))"
+error,over,17,P0f8d5f9668665f711ab4efdc671b48ea,3 > 2
+review,tie_gap,18,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('G', Fraction(0, 1), '4'))"
+review,tie_gap,18,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('B', Fraction(0, 1), '4'))"
+error,over,18,P0f8d5f9668665f711ab4efdc671b48ea,7/2 > 2
+info,rest_only,24,P0f8d5f9668665f711ab4efdc671b48ea,Check against the source
+error,short,24,P0f8d5f9668665f711ab4efdc671b48ea,1 < 2
+review,gap,30,P0f8d5f9668665f711ab4efdc671b48ea,"('1', '1') 2 to 5/2"
+error,over,30,P0f8d5f9668665f711ab4efdc671b48ea,7/2 > 2
+error,over,31,P0f8d5f9668665f711ab4efdc671b48ea,5/2 > 2
+info,rest_only,33,P0f8d5f9668665f711ab4efdc671b48ea,Check against the source
+review,restarted_tie,34,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '2'), ('G', Fraction(0, 1), '4'))"
+review,restarted_tie,34,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '2'), ('G', Fraction(0, 1), '5'))"
+review,unmatched_stop,35,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('G', Fraction(0, 1), '4'))"
+review,unmatched_stop,35,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('G', Fraction(0, 1), '5'))"
+error,over,35,P0f8d5f9668665f711ab4efdc671b48ea,3 > 2
+review,tie_gap,38,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '3'), ('B', Fraction(0, 1), '4'))"
+review,tie_gap,38,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '3'), ('B', Fraction(0, 1), '5'))"
+error,over,38,P0f8d5f9668665f711ab4efdc671b48ea,3 > 2
+error,over,55,P0f8d5f9668665f711ab4efdc671b48ea,5/2 > 2
+error,over,58,P0f8d5f9668665f711ab4efdc671b48ea,5/2 > 2
+info,rest_only,59,P0f8d5f9668665f711ab4efdc671b48ea,Check against the source
+review,tie_gap,61,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('D', Fraction(0, 1), '4'))"
+review,tie_gap,61,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('G', Fraction(0, 1), '4'))"
+review,tie_gap,61,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('B', Fraction(0, 1), '4'))"
+review,tie_gap,61,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('D', Fraction(0, 1), '5'))"
+error,over,61,P0f8d5f9668665f711ab4efdc671b48ea,4 > 2
+error,over,62,P0f8d5f9668665f711ab4efdc671b48ea,3 > 2
+error,over,63,P0f8d5f9668665f711ab4efdc671b48ea,5/2 > 2
+error,over,67,P0f8d5f9668665f711ab4efdc671b48ea,3 > 2
+error,over,68,P0f8d5f9668665f711ab4efdc671b48ea,5/2 > 2
+review,restarted_tie,69,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '2'), ('G', Fraction(0, 1), '4'))"
+review,unmatched_stop,70,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('C', Fraction(0, 1), '4'))"
+review,unmatched_stop,70,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('E', Fraction(0, 1), '4'))"
+review,unmatched_stop,70,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('G', Fraction(0, 1), '4'))"
+error,over,70,P0f8d5f9668665f711ab4efdc671b48ea,5/2 > 2
+error,over,74,P0f8d5f9668665f711ab4efdc671b48ea,5/2 > 2
+info,rest_only,78,P0f8d5f9668665f711ab4efdc671b48ea,Check against the source
+review,gap,85,P0f8d5f9668665f711ab4efdc671b48ea,"('1', '1') 2 to 5/2"
+error,over,85,P0f8d5f9668665f711ab4efdc671b48ea,9/2 > 2
+review,tie_gap,86,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('G', Fraction(0, 1), '4'))"
+review,tie_gap,86,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('B', Fraction(0, 1), '4'))"
+review,tie_gap,86,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('D', Fraction(0, 1), '5'))"
+review,tie_gap,86,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('G', Fraction(0, 1), '5'))"
+error,over,86,P0f8d5f9668665f711ab4efdc671b48ea,5/2 > 2
+error,over,88,P0f8d5f9668665f711ab4efdc671b48ea,5/2 > 2
+error,over,90,P0f8d5f9668665f711ab4efdc671b48ea,5/2 > 2
+review,tie_gap,91,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '1'), ('A', Fraction(0, 1), '5'))"
+error,over,91,P0f8d5f9668665f711ab4efdc671b48ea,5/2 > 2
+info,rest_only,95,P0f8d5f9668665f711ab4efdc671b48ea,Check against the source
+info,rest_only,96,P0f8d5f9668665f711ab4efdc671b48ea,Check against the source
+review,unmatched_start,4,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '2'), ('D', Fraction(1, 1), '5'))"
+review,unmatched_start,4,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '2'), ('D', Fraction(1, 1), '6'))"
+review,unmatched_start,9,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '3'), ('E', Fraction(0, 1), '4'))"
+review,unmatched_start,9,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '3'), ('E', Fraction(0, 1), '5'))"
+review,unmatched_start,69,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '2'), ('G', Fraction(0, 1), '4'))"
+review,unmatched_start,34,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '2'), ('G', Fraction(0, 1), '5'))"
+review,unmatched_start,69,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '2'), ('C', Fraction(0, 1), '4'))"
+review,unmatched_start,69,P0f8d5f9668665f711ab4efdc671b48ea,"(('1', '2'), ('E', Fraction(0, 1), '4'))"
+info,rest_only,7,Paca997e368d1b62d6722c15379d881dd,Check against the source
+error,short,7,Paca997e368d1b62d6722c15379d881dd,3/2 < 2
+info,rest_only,8,Paca997e368d1b62d6722c15379d881dd,Check against the source
+error,short,8,Paca997e368d1b62d6722c15379d881dd,3/2 < 2
+review,unmatched_stop,18,Paca997e368d1b62d6722c15379d881dd,"(('1', '1'), ('D', Fraction(0, 1), '3'))"
+review,unmatched_stop,18,Paca997e368d1b62d6722c15379d881dd,"(('1', '1'), ('G', Fraction(0, 1), '3'))"
+review,unmatched_stop,18,Paca997e368d1b62d6722c15379d881dd,"(('1', '1'), ('B', Fraction(0, 1), '3'))"
+error,over,18,Paca997e368d1b62d6722c15379d881dd,5/2 > 2
+error,short,24,Paca997e368d1b62d6722c15379d881dd,1 < 2
+info,rest_only,25,Paca997e368d1b62d6722c15379d881dd,Check against the source
+review,key_check,26,Paca997e368d1b62d6722c15379d881dd,F3 at 1/2 changes alteration from 1 to 0 without a printed mark
+review,key_check,27,Paca997e368d1b62d6722c15379d881dd,F3 at 0 changes alteration from 1 to 0 without a printed mark
+error,over,30,Paca997e368d1b62d6722c15379d881dd,5/2 > 2
+error,over,35,Paca997e368d1b62d6722c15379d881dd,5/2 > 2
+error,over,37,Paca997e368d1b62d6722c15379d881dd,5/2 > 2
+error,over,38,Paca997e368d1b62d6722c15379d881dd,5/2 > 2
+review,restarted_tie,39,Paca997e368d1b62d6722c15379d881dd,"(('1', '2'), ('G', Fraction(0, 1), '3'))"
+review,unmatched_stop,40,Paca997e368d1b62d6722c15379d881dd,"(('1', '1'), ('G', Fraction(0, 1), '3'))"
+review,unmatched_stop,40,Paca997e368d1b62d6722c15379d881dd,"(('1', '1'), ('A', Fraction(0, 1), '3'))"
+review,unmatched_stop,40,Paca997e368d1b62d6722c15379d881dd,"(('1', '1'), ('C', Fraction(0, 1), '4'))"
+error,over,40,Paca997e368d1b62d6722c15379d881dd,5/2 > 2
+error,over,49,Paca997e368d1b62d6722c15379d881dd,5/2 > 2
+review,gap,61,Paca997e368d1b62d6722c15379d881dd,"('1', '1') 2 to 5/2"
+error,over,61,Paca997e368d1b62d6722c15379d881dd,7/2 > 2
+review,tie_gap,62,Paca997e368d1b62d6722c15379d881dd,"(('1', '1'), ('G', Fraction(0, 1), '3'))"
+error,over,62,Paca997e368d1b62d6722c15379d881dd,5/2 > 2
+review,unmatched_stop,63,Paca997e368d1b62d6722c15379d881dd,"(('1', '1'), ('C', Fraction(0, 1), '4'))"
+error,over,63,Paca997e368d1b62d6722c15379d881dd,5/2 > 2
+info,rest_only,65,Paca997e368d1b62d6722c15379d881dd,Check against the source
+error,over,67,Paca997e368d1b62d6722c15379d881dd,3 > 2
+error,over,68,Paca997e368d1b62d6722c15379d881dd,3 > 2
+error,over,69,Paca997e368d1b62d6722c15379d881dd,5/2 > 2
+error,over,74,Paca997e368d1b62d6722c15379d881dd,3 > 2
+review,tie_gap,79,Paca997e368d1b62d6722c15379d881dd,"(('1', '1'), ('D', Fraction(0, 1), '3'))"
+review,tie_gap,79,Paca997e368d1b62d6722c15379d881dd,"(('1', '1'), ('G', Fraction(0, 1), '3'))"
+review,tie_gap,79,Paca997e368d1b62d6722c15379d881dd,"(('1', '1'), ('C', Fraction(0, 1), '4'))"
+review,key_check,79,Paca997e368d1b62d6722c15379d881dd,G3 at 1 changes alteration from 0 to 1 without a printed mark
+error,over,79,Paca997e368d1b62d6722c15379d881dd,5/2 > 2
+review,tie_gap,85,Paca997e368d1b62d6722c15379d881dd,"(('1', '1'), ('C', Fraction(0, 1), '3'))"
+review,tie_gap,85,Paca997e368d1b62d6722c15379d881dd,"(('1', '2'), ('D', Fraction(0, 1), '2'))"
+review,gap,85,Paca997e368d1b62d6722c15379d881dd,"('1', '2') 5/2 to 7/2"
+error,over,85,Paca997e368d1b62d6722c15379d881dd,4 > 2
+error,over,86,Paca997e368d1b62d6722c15379d881dd,7/2 > 2
+review,unmatched_stop,90,Paca997e368d1b62d6722c15379d881dd,"(('1', '1'), ('E', Fraction(0, 1), '2'))"
+review,unmatched_stop,90,Paca997e368d1b62d6722c15379d881dd,"(('1', '1'), ('F', Fraction(1, 1), '3'))"
+error,over,90,Paca997e368d1b62d6722c15379d881dd,5/2 > 2
+info,rest_only,95,Paca997e368d1b62d6722c15379d881dd,Check against the source
+info,rest_only,96,Paca997e368d1b62d6722c15379d881dd,Check against the source
+review,unmatched_start,17,Paca997e368d1b62d6722c15379d881dd,"(('1', '2'), ('D', Fraction(0, 1), '3'))"
+review,unmatched_start,39,Paca997e368d1b62d6722c15379d881dd,"(('1', '2'), ('G', Fraction(0, 1), '3'))"
+review,unmatched_start,17,Paca997e368d1b62d6722c15379d881dd,"(('1', '2'), ('B', Fraction(0, 1), '3'))"
+review,unmatched_start,39,Paca997e368d1b62d6722c15379d881dd,"(('1', '2'), ('A', Fraction(0, 1), '3'))"
+review,unmatched_start,39,Paca997e368d1b62d6722c15379d881dd,"(('1', '2'), ('C', Fraction(0, 1), '4'))"
+review,unmatched_start,62,Paca997e368d1b62d6722c15379d881dd,"(('1', '3'), ('C', Fraction(0, 1), '4'))"
+review,unmatched_start,89,Paca997e368d1b62d6722c15379d881dd,"(('1', '2'), ('E', Fraction(0, 1), '2'))"
+review,unmatched_start,89,Paca997e368d1b62d6722c15379d881dd,"(('1', '2'), ('F', Fraction(1, 1), '3'))"
+error,duration_disagreement,5,,"['4', '2']"
+error,duration_disagreement,6,,"['5/2', '2']"
+review,append_drift,6,,2 quarter beats if appended separately
+review,append_drift,7,,5/2 quarter beats if appended separately
+review,append_drift,8,,5/2 quarter beats if appended separately
+review,append_drift,9,,5/2 quarter beats if appended separately
+error,duration_disagreement,10,,"['5/2', '2']"
+review,append_drift,10,,5/2 quarter beats if appended separately
+review,append_drift,11,,3 quarter beats if appended separately
+review,append_drift,12,,3 quarter beats if appended separately
+review,append_drift,13,,3 quarter beats if appended separately
+review,append_drift,14,,3 quarter beats if appended separately
+review,append_drift,15,,3 quarter beats if appended separately
+error,duration_disagreement,16,,"['5/2', '2']"
+review,append_drift,16,,3 quarter beats if appended separately
+error,duration_disagreement,17,,"['3', '2']"
+review,append_drift,17,,7/2 quarter beats if appended separately
+error,duration_disagreement,18,,"['7/2', '5/2']"
+review,append_drift,18,,9/2 quarter beats if appended separately
+review,append_drift,19,,11/2 quarter beats if appended separately
+review,append_drift,20,,11/2 quarter beats if appended separately
+review,append_drift,21,,11/2 quarter beats if appended separately
+review,append_drift,22,,11/2 quarter beats if appended separately
+review,append_drift,23,,11/2 quarter beats if appended separately
+review,append_drift,24,,11/2 quarter beats if appended separately
+review,append_drift,25,,11/2 quarter beats if appended separately
+review,append_drift,26,,11/2 quarter beats if appended separately
+review,append_drift,27,,11/2 quarter beats if appended separately
+review,append_drift,28,,11/2 quarter beats if appended separately
+review,append_drift,29,,11/2 quarter beats if appended separately
+error,duration_disagreement,30,,"['7/2', '5/2']"
+review,append_drift,30,,11/2 quarter beats if appended separately
+error,duration_disagreement,31,,"['5/2', '2']"
+review,append_drift,31,,13/2 quarter beats if appended separately
+review,append_drift,32,,7 quarter beats if appended separately
+review,append_drift,33,,7 quarter beats if appended separately
+review,append_drift,34,,7 quarter beats if appended separately
+error,duration_disagreement,35,,"['3', '5/2']"
+review,append_drift,35,,7 quarter beats if appended separately
+review,append_drift,36,,15/2 quarter beats if appended separately
+error,duration_disagreement,37,,"['2', '5/2']"
+review,append_drift,37,,15/2 quarter beats if appended separately
+error,duration_disagreement,38,,"['3', '5/2']"
+review,append_drift,38,,7 quarter beats if appended separately
+review,append_drift,39,,15/2 quarter beats if appended separately
+error,duration_disagreement,40,,"['2', '5/2']"
+review,append_drift,40,,15/2 quarter beats if appended separately
+review,append_drift,41,,7 quarter beats if appended separately
+review,append_drift,42,,7 quarter beats if appended separately
+review,append_drift,43,,7 quarter beats if appended separately
+review,append_drift,44,,7 quarter beats if appended separately
+review,append_drift,45,,7 quarter beats if appended separately
+review,append_drift,46,,7 quarter beats if appended separately
+review,append_drift,47,,7 quarter beats if appended separately
+review,append_drift,48,,7 quarter beats if appended separately
+error,duration_disagreement,49,,"['2', '5/2']"
+review,append_drift,49,,7 quarter beats if appended separately
+review,append_drift,50,,13/2 quarter beats if appended separately
+review,append_drift,51,,13/2 quarter beats if appended separately
+review,append_drift,52,,13/2 quarter beats if appended separately
+review,append_drift,53,,13/2 quarter beats if appended separately
+review,append_drift,54,,13/2 quarter beats if appended separately
+error,duration_disagreement,55,,"['5/2', '2']"
+review,append_drift,55,,13/2 quarter beats if appended separately
+review,append_drift,56,,7 quarter beats if appended separately
+review,append_drift,57,,7 quarter beats if appended separately
+error,duration_disagreement,58,,"['5/2', '2']"
+review,append_drift,58,,7 quarter beats if appended separately
+review,append_drift,59,,15/2 quarter beats if appended separately
+review,append_drift,60,,15/2 quarter beats if appended separately
+error,duration_disagreement,61,,"['4', '7/2']"
+review,append_drift,61,,15/2 quarter beats if appended separately
+error,duration_disagreement,62,,"['3', '5/2']"
+review,append_drift,62,,8 quarter beats if appended separately
+review,append_drift,63,,17/2 quarter beats if appended separately
+review,append_drift,64,,17/2 quarter beats if appended separately
+review,append_drift,65,,17/2 quarter beats if appended separately
+review,append_drift,66,,17/2 quarter beats if appended separately
+review,append_drift,67,,17/2 quarter beats if appended separately
+error,duration_disagreement,68,,"['5/2', '3']"
+review,append_drift,68,,17/2 quarter beats if appended separately
+error,duration_disagreement,69,,"['2', '5/2']"
+review,append_drift,69,,8 quarter beats if appended separately
+error,duration_disagreement,70,,"['5/2', '2']"
+review,append_drift,70,,15/2 quarter beats if appended separately
+review,append_drift,71,,8 quarter beats if appended separately
+review,append_drift,72,,8 quarter beats if appended separately
+review,append_drift,73,,8 quarter beats if appended separately
+error,duration_disagreement,74,,"['5/2', '3']"
+review,append_drift,74,,8 quarter beats if appended separately
+review,append_drift,75,,15/2 quarter beats if appended separately
+review,append_drift,76,,15/2 quarter beats if appended separately
+review,append_drift,77,,15/2 quarter beats if appended separately
+review,append_drift,78,,15/2 quarter beats if appended separately
+error,duration_disagreement,79,,"['2', '5/2']"
+review,append_drift,79,,15/2 quarter beats if appended separately
+review,append_drift,80,,7 quarter beats if appended separately
+review,append_drift,81,,7 quarter beats if appended separately
+review,append_drift,82,,7 quarter beats if appended separately
+review,append_drift,83,,7 quarter beats if appended separately
+review,append_drift,84,,7 quarter beats if appended separately
+error,duration_disagreement,85,,"['9/2', '4']"
+review,append_drift,85,,7 quarter beats if appended separately
+error,duration_disagreement,86,,"['5/2', '7/2']"
+review,append_drift,86,,15/2 quarter beats if appended separately
+review,append_drift,87,,13/2 quarter beats if appended separately
+error,duration_disagreement,88,,"['5/2', '2']"
+review,append_drift,88,,13/2 quarter beats if appended separately
+review,append_drift,89,,7 quarter beats if appended separately
+review,append_drift,90,,7 quarter beats if appended separately
+error,duration_disagreement,91,,"['5/2', '2']"
+review,append_drift,91,,7 quarter beats if appended separately
+review,append_drift,92,,15/2 quarter beats if appended separately
+review,append_drift,93,,15/2 quarter beats if appended separately
+review,append_drift,94,,15/2 quarter beats if appended separately
+review,append_drift,95,,15/2 quarter beats if appended separately
+review,append_drift,96,,15/2 quarter beats if appended separately
+review,append_drift,97,,15/2 quarter beats if appended separately

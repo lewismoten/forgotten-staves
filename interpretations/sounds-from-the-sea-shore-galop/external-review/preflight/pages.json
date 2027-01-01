@@ -1,0 +1,2201 @@
+{
+  "002.mxl": {
+    "counts": {
+      "early_voice": 20,
+      "over": 6,
+      "gap": 2,
+      "silent_staff": 3,
+      "short": 3,
+      "split_keys": 6
+    },
+    "boundaries": {},
+    "issues": [
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "1",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "2",
+        "part": "P1",
+        "detail": "('1', '1') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "2",
+        "part": "P1",
+        "detail": "('1', '2') ends at 3/2 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "4",
+        "part": "P1",
+        "detail": "7/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "4",
+        "part": "P1",
+        "detail": "('2', '5') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "gap",
+        "number": "5",
+        "part": "P1",
+        "detail": "('1', '1') 1/2 to 3/2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "5",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "5",
+        "part": "P1",
+        "detail": "('2', '1') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "gap",
+        "number": "6",
+        "part": "P1",
+        "detail": "('1', '1') 1/2 to 3/2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "6",
+        "part": "P1",
+        "detail": "('2', '1') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "silent_staff",
+        "number": "7",
+        "part": "P1",
+        "detail": "No durational notes or rests on staff 2"
+      },
+      {
+        "severity": "error",
+        "code": "short",
+        "number": "7",
+        "part": "P1",
+        "detail": "3/2 < 2"
+      },
+      {
+        "severity": "error",
+        "code": "short",
+        "number": "8",
+        "part": "P1",
+        "detail": "3/2 < 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "8",
+        "part": "P1",
+        "detail": "('1', '1') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "8",
+        "part": "P1",
+        "detail": "('2', '5') ends at 3/2 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "9",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "9",
+        "part": "P1",
+        "detail": "('1', '1') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "11",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "silent_staff",
+        "number": "12",
+        "part": "P1",
+        "detail": "No durational notes or rests on staff 1"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "12",
+        "part": "P1",
+        "detail": "Staff keys [1, None]"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "13",
+        "part": "P1",
+        "detail": "Staff keys [1, None]"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "13",
+        "part": "P1",
+        "detail": "('2', '5') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "14",
+        "part": "P1",
+        "detail": "Staff keys [1, None]"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "15",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "15",
+        "part": "P1",
+        "detail": "Staff keys [1, None]"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "15",
+        "part": "P1",
+        "detail": "('1', '2') ends at 3/2 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "16",
+        "part": "P1",
+        "detail": "3 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "16",
+        "part": "P1",
+        "detail": "Staff keys [1, None]"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "16",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "17",
+        "part": "P1",
+        "detail": "7/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "17",
+        "part": "P1",
+        "detail": "Staff keys [1, None]"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "17",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "silent_staff",
+        "number": "18",
+        "part": "P1",
+        "detail": "No durational notes or rests on staff 1"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "19",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "20",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "23",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "23",
+        "part": "P1",
+        "detail": "('2', '6') ends at 1 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "short",
+        "number": "24",
+        "part": "P1",
+        "detail": "1 < 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "24",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "24",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      }
+    ],
+    "rows": [
+      {
+        "part": "P1",
+        "position": 1,
+        "number": "1",
+        "start": "0",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 6
+      },
+      {
+        "part": "P1",
+        "position": 2,
+        "number": "2",
+        "start": "2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 16
+      },
+      {
+        "part": "P1",
+        "position": 3,
+        "number": "3",
+        "start": "4",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 6
+      },
+      {
+        "part": "P1",
+        "position": 4,
+        "number": "4",
+        "start": "6",
+        "duration": "7/2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 7
+      },
+      {
+        "part": "P1",
+        "position": 5,
+        "number": "5",
+        "start": "19/2",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 10
+      },
+      {
+        "part": "P1",
+        "position": 6,
+        "number": "6",
+        "start": "12",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 11
+      },
+      {
+        "part": "P1",
+        "position": 7,
+        "number": "7",
+        "start": "14",
+        "duration": "3/2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 4
+      },
+      {
+        "part": "P1",
+        "position": 8,
+        "number": "8",
+        "start": "31/2",
+        "duration": "3/2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 2
+      },
+      {
+        "part": "P1",
+        "position": 9,
+        "number": "9",
+        "start": "17",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 19
+      },
+      {
+        "part": "P1",
+        "position": 10,
+        "number": "10",
+        "start": "39/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 19
+      },
+      {
+        "part": "P1",
+        "position": 11,
+        "number": "11",
+        "start": "43/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 10
+      },
+      {
+        "part": "P1",
+        "position": 12,
+        "number": "12",
+        "start": "47/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 1
+      },
+      {
+        "part": "P1",
+        "position": 13,
+        "number": "13",
+        "start": "51/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 21
+      },
+      {
+        "part": "P1",
+        "position": 14,
+        "number": "14",
+        "start": "55/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 22
+      },
+      {
+        "part": "P1",
+        "position": 15,
+        "number": "15",
+        "start": "59/2",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 19
+      },
+      {
+        "part": "P1",
+        "position": 16,
+        "number": "16",
+        "start": "32",
+        "duration": "3",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 15
+      },
+      {
+        "part": "P1",
+        "position": 17,
+        "number": "17",
+        "start": "35",
+        "duration": "7/2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 14
+      },
+      {
+        "part": "P1",
+        "position": 18,
+        "number": "18",
+        "start": "77/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 1
+      },
+      {
+        "part": "P1",
+        "position": 19,
+        "number": "19",
+        "start": "81/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 15
+      },
+      {
+        "part": "P1",
+        "position": 20,
+        "number": "20",
+        "start": "85/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 14
+      },
+      {
+        "part": "P1",
+        "position": 21,
+        "number": "21",
+        "start": "89/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 21
+      },
+      {
+        "part": "P1",
+        "position": 22,
+        "number": "22",
+        "start": "93/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 20
+      },
+      {
+        "part": "P1",
+        "position": 23,
+        "number": "23",
+        "start": "97/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 13
+      },
+      {
+        "part": "P1",
+        "position": 24,
+        "number": "24",
+        "start": "101/2",
+        "duration": "1",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 2
+      }
+    ]
+  },
+  "003.mxl": {
+    "counts": {
+      "assumed_meter": 1,
+      "silent_staff": 1,
+      "short": 1,
+      "split_keys": 5,
+      "overlap": 1,
+      "early_voice": 18,
+      "gap": 1,
+      "over": 7
+    },
+    "boundaries": {},
+    "issues": [
+      {
+        "severity": "review",
+        "code": "assumed_meter",
+        "number": "",
+        "part": "P1",
+        "detail": "Using 2 quarter beats from the reviewed plan"
+      },
+      {
+        "severity": "review",
+        "code": "silent_staff",
+        "number": "1",
+        "part": "P1",
+        "detail": "No durational notes or rests on staff 2"
+      },
+      {
+        "severity": "error",
+        "code": "short",
+        "number": "1",
+        "part": "P1",
+        "detail": "1 < 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "1",
+        "part": "P1",
+        "detail": "Staff keys [2, None]"
+      },
+      {
+        "severity": "error",
+        "code": "overlap",
+        "number": "2",
+        "part": "P1",
+        "detail": "('1', '5') at 3/2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "2",
+        "part": "P1",
+        "detail": "Staff keys [2, None]"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "2",
+        "part": "P1",
+        "detail": "('1', '1') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "2",
+        "part": "P1",
+        "detail": "('2', '6') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "3",
+        "part": "P1",
+        "detail": "Staff keys [2, None]"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "4",
+        "part": "P1",
+        "detail": "Staff keys [2, None]"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "4",
+        "part": "P1",
+        "detail": "('1', '1') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "5",
+        "part": "P1",
+        "detail": "Staff keys [2, None]"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "5",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "gap",
+        "number": "6",
+        "part": "P1",
+        "detail": "('1', '1') 1 to 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "6",
+        "part": "P1",
+        "detail": "7/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "7",
+        "part": "P1",
+        "detail": "('1', '1') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "7",
+        "part": "P1",
+        "detail": "('1', '2') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "9",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1/2 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "10",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "10",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "11",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "12",
+        "part": "P1",
+        "detail": "('1', '2') ends at 1 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "13",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "13",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "13",
+        "part": "P1",
+        "detail": "('1', '2') ends at 1 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "14",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "14",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "14",
+        "part": "P1",
+        "detail": "('1', '2') ends at 1 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "15",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "15",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "15",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "18",
+        "part": "P1",
+        "detail": "('1', '2') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "20",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "21",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1/2 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "25",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      }
+    ],
+    "rows": [
+      {
+        "part": "P1",
+        "position": 1,
+        "number": "1",
+        "start": "0",
+        "duration": "1",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 2
+      },
+      {
+        "part": "P1",
+        "position": 2,
+        "number": "2",
+        "start": "1",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 15
+      },
+      {
+        "part": "P1",
+        "position": 3,
+        "number": "3",
+        "start": "3",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 18
+      },
+      {
+        "part": "P1",
+        "position": 4,
+        "number": "4",
+        "start": "5",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 12
+      },
+      {
+        "part": "P1",
+        "position": 5,
+        "number": "5",
+        "start": "7",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 14
+      },
+      {
+        "part": "P1",
+        "position": 6,
+        "number": "6",
+        "start": "9",
+        "duration": "7/2",
+        "expected": "2",
+        "fifths": 2,
+        "graces": 0,
+        "pitches": 10
+      },
+      {
+        "part": "P1",
+        "position": 7,
+        "number": "7",
+        "start": "25/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 2,
+        "graces": 0,
+        "pitches": 18
+      },
+      {
+        "part": "P1",
+        "position": 8,
+        "number": "8",
+        "start": "29/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 2,
+        "graces": 0,
+        "pitches": 17
+      },
+      {
+        "part": "P1",
+        "position": 9,
+        "number": "9",
+        "start": "33/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 2,
+        "graces": 0,
+        "pitches": 10
+      },
+      {
+        "part": "P1",
+        "position": 10,
+        "number": "10",
+        "start": "37/2",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 2,
+        "graces": 0,
+        "pitches": 16
+      },
+      {
+        "part": "P1",
+        "position": 11,
+        "number": "11",
+        "start": "21",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 19
+      },
+      {
+        "part": "P1",
+        "position": 12,
+        "number": "12",
+        "start": "47/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 15
+      },
+      {
+        "part": "P1",
+        "position": 13,
+        "number": "13",
+        "start": "51/2",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 12
+      },
+      {
+        "part": "P1",
+        "position": 14,
+        "number": "14",
+        "start": "28",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 14
+      },
+      {
+        "part": "P1",
+        "position": 15,
+        "number": "15",
+        "start": "61/2",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 19
+      },
+      {
+        "part": "P1",
+        "position": 16,
+        "number": "16",
+        "start": "33",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 2,
+        "graces": 0,
+        "pitches": 8
+      },
+      {
+        "part": "P1",
+        "position": 17,
+        "number": "17",
+        "start": "35",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 2,
+        "graces": 0,
+        "pitches": 12
+      },
+      {
+        "part": "P1",
+        "position": 18,
+        "number": "18",
+        "start": "37",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 2,
+        "graces": 0,
+        "pitches": 19
+      },
+      {
+        "part": "P1",
+        "position": 19,
+        "number": "19",
+        "start": "39",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 2,
+        "graces": 0,
+        "pitches": 19
+      },
+      {
+        "part": "P1",
+        "position": 20,
+        "number": "20",
+        "start": "41",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 2,
+        "graces": 0,
+        "pitches": 12
+      },
+      {
+        "part": "P1",
+        "position": 21,
+        "number": "21",
+        "start": "43",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 11
+      },
+      {
+        "part": "P1",
+        "position": 22,
+        "number": "22",
+        "start": "45",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 19
+      },
+      {
+        "part": "P1",
+        "position": 23,
+        "number": "23",
+        "start": "47",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 20
+      },
+      {
+        "part": "P1",
+        "position": 24,
+        "number": "24",
+        "start": "49",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 18
+      },
+      {
+        "part": "P1",
+        "position": 25,
+        "number": "25",
+        "start": "51",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 13
+      }
+    ]
+  },
+  "004.mxl": {
+    "counts": {
+      "assumed_meter": 1,
+      "early_voice": 23,
+      "over": 9,
+      "short": 5,
+      "silent_staff": 2,
+      "gap": 8,
+      "open_repeat": 1
+    },
+    "boundaries": {
+      "repeat_forward": 1
+    },
+    "issues": [
+      {
+        "severity": "review",
+        "code": "assumed_meter",
+        "number": "",
+        "part": "P1",
+        "detail": "Using 2 quarter beats from the reviewed plan"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "4",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1/2 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "6",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "6",
+        "part": "P1",
+        "detail": "('1', '2') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "7",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "short",
+        "number": "8",
+        "part": "P1",
+        "detail": "3/2 < 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "8",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "8",
+        "part": "P1",
+        "detail": "('1', '5') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "8",
+        "part": "P1",
+        "detail": "('2', '6') ends at 1 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "9",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "9",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "9",
+        "part": "P1",
+        "detail": "('2', '6') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "silent_staff",
+        "number": "10",
+        "part": "P1",
+        "detail": "No durational notes or rests on staff 1"
+      },
+      {
+        "severity": "error",
+        "code": "short",
+        "number": "10",
+        "part": "P1",
+        "detail": "3/2 < 2"
+      },
+      {
+        "severity": "review",
+        "code": "gap",
+        "number": "11",
+        "part": "P1",
+        "detail": "('2', '5') 1/2 to 1"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "11",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "11",
+        "part": "P1",
+        "detail": "('1', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "gap",
+        "number": "12",
+        "part": "P1",
+        "detail": "('1', '1') 3/2 to 5/2"
+      },
+      {
+        "severity": "review",
+        "code": "gap",
+        "number": "12",
+        "part": "P1",
+        "detail": "('1', '1') 3 to 7/2"
+      },
+      {
+        "severity": "review",
+        "code": "gap",
+        "number": "12",
+        "part": "P1",
+        "detail": "('2', '1') 5/2 to 3"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "12",
+        "part": "P1",
+        "detail": "4 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "12",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1/2 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "13",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "13",
+        "part": "P1",
+        "detail": "('2', '6') ends at 1 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "14",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "14",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "gap",
+        "number": "15",
+        "part": "P1",
+        "detail": "('2', '5') 1/2 to 1"
+      },
+      {
+        "severity": "review",
+        "code": "gap",
+        "number": "15",
+        "part": "P1",
+        "detail": "('1', '5') 1 to 3/2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "15",
+        "part": "P1",
+        "detail": "('2', '5') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "silent_staff",
+        "number": "16",
+        "part": "P1",
+        "detail": "No durational notes or rests on staff 2"
+      },
+      {
+        "severity": "error",
+        "code": "short",
+        "number": "16",
+        "part": "P1",
+        "detail": "1/2 < 2"
+      },
+      {
+        "severity": "error",
+        "code": "short",
+        "number": "17",
+        "part": "P1",
+        "detail": "5/4 < 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "17",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "17",
+        "part": "P1",
+        "detail": "('2', '5') ends at 5/4 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "18",
+        "part": "P1",
+        "detail": "3 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "18",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "gap",
+        "number": "19",
+        "part": "P1",
+        "detail": "('2', '5') 1 to 3/2"
+      },
+      {
+        "severity": "review",
+        "code": "gap",
+        "number": "19",
+        "part": "P1",
+        "detail": "('1', '5') 3/2 to 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "19",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "20",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "20",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1/2 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "short",
+        "number": "21",
+        "part": "P1",
+        "detail": "3/2 < 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "21",
+        "part": "P1",
+        "detail": "('1', '1') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "21",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "21",
+        "part": "P1",
+        "detail": "('2', '6') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "22",
+        "part": "P1",
+        "detail": "('1', '1') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "22",
+        "part": "P1",
+        "detail": "('1', '2') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "24",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "open_repeat",
+        "number": "",
+        "part": "P1",
+        "detail": "No closing repeat"
+      }
+    ],
+    "rows": [
+      {
+        "part": "P1",
+        "position": 1,
+        "number": "1",
+        "start": "0",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 19
+      },
+      {
+        "part": "P1",
+        "position": 2,
+        "number": "2",
+        "start": "2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 19
+      },
+      {
+        "part": "P1",
+        "position": 3,
+        "number": "3",
+        "start": "4",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 10
+      },
+      {
+        "part": "P1",
+        "position": 4,
+        "number": "4",
+        "start": "6",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 9
+      },
+      {
+        "part": "P1",
+        "position": 5,
+        "number": "5",
+        "start": "8",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 19
+      },
+      {
+        "part": "P1",
+        "position": 6,
+        "number": "6",
+        "start": "10",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 21
+      },
+      {
+        "part": "P1",
+        "position": 7,
+        "number": "7",
+        "start": "25/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 13
+      },
+      {
+        "part": "P1",
+        "position": 8,
+        "number": "8",
+        "start": "29/2",
+        "duration": "3/2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 4
+      },
+      {
+        "part": "P1",
+        "position": 9,
+        "number": "9",
+        "start": "16",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 17
+      },
+      {
+        "part": "P1",
+        "position": 10,
+        "number": "10",
+        "start": "37/2",
+        "duration": "3/2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 4
+      },
+      {
+        "part": "P1",
+        "position": 11,
+        "number": "11",
+        "start": "20",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 12
+      },
+      {
+        "part": "P1",
+        "position": 12,
+        "number": "12",
+        "start": "45/2",
+        "duration": "4",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 16
+      },
+      {
+        "part": "P1",
+        "position": 13,
+        "number": "13",
+        "start": "53/2",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 10
+      },
+      {
+        "part": "P1",
+        "position": 14,
+        "number": "14",
+        "start": "29",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 18
+      },
+      {
+        "part": "P1",
+        "position": 15,
+        "number": "15",
+        "start": "63/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 12
+      },
+      {
+        "part": "P1",
+        "position": 16,
+        "number": "16",
+        "start": "67/2",
+        "duration": "1/2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 4
+      },
+      {
+        "part": "P1",
+        "position": 17,
+        "number": "17",
+        "start": "34",
+        "duration": "5/4",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 6
+      },
+      {
+        "part": "P1",
+        "position": 18,
+        "number": "18",
+        "start": "141/4",
+        "duration": "3",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 11
+      },
+      {
+        "part": "P1",
+        "position": 19,
+        "number": "19",
+        "start": "153/4",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 1,
+        "graces": 0,
+        "pitches": 10
+      },
+      {
+        "part": "P1",
+        "position": 20,
+        "number": "20",
+        "start": "163/4",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 12
+      },
+      {
+        "part": "P1",
+        "position": 21,
+        "number": "21",
+        "start": "173/4",
+        "duration": "3/2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 8
+      },
+      {
+        "part": "P1",
+        "position": 22,
+        "number": "22",
+        "start": "179/4",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 19
+      },
+      {
+        "part": "P1",
+        "position": 23,
+        "number": "23",
+        "start": "187/4",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 19
+      },
+      {
+        "part": "P1",
+        "position": 24,
+        "number": "24",
+        "start": "195/4",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 11
+      }
+    ]
+  },
+  "005.mxl": {
+    "counts": {
+      "assumed_meter": 1,
+      "over": 7,
+      "split_keys": 13,
+      "early_voice": 16,
+      "overlap": 1
+    },
+    "boundaries": {},
+    "issues": [
+      {
+        "severity": "review",
+        "code": "assumed_meter",
+        "number": "",
+        "part": "P1",
+        "detail": "Using 2 quarter beats from the reviewed plan"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "1",
+        "part": "P1",
+        "detail": "3 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "1",
+        "part": "P1",
+        "detail": "Staff keys [None, 1]"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "2",
+        "part": "P1",
+        "detail": "Staff keys [None, 1]"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "3",
+        "part": "P1",
+        "detail": "Staff keys [None, 1]"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "3",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "4",
+        "part": "P1",
+        "detail": "Staff keys [None, 1]"
+      },
+      {
+        "severity": "error",
+        "code": "overlap",
+        "number": "5",
+        "part": "P1",
+        "detail": "('1', '5') at 1"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "5",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "5",
+        "part": "P1",
+        "detail": "Staff keys [None, 1]"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "5",
+        "part": "P1",
+        "detail": "('1', '5') ends at 3/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "6",
+        "part": "P1",
+        "detail": "('2', '6') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "8",
+        "part": "P1",
+        "detail": "('1', '2') ends at 1/2 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "9",
+        "part": "P1",
+        "detail": "('1', '1') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "9",
+        "part": "P1",
+        "detail": "('1', '2') ends at 1/2 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "11",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "11",
+        "part": "P1",
+        "detail": "Staff keys [0, 1]"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "12",
+        "part": "P1",
+        "detail": "9/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "12",
+        "part": "P1",
+        "detail": "Staff keys [0, 1]"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "12",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "13",
+        "part": "P1",
+        "detail": "Staff keys [0, 1]"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "13",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "13",
+        "part": "P1",
+        "detail": "('2', '6') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "14",
+        "part": "P1",
+        "detail": "Staff keys [0, 1]"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "14",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "14",
+        "part": "P1",
+        "detail": "('2', '6') ends at 1 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "15",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "15",
+        "part": "P1",
+        "detail": "Staff keys [0, 1]"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "15",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "16",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "16",
+        "part": "P1",
+        "detail": "Staff keys [0, 1]"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "16",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "error",
+        "code": "over",
+        "number": "17",
+        "part": "P1",
+        "detail": "5/2 > 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "17",
+        "part": "P1",
+        "detail": "Staff keys [0, 1]"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "17",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "split_keys",
+        "number": "18",
+        "part": "P1",
+        "detail": "Staff keys [0, 1]"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "18",
+        "part": "P1",
+        "detail": "('2', '5') ends at 1 of 2"
+      },
+      {
+        "severity": "review",
+        "code": "early_voice",
+        "number": "18",
+        "part": "P1",
+        "detail": "('2', '6') ends at 1 of 2"
+      }
+    ],
+    "rows": [
+      {
+        "part": "P1",
+        "position": 1,
+        "number": "1",
+        "start": "0",
+        "duration": "3",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 14
+      },
+      {
+        "part": "P1",
+        "position": 2,
+        "number": "2",
+        "start": "3",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 21
+      },
+      {
+        "part": "P1",
+        "position": 3,
+        "number": "3",
+        "start": "5",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 20
+      },
+      {
+        "part": "P1",
+        "position": 4,
+        "number": "4",
+        "start": "7",
+        "duration": "2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 19
+      },
+      {
+        "part": "P1",
+        "position": 5,
+        "number": "5",
+        "start": "9",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": null,
+        "graces": 0,
+        "pitches": 13
+      },
+      {
+        "part": "P1",
+        "position": 6,
+        "number": "6",
+        "start": "23/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 19
+      },
+      {
+        "part": "P1",
+        "position": 7,
+        "number": "7",
+        "start": "27/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 19
+      },
+      {
+        "part": "P1",
+        "position": 8,
+        "number": "8",
+        "start": "31/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 14
+      },
+      {
+        "part": "P1",
+        "position": 9,
+        "number": "9",
+        "start": "35/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 13
+      },
+      {
+        "part": "P1",
+        "position": 10,
+        "number": "10",
+        "start": "39/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 20
+      },
+      {
+        "part": "P1",
+        "position": 11,
+        "number": "11",
+        "start": "43/2",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 18
+      },
+      {
+        "part": "P1",
+        "position": 12,
+        "number": "12",
+        "start": "24",
+        "duration": "9/2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 20
+      },
+      {
+        "part": "P1",
+        "position": 13,
+        "number": "13",
+        "start": "57/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 20
+      },
+      {
+        "part": "P1",
+        "position": 14,
+        "number": "14",
+        "start": "61/2",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 18
+      },
+      {
+        "part": "P1",
+        "position": 15,
+        "number": "15",
+        "start": "65/2",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 18
+      },
+      {
+        "part": "P1",
+        "position": 16,
+        "number": "16",
+        "start": "35",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 20
+      },
+      {
+        "part": "P1",
+        "position": 17,
+        "number": "17",
+        "start": "75/2",
+        "duration": "5/2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 18
+      },
+      {
+        "part": "P1",
+        "position": 18,
+        "number": "18",
+        "start": "40",
+        "duration": "2",
+        "expected": "2",
+        "fifths": 0,
+        "graces": 0,
+        "pitches": 18
+      }
+    ]
+  }
+}

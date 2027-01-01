@@ -1,0 +1,27 @@
+measure,part,flags,breakdown
+5,P0f8d5f9668665f711ab4efdc671b48ea,3,"{'tie_gap': 1, 'unmatched_stop': 2}"
+6,P0f8d5f9668665f711ab4efdc671b48ea,2,{'tie_gap': 2}
+10,P0f8d5f9668665f711ab4efdc671b48ea,2,{'unmatched_stop': 2}
+16,P0f8d5f9668665f711ab4efdc671b48ea,2,{'tie_gap': 2}
+17,P0f8d5f9668665f711ab4efdc671b48ea,2,{'unmatched_stop': 2}
+18,P0f8d5f9668665f711ab4efdc671b48ea,2,{'tie_gap': 2}
+34,P0f8d5f9668665f711ab4efdc671b48ea,3,"{'restarted_tie': 2, 'unmatched_start': 1}"
+35,P0f8d5f9668665f711ab4efdc671b48ea,2,{'unmatched_stop': 2}
+38,P0f8d5f9668665f711ab4efdc671b48ea,2,{'tie_gap': 2}
+61,P0f8d5f9668665f711ab4efdc671b48ea,4,{'tie_gap': 4}
+69,P0f8d5f9668665f711ab4efdc671b48ea,4,"{'restarted_tie': 1, 'unmatched_start': 3}"
+70,P0f8d5f9668665f711ab4efdc671b48ea,3,{'unmatched_stop': 3}
+86,P0f8d5f9668665f711ab4efdc671b48ea,4,{'tie_gap': 4}
+91,P0f8d5f9668665f711ab4efdc671b48ea,1,{'tie_gap': 1}
+4,P0f8d5f9668665f711ab4efdc671b48ea,2,{'unmatched_start': 2}
+9,P0f8d5f9668665f711ab4efdc671b48ea,2,{'unmatched_start': 2}
+18,Paca997e368d1b62d6722c15379d881dd,3,{'unmatched_stop': 3}
+39,Paca997e368d1b62d6722c15379d881dd,4,"{'restarted_tie': 1, 'unmatched_start': 3}"
+40,Paca997e368d1b62d6722c15379d881dd,3,{'unmatched_stop': 3}
+62,Paca997e368d1b62d6722c15379d881dd,2,"{'tie_gap': 1, 'unmatched_start': 1}"
+63,Paca997e368d1b62d6722c15379d881dd,1,{'unmatched_stop': 1}
+79,Paca997e368d1b62d6722c15379d881dd,3,{'tie_gap': 3}
+85,Paca997e368d1b62d6722c15379d881dd,2,{'tie_gap': 2}
+90,Paca997e368d1b62d6722c15379d881dd,2,{'unmatched_stop': 2}
+17,Paca997e368d1b62d6722c15379d881dd,2,{'unmatched_start': 2}
+89,Paca997e368d1b62d6722c15379d881dd,2,{'unmatched_start': 2}

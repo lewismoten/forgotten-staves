@@ -1,0 +1,3 @@
+step,from,to,flags,distinct_measures,measures
+F,1,0,2,2,26 27
+G,0,1,1,1,79
