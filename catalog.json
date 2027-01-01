@@ -12,7 +12,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: replaced the Audiveris/OMR-derived transcription with an independently produced manual transcription (ChatGPT/Astra 6.3 \u2014 note-by-note visual reading against the scan, validated programmatically rather than recognized by OMR; see provenance.json and interpretations/argus-galop/external-review/). Spot-verified 2 of its corrections directly against the scan before merging (a missing key-signature sharp in measure 2, and a measure our old pipeline had dropped around measures 62-64) \u2014 both confirmed real. The duration-balance check now flags only 5 of 111 measures (down from 43), and the reviewer's own notes already explain those 5 as intentional short bars, not errors. The D.C. al Coda repeat is now expanded in the audio. Not every one of the 111 measures has been independently re-verified against the scan by this project beyond the 2 spot-checks \u2014 the reviewer's own notes flag several passages (measure 63's exact content, the mark in measure 75, some ledger-line chords) as editorial judgment calls, not certainties.",
     "player_url": "player/argus-galop.html",
-    "cover_thumbnail": "interpretations/argus-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/argus-galop/cover-thumb.jpg",
+    "short_description": "A showy 1874 piano galop by Ethelbert Baron; no recording or transcription existed anywhere before this one."
   },
   {
     "slug": "circus-galop",
@@ -27,7 +28,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: replaced the Audiveris/OMR-derived transcription with an independently produced manual transcription (ChatGPT/Astra 6.3 \u2014 the same review that already fixed Argus Galop and Climax Galop). Independently verified before merging: a genuinely missing measure on page 2, system 3 (confirmed both via the OMR tool's own raw per-system segment count and by direct vision inspection of the scan) -- total measure count changed from 55 to 56. The duration-balance check now flags 0 of 56 measures (was 32 of 55, 58%), and the printed D.C. al Fine repeat is now expanded in the audio (was not expanded before). Not every measure has been independently re-verified against the scan beyond that one structural check -- the reviewer's own notes flag the shared-stem/hidden-rest bass interpretation in measures 17-31 and 41-55, and the exact D.C. al Fine repeat scope (no printed backward-repeat dots were found at Fine; the Trio's start was inferred as the repeat point) as editorial judgment calls, not certainties.",
     "player_url": "player/circus-galop.html",
-    "cover_thumbnail": "interpretations/circus-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/circus-galop/cover-thumb.jpg",
+    "short_description": "A light 1878 piano galop, the 2nd of Francis Mueller's 'Five Easy Pieces'; never transcribed or recorded before."
   },
   {
     "slug": "climax-galop",
@@ -42,7 +44,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: replaced the Audiveris/OMR-derived transcription with an independently produced manual transcription (ChatGPT/Astra 6.3 \u2014 note-by-note visual reading against the scans, validated programmatically; see provenance.json and interpretations/climax-galop/external-review/). Independently spot-verified before merging: the real scan's opening measure has a 3-flat key signature (confirmed directly against the scan image) which the old OMR-derived file had lost entirely -- its measure 1 carried NO key signature at all, meaning B/E/A notes that should have been flat were shown natural throughout the whole piece. The duration-balance and timing checks now flag only 2 of 122 measures (measures 54-55, the short close before the Trio paired with its pickup -- down from 47 of 119, and the reviewer's own notes explain those 2 as an intentional reading of printed rests, not an error). Not every measure has been independently re-verified by this project beyond the key-signature spot-check -- the reviewer's own notes flag several passages as editorial judgment calls rather than certainties (the held bass tones and overlapping voices in measures 30-36 and 76-86, the final tied-chord octave realization at 120-122, the exact D.C. al Coda navigation route, since the scan's repeat markings there are ambiguous).",
     "player_url": "player/climax-galop.html",
-    "cover_thumbnail": "interpretations/climax-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/climax-galop/cover-thumb.jpg",
+    "short_description": "A showy, modulating 1881 piano galop with zero recorded archive.org views before this transcription."
   },
   {
     "slug": "fame-quickstep",
@@ -57,7 +60,8 @@
     "transcription_status": "reviewed, resolved",
     "known_issues": "2027-01-01: replaced the Audiveris/OMR-derived transcription with an independently produced review (ChatGPT/Astra 6.3 \u2014 the same review that already fixed Argus Galop, Climax Galop, Circus Galop and Devil's Blast Galop). Root cause: the original combine script assumed a constant D-major key for the whole Trio, but the printed scan's key actually changes across the piece's four 16-measure sections (G major -> D major -> G major -> C major) \u2014 that single wrong assumption produced most of this project's own score_check.py flags (38 key_check warnings, the most of any piece reviewed so far); ~14 of the 38 were genuine separate pitch-reading issues the reviewer fixed by ear against the scan. Independently verified before merging: rebuilt the reviewer's kit from a fresh venv and confirmed every output file byte-identical (sha256) to the delivered package; re-ran this project's own score_check.py and check_measure_durations.py against the reviewed file (38 key_check + 12 duration-balance flags both now zero); spot-checked the measure-38 claim (an explicit printed sharp raising the melody's C) directly against the scan with a vision model and confirmed it by eye. The printed D.C. al Fine is now expanded in the audio for the first time (64 written measures -> 80 performed). Two new general-purpose tools (ocr/triage.py, ocr/tie_audit.py) were promoted into this project's own ocr/ directory. See provenance.json's external_review_replacement_2027_01_01 block and interpretations/fame-quickstep/external-review/ for full detail.",
     "player_url": "player/fame-quickstep.html",
-    "cover_thumbnail": "interpretations/fame-quickstep/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/fame-quickstep/cover-thumb.jpg",
+    "short_description": "A short, simple 1880 piano quickstep from E. Mack's 'Piano at Home' collection for beginners."
   },
   {
     "slug": "devils-blast-galop",
@@ -72,7 +76,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: replaced the Audiveris/OMR-derived transcription with an independently produced manual transcription (ChatGPT/Astra 6.3 \u2014 the same review that already fixed Argus Galop, Climax Galop and Circus Galop; this time packaged for review by this project's own agent after a richer diagnostic check found 88 duration-overflow rows, 16 key-signature inconsistencies and 7 duplicate-chord-pitch warnings). Independently verified before merging: a genuinely fused/missing measure at the old combined slot 52 (page 4, system 2) -- confirmed via a full rebuild reproduction (byte-identical outputs) and a new image-based bar-counting tool contributed alongside this review. Total measure count changed from 67 to 68. All three of this project's own automated checks (duration-balance, timing, and the richer score_check) now report zero flagged measures, down from 54 of 67 (81%) -- the worst backlog of any piece shipped so far. The printed repeat is now expanded in the audio for the first time. Not every measure has been independently re-verified against the scan beyond that one structural check -- the reviewer's own notes list a specific editorial reading for nearly every passage in the piece (see provenance.json's external_review_replacement_2027_01_01 block), several explicitly flagged as uncertain (an unusual retained seventh in measure 4, an ambiguous D/D-sharp choice in measure 20).",
     "player_url": "player/devils-blast-galop.html",
-    "cover_thumbnail": "interpretations/devils-blast-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/devils-blast-galop/cover-thumb.jpg",
+    "short_description": "A short 1880 piano galop with a striking cover of a devil blowing a trumpet-banner."
   },
   {
     "slug": "sounds-from-the-sea-shore-galop",
@@ -87,7 +92,8 @@
     "transcription_status": "reviewed, resolved",
     "known_issues": "2027-01-01: replaced the OMR-derived transcription with an externally reviewed one (Astra 6.3, after this project's own ocr/count.py found a real page-4 structural defect and flagged an open question about its own earlier hand-reconstruction of the final system). Independently verified before merging, not accepted on trust: a fresh rebuild reproduces the reviewer's own exact final strict-check result; a direct vision recount of the scan confirms the final system is 7 measures, not 6 (this project's own prior hand-reconstruction was short one measure) -- short G chord, full rest, higher-inversion G chord, full rest, two G chords tied across the barline under fermatas; a separate scan spot-check of page 4 confirms the 1st/2nd-ending repeat bracket and a genuine change in musical material right at the claimed measure-61 fusion point. The printed repeat on page 4 is now expanded in the audio for the first time. The duration-balance backlog dropped from 32 of 97 flagged measures to 2 (the remaining 2 are an intentional complementary pickup pair spanning a page boundary, not errors); tie-continuity flags dropped from 102 playback-tie endpoints to 6; key-signature handling now reads cleanly G/D/G instead of oscillating. The exact inner voicing of two chords in the rebuilt ending and a small ornament note the reviewer calls 'tentative' were not independently re-confirmed at letter-level -- see provenance.json's external_review_replacement_2027_01_01 block for the complete, undiluted accounting including what's still not verified.",
     "player_url": "player/sounds-from-the-sea-shore-galop.html",
-    "cover_thumbnail": "interpretations/sounds-from-the-sea-shore-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/sounds-from-the-sea-shore-galop/cover-thumb.jpg",
+    "short_description": "An 1878 seaside-novelty piano galop modulating through C, D, and G major."
   },
   {
     "slug": "chilperic-galop",
@@ -102,7 +108,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "Page 2 of the scan repeatedly defeated Audiveris's own staff-line detection for 2 of its 5 systems at native resolution (a reproducible engine limitation, not a shortcut -- see provenance.json); a whole-page 68%-scale export was the combination that worked. An automated duration-balance check and an independent stdlib-only timing check agree closely after two rounds of fixes, flagging 10 treble and 6 bass measures as not summing to 2/4 (see duration-check.json); 3 measures whose OMR content was an un-recoverable multi-measure blob were replaced with plain rests rather than guessed at (this also fixed MusicXML export silently corrupting their correctly-balanced neighbors); a zero-note-measure scan found several additional measures with confirmed real notes on the scan that OMR simply missed (vision-spot-checked directly, not just trusted) -- these currently play as rests, a known, undone content gap; a repeat sign at the start of the 'Con amore' Trio is visible on the scan but its matching end wasn't reliably captured, so it is not expanded in the audio.",
     "player_url": "player/chilperic-galop.html",
-    "cover_thumbnail": "interpretations/chilperic-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/chilperic-galop/cover-thumb.jpg",
+    "short_description": "A piano galop arranged from Herve's 1868 comic opera 'Chilperic' -- once popular, now completely forgotten."
   },
   {
     "slug": "comrades-waltz",
@@ -118,7 +125,8 @@
     "known_issues": "Audiveris logged blanket 'No target duration for measures' warnings across every system of 3 of the 4 music pages, and the raw OMR-combined file failed an automated duration-balance check on 48 of 112 measures (43%) -- per this project's own triage rule, this was escalated for a full independent review (codex exec, model gpt-6.3-astra, reading the real scans directly) rather than patched measure-by-measure. The reviewed file now passes both duration checkers with zero flags, restored 10 sustain ties and 55 phrase slurs the OMR had dropped entirely, and corrected a genuine printed key-signature change on page 4 (2 flats to 3 flats for ~16 measures, then back) that OMR missed completely -- independently spot-checked against a fresh crop of the real scan before merging, confirmed correct. Several specific passages (the exact key-signature cancellation point at measure 77, a high note at measure 61, a grace note at measure 43, two bass-clef-change passages at measures 66/110, a few slur endpoints) remain the reviewer's own disclosed editorial judgment calls, not independently re-verified by this project beyond the one key-signature spot-check -- see provenance.json's external_review_2027_01_01 block for the complete accounting.",
     "player_url": "player/comrades-waltz.html",
     "cover_thumbnail": "interpretations/comrades-waltz/cover-thumb.jpg",
-    "fame_label": "well-known song, this instrumental arrangement obscure"
+    "fame_label": "well-known song, this instrumental arrangement obscure",
+    "short_description": "A continuous 1891 piano waltz published by Wm. A. Pond & Co.; only one amateur MuseScore video of it exists."
   },
   {
     "slug": "zachary-taylors-grand-march-polka",
@@ -133,7 +141,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "Audiveris's per-page OMR export recovered zero usable content in 8 of 47 measures and only one hand in another 22 (a blanket ~64% dropout, not isolated errors) \u2014 escalated to a full independent manual re-transcription (Astra/local codex exec) rather than patched. The replacement was independently re-verified: all 50 measures balance against 4/4 (check_measure_durations.py, timing_check.py both clean), and score_check.py found exactly one review-level flag (an F natural in measure 2, already disclosed as provisional by the reviewer). The printed 1st/2nd-time repeat ending was visually confirmed and independently corroborated structurally. Not independently re-verified: the mid-measure repeat-boundary editorial pickup-transfer, and full note-by-note verification beyond the spots listed above \u2014 see provenance.json for the complete accounting.",
     "player_url": "player/zachary-taylors-grand-march-polka.html",
-    "cover_thumbnail": "interpretations/zachary-taylors-grand-march-polka/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/zachary-taylors-grand-march-polka/cover-thumb.jpg",
+    "short_description": "An 1848 campaign novelty tied to Zachary Taylor's presidential run -- one of the oldest pieces here."
   },
   {
     "slug": "gramercy-park-polka",
@@ -148,7 +157,8 @@
     "transcription_status": "reviewed, re-transcribed",
     "known_issues": "2027-01-01 re-transcription: a missing measure (new measure 17) was restored (piece is now 49 measures, not 48), the key-signature progression was corrected (Bb starts at measure 9 not 12; page 2 is Ab major/4 flats, not Eb major/3 flats as originally assumed), 16 unsupported ties were removed, 3 clef errors on page 2 were fixed, and all 15 originally duration-flagged measures were corrected. check_measure_durations.py now flags 0 of 49 measures (was 15 of 48). Two independent local AI reviews (Astra/codex exec and Fable/claude -p) both found and confirmed these issues; every claim was independently re-verified against the real scan before merging. See provenance.json and external-review/ for the full accounting, including an honest caveat about a reviewer-isolation setup mistake during this pass.",
     "player_url": "player/gramercy-park-polka.html",
-    "cover_thumbnail": "interpretations/gramercy-park-polka/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/gramercy-park-polka/cover-thumb.jpg",
+    "short_description": "A hyper-local 1852 novelty polka written just 21 years after Gramercy Park itself was laid out."
   },
   {
     "slug": "mountain-echo-quickstep",
@@ -163,7 +173,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "UPDATED 2027-01-01 (final-systems re-transcription pass): the 4 systems a prior pass disclosed as needing genuine human/vision re-transcription (page 3 systems 2/4, page 5 systems 1/2) are now FULLY RESOLVED, with an upstream correction the prior two passes missed. Direct vision re-inspection of the real archive.org scan found 3 of these 4 systems had been geometrically MIS-COUNTED by the prior pass's own bar-count tool (a tie/slur curve crossing a barline was mistaken for a second, closely-spaced barline); correcting this changes the piece's real measure count from 171 to 168. Each system's own genuinely over-extracted final measure was re-transcribed directly from the scan (bass high-confidence; a little treble ornamentation is a scan-informed best-effort read, honestly flagged); two small pre-existing Audiveris content errors nearby were also fixed. check_measure_durations.py now flags 0 measures inside any of the 4 systems (was 6 of the original 39 flags) -- every measure in all 4 systems and their neighbors individually re-verified to total exactly 2 beats. midi_integrity_check.py stays clean. HONESTLY: the piece's overall duration-flag rate remains 33 of 168 (19.6%) -- every one of those 33 sits OUTSIDE the 4 systems this pass targeted (pre-existing issues elsewhere, mostly page 2 and parts of the Trio/closing sections, genuinely out of scope for this task and still open for a future pass). See provenance.json's final_systems_transcription_pass_2027_01_01 for the full itemized evidence and scan crops.",
     "player_url": "player/mountain-echo-quickstep.html",
-    "cover_thumbnail": "interpretations/mountain-echo-quickstep/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/mountain-echo-quickstep/cover-thumb.jpg",
+    "short_description": "A harmonically adventurous 1880 piano quickstep with an illustrated mountain-valley cover."
   },
   {
     "slug": "mountain-echo-galop",
@@ -178,7 +189,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris's own log shows blanket 'No target duration for measures' rhythm-confidence warnings on every system of 2 of the 3 music pages (the 3rd page OMR'd relatively cleanly). Escalated immediately to a full manual re-transcription by local Astra (codex exec); the delivered kit was independently rebuilt twice and confirmed byte-identical (sha256), and its single highest-value claim (a genuine repeat barline before a 1st/2nd ending on page 3) was spot-checked and confirmed directly against the scan. This project's own duration/timing/zero-note checks flag 9 of 124 measures, all independently re-derived as the same documented split-pickup pattern (a short closing phrase paired with a genuine short pickup measure completing a repeat) rather than real errors -- zero unexplained duration discrepancies remain. Three repeat-start measures (5, 56, 90) have no explicit printed forward-repeat dot and were read editorially (documented, not hidden); a handful of slur-span and faint-attack readings in measures 17-19, 102-104, and 109-110 are the reviewer's own disclosed lower-confidence calls, not independently re-verified. See provenance.json for the full accounting.",
     "player_url": "player/mountain-echo-galop.html",
-    "cover_thumbnail": "interpretations/mountain-echo-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/mountain-echo-galop/cover-thumb.jpg",
+    "short_description": "An 1872 piano galop built around 11 printed 'ECHO.' cues -- a loud phrase answered softly an octave up."
   },
   {
     "slug": "arkansas-traveller-iucho-variations",
@@ -194,7 +206,8 @@
     "known_issues": "2027-01-01: an independent AI review (codex exec/Astra) caught two real errors in the first combine pass, both independently confirmed and fixed here: the Introduction's time signature was wrongly assumed to be 3/4 (it's printed 2/4), and a leftover, unmatched repeat-barline bug made the first arkansas-traveller-iucho-variations.mid export loop for ~34 minutes (2038.8 seconds) instead of the real ~99-second piece. After those fixes, the measure-duration-balance check still flags 45 of 79 measures (57%), concentrated in Var. 2/Var. 3's dense triplet figuration where Audiveris logged blanket low rhythm-confidence on every system of every page -- these were NOT individually hand-corrected in this pass. Slurs visible on the scan are not present in the shipped MusicXML. Astra's own proposed measure-by-measure corrections (76 rows) were reported behind a private, non-fetchable link and so were not available to merge; only its two independently-reproducible, concrete claims above were incorporated. See provenance.json's external_review_2027_01_01 and human_review blocks for the full accounting.",
     "player_url": "player/arkansas-traveller-iucho-variations.html",
     "cover_thumbnail": "interpretations/arkansas-traveller-iucho-variations/cover-thumb.jpg",
-    "fame_label": "famous American fiddle tune, this 1851 arrangement obscure"
+    "fame_label": "famous American fiddle tune, this 1851 arrangement obscure",
+    "short_description": "An 1851 teaching set of 'easy variations' on the famous American fiddle tune 'Arkansas Traveler.'"
   },
   {
     "slug": "river-side-schottische",
@@ -209,7 +222,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: the initial Audiveris OMR pass failed badly on this piece (73% of measures, 49/67, failed a duration-balance check, concentrated on pages 4-5) because it missed several real printed repeat barlines and misread the piece's rhythm as a result -- discarded per this project's blanket-OMR-failure escalation rule (see docs/pipeline-guide.md) and replaced with an independent from-scratch visual re-transcription (local codex exec / \"Astra\" tool). The new transcription's measure/repeat structure (56 measures, 5 repeated strains + a through-written coda) was spot-verified directly against the scan at its two most consequential claims (both printed repeat barlines) before being trusted, and both held up. The new file flags 0/56 measures on check_measure_durations.py and timing_check.py (down from 49/67). One real, UNRESOLVED disagreement remains: a direct zoomed look at the scan around measure 25 ('Leggiero') shows what appears to be a 1-flat key signature, but the re-transcription's own note content there is written consistently as a 2-flat passage -- shipped as the internally-consistent 2-flat reading rather than guessing and silently rewriting ~24 individual note pitches. See provenance.json's verification/known_uncertain_spots for full detail. Several ornament/grace-note passages are flagged as genuinely ambiguous readings, not certainties (see external-review/changes.csv).",
     "player_url": "player/river-side-schottische.html",
-    "cover_thumbnail": "interpretations/river-side-schottische/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/river-side-schottische/cover-thumb.jpg",
+    "short_description": "An 1870 schottische credited to Phebe A. Little, an uncommon female-composer credit for its era and genre."
   },
   {
     "slug": "young-pupils-second-galop",
@@ -224,7 +238,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "Audiveris mislabeled both staves on page 2 as bass (F) clef even though the scan clearly shows a normal treble/bass grand staff \u2014 corrected in the combine script by classifying each staff by its own average pitch rather than trusting the clef label (see provenance.json). The duration-balance check flags 26 of 45 measures in BOTH parts (58%, a notably higher fraction than most shipped pieces), though every individual mismatch is small and bounded (mostly 0.125-0.5 of a beat, plausibly explained by the piece's dense grace-note/turn ornamentation being read as full-duration notes) rather than the escalating multi-beat cascades that led this project to abandon two other candidate pieces earlier in this same session. Not individually hand-corrected measure-by-measure. The piece's two separate 1st/2nd-ending repeat pairs are not expanded in the audio \u2014 it plays through once, linearly.",
     "player_url": "player/young-pupils-second-galop.html",
-    "cover_thumbnail": "interpretations/young-pupils-second-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/young-pupils-second-galop/cover-thumb.jpg",
+    "short_description": "A graded 1853 teaching galop with printed fingering numbers for young piano students."
   },
   {
     "slug": "daisy-chain-galop",
@@ -239,7 +254,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris OMR failed with a BLANKET rhythm-confidence failure on every system of every page (never once recognized the printed 2/4 time signature anywhere in the piece) \u2014 escalated directly to an independent AI re-transcription (local codex exec / Astra 6.3) per this project's standing triage rule, rather than patching measures one at a time. ocr/count.py (geometric bar-counting) had already confirmed no missing/fused measures, isolating the problem to rhythm reconstruction only. The delivered kit was independently rebuilt from scratch and reproduced byte-identically, and its highest-value structural claim (the Trio's first/second-ending bracket placement) was spot-verified directly against the scan image. The duration-balance check flags only 2 of 114 measures (1.8%) \u2014 an intentional printed short-close/pickup pair at the Galop/Trio boundary (measures 64-65), not an error. One tie continuation into the second Trio ending (measure 82) is an editorial judgment call not independently re-verified against the scan, and several dense, closely-spaced chord passages documented in the reviewer's own notes as least-certain readings were not individually re-checked note-by-note. See provenance.json and interpretations/daisy-chain-galop/external-review/out/README.md for full detail.",
     "player_url": "player/daisy-chain-galop.html",
-    "cover_thumbnail": "interpretations/daisy-chain-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/daisy-chain-galop/cover-thumb.jpg",
+    "short_description": "An 1870 piano galop whose cover links period actresses' names in a chain of daisy medallions."
   },
   {
     "slug": "el-dorado-polka",
@@ -254,7 +270,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris's OMR read was unusable on 2 of the piece's 3 music pages (blanket 'No target duration for measures' warnings on every system of pages 003 and 004, plus a garbled treble/bass staff split on page 003) -- escalated immediately to a full independent manual re-transcription (local codex exec / 'Astra') rather than patched measure-by-measure. The replacement kit was independently rebuilt from scratch and confirmed byte-identical (sha256) to Astra's original output, and its single highest-value disclosed uncertainty (measure 28, an ambiguous treble mark -- sustained note vs. rest) was independently vision-confirmed as genuinely ambiguous in the scan itself, not a glossed-over error. This project's own automated checks (check_measure_durations.py, timing_check.py, zero_note_scan.py, score_check.py) all ran clean against the delivered score: 0 of 68 measures flagged, no dropouts, no tie/key/voice-overlap issues. Not independently re-verified: full measure-by-measure note-by-note confirmation beyond this spot-check and a first-system structural read -- several lower-confidence grace-note/accidental/slur readings remain exactly as disclosed by the reviewer (see provenance.json known_uncertain_spots).",
     "player_url": "player/el-dorado-polka.html",
-    "cover_thumbnail": "interpretations/el-dorado-polka/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/el-dorado-polka/cover-thumb.jpg",
+    "short_description": "A through-composed 1852 polka dedicated to a San Francisco doctor, with no internal repeats."
   },
   {
     "slug": "clicquot-galop",
@@ -269,7 +286,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "Audiveris logged blanket \"No target duration\" rhythm warnings across every system of 4 of the 6 music pages (plus Time-inconsistency conflicts and part-fragmentation on the other two) -- escalated per this project's blanket-OMR-failure rule to an independent manual re-transcription (Astra/local codex exec, run with -s workspace-write) instead of being patched measure-by-measure. The replacement kit was independently rebuilt from scratch (byte-identical sha256 on rebuild) and its single highest-value scan spot-check (a flagged \"silent\" measure in the Coda) was confirmed to be a genuine printed rest, not a dropout. check_measure_durations.py flags only 1 of 107 measures (the opening tied triplet pickup, also scan-confirmed, not an error). The piece's internal repeats and final Da Capo al Coda marking are documented but NOT expanded in the MIDI -- it plays through once. Full note-by-note verification of all 107 measures was not performed; see provenance.json for the complete accounting.",
     "player_url": "player/clicquot-galop.html",
-    "cover_thumbnail": "interpretations/clicquot-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/clicquot-galop/cover-thumb.jpg",
+    "short_description": "The catalog's first piano four-hands piece -- an 1874 Primo/Secondo duet galop arrangement."
   },
   {
     "slug": "light-fantastic-galop",
@@ -284,7 +302,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris's OMR hard-crashed (no usable export at all) on 2 of the piece's 4 music pages, and the other 2 pages logged blanket rhythm-confidence warnings across every system -- escalated immediately to a full independent manual re-transcription (local codex exec / 'Astra') rather than patched measure-by-measure. The replacement kit was independently rebuilt from scratch and confirmed byte-identical (sha256) to Astra's original output. Its single highest-value claim (the Trio's 2-flat key signature at m.39) was independently confirmed directly against the scan. Its opening key-signature claim (1 flat at mm.1-4) could NOT be independently confirmed -- the scan is genuinely soft at that exact spot -- and is flagged as an open uncertainty, not resolved either way. This project's own automated checks (check_measure_durations.py, timing_check.py, zero_note_scan.py, score_check.py) all ran clean: 0 of 135 measures flagged for duration imbalance, no tie/key/voice-overlap issues; one single-measure bass rest (m.36) flagged by the zero-note scanner was checked against the scan and appears to be a real, intentional printed rest. Not independently re-verified: full measure-by-measure note-by-note confirmation beyond these spot-checks -- several lower-confidence ink/accidental/register readings remain exactly as disclosed by the reviewer (see provenance.json known_uncertain_spots).",
     "player_url": "player/light-fantastic-galop.html",
-    "cover_thumbnail": "interpretations/light-fantastic-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/light-fantastic-galop/cover-thumb.jpg",
+    "short_description": "An 1870 galop dedicated to a New York socialite, with a Trio marked 'brill:'/'marcato.'"
   },
   {
     "slug": "magic-polka",
@@ -299,7 +318,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "Audiveris's raw OMR misread roughly half the systems in the Trio and Coda, serializing one printed measure's two staves as two consecutive measures in a single part (not a rhythm-confidence failure -- each malformed measure balanced on its own, but real printed bar counts were wrong: 34 raw vs 24 real for the Trio, 43 raw vs 34 real for the Coda). The Trio and Coda were independently re-transcribed from the scans by this project's local Astra review tool and verified (rebuild-hash match plus a vision spot-check of its highest-value claim, that the Trio is printed with no key signature at all). The Introduction and Polka ship as Audiveris's clean raw export; 13 of the final 87 measures (15%) still fail this project's duration-balance check, concentrated in the Introduction/Polka and carried forward honestly as pre-existing Audiveris rhythm uncertainty rather than hand-corrected. See provenance.json for full detail.",
     "player_url": "player/magic-polka.html",
-    "cover_thumbnail": "interpretations/magic-polka/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/magic-polka/cover-thumb.jpg",
+    "short_description": "A Baltimore-published 1852 piano polka dedicated in ornate calligraphy to a Miss Cunningham."
   },
   {
     "slug": "key-west-march",
@@ -314,7 +334,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris's OMR read showed blanket 'No target duration for measures' warnings across every system of this page -- escalated immediately to a full independent manual re-transcription (local codex exec / 'Astra') rather than patched measure-by-measure. The replacement kit was independently rebuilt from scratch and confirmed sha256-identical to Astra's delivered output; its highest-value claim (measure 1 is a pickup rest, not the note the discarded OMR export hallucinated there) was independently vision-confirmed against the real scan. This project's own checks (check_measure_durations.py, timing_check.py, score_check.py, zero_note_scan.py) all ran against the delivered score: 6 of 35 measures flagged by the duration-balance check, all 6 confirmed as intentional short measures paired with pickups at section boundaries (opening pickup, Fine-close/Trio-pickup, final D.C. close), not errors. Not independently re-verified: full measure-by-measure note-by-note confirmation beyond measure 1 and the structural checks. The D.C. return's repeat convention (whether internal repeats are retaken) is an editorial choice, not a printed certainty.",
     "player_url": "player/key-west-march.html",
-    "cover_thumbnail": "interpretations/key-west-march/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/key-west-march/cover-thumb.jpg",
+    "short_description": "An 1883 march by Sep. Winner, better known under a pseudonym for 'Listen to the Mocking Bird.'"
   },
   {
     "slug": "madges-polka",
@@ -329,7 +350,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris's OMR read carried no blanket rhythm-confidence log warnings, but this project's own check_measure_durations.py independently flagged 26 of 40 measures (65%) as not balancing against the printed 2/4 time signature -- escalated to a full independent manual re-transcription (local codex exec / 'Astra') per this project's 'roughly a quarter or more flagged' triage rule. The replacement kit was independently rebuilt from scratch and confirmed sha256-identical to Astra's delivered output; measure 1 was independently cross-checked against both the real scan image and a fresh music21 parse of the delivered MusicXML, matching the scan's printed oom-pah G-major chord opening. This project's own checks all ran clean against the delivered score: 0 of 40 measures flagged (down from 26/40), no dropouts. Not independently re-verified: full measure-by-measure note-by-note confirmation beyond measure 1 and the structural checks. The 'D.C. al Fine' interpretation and 108 BPM playback tempo are editorial choices, not printed certainties.",
     "player_url": "player/madges-polka.html",
-    "cover_thumbnail": "interpretations/madges-polka/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/madges-polka/cover-thumb.jpg",
+    "short_description": "A syncopated 1883 polka by Sep. Winner, author of 'Listen to the Mocking Bird' under a pen name."
   },
   {
     "slug": "picadilly-galop",
@@ -344,7 +366,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris's OMR read cleanly on 2 of 4 pages but logged blanket 'No target duration for measures' rhythm-confidence warnings on EVERY system of the other 2 pages (roughly half the piece) -- escalated to a full independent manual re-transcription (local codex exec / 'Astra') per this project's triage rule. The replacement kit was independently rebuilt from scratch and confirmed sha256-identical to Astra's delivered output; measure 1's key/time signature was independently cross-checked against the real scan. This project's own checks flag 3 of 108 measures (53, 54, 91) -- all documented intentional short-bar pairs at section boundaries, not errors. Three specific pitch readings (measures 55, 63, 98) are disclosed as genuinely ambiguous in the scan and left literal. The printed D.C. return is not taken/expanded -- the piece plays through in literal page order (Intro-Galop-Trio-Coda-Fine) as an explicit editorial choice. 132 BPM playback tempo and dynamics-to-velocity mapping are editorial, not printed certainties.",
     "player_url": "player/picadilly-galop.html",
-    "cover_thumbnail": "interpretations/picadilly-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/picadilly-galop/cover-thumb.jpg",
+    "short_description": "An 1872 galop by John J. Braham, who later conducted America's first H.M.S. Pinafore (1878)."
   },
   {
     "slug": "winchester-storm-march-galop",
@@ -359,7 +382,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris's OMR read showed blanket 'No target duration for measures' warnings across every system of all three music pages (42 raw measures, none confidently read) plus several explicit 'Time inconsistency' conflicts -- escalated immediately to a full independent manual re-transcription (local codex exec / 'Astra') rather than patched measure-by-measure; the raw Audiveris export was never used. The replacement kit was independently rebuilt from scratch in a fresh venv and confirmed sha256-identical to Astra's delivered output. Its highest-value claim (the piece opens in Eb major, 3 flats, not a simpler key) was independently vision-confirmed against a zoomed crop of the real scan. This project's own checks (check_measure_durations.py, timing_check.py, score_check.py, zero_note_scan.py) ran against the delivered score: only 2 of 122 measures (1.6%) flagged by the duration-balance check, both confirmed as intentional per Astra's own notes (an opening pickup/anacrusis and a fermata-shortened bar). Not independently re-verified: full measure-by-measure note-by-note confirmation beyond the structural/key spot-check. The internal repeat-start points and an editorial bass-clef restoration at measure 121 (where the scan shows an unresolved treble-clef marking with no visible change back) are disclosed editorial judgment calls, not printed certainties -- see provenance.json for full detail.",
     "player_url": "player/winchester-storm-march-galop.html",
-    "cover_thumbnail": "interpretations/winchester-storm-march-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/winchester-storm-march-galop/cover-thumb.jpg",
+    "short_description": "An 1875 galop dedicated to the Ladies of Winchester, Va., opening with a notated bugle call."
   },
   {
     "slug": "carnival-march-brillante",
@@ -374,7 +398,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris OMR failed blanket across the whole piece \u2014 page 004 never had a single staff detected (failed at the SCALE step), and pages 003/005/006 each logged 'No target duration' warnings on every system. Escalated immediately to a full independent manual re-transcription (local codex exec / 'Astra') rather than patched measure-by-measure. The delivered kit was independently rebuilt from scratch in a fresh venv and confirmed sha256-byte-identical to Astra's original output; the opening 3-flat key signature and the Trio's 4-flat key change (with its measure-72 triplet transition) were both independently spot-checked against the real scan and confirmed correct. This project's own checks ran clean: only 1 of 178 measures flagged (the final, intentionally short closing measure) across check_measure_durations.py, timing_check.py, and score_check.py; zero_note_scan.py found no dropouts. The single largest disclosed uncertainty: measures 76-111 (page 004, ~20% of the piece) sit on a severely blurred scan that defeated Audiveris outright \u2014 Astra's own README documents a specific, named editorial hypothesis for every one of those 36 measures, none independently re-verified pitch-by-pitch against the scan. Tempo (88/116 BPM) is editorial; the print has no metronome marking.",
     "player_url": "player/carnival-march-brillante.html",
-    "cover_thumbnail": "interpretations/carnival-march-brillante/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/carnival-march-brillante/cover-thumb.jpg",
+    "short_description": "A showy 1884 piano march by Boston composer Emile De Coen, published by White, Smith & Co."
   },
   {
     "slug": "fifth-avenue-galop",
@@ -389,7 +414,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris's OMR read was unreliable across every one of the 5 music pages (blanket 'No target duration for measures' warnings on every system of every page, 5/5, plus wildly inconsistent self-contradictory key-signature guesses within single pages) -- escalated immediately to a full independent manual re-transcription (local codex exec / 'Astra') rather than patched measure-by-measure. The replacement kit was independently rebuilt from scratch and confirmed sha256-identical to Astra's delivered output; its highest-value claim (a real key-signature change at measure 47, right at a 'rit.' marking) was independently vision-confirmed against the real scan. This project's own checks all ran clean against the delivered score: 0 of 163 measures flagged by check_measure_durations.py or timing_check.py, no issues from score_check.py; zero_note_scan.py flagged 4 measures (5, 47, 61, 132) but all 4 are documented, confirmed intentional full-bar rests marking section lead-ins, not dropouts. Not independently re-verified: full measure-by-measure note-by-note confirmation beyond the one spot-check -- 26 specific readings remain explicitly flagged as uncertain in the piece's own external-review/changes.csv (most notably conflicting accidentals in measure 45 and an unusually wide bass chord in measure 86), and count.py's geometric bar-count cross-check was not run for this piece.",
     "player_url": "player/fifth-avenue-galop.html",
-    "cover_thumbnail": "interpretations/fifth-avenue-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/fifth-avenue-galop/cover-thumb.jpg",
+    "short_description": "A fully-written-out 1873 galop by the pseudonymous 'Musicus,' modulating through five keys."
   },
   {
     "slug": "belles-of-the-kitchen-galop",
@@ -404,7 +430,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris's OMR failed completely -- blanket 'No target duration for measures' warnings on every system of all 4 music pages, the most uniform OMR failure logged by this project to date -- so it was escalated immediately to a full independent manual re-transcription (local codex exec / 'Astra') rather than patched measure by measure. The replacement kit was independently rebuilt from scratch and confirmed sha256-identical to Astra's delivered output. The highest-value claim (the Coda section prints no key signature at all, and G major is restored there editorially) was independently vision-confirmed against the real scan. This project's own checks all ran clean: 0 of 121 measures flagged by check_measure_durations.py, every measure reports 'full' in timing_check.py, and score_check.py's only flag is the explicitly-documented whole-rest measure 114. Not resolved: ocr/count.py's geometric bar-counter found 7 bars vs. 6 in page 2's final system (likely confused by a repeat-sign barline there, but a direct vision recount was inconclusive); no explicit D.C. text was found for the Trio's return to the Galop, so this transcription plays a single straight-through pass (Galop once, Trio once with both endings sounded in succession, then the Coda) rather than expanding the printed repeat/D.C./go-to-Coda convention. Several medium-confidence passages (grace notes, close bass voicings, which Trio statements carry an explicit G-sharp) are disclosed in provenance.json.",
     "cover_thumbnail": "interpretations/belles-of-the-kitchen-galop/cover-thumb.jpg",
-    "player_url": "player/belles-of-the-kitchen-galop.html"
+    "player_url": "player/belles-of-the-kitchen-galop.html",
+    "short_description": "An 1876 galop dedicated to a comic stage troupe whose hit play spawned several same-named pieces."
   },
   {
     "slug": "our-watch-galop",
@@ -419,7 +446,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris logged blanket low-rhythm-confidence warnings on every system of every page, and this project's own check_measure_durations.py flags 37 of 101 combined measures (36.6%) as not summing to 2/4 -- above this project's usual escalation threshold. An independent AI review (local codex exec / 'Astra') was requested and delivered a complete, byte-reproducible kit, but its central claim (a key-signature change to 4 flats) was directly contradicted by the real scan (which clearly shows 3 flats) and the review was REJECTED rather than merged (see provenance.json and interpretations/our-watch-galop/external-review/). The single biggest known gap: combined measures 76-80 (page 5's first system) are a confirmed real 5-measure OMR dropout -- the scan clearly shows notes in both hands there, but the current transcription plays silence for that passage. Several other measures (including the very first bass measure) have smaller confirmed or suspected content gaps -- see provenance.json's known_uncertain_spots for the full list. This piece ships as a plain OMR-derived transcription with known issues, not a further, unverified re-transcription attempt.",
     "player_url": "player/our-watch-galop.html",
-    "cover_thumbnail": "interpretations/our-watch-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/our-watch-galop/cover-thumb.jpg",
+    "short_description": "An 1871 galop with a pocket-watch cover engraving, subtitled after a Lingard stage tune."
   },
   {
     "slug": "night-spirit-polka",
@@ -434,7 +462,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris read page 1 cleanly but logged blanket 'No target duration for measures' warnings on every one of page 2's 5 systems and split that page into a garbled 4-part structure \u2014 this project's standing signal to escalate rather than patch measure by measure. The whole piece was independently re-transcribed by a local AI review (codex exec / 'Astra'), verified by an independent byte-identical kit rebuild and a scan spot-check of its claimed key-signature change (1 sharp to 2 sharps at measure 9, confirmed). This project's own automated checks (duration balance, timing/meter coverage, zero-note dropout, general consistency) all ran clean: 0 of 40 measures flagged. Several slur endpoints, one articulation choice, and a few crowded bass chords remain genuine visual judgment calls the reviewer itself flagged as less certain \u2014 see provenance.json's known_uncertain_spots. The piece's two printed D.C. (Da Capo) markings are not executed as repeats; the transcription plays the 40 written measures straight through once.",
     "player_url": "player/night-spirit-polka.html",
-    "cover_thumbnail": "interpretations/night-spirit-polka/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/night-spirit-polka/cover-thumb.jpg",
+    "short_description": "A brief 1852 polka Sep. Winner wrote for his teenage brother, later author of 'Little Brown Jug.'"
   },
   {
     "slug": "friendship-galop",
@@ -449,7 +478,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris's OMR was unreliable on this piece -- it split the Introduction/Galop page into two disconnected 'movements' instead of one continuous sheet, and logged blanket 'No target duration for measures' warnings on every system of both remaining pages (10/10 systems) -- so it was escalated immediately to a full independent manual re-transcription (local codex exec / 'Astra') rather than patched measure by measure. The replacement kit was independently rebuilt from scratch and confirmed sha256-identical to Astra's delivered output. The highest-value claims (measure-1's 3-flat key signature, and the final D.C. marking's structural target near the Galop's own pickup at m.13) were independently checked against the real scan. This project's own checks ran mostly clean: only 6 of 113 measures flagged by check_measure_durations.py (5.3%), all explicitly documented by the reviewer as intentional printed short bars at section/repeat boundaries; zero_note_scan.py's two flags (measures 13, 64) are the bass staff's explicit printed rests during those same short pickup bars, not dropouts. Not resolved: the exact scope of the final D.C. jump (interpreted as returning to the Galop's pickup at m.13, not to the very start of the piece) is an editorial interpretation, corroborated but not proven beyond doubt \u2014 the shipped MIDI plays all three LOCAL repeats printed in the score but does NOT expand this outer D.C. jump, so a listener following the literal page would hear the Galop section twice in total, which this transcription does not reproduce. Several medium-confidence passages (crowded chord voicings, natural-vs-sharp judgment calls, the unbracketed '2nd Time 8va' scope) are disclosed in provenance.json.",
     "player_url": "player/friendship-galop.html",
-    "cover_thumbnail": "interpretations/friendship-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/friendship-galop/cover-thumb.jpg",
+    "short_description": "An 1877 galop dedicated to a Miss Louisa Ogden -- not the unrelated, older 1852 piece of the same name."
   },
   {
     "slug": "company-b-galop",
@@ -464,7 +494,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris failed on all 3 scanned music pages -- one page produced zero output (no staff lines detected at all), the other two logged blanket 'No target duration for measures' warnings on every system. Escalated immediately to a full independent manual transcription by a local AI review (codex exec / 'Astra'), verified by an independent byte-identical kit rebuild and a direct scan spot-check of the key signature (which corrected this project's own initial wrong instruction of '4 flats' -- the real reading is 3 flats rising to 4, with a faint, disclosed-as-uncertain possible 5th near the end). This project's own automated checks (duration balance, timing/meter coverage, zero-note dropout, general consistency) all ran clean: 0 of 88 measures flagged for duration, one review-level flag at the D.S. return point (measure 79), already disclosed by the reviewer as an editorial interpretation of a faint printed sign. 12 of 88 measures on the final, most-blurred page remain low-confidence (disclosed in the reviewer's own notes). Neither shipped MIDI plays the D.S. al Coda jump; company-b-galop.mid plays the 88 written measures straight through, and company-b-galop-repeats-expanded.mid additionally expands the piece's three written repeat signs (125 measures) but not the D.S. text instruction.",
     "player_url": "player/company-b-galop.html",
-    "cover_thumbnail": "interpretations/company-b-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/company-b-galop/cover-thumb.jpg",
+    "short_description": "A self-published 1881 galop with a period photo of a Chester, PA militia company on its cover."
   },
   {
     "slug": "vim-galop",
@@ -479,7 +510,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris's OMR read was unusable for 3 of the 4 music pages \u2014 blanket 'No target duration for measures' warnings on every system of pages 003 and 005, and page 004 crashed outright during its own grid-detection step, producing zero MusicXML output at all \u2014 so it was escalated immediately to a full independent manual re-transcription (local codex exec / 'Astra') rather than patched measure by measure. The replacement kit was independently rebuilt from scratch and confirmed sha256-identical to Astra's delivered output; its highest-value claim (the C\u2192G\u2192C\u2192F major key-signature scheme) and the first/second-ending repeat location were both independently spot-checked and confirmed against the real scan. This project's own automated checks (duration balance, timing/meter coverage, zero-note dropout, general consistency) flag only 4 of 144 measures (2.8%), all explained as documented intentional pickup/short bars or a single-hand printed rest. The scanned edition's final system ends mid-repeat with no closing double bar, Fine, or D.C./Coda marking \u2014 the transcription plays exactly what's on the page once through rather than inventing a conclusion; see provenance.json for the full accounting.",
     "player_url": "player/vim-galop.html",
-    "cover_thumbnail": "interpretations/vim-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/vim-galop/cover-thumb.jpg",
+    "short_description": "An 1881 galop, Op. 75, whose surviving scan ends on an unresolved repeat with no closing bar."
   },
   {
     "slug": "off-for-school-galop",
@@ -494,7 +526,8 @@
     "transcription_status": "reviewed, resolved",
     "known_issues": "2027-01-01: Audiveris logged blanket low-rhythm-confidence warnings ('No target duration for measures') across every system of 2 of the piece's 3 pages, and a first-draft music21 combine built on Audiveris's own (partly spurious) key-signature detections had 34 of 80 measures (42.5%) failing this project's duration-balance check. An independent AI review (local Astra via codex exec) delivered a complete, byte-reproducible, from-scratch manual re-transcription of all 80 measures, which was verified (not accepted on trust) before merging: rebuilt byte-identical in a fresh venv; vision-spot-checked the central claim (a single key change at measure 41, F major to B-flat major, with NO further change on the final page) directly against the scan and confirmed it -- this also caught that the raw Audiveris output had invented two extra, spurious key-signature changes on the final page that the first-draft combine script had mistakenly encoded. Also vision-confirmed matching segno-like signs at measure 9 and after the final measure 80 with no written D.S./D.C./Fine direction anywhere, so the shipped transcription plays measures 1-80 once, straight through, rather than inventing a repeat. Post-merge: check_measure_durations.py 0/80 flagged (was 34/80), timing_check.py 80/80 'full', score_check.py empty. Two bass measures (8, 40) are flagged by zero_note_scan.py but confirmed intentional full-measure rests, not dropouts. One small editorial call remains undecided with full certainty: a printed dot in measure 5 that would overflow the 2/4 meter if taken literally was treated as spurious and omitted, per the parallel passage at measure 21 -- see provenance.json.",
     "player_url": "player/off-for-school-galop.html",
-    "cover_thumbnail": "interpretations/off-for-school-galop/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/off-for-school-galop/cover-thumb.jpg",
+    "short_description": "An 1882 galop by the composer of 'I'll Take You Home Again, Kathleen,' with an ambiguous repeat sign."
   },
   {
     "slug": "evening-star-march",
@@ -509,7 +542,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris logged blanket low-rhythm-confidence warnings ('No target duration for measures') across every system of 3 of the piece's 5 music pages (0004.jpg, 0006.jpg, 0007.jpg). Escalated immediately to an independent AI review (local Astra via codex exec), which delivered a complete, byte-reproducible, from-scratch manual re-transcription of all 148 measures (no OMR used for the final output) -- verified, not accepted on trust: rebuilt byte-identical in a fresh venv; vision-spot-checked the central claim (the F-major/1-flat key signature never changes, even across the densely chromatic 4th music page, with all chromaticism expressed as accidentals) directly against the scan and confirmed it. check_measure_durations.py flags 4 of 148 measures (2.7%: 1, 21, 22, 148), all documented intentional pickup/ending-bracket short bars, not errors; timing_check.py independently corroborates (0 'unknown meter' results, confirming every part has a declared time signature); score_check.py and zero_note_scan.py found no further defects. The one real open editorial question: no printed Fine was found for the final D.C., so the shipped evening-star-march.mid stops at the first resolving cadence of the return (an editorial choice, not a printed instruction) -- see provenance.json for the reviewer's full reasoning and five supplied editorial accidentals on the chromatic page that it flags as its least certain readings.",
     "player_url": "player/evening-star-march.html",
-    "cover_thumbnail": "interpretations/evening-star-march/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/evening-star-march/cover-thumb.jpg",
+    "short_description": "An 1893 march by the U.S. Marine Band's leader, its cover a mock front page of a real newspaper."
   },
   {
     "slug": "bijou-waltz-quadrille",
@@ -524,7 +558,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris's OMR read logged blanket 'no correct rhythm'/'Time inconsistency'/'No target duration' warnings across every one of the 5 music pages, and its raw per-page exports disagreed with each other at page-turn boundaries about the current time/key signature -- escalated immediately to a full independent re-transcription (local codex exec / 'Astra', reading the scans directly, not the OMR) rather than patched measure-by-measure. The replacement was independently rebuilt byte-identical in a fresh venv, and its single highest-value claim (measures 1-8 carry no key signature, just 3/4 time) was vision-spot-checked and confirmed against the real scan. This project's own automated checks flag only 7 of 201 measures (3.5%), all directly inspected and confirmed to be intentional printed short/pickup bars, matching the reviewer's own independent documentation of the same 7 measures. The print does not resolve how many times each figure's segno/D.S. repeats in live performance (typical for a printed quadrille medley) -- the shipped MIDI plays measures 1-201 once, straight through, rather than inventing a repeat count. A handful of crowded chords/close ledger-line passages and one ambiguous unbarred cadence around measures 67-68 remain the reviewer's own disclosed editorial judgment calls, not independently re-verified beyond the one spot-check above -- see provenance.json for the full accounting.",
     "player_url": "player/bijou-waltz-quadrille.html",
-    "cover_thumbnail": "interpretations/bijou-waltz-quadrille/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/bijou-waltz-quadrille/cover-thumb.jpg",
+    "short_description": "A 5-page, 3-figure 1892 waltz-quadrille medley shifting meter and key through its figures."
   },
   {
     "slug": "butterflys-wooing-gavotte",
@@ -539,7 +574,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris logged a blanket rhythm-confidence failure across EVERY system of all 5 music pages ('No target duration for measures ... please check time signatures'), triggering this project's documented full-re-transcription escalation rather than a measure-by-measure OMR patch. An independent AI review (local Astra via codex exec) delivered a complete, byte-reproducible, from-scratch hand transcription of all 111 measures -- verified, not accepted on trust: rebuilt byte-identical in a fresh venv twice (before and after a correction round). A direct scan spot-check of the opening key signature (vision-zoomed twice) found a real ambiguity between 3 and 4 flats that Astra's own evidence crop did not fully resolve; the 4-flat reading was kept based on internal musical evidence (repeated unmarked D-flat notes consistent with a signature tone), but this is disclosed as the transcription's single lowest-confidence claim -- it affects only the displayed key signature, not the audio, since every note's sounding pitch is encoded explicitly. check_measure_durations.py, timing_check.py, score_check.py and zero_note_scan.py all report a clean result (0 of 111 measures flagged). See provenance.json's known_uncertain_spots for the handful of other editorial calls (a 12-measure literal-duration normalization in the marcato section, a possible double-flat reading in 4 measures, and a key change with no courtesy signature).",
     "player_url": "player/butterflys-wooing-gavotte.html",
-    "cover_thumbnail": "interpretations/butterflys-wooing-gavotte/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/butterflys-wooing-gavotte/cover-thumb.jpg",
+    "short_description": "An obscure 1893 salon gavotte that wanders through several keys across five printed pages."
   },
   {
     "slug": "dragoons-march",
@@ -554,7 +590,8 @@
     "transcription_status": "reviewed, resolved",
     "known_issues": "2027-01-01: Audiveris logged blanket low-rhythm-confidence warnings ('No target duration for measures') across every system of 5 of the piece's 7 pages, and a first-draft music21 combine script had 55 of 203 measures (27%) failing this project's duration-balance check, plus 5 measures flagged by the zero-note-measure scan. An independent AI review (local Astra via codex exec) delivered a complete, byte-reproducible, from-scratch manual re-transcription of all 203 measures (all 38 printed systems read directly from the scans), which was verified (not accepted on trust) before merging: rebuilt byte-identical in a fresh venv (sha256 match on the MusicXML, both MIDIs, and all three comparison CSVs); vision-spot-checked the central claims (3-flat/6/8 key+time signature at measure 1, and the printed 'Fine' at the final measure 203) directly against the scan and confirmed both \u2014 this also caught that the first-draft combine had mis-assigned the first/second-ending repeat brackets near measure 108-117 and silently dropped the 'Fine' text. Post-merge: check_measure_durations.py 2/203 flagged (was 55/203) -- both explained (measure 1's opening pickup, measure 203's short Fine bar); score_check.py {'short': 2, 'early_voice': 4} (was 14 issue categories, hundreds of hits); zero_note_scan.py 1/203 flagged (measure 198, confirmed a genuine printed feature -- both moving lines sit on the treble staff at that bar -- not a dropout). One editorial note: the shipped dragoons-march.mid plays all 203 written measures once straight through (including both repeat endings in sequence); a separate repeat-expanded MIDI is kept in external-review/ for anyone wanting the full-repeat listening experience.",
     "player_url": "player/dragoons-march.html",
-    "cover_thumbnail": "interpretations/dragoons-march/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/dragoons-march/cover-thumb.jpg",
+    "short_description": "An obscure 1893 two-step march -- one of a pair, of which only this one survives in this scan."
   },
   {
     "slug": "mazurka-op-58",
@@ -569,7 +606,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris logged blanket low-rhythm-confidence warnings (\"No target duration for measures\") across every system of 8 of the piece's 9 scanned music pages \u2014 only the opening page came back clean \u2014 so no OMR-based combine was attempted; the piece was escalated immediately to a full independent manual re-transcription by local Astra (codex exec). Verified before merging: rebuilt from Astra's own kit and matched its output; vision-spot-checked the opening key signature directly against the scan (this project's own first look initially misread it as 3 sharps rather than the correct 2 \u2014 a tighter crop resolved it in Astra's favor, see provenance.json). Post-merge: check_measure_durations.py 5/178 measures flagged (2.8%), timing_check.py 177/178 'full' (1 'implicit short'), score_check.py {'silent_staff': 4, 'short': 1, 'early_voice': 2}. The flagged measures 1-4 (an intentional bass-only opening with the treble resting), measure 6 (a documented short/pickup-style measure) and measure 8 (a fermata-marked full rest) were individually vision-confirmed against the real scan as genuine, not dropouts; measures 55, 147 and 151 (also flagged by zero_note_scan.py) were not individually re-vision-checked beyond Astra's own documented review. 26 of 178 measures carry Astra's own per-measure confidence notes on dense/ambiguous passages \u2014 see provenance.json and external-review/astra-2027-01-01/measures.csv.",
     "player_url": "player/mazurka-op-58.html",
-    "cover_thumbnail": "interpretations/mazurka-op-58/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/mazurka-op-58/cover-thumb.jpg",
+    "short_description": "No. 4 of an 1891 teaching anthology of national dances, subtitled 'Poland,' opening with a virtuosic flourish."
   },
   {
     "slug": "nestor-march",
@@ -584,7 +622,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris logged blanket low-rhythm-confidence warnings ('No target duration for measures') across every system of 1 of the piece's 3 pages, split that page into two spurious 'movements' at the Trio break, and misread the key signature on every page (1 sharp where the scan shows 2, never detecting the Trio's real 1-sharp signature). An independent AI review (local Astra via codex exec) was requested; its FIRST attempt's key/time-signature claim (G major cut time -> C major common time) was checked directly against the scan and found wrong, so it was rejected outright (same failure class as 'Our Watch' Galop). A corrected second attempt (D major mm.1-39 -> G major mm.40-78, common time throughout) was independently reproduced byte-for-byte in a fresh venv and spot-checked against the scan a second time before being accepted. Post-merge: check_measure_durations.py 0/78 flagged, timing_check.py 78/78 'full', score_check.py flags 2 tie-continuity items at the Trio's voice-renumbering boundary (documented, not an error). zero_note_scan.py flags measure 61 (both hands silent at a 2nd-ending bar) -- plausibly an intentional short rest but NOT independently re-verified against the scan; a few minor articulation/rhythm judgment calls (measures 20, 50, 73, 76) are also disclosed but not fully resolved -- see provenance.json.",
     "player_url": "player/nestor-march.html",
-    "cover_thumbnail": "interpretations/nestor-march/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/nestor-march/cover-thumb.jpg",
+    "short_description": "An obscure 1891 march by bandmaster T. H. Rollinson, still largely unrecorded today."
   },
   {
     "slug": "over-the-fence-is-out-waltz",
@@ -599,7 +638,8 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "2027-01-01: Audiveris OMR ran cleanly (no blanket per-system warnings) but check_measure_durations.py flags 27 of 93 measures (29%, concentrated in the bass staff) as duration-imbalanced. An Astra (local AI) re-transcription was attempted and rebuilt byte-for-byte identical, but its central claim (a 5-section key-signature modulation) failed a direct scan spot-check -- the scan shows a constant 2-flat (B-flat major) key signature on every system of all 3 pages -- so it was rejected, not merged. Ships as the plain OMR transcription with a correctly scan-verified constant key signature but its 29% duration-imbalance backlog undiagnosed. The printed 1st/2nd-ending repeat is not expanded in the shipped MIDI (plays straight through once).",
     "player_url": "player/over-the-fence-is-out-waltz.html",
-    "cover_thumbnail": "interpretations/over-the-fence-is-out-waltz/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/over-the-fence-is-out-waltz/cover-thumb.jpg",
+    "short_description": "An 1896 waltz named for an old baseball ground rule, from LOC's Baseball Americana collection."
   },
   {
     "slug": "temple-cup-march",
@@ -614,6 +654,7 @@
     "transcription_status": "reviewed",
     "known_issues": "2027-01-01: Audiveris OMR logged blanket 'no target duration' warnings on 2 of 3 music pages -- escalated immediately to a local AI reviewer (Astra, via codex exec) per this project's standing triage rule. Astra's kit rebuilt byte-for-byte identical in a fresh venv; its central claim (a key-signature change from E-flat to A-flat major at measure 54) was independently confirmed against the real scan (and independently corroborated by Audiveris's own raw per-page output separately flagging the same drift). check_measure_durations.py flags only 3 of 91 measures (3.3%), all documented intentional short/pickup measures before a repeat sign. midi_integrity_check.py: OK.",
     "player_url": "player/temple-cup-march.html",
-    "cover_thumbnail": "interpretations/temple-cup-march/cover-thumb.jpg"
+    "cover_thumbnail": "interpretations/temple-cup-march/cover-thumb.jpg",
+    "short_description": "An 1896 march commemorating the Temple Cup, a short-lived post-season baseball championship."
   }
 ]

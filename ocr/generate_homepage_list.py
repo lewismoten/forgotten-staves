@@ -57,22 +57,19 @@ def static_card_html(piece):
             f'<img class="cover-thumb" src="{piece["cover_thumbnail"]}" alt="" loading="lazy" '
             f'onerror="this.parentElement.style.display=\'none\'"></a>'
         )
-    status_class = (
-        "status-issues" if piece.get("transcription_status") == "reviewed, known issues" else "status-reviewed"
-    )
     duration_text = format_duration(piece.get("duration_seconds"))
-    duration_prefix = f"Duration: {duration_text} \u00b7 " if duration_text else ""
+    duration_html = f'<span class="duration">{duration_text}</span>' if duration_text else ""
+    card_desc = piece.get("short_description") or piece.get("description", "")
     return f"""
       <div class="card">
         {thumb}
         <div class="card-body">
           <h2><a href="{piece['player_url']}">{piece['title']}</a></h2>
           <div class="byline">{piece['composer']} \u00b7 {piece['year']} \u00b7 {piece['instrumentation']}</div>
-          <div class="desc">{piece.get('description', '')}</div>
-          <div class="meta-row">{duration_prefix}Transcription: <span class="{status_class}">{piece['transcription_status']}</span></div>
+          <div class="desc">{card_desc}</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="{piece['slug']}">\u25b6 Play</button>
-            <a href="{piece['player_url']}">Details \u2192</a>
+            {duration_html}
           </div>
         </div>
       </div>"""

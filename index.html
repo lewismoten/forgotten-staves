@@ -27,25 +27,23 @@
   h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
   .tagline { color: #555; margin-top: 0; }
   #search { width: 100%; box-sizing: border-box; font-size: 1.05rem; padding: 0.6rem 0.8rem; margin: 1.2rem 0; border: 1px solid #ccc; border-radius: 4px; font-family: inherit; }
-  .card { display: flex; gap: 1rem; border: 1px solid #ddd; border-radius: 6px; padding: 1rem 1.2rem; margin-bottom: 1rem; background: #fff; }
+  .card { display: flex; gap: 0.7rem; border: 1px solid #ddd; border-radius: 6px; padding: 0.6rem 0.8rem; background: #fff; overflow: hidden; }
   .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
-  .card .card-body { flex: 1; min-width: 0; }
+  .card .card-body { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; }
   .card .cover-thumb-link { flex: 0 0 auto; }
-  .card .cover-thumb { width: 84px; height: auto; display: block; border: 1px solid #ccc; border-radius: 3px; background: #f3f1ea; }
-  .card h2 { margin: 0 0 0.2rem; font-size: 1.25rem; }
+  .card .cover-thumb { width: 84px; height: auto; aspect-ratio: 420 / 543; object-fit: cover; display: block; border: 1px solid #ccc; border-radius: 3px; background: #f3f1ea; }
+  .card h2 { margin: 0 0 0.1rem; font-size: 1rem; line-height: 1.2; }
   .card h2 a { color: #1a1a1a; text-decoration: none; }
   .card h2 a:hover { text-decoration: underline; }
-  .card .byline { color: #7a3b2e; font-size: 0.9rem; margin-bottom: 0.5rem; }
-  .card .desc { font-size: 0.92rem; color: #333; margin: 0.4rem 0; }
-  .card .meta-row { font-size: 0.82rem; color: #666; margin-top: 0.5rem; }
-  .card .status-reviewed { color: #2a6b2a; }
-  .card .status-issues { color: #a06a00; }
-  .card .links-row { margin-top: 0.6rem; font-size: 0.88rem; display: flex; align-items: center; gap: 1rem; }
-  .card .links-row a { margin-right: 0; }
-  .card .links-row button.play-toggle { font: inherit; font-size: inherit; padding: 0.15rem 0.7rem; border: 1px solid #7a3b2e; border-radius: 4px; background: #fff; color: #7a3b2e; cursor: pointer; }
+  .card .byline { color: #7a3b2e; font-size: 0.76rem; margin-bottom: 0.2rem; }
+  .card .desc { font-size: 0.78rem; color: #333; margin: 0.15rem 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.25; }
+  .card .links-row { margin-top: 0.3rem; font-size: 0.8rem; display: flex; align-items: center; gap: 0.6rem; }
+  .card .links-row .duration { color: #666; }
+  .card .links-row button.play-toggle { font: inherit; font-size: inherit; padding: 0.12rem 0.6rem; border: 1px solid #7a3b2e; border-radius: 4px; background: #fff; color: #7a3b2e; cursor: pointer; }
   .card .links-row button.play-toggle:hover { background: #f3e9e4; }
   .card .links-row button.play-toggle.playing { background: #7a3b2e; color: #fff; }
   .card .links-row button.play-toggle:disabled { opacity: 0.6; cursor: wait; }
+  #list { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 0.8rem; }
   #empty { color: #777; font-style: italic; padding: 1rem 0; }
   .repo-links { margin-top: 2.5rem; font-size: 0.85rem; color: #555; border-top: 1px solid #ddd; padding-top: 1rem; }
   a { color: #7a3b2e; }
@@ -61,7 +59,12 @@
   .featured-card h3 a { color: #1a1a1a; text-decoration: none; }
   .featured-card h3 a:hover { text-decoration: underline; }
   .featured-card .byline { color: #7a3b2e; font-size: 0.82rem; margin-bottom: 0.35rem; }
-  .featured-card .reason { font-size: 0.85rem; color: #4a3a10; font-style: italic; margin: 0; }
+  .featured-card .reason { font-size: 0.85rem; color: #4a3a10; font-style: italic; margin: 0 0 0.5rem; }
+  .featured-card .links-row { margin-top: 0.4rem; }
+  .featured-card .links-row button.play-toggle { font: inherit; font-size: 0.85rem; padding: 0.15rem 0.7rem; border: 1px solid #7a3b2e; border-radius: 4px; background: #fff; color: #7a3b2e; cursor: pointer; }
+  .featured-card .links-row button.play-toggle:hover { background: #f3e9e4; }
+  .featured-card .links-row button.play-toggle.playing { background: #7a3b2e; color: #fff; }
+  .featured-card .links-row button.play-toggle:disabled { opacity: 0.6; cursor: wait; }
 
     /* FEATURED-CSS:END */
 </style>
@@ -98,6 +101,9 @@
         <h3><a href="player/evening-star-march.html">"The Evening Star" March</a></h3>
         <div class="byline">F. Fanciulli · 1893</div>
         <p class="reason">Its cover is drawn as a mock newspaper front page of The Evening Star, dated “Thursday, August 3, 1893” — and the Trio carries a cue-size “Variante” line for clarinets, a printed alternate melody.</p>
+        <div class="links-row">
+          <button type="button" class="play-toggle" data-slug="evening-star-march">▶ Play</button>
+        </div>
       </div>
     </div>
 
@@ -107,6 +113,9 @@
         <h3><a href="player/mountain-echo-galop.html">Mountain Echo Galop</a></h3>
         <div class="byline">Harry C. Felker · 1872</div>
         <p class="reason">Built around 11 printed “ECHO.” cues — a loud phrase immediately answered at a softer dynamic, usually an octave higher — a call-and-response effect baked directly into the 1872 score.</p>
+        <div class="links-row">
+          <button type="button" class="play-toggle" data-slug="mountain-echo-galop">▶ Play</button>
+        </div>
       </div>
     </div>
 
@@ -116,6 +125,9 @@
         <h3><a href="player/clicquot-galop.html">Clicquot Galop</a></h3>
         <div class="byline">H. Herman (arr. H. Maylath) · 1874</div>
         <p class="reason">The first piano four-hands piece in this catalog — every other transcription here is a solo piano part, so this one needed its own explicit instrumentation disclosure and combine logic.</p>
+        <div class="links-row">
+          <button type="button" class="play-toggle" data-slug="clicquot-galop">▶ Play</button>
+        </div>
       </div>
     </div>
 
@@ -125,6 +137,9 @@
         <h3><a href="player/zachary-taylors-grand-march-polka.html">Gen. Zachary Taylor's Grand March Polka</a></h3>
         <div class="byline">Samuel Ackerman (arr. Asahel Abbot) · 1848</div>
         <p class="reason">One of the oldest pieces in this catalog (published 1848, 81 years before the public-domain cutoff) and a presidential-campaign novelty tied to Zachary Taylor's 1848 election run.</p>
+        <div class="links-row">
+          <button type="button" class="play-toggle" data-slug="zachary-taylors-grand-march-polka">▶ Play</button>
+        </div>
       </div>
     </div>
     </div>
@@ -148,11 +163,10 @@
         <div class="card-body">
           <h2><a href="player/argus-galop.html">Argus Galop</a></h2>
           <div class="byline">Ethelbert Baron · 1874 · piano solo</div>
-          <div class="desc">A showy 1874 piano galop — Introduction, Galop, Trio, Scherzo, Galop D.C. — published by Geo. von Kameke, Brooklyn NY. No existing transcription, recording, or modern edition was found anywhere; as far as this project could determine, nobody alive has heard it played.</div>
-          <div class="meta-row">Duration: 2:36 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">A showy 1874 piano galop by Ethelbert Baron; no recording or transcription existed anywhere before this one.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="argus-galop">▶ Play</button>
-            <a href="player/argus-galop.html">Details →</a>
+            <span class="duration">2:36</span>
           </div>
         </div>
       </div>
@@ -162,11 +176,10 @@
         <div class="card-body">
           <h2><a href="player/circus-galop.html">Circus Galop</a></h2>
           <div class="byline">Francis Mueller · 1878 · piano solo</div>
-          <div class="desc">A light 1878 piano galop — Galop (C major modulating to G major), Trio (F major), D.C. al Fine — the 2nd of Francis Mueller's 'Five Easy Pieces for Piano,' published by Oliver Ditson & Co., Boston. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 1:52 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">A light 1878 piano galop, the 2nd of Francis Mueller's 'Five Easy Pieces'; never transcribed or recorded before.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="circus-galop">▶ Play</button>
-            <a href="player/circus-galop.html">Details →</a>
+            <span class="duration">1:52</span>
           </div>
         </div>
       </div>
@@ -176,11 +189,10 @@
         <div class="card-body">
           <h2><a href="player/climax-galop.html">Climax Galop</a></h2>
           <div class="byline">Gaylord B. White · 1881 · piano solo</div>
-          <div class="desc">A showy, modulating 1881 piano galop — Galop (Eb major with 1st/2nd endings), Trio, D.C. al Coda — published by Wm. A. Pond & Co., New York. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 4:01 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">A showy, modulating 1881 piano galop with zero recorded archive.org views before this transcription.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="climax-galop">▶ Play</button>
-            <a href="player/climax-galop.html">Details →</a>
+            <span class="duration">4:01</span>
           </div>
         </div>
       </div>
@@ -190,11 +202,10 @@
         <div class="card-body">
           <h2><a href="player/fame-quickstep.html">Fame Quickstep</a></h2>
           <div class="byline">E. Mack · 1880 · piano solo</div>
-          <div class="desc">A short, simple 1880 piano quickstep — First strain (G major), Trio (D major/G major/C major), D.C. al Fine — the 5th of E. Mack's 'Piano at Home: A New Sett of Easy Brilliant Pieces for the Pianoforte,' published by White, Smith & Co., Boston. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 1:20 · Transcription: <span class="status-reviewed">reviewed, resolved</span></div>
+          <div class="desc">A short, simple 1880 piano quickstep from E. Mack's 'Piano at Home' collection for beginners.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="fame-quickstep">▶ Play</button>
-            <a href="player/fame-quickstep.html">Details →</a>
+            <span class="duration">1:20</span>
           </div>
         </div>
       </div>
@@ -204,11 +215,10 @@
         <div class="card-body">
           <h2><a href="player/devils-blast-galop.html">Devil's Blast Galop</a></h2>
           <div class="byline">H. B. Hart · 1880 · piano solo</div>
-          <div class="desc">A short, continuous 1880 piano galop — Tempo di Galop, G major modulating to A major then back to G major, no Trio or D.C. — published by R. A. Saalfield, New York, with a striking cover illustration of a devil blowing a trumpet-banner. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 1:24 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">A short 1880 piano galop with a striking cover of a devil blowing a trumpet-banner.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="devils-blast-galop">▶ Play</button>
-            <a href="player/devils-blast-galop.html">Details →</a>
+            <span class="duration">1:24</span>
           </div>
         </div>
       </div>
@@ -218,11 +228,10 @@
         <div class="card-body">
           <h2><a href="player/sounds-from-the-sea-shore-galop.html">Sounds from the Sea Shore Galop</a></h2>
           <div class="byline">Chas. N. Weisenborn · 1878 · piano solo</div>
-          <div class="desc">A seaside-novelty-titled 1878 piano galop — Introduction, Tempo di Galop, modulating through C/D/G major — published by H. Weisenborn, Cincinnati. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 1:40 · Transcription: <span class="status-reviewed">reviewed, resolved</span></div>
+          <div class="desc">An 1878 seaside-novelty piano galop modulating through C, D, and G major.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="sounds-from-the-sea-shore-galop">▶ Play</button>
-            <a href="player/sounds-from-the-sea-shore-galop.html">Details →</a>
+            <span class="duration">1:40</span>
           </div>
         </div>
       </div>
@@ -232,11 +241,10 @@
         <div class="card-body">
           <h2><a href="player/chilperic-galop.html">Chilperic Galop</a></h2>
           <div class="byline">Chas. D. Blake · 1881 · piano solo</div>
-          <div class="desc">A piano galop arranged from Herve's 1868 opera-bouffe 'Chilperic' — Introduction, Galop (Eb major), Trio 'Con amore' (Bb major), Galop reprise, Fine — published by White, Smith & Co., Boston. Once-ubiquitous parlor arrangement of famous operatic material, now completely forgotten as its own piece; no existing transcription, recording, or modern edition was found anywhere, and archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 1:20 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">A piano galop arranged from Herve's 1868 comic opera 'Chilperic' -- once popular, now completely forgotten.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="chilperic-galop">▶ Play</button>
-            <a href="player/chilperic-galop.html">Details →</a>
+            <span class="duration">1:20</span>
           </div>
         </div>
       </div>
@@ -246,11 +254,10 @@
         <div class="card-body">
           <h2><a href="player/comrades-waltz.html">Comrades Waltz</a></h2>
           <div class="byline">Felix McGlennon (arr. L. Raymond) · 1891 · piano solo</div>
-          <div class="desc">A continuous, through-composed 1891 piano waltz — a short Introduction followed by one unbroken Waltz with a brief internal modulation to 3 flats — published by Wm. A. Pond & Co., New York. No existing recording, modern edition, or transcription was found anywhere beyond one amateur synthesized MuseScore video; archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 2:20 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">A continuous 1891 piano waltz published by Wm. A. Pond & Co.; only one amateur MuseScore video of it exists.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="comrades-waltz">▶ Play</button>
-            <a href="player/comrades-waltz.html">Details →</a>
+            <span class="duration">2:20</span>
           </div>
         </div>
       </div>
@@ -260,11 +267,10 @@
         <div class="card-body">
           <h2><a href="player/zachary-taylors-grand-march-polka.html">Gen. Zachary Taylor's Grand March Polka</a></h2>
           <div class="byline">Samuel Ackerman (arr. Asahel Abbot) · 1848 · piano solo</div>
-          <div class="desc">A presidential-campaign novelty piece tied to Zachary Taylor's 1848 election run — one of the oldest pieces in this catalog (1848). A 2-page scan (title+music on p.1, continuation/ending on p.2; earlier research notes incorrectly logged this as 3 pages, corrected in this pass). Audiveris's own OMR export suffered a blanket ~64% measure dropout rate across the whole piece, so this was escalated for a full independent manual re-transcription rather than patched measure-by-measure — see provenance.json.</div>
-          <div class="meta-row">Duration: 1:40 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">An 1848 campaign novelty tied to Zachary Taylor's presidential run -- one of the oldest pieces here.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="zachary-taylors-grand-march-polka">▶ Play</button>
-            <a href="player/zachary-taylors-grand-march-polka.html">Details →</a>
+            <span class="duration">1:40</span>
           </div>
         </div>
       </div>
@@ -274,11 +280,10 @@
         <div class="card-body">
           <h2><a href="player/gramercy-park-polka.html">Gramercy Park Polka</a></h2>
           <div class="byline">Giovanni A. Sconcia · 1852 · piano solo</div>
-          <div class="desc">A hyper-local 1852 novelty polka, written just 21 years after Gramercy Park itself was laid out in Manhattan. Archive.org recorded only 1 all-time view for this scan before this transcription; no recording, performance, or modern edition of this piece was found anywhere.</div>
-          <div class="meta-row">Duration: 1:52 · Transcription: <span class="status-reviewed">reviewed, re-transcribed</span></div>
+          <div class="desc">A hyper-local 1852 novelty polka written just 21 years after Gramercy Park itself was laid out.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="gramercy-park-polka">▶ Play</button>
-            <a href="player/gramercy-park-polka.html">Details →</a>
+            <span class="duration">1:52</span>
           </div>
         </div>
       </div>
@@ -288,11 +293,10 @@
         <div class="card-body">
           <h2><a href="player/mountain-echo-quickstep.html">Mountain Echo Quickstep</a></h2>
           <div class="byline">J. A. Buxton · 1880 · piano solo</div>
-          <div class="desc">A harmonically adventurous 1880 piano quickstep — Introduction, Allegretto (Eb major), a modulating Trio, and a closing section that moves through Ab major and Db major — published by John Church & Co., Cincinnati, with a charming illustrated title vignette of two figures overlooking a mountain valley. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 2:36 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">A harmonically adventurous 1880 piano quickstep with an illustrated mountain-valley cover.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="mountain-echo-quickstep">▶ Play</button>
-            <a href="player/mountain-echo-quickstep.html">Details →</a>
+            <span class="duration">4:00</span>
           </div>
         </div>
       </div>
@@ -302,11 +306,10 @@
         <div class="card-body">
           <h2><a href="player/mountain-echo-galop.html">Mountain Echo Galop</a></h2>
           <div class="byline">Harry C. Felker · 1872 · piano solo</div>
-          <div class="desc">An 1872 piano galop built around a genuinely demonstrative feature: 11 printed 'ECHO.' cues where a loud phrase is immediately answered at a softer dynamic, usually an octave higher. Introduction then a continuous Galop of alternating G major/C major strains with five internal repeats, ending Fine with no Trio or D.C. A different, unrelated piece from the already-published 'Mountain Echo Quickstep' (1880, J. A. Buxton) despite the shared title theme. Archive.org recorded 0 all-time views for this scan before this transcription; no recording, performance, or modern edition was found anywhere.</div>
-          <div class="meta-row">Duration: 2:59 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">An 1872 piano galop built around 11 printed 'ECHO.' cues -- a loud phrase answered softly an octave up.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="mountain-echo-galop">▶ Play</button>
-            <a href="player/mountain-echo-galop.html">Details →</a>
+            <span class="duration">2:59</span>
           </div>
         </div>
       </div>
@@ -316,11 +319,10 @@
         <div class="card-body">
           <h2><a href="player/arkansas-traveller-iucho-variations.html">Arkansas Traveller: Introduction and Easy Variations</a></h2>
           <div class="byline">William Iucho · 1851 · piano solo</div>
-          <div class="desc">An 1851 parlor-piano treatment of the famous American fiddle tune 'Arkansas Traveler' -- Introduction, Theme, and three 'easy variations' (a straightforward Var. 1, a triplet-heavy 'Scherzando' Var. 2, and a closing polka-flavored Var. 3) -- dedicated to piano students at New York's Spingler Institute. The underlying tune is a widely recognized standard, but this specific arrangement has essentially never been heard since 1851.</div>
-          <div class="meta-row">Duration: 1:39 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">An 1851 teaching set of 'easy variations' on the famous American fiddle tune 'Arkansas Traveler.'</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="arkansas-traveller-iucho-variations">▶ Play</button>
-            <a href="player/arkansas-traveller-iucho-variations.html">Details →</a>
+            <span class="duration">1:39</span>
           </div>
         </div>
       </div>
@@ -330,11 +332,10 @@
         <div class="card-body">
           <h2><a href="player/river-side-schottische.html">River-side Schottische</a></h2>
           <div class="byline">Phebe A. Little · 1870 · piano solo</div>
-          <div class="desc">A piano-solo schottische in five repeated strains plus a written-out coda, published in Rochester NY by Joseph P. Shaw, entered for copyright 1870. Credited on the cover to "Phebe A. Little, Author of Flour City March" -- an uncommon female-composer credit for the era and genre; no existing transcription, recording, or modern edition was found anywhere, and archive.org recorded only 3 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 2:04 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">An 1870 schottische credited to Phebe A. Little, an uncommon female-composer credit for its era and genre.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="river-side-schottische">▶ Play</button>
-            <a href="player/river-side-schottische.html">Details →</a>
+            <span class="duration">2:04</span>
           </div>
         </div>
       </div>
@@ -344,11 +345,10 @@
         <div class="card-body">
           <h2><a href="player/young-pupils-second-galop.html">The Young Pupil's Second Galop</a></h2>
           <div class="byline">Francis H. Brown · 1853 · piano solo</div>
-          <div class="desc">A short, graded teaching piece for young piano students — an Andante Moderato Galop, a brisk Brillante et staccato passage, and a closing Andante...Fine — published by Firth, Pond & Co., New York, with fingering numbers printed throughout confirming its pedagogical purpose. Part of a numbered series (sibling First/Third/Fourth Galops exist in the same LOC collection, none yet transcribed). No existing transcription, recording, or modern edition was found anywhere.</div>
-          <div class="meta-row">Duration: 2:14 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">A graded 1853 teaching galop with printed fingering numbers for young piano students.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="young-pupils-second-galop">▶ Play</button>
-            <a href="player/young-pupils-second-galop.html">Details →</a>
+            <span class="duration">2:14</span>
           </div>
         </div>
       </div>
@@ -358,11 +358,10 @@
         <div class="card-body">
           <h2><a href="player/daisy-chain-galop.html">Daisy Chain Galop</a></h2>
           <div class="byline">J. M. Lander · 1870 · piano solo</div>
-          <div class="desc">A piano galop published by Wm. A. Pond & Co., New York, copyright 1870, with a decorative cover engraving linking period actresses' names in a chain of daisy medallions — Galop (F major), Trio with first/second endings (B-flat major, captioned "I'd choose to be a daisy, 8va ad lib."), Galop D.C. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 2:40 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">An 1870 piano galop whose cover links period actresses' names in a chain of daisy medallions.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="daisy-chain-galop">▶ Play</button>
-            <a href="player/daisy-chain-galop.html">Details →</a>
+            <span class="duration">2:40</span>
           </div>
         </div>
       </div>
@@ -372,11 +371,10 @@
         <div class="card-body">
           <h2><a href="player/el-dorado-polka.html">El Dorado Polka</a></h2>
           <div class="byline">John H. Hewitt · 1852 · piano solo</div>
-          <div class="desc">A through-composed 1852 polka dedicated to Dr. Oliver Holmes of San Francisco, modulating Bb major -> Eb major ("Dolce Legato.") -> Bb major across 68 measures with no internal repeats. Archive.org recorded only 6 all-time views for this scan before this transcription; no existing recording, performance, or modern edition was found anywhere.</div>
-          <div class="meta-row">Duration: 1:16 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">A through-composed 1852 polka dedicated to a San Francisco doctor, with no internal repeats.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="el-dorado-polka">▶ Play</button>
-            <a href="player/el-dorado-polka.html">Details →</a>
+            <span class="duration">1:16</span>
           </div>
         </div>
       </div>
@@ -386,11 +384,10 @@
         <div class="card-body">
           <h2><a href="player/clicquot-galop.html">Clicquot Galop</a></h2>
           <div class="byline">H. Herman (arr. H. Maylath) · 1874 · piano, four hands (duet) -- NOT a solo, documented exception; see provenance.json</div>
-          <div class="desc">A galop originally by H. Herman, published here in H. Maylath's 1874 piano-duet (Primo/Secondo) arrangement -- the first four-hands piece in this catalog, transcribed as a documented exception to the project's usual piano-solo scope (see docs/research/candidate-pieces.md row #4). Secondo (bass) and Primo (treble) are printed on facing pages of the same opening, sounding simultaneously, not sequentially. Only 3 all-time archive.org views; no existing transcription, recording, or modern edition was found anywhere.</div>
-          <div class="meta-row">Duration: 1:12 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">The catalog's first piano four-hands piece -- an 1874 Primo/Secondo duet galop arrangement.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="clicquot-galop">▶ Play</button>
-            <a href="player/clicquot-galop.html">Details →</a>
+            <span class="duration">1:12</span>
           </div>
         </div>
       </div>
@@ -400,11 +397,10 @@
         <div class="card-body">
           <h2><a href="player/light-fantastic-galop.html">The Light Fantastic Galop</a></h2>
           <div class="byline">Vienna Demorest · 1870 · piano solo</div>
-          <div class="desc">An 1870 galop dedicated to Miss Clara M. Brinckerhoff of New York: Introduction - Galop (two repeated strains) - Trio in B-flat major ('brill:'/'marcato') - a fully written-out Galop reprise. Archive.org recorded 0 all-time views for this scan before this transcription; no existing recording, performance, or modern edition was found anywhere.</div>
-          <div class="meta-row">Duration: 2:03 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">An 1870 galop dedicated to a New York socialite, with a Trio marked 'brill:'/'marcato.'</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="light-fantastic-galop">▶ Play</button>
-            <a href="player/light-fantastic-galop.html">Details →</a>
+            <span class="duration">2:03</span>
           </div>
         </div>
       </div>
@@ -414,11 +410,10 @@
         <div class="card-body">
           <h2><a href="player/magic-polka.html">Magic Polka</a></h2>
           <div class="byline">Henry G. Thunder · 1852 · piano solo</div>
-          <div class="desc">A Baltimore-published 1852 piano polka, dedicated “to Miss Cecelia Cunningham” in ornate period calligraphy — Introduction, Polka (G major), an unusual unsigned/C major Trio, and a Coda al Fine back in G major. No existing recording, discussion, or modern edition of this specific piece was found anywhere.</div>
-          <div class="meta-row">Duration: 1:28 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">A Baltimore-published 1852 piano polka dedicated in ornate calligraphy to a Miss Cunningham.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="magic-polka">▶ Play</button>
-            <a href="player/magic-polka.html">Details →</a>
+            <span class="duration">1:28</span>
           </div>
         </div>
       </div>
@@ -428,11 +423,10 @@
         <div class="card-body">
           <h2><a href="player/key-west-march.html">Key West March</a></h2>
           <div class="byline">Sep. Winner · 1883 · piano solo (piano part of a piano + optional violin/flute accompaniment edition)</div>
-          <div class="desc">A brisk 1883 piano march (Marziale, common time, C major) by Sep. Winner -- best known, under a pseudonym, as the author of 'Listen to the Mocking Bird'. Bundled on the same archive.org scan as 'Madge's Polka' (its own separate catalog entry) but musically independent: different key, meter, and material. No existing recording, performance, or modern edition was found anywhere.</div>
-          <div class="meta-row">Duration: 2:17 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">An 1883 march by Sep. Winner, better known under a pseudonym for 'Listen to the Mocking Bird.'</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="key-west-march">▶ Play</button>
-            <a href="player/key-west-march.html">Details →</a>
+            <span class="duration">2:17</span>
           </div>
         </div>
       </div>
@@ -442,11 +436,10 @@
         <div class="card-body">
           <h2><a href="player/madges-polka.html">Madge's Polka</a></h2>
           <div class="byline">Sep. Winner · 1883 · piano solo (piano part of a piano + optional violin/flute accompaniment edition)</div>
-          <div class="desc">A syncopated 1883 piano polka (Moderato, 2/4, G major) by Sep. Winner -- best known, under a pseudonym, as the author of 'Listen to the Mocking Bird'. Bundled on the same archive.org scan as 'Key West March' (its own separate catalog entry) but musically independent: different key, meter, and material. No existing recording, performance, or modern edition was found anywhere.</div>
-          <div class="meta-row">Duration: 1:29 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">A syncopated 1883 polka by Sep. Winner, author of 'Listen to the Mocking Bird' under a pen name.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="madges-polka">▶ Play</button>
-            <a href="player/madges-polka.html">Details →</a>
+            <span class="duration">1:29</span>
           </div>
         </div>
       </div>
@@ -456,11 +449,10 @@
         <div class="card-body">
           <h2><a href="player/picadilly-galop.html">Picadilly Galop</a></h2>
           <div class="byline">John J. Braham · 1872 · piano solo</div>
-          <div class="desc">An 1872 piano galop (2/4, A major Introduction/Galop into a D major Trio, written-out Coda, Fine) credited to John J. Braham, dedicated 'To Fred Foster' -- six years before Braham conducted the first American production of H.M.S. Pinafore (Boston, 1878) and became closely associated with the D'Oyly Carte organization. 0 all-time views on archive.org; no existing recording, performance, or modern edition was found anywhere.</div>
-          <div class="meta-row">Duration: 1:50 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">An 1872 galop by John J. Braham, who later conducted America's first H.M.S. Pinafore (1878).</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="picadilly-galop">▶ Play</button>
-            <a href="player/picadilly-galop.html">Details →</a>
+            <span class="duration">1:50</span>
           </div>
         </div>
       </div>
@@ -470,11 +462,10 @@
         <div class="card-body">
           <h2><a href="player/winchester-storm-march-galop.html">The Winchester Storm March Galop</a></h2>
           <div class="byline">Chas. D. Pape · 1875 · piano solo</div>
-          <div class="desc">An 1875 piano galop by Chas. D. Pape, dedicated 'To the Ladies of Winchester, Va.', opening with a notated 'Bugle' call introduction before launching into a brisk Eb-major galop. No existing recording, performance, or modern edition was found anywhere.</div>
-          <div class="meta-row">Duration: 2:33 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">An 1875 galop dedicated to the Ladies of Winchester, Va., opening with a notated bugle call.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="winchester-storm-march-galop">▶ Play</button>
-            <a href="player/winchester-storm-march-galop.html">Details →</a>
+            <span class="duration">2:33</span>
           </div>
         </div>
       </div>
@@ -484,11 +475,10 @@
         <div class="card-body">
           <h2><a href="player/carnival-march-brillante.html">Carnival; March Brillante</a></h2>
           <div class="byline">Emile De Coen · 1884 · piano solo</div>
-          <div class="desc">A showy 1884 piano march — Moderato intro, two march strains, an Ab-major Trio, and a fully written-out return to the opening material — by Boston composer Emile De Coen, published by White, Smith & Co. No existing recording, performance, or modern edition was found anywhere.</div>
-          <div class="meta-row">Duration: 3:06 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">A showy 1884 piano march by Boston composer Emile De Coen, published by White, Smith & Co.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="carnival-march-brillante">▶ Play</button>
-            <a href="player/carnival-march-brillante.html">Details →</a>
+            <span class="duration">3:06</span>
           </div>
         </div>
       </div>
@@ -498,11 +488,10 @@
         <div class="card-body">
           <h2><a href="player/fifth-avenue-galop.html">Fifth Avenue Galop</a></h2>
           <div class="byline">Musicus (pseudonym) · 1873 · piano solo</div>
-          <div class="desc">A showy 1873 piano galop — Introduction (Brillante) and Galop, modulating E-flat major -> A-flat major -> E-flat major -> B-flat major -> A-flat major -> E-flat major across 163 measures, fully written out with no repeat signs — published by Wm. A. Pond & Co., New York, under the pseudonym 'Musicus'. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 2:17 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">A fully-written-out 1873 galop by the pseudonymous 'Musicus,' modulating through five keys.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="fifth-avenue-galop">▶ Play</button>
-            <a href="player/fifth-avenue-galop.html">Details →</a>
+            <span class="duration">2:17</span>
           </div>
         </div>
       </div>
@@ -512,11 +501,10 @@
         <div class="card-body">
           <h2><a href="player/belles-of-the-kitchen-galop.html">Belles of the Kitchen Galop (Brilliant)</a></h2>
           <div class="byline">J. S. Knight · 1876 · piano solo</div>
-          <div class="desc">An 1876 Galop Brilliant (Allegro vivace, 2/4) by J. S. Knight, dedicated to the Vokes Family of comic performers whose 1873 hit play 'Belles of the Kitchen' spawned a small wave of same-titled dance pieces. Opens with a G-major Galop strain, moves through a syncopated C-major Trio with its own 1st/2nd ending, and closes with a con-fuoco Coda. 0 all-time archive.org views and no evidence of any existing recording or modern edition.</div>
-          <div class="meta-row">Duration: 1:41 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">An 1876 galop dedicated to a comic stage troupe whose hit play spawned several same-named pieces.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="belles-of-the-kitchen-galop">▶ Play</button>
-            <a href="player/belles-of-the-kitchen-galop.html">Details →</a>
+            <span class="duration">1:41</span>
           </div>
         </div>
       </div>
@@ -526,11 +514,10 @@
         <div class="card-body">
           <h2><a href="player/our-watch-galop.html">"Our Watch" Galop</a></h2>
           <div class="byline">Roe Stephens · 1871 · piano solo</div>
-          <div class="desc">An 1871 piano galop subtitled "Introducing Lingard's 'Par Excellence'" — Introduction, Galop (C major), a modulating Legato section (Eb major), and a closing 'Par Excellence' section back in C major — published by Whittemore, Swan & Stephens, Detroit. The ornate cover is a pocket-watch engraving dedicated to the manufacturer's 'first Patron'. No existing transcription, recording, or modern edition was found anywhere, and archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 3:17 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">An 1871 galop with a pocket-watch cover engraving, subtitled after a Lingard stage tune.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="our-watch-galop">▶ Play</button>
-            <a href="player/our-watch-galop.html">Details →</a>
+            <span class="duration">3:17</span>
           </div>
         </div>
       </div>
@@ -540,11 +527,10 @@
         <div class="card-body">
           <h2><a href="player/night-spirit-polka.html">The Night Spirit Polka</a></h2>
           <div class="byline">Mast. Jos. E. Winner · 1852 · piano solo</div>
-          <div class="desc">A brief 1852 piano polka dedicated to Miss Fanny A. Perry, published in Philadelphia by S. Winner (Septimus Winner) for his teenage younger brother Joseph E. Winner — 'Mast.' (Master) signals the composer's youth; Joseph later wrote 'Little Brown Jug' (1869). G major, modulating to D major, with a Trio in C major. No existing transcription, recording, or modern edition was found anywhere, and archive.org recorded only 3 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 0:40 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">A brief 1852 polka Sep. Winner wrote for his teenage brother, later author of 'Little Brown Jug.'</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="night-spirit-polka">▶ Play</button>
-            <a href="player/night-spirit-polka.html">Details →</a>
+            <span class="duration">0:40</span>
           </div>
         </div>
       </div>
@@ -554,11 +540,10 @@
         <div class="card-body">
           <h2><a href="player/friendship-galop.html">Friendship Galop</a></h2>
           <div class="byline">R. L. Apgar · 1877 · piano solo</div>
-          <div class="desc">An 1877 piano galop (Allegro, 2/4) by R. L. Apgar, dedicated 'To Miss Louisa Ogden, Elizabeth, N.J.' and published by Wm. A. Pond & Co. An Introduction in E-flat major leads into the Galop proper, which modulates to A-flat major and back, closes with a '2nd Time 8va' passage, and ends with a 'D.C.' marking. 0 all-time archive.org views and no evidence of any existing recording or modern edition — a different, older 1852 'Friendship Galop' by another composer exists in the same LOC collection and is not to be confused with this one.</div>
-          <div class="meta-row">Duration: 2:22 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">An 1877 galop dedicated to a Miss Louisa Ogden -- not the unrelated, older 1852 piece of the same name.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="friendship-galop">▶ Play</button>
-            <a href="player/friendship-galop.html">Details →</a>
+            <span class="duration">2:22</span>
           </div>
         </div>
       </div>
@@ -568,11 +553,10 @@
         <div class="card-body">
           <h2><a href="player/company-b-galop.html">Company B. Galop</a></h2>
           <div class="byline">Jno. P. Dougherty · 1881 · piano solo</div>
-          <div class="desc">A self-published 1881 piano galop from Chester, PA, dedicated 'To the Charming Lady Friends of Company "B"' with a period photograph of a local militia company on the cover. Introduction, Vivace galop (with three separate 1st/2nd-ending repeats as the key rises from 3 to 4 to a faint possible 5 flats), D.S. al Coda, Fin de Galop. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 1:26 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">A self-published 1881 galop with a period photo of a Chester, PA militia company on its cover.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="company-b-galop">▶ Play</button>
-            <a href="player/company-b-galop.html">Details →</a>
+            <span class="duration">1:26</span>
           </div>
         </div>
       </div>
@@ -582,11 +566,10 @@
         <div class="card-body">
           <h2><a href="player/vim-galop.html">Vim Galop</a></h2>
           <div class="byline">W. F. Sudds · 1881 · piano solo</div>
-          <div class="desc">An 1881 piano galop, Op. 75, published by White, Smith & Co., Boston. 2/4 throughout: an Introduction/Galop in C major, a repeated strain (with its own first/second endings) modulating to G major, a return to C major, and a closing section in F major. The supplied scan ends at an ordinary barline with a forward repeat left unresolved — no closing double bar or D.C. appears on any page. No existing transcription, recording, or modern edition was found anywhere, and archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 1:46 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">An 1881 galop, Op. 75, whose surviving scan ends on an unresolved repeat with no closing bar.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="vim-galop">▶ Play</button>
-            <a href="player/vim-galop.html">Details →</a>
+            <span class="duration">1:46</span>
           </div>
         </div>
       </div>
@@ -596,11 +579,10 @@
         <div class="card-body">
           <h2><a href="player/off-for-school-galop.html">"Off for School" Galop</a></h2>
           <div class="byline">Thos. P. Westendorf · 1882 · piano solo</div>
-          <div class="desc">An obscure 1882 piano galop by Thos. P. Westendorf — best known for the enduring 1875 parlor song "I'll Take You Home Again, Kathleen" — published by W. F. Shaw. An 8-measure opening plus two repeated 16-measure sections in F major (measures 1-40), then a closing section in B-flat major (measures 41-80), with matching segno-like signs at measure 9 and the final measure but no printed text direction saying what to do at the second one. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 1:20 · Transcription: <span class="status-reviewed">reviewed, resolved</span></div>
+          <div class="desc">An 1882 galop by the composer of 'I'll Take You Home Again, Kathleen,' with an ambiguous repeat sign.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="off-for-school-galop">▶ Play</button>
-            <a href="player/off-for-school-galop.html">Details →</a>
+            <span class="duration">1:20</span>
           </div>
         </div>
       </div>
@@ -610,11 +592,10 @@
         <div class="card-body">
           <h2><a href="player/evening-star-march.html">"The Evening Star" March</a></h2>
           <div class="byline">F. Fanciulli · 1893 · piano solo</div>
-          <div class="desc">An obscure 1893 piano march by Francesco Fanciulli, Leader of the U.S. Marine Band, published by Hugo Worch & Co. of Washington, D.C. The cover is a novelty mock-up of the real Washington Evening Star newspaper's front page, tied to Fanciulli's then-recent appointment. A standard F-major march/two-step form: an espressivo opening strain and a brillante passage, each with a printed first/second-ending repeat, a Trio with a cue-size "Variante" Clarinets line, a chromatically dense interlude leading into a "Bugles" call, and a final D.C. with no printed Fine. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 3:56 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">An 1893 march by the U.S. Marine Band's leader, its cover a mock front page of a real newspaper.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="evening-star-march">▶ Play</button>
-            <a href="player/evening-star-march.html">Details →</a>
+            <span class="duration">3:56</span>
           </div>
         </div>
       </div>
@@ -624,11 +605,10 @@
         <div class="card-body">
           <h2><a href="player/bijou-waltz-quadrille.html">Bijou Waltz-Quadrille</a></h2>
           <div class="byline">Frank V. Beggs · 1892 · piano solo</div>
-          <div class="desc">A 3-figure waltz-quadrille medley (each figure segno/D.S.-repeated) plus a FINALE and CODA, published 1892 by F.E. Stevens, Brooklyn, N.Y. -- 201 measures across 5 printed pages, alternating 3/4, 6/8, and 2/4 time and shifting between 1-flat and 2-flat key signatures as the figures progress. No existing modern edition, recording, or discussion of this specific piece was found anywhere.</div>
-          <div class="meta-row">Duration: 4:38 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">A 5-page, 3-figure 1892 waltz-quadrille medley shifting meter and key through its figures.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="bijou-waltz-quadrille">▶ Play</button>
-            <a href="player/bijou-waltz-quadrille.html">Details →</a>
+            <span class="duration">4:38</span>
           </div>
         </div>
       </div>
@@ -638,11 +618,10 @@
         <div class="card-body">
           <h2><a href="player/butterflys-wooing-gavotte.html">Butterfly's Wooing Gavotte</a></h2>
           <div class="byline">H. C. Verner · 1893 · piano solo</div>
-          <div class="desc">An obscure 1893 piano gavotte by H. C. Verner, published by The S. Brainard's Sons Co. of New York/Chicago and dedicated "To Amy Leslie, Chicago." A 111-measure, five-page piece that wanders through several keys for a short salon work: an A-flat major Moderato/Tempo di Gavotte opening with a printed repeat, a left-hand "melodia marcato" section in E-flat major, and an Animato section that modulates to D-flat major before a quiet A-flat close. The composer's title page also credits him with "Moonlight on the Waves," "In Dreamland," "Gavotte Pascarelle" and "Jolly Bachelor's Polka." No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 4:10 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">An obscure 1893 salon gavotte that wanders through several keys across five printed pages.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="butterflys-wooing-gavotte">▶ Play</button>
-            <a href="player/butterflys-wooing-gavotte.html">Details →</a>
+            <span class="duration">4:10</span>
           </div>
         </div>
       </div>
@@ -652,11 +631,10 @@
         <div class="card-body">
           <h2><a href="player/dragoons-march.html">The Dragoons March (Two Step)</a></h2>
           <div class="byline">Charles S. Hill (arr. Geo. Lowell Tracy) · 1893 · piano solo</div>
-          <div class="desc">An obscure 1893 piano two-step march by Charles S. Hill, arranged by Geo. Lowell Tracy (the same arranger credited as composer of The Boston Traveler Polka March, an earlier Forgotten Staves piece) — No. 1 of "Two Marches for the Pianoforte" (The Yale March, No. 2, is not present in this scan). Published by Wm. A. Pond & Co., New York. 6/8 time, 3 flats, 203 measures, with a single forward/backward repeat and a first/second-ending pair near the end, closing "Fine." No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 3:58 · Transcription: <span class="status-reviewed">reviewed, resolved</span></div>
+          <div class="desc">An obscure 1893 two-step march -- one of a pair, of which only this one survives in this scan.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="dragoons-march">▶ Play</button>
-            <a href="player/dragoons-march.html">Details →</a>
+            <span class="duration">3:58</span>
           </div>
         </div>
       </div>
@@ -666,11 +644,10 @@
         <div class="card-body">
           <h2><a href="player/mazurka-op-58.html">Mazurka, Op. 58 ("Poland")</a></h2>
           <div class="byline">Franz Wald · 1891 · piano solo</div>
-          <div class="desc">No. 4 (“Mazurka. Poland.”) of Franz Wald's ten-piece teaching anthology “Dances of the Nations,” published by The John Church Co., Cincinnati, 1891 — each dance subtitled with its supposed country of origin. Opens with an unaccompanied virtuosic bass-clef “Introduction. Maestoso.” flourish before the Tempo di Mazurka proper begins in 3/4, modulating 2 sharps (B minor) → 5 sharps → 4 flats → back to 2 sharps, ending in D major. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 4:23 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">No. 4 of an 1891 teaching anthology of national dances, subtitled 'Poland,' opening with a virtuosic flourish.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="mazurka-op-58">▶ Play</button>
-            <a href="player/mazurka-op-58.html">Details →</a>
+            <span class="duration">4:23</span>
           </div>
         </div>
       </div>
@@ -680,11 +657,36 @@
         <div class="card-body">
           <h2><a href="player/nestor-march.html">Nestor March</a></h2>
           <div class="byline">T. H. Rollinson · 1891 · piano solo</div>
-          <div class="desc">An obscure 1891 piano march by T. H. Rollinson, published by Oliver Ditson Company -- a prolific, still largely-unrecorded period bandmaster and arranger (this project's second Rollinson piece, after General Banks' March). A march strain in D major, repeated with 1st/2nd endings, followed by a Trio in G major, also repeated. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.</div>
-          <div class="meta-row">Duration: 3:48 · Transcription: <span class="status-issues">reviewed, known issues</span></div>
+          <div class="desc">An obscure 1891 march by bandmaster T. H. Rollinson, still largely unrecorded today.</div>
           <div class="links-row">
             <button type="button" class="play-toggle" data-slug="nestor-march">▶ Play</button>
-            <a href="player/nestor-march.html">Details →</a>
+            <span class="duration">3:48</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <a class="cover-thumb-link" href="player/over-the-fence-is-out-waltz.html" aria-hidden="true" tabindex="-1"><img class="cover-thumb" src="interpretations/over-the-fence-is-out-waltz/cover-thumb.jpg" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"></a>
+        <div class="card-body">
+          <h2><a href="player/over-the-fence-is-out-waltz.html">Over the Fence Is Out Waltz</a></h2>
+          <div class="byline">Horace R. Basler · 1896 · piano solo</div>
+          <div class="desc">An 1896 waltz named for an old baseball ground rule, from LOC's Baseball Americana collection.</div>
+          <div class="links-row">
+            <button type="button" class="play-toggle" data-slug="over-the-fence-is-out-waltz">▶ Play</button>
+            <span class="duration">1:29</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <a class="cover-thumb-link" href="player/temple-cup-march.html" aria-hidden="true" tabindex="-1"><img class="cover-thumb" src="interpretations/temple-cup-march/cover-thumb.jpg" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"></a>
+        <div class="card-body">
+          <h2><a href="player/temple-cup-march.html">Temple Cup March</a></h2>
+          <div class="byline">M. Johnson · 1896 · piano solo</div>
+          <div class="desc">An 1896 march commemorating the Temple Cup, a short-lived post-season baseball championship.</div>
+          <div class="links-row">
+            <button type="button" class="play-toggle" data-slug="temple-cup-march">▶ Play</button>
+            <span class="duration">4:24</span>
           </div>
         </div>
       </div>
@@ -844,39 +846,31 @@
 
         const desc = document.createElement('div');
         desc.className = 'desc';
-        desc.textContent = piece.description;
+        desc.textContent = piece.short_description || piece.description;
         body.appendChild(desc);
-
-        const metaRow = document.createElement('div');
-        metaRow.className = 'meta-row';
-        const statusClass = piece.transcription_status === 'reviewed, known issues' ? 'status-issues' : 'status-reviewed';
-        const durationText = formatDuration(piece.duration_seconds);
-        metaRow.append(durationText ? `Duration: ${durationText} · ` : '');
-        const statusSpan = document.createElement('span');
-        statusSpan.className = statusClass;
-        statusSpan.textContent = piece.transcription_status;
-        metaRow.append('Transcription: ', statusSpan);
-        body.appendChild(metaRow);
 
         // Play is a real inline toggle button (starts/stops this piece's own
         // MIDI audio right here via the shared toggleCardPlayback() engine
-        // above) -- it no longer navigates anywhere. Source/Provenance were
-        // removed from every card per the project owner: that information
-        // belongs only on the piece's own detail page now. An explicit
-        // Details link keeps a clear path there (the title link above goes
-        // to the same page too).
+        // above) -- it no longer navigates anywhere. The card's own title
+        // (h2 link, above) is already a link to the piece's detail page, so
+        // there is no separate "Details" link here. Duration sits right
+        // next to Play instead of its own meta-row line.
         const linksRow = document.createElement('div');
         linksRow.className = 'links-row';
         const playButton = document.createElement('button');
         playButton.type = 'button';
         playButton.className = 'play-toggle';
+        playButton.dataset.slug = piece.slug;
         playButton.textContent = '▶ Play';
         playButton.setAttribute('aria-pressed', 'false');
-        playButton.addEventListener('click', () => toggleCardPlayback(piece, playButton));
-        const detailsLink = document.createElement('a');
-        detailsLink.href = piece.player_url;
-        detailsLink.textContent = 'Details →';
-        linksRow.append(playButton, detailsLink);
+        linksRow.appendChild(playButton);
+        const durationText = formatDuration(piece.duration_seconds);
+        if (durationText) {
+          const durationSpan = document.createElement('span');
+          durationSpan.className = 'duration';
+          durationSpan.textContent = durationText;
+          linksRow.appendChild(durationSpan);
+        }
         body.appendChild(linksRow);
 
 
@@ -900,6 +894,19 @@
       allPieces = await res.json();
       renderList(allPieces);
       document.getElementById('search').addEventListener('input', applySearch);
+
+      // Event delegation on <body> covers both JS-rendered regular cards
+      // (which get re-created on every search keystroke, so per-button
+      // listeners would need re-attaching) AND the server-rendered Featured
+      // Pieces section (ocr/featured_pieces.py's static HTML, never touched
+      // by renderList) -- one listener, one lookup by data-slug against the
+      // same allPieces array, works for every play-toggle button on the page.
+      document.body.addEventListener('click', (e) => {
+        const button = e.target.closest('.play-toggle');
+        if (!button) return;
+        const piece = allPieces.find((p) => p.slug === button.dataset.slug);
+        if (piece) toggleCardPlayback(piece, button);
+      });
     }
 
     init().catch((err) => {

@@ -71,7 +71,12 @@ FEATURED_CSS = """
   .featured-card h3 a { color: #1a1a1a; text-decoration: none; }
   .featured-card h3 a:hover { text-decoration: underline; }
   .featured-card .byline { color: #7a3b2e; font-size: 0.82rem; margin-bottom: 0.35rem; }
-  .featured-card .reason { font-size: 0.85rem; color: #4a3a10; font-style: italic; margin: 0; }
+  .featured-card .reason { font-size: 0.85rem; color: #4a3a10; font-style: italic; margin: 0 0 0.5rem; }
+  .featured-card .links-row { margin-top: 0.4rem; }
+  .featured-card .links-row button.play-toggle { font: inherit; font-size: 0.85rem; padding: 0.15rem 0.7rem; border: 1px solid #7a3b2e; border-radius: 4px; background: #fff; color: #7a3b2e; cursor: pointer; }
+  .featured-card .links-row button.play-toggle:hover { background: #f3e9e4; }
+  .featured-card .links-row button.play-toggle.playing { background: #7a3b2e; color: #fff; }
+  .featured-card .links-row button.play-toggle:disabled { opacity: 0.6; cursor: wait; }
 """
 
 
@@ -91,6 +96,9 @@ def featured_card_html(piece, reason, player_href_prefix=""):
         <h3><a href="{player_href}">{piece['title']}</a></h3>
         <div class="byline">{piece['composer']} \u00b7 {piece['year']}</div>
         <p class="reason">{reason}</p>
+        <div class="links-row">
+          <button type="button" class="play-toggle" data-slug="{piece['slug']}">\u25b6 Play</button>
+        </div>
       </div>
     </div>"""
 

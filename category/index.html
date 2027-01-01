@@ -39,7 +39,12 @@
   .featured-card h3 a { color: #1a1a1a; text-decoration: none; }
   .featured-card h3 a:hover { text-decoration: underline; }
   .featured-card .byline { color: #7a3b2e; font-size: 0.82rem; margin-bottom: 0.35rem; }
-  .featured-card .reason { font-size: 0.85rem; color: #4a3a10; font-style: italic; margin: 0; }
+  .featured-card .reason { font-size: 0.85rem; color: #4a3a10; font-style: italic; margin: 0 0 0.5rem; }
+  .featured-card .links-row { margin-top: 0.4rem; }
+  .featured-card .links-row button.play-toggle { font: inherit; font-size: 0.85rem; padding: 0.15rem 0.7rem; border: 1px solid #7a3b2e; border-radius: 4px; background: #fff; color: #7a3b2e; cursor: pointer; }
+  .featured-card .links-row button.play-toggle:hover { background: #f3e9e4; }
+  .featured-card .links-row button.play-toggle.playing { background: #7a3b2e; color: #fff; }
+  .featured-card .links-row button.play-toggle:disabled { opacity: 0.6; cursor: wait; }
 </style>
 </head>
 <body>
@@ -58,6 +63,9 @@
         <h3><a href="../player/evening-star-march.html">"The Evening Star" March</a></h3>
         <div class="byline">F. Fanciulli · 1893</div>
         <p class="reason">Its cover is drawn as a mock newspaper front page of The Evening Star, dated “Thursday, August 3, 1893” — and the Trio carries a cue-size “Variante” line for clarinets, a printed alternate melody.</p>
+        <div class="links-row">
+          <button type="button" class="play-toggle" data-slug="evening-star-march">▶ Play</button>
+        </div>
       </div>
     </div>
 
@@ -67,6 +75,9 @@
         <h3><a href="../player/mountain-echo-galop.html">Mountain Echo Galop</a></h3>
         <div class="byline">Harry C. Felker · 1872</div>
         <p class="reason">Built around 11 printed “ECHO.” cues — a loud phrase immediately answered at a softer dynamic, usually an octave higher — a call-and-response effect baked directly into the 1872 score.</p>
+        <div class="links-row">
+          <button type="button" class="play-toggle" data-slug="mountain-echo-galop">▶ Play</button>
+        </div>
       </div>
     </div>
 
@@ -76,6 +87,9 @@
         <h3><a href="../player/clicquot-galop.html">Clicquot Galop</a></h3>
         <div class="byline">H. Herman (arr. H. Maylath) · 1874</div>
         <p class="reason">The first piano four-hands piece in this catalog — every other transcription here is a solo piano part, so this one needed its own explicit instrumentation disclosure and combine logic.</p>
+        <div class="links-row">
+          <button type="button" class="play-toggle" data-slug="clicquot-galop">▶ Play</button>
+        </div>
       </div>
     </div>
 
@@ -85,6 +99,9 @@
         <h3><a href="../player/zachary-taylors-grand-march-polka.html">Gen. Zachary Taylor's Grand March Polka</a></h3>
         <div class="byline">Samuel Ackerman (arr. Asahel Abbot) · 1848</div>
         <p class="reason">One of the oldest pieces in this catalog (published 1848, 81 years before the public-domain cutoff) and a presidential-campaign novelty tied to Zachary Taylor's 1848 election run.</p>
+        <div class="links-row">
+          <button type="button" class="play-toggle" data-slug="zachary-taylors-grand-march-polka">▶ Play</button>
+        </div>
       </div>
     </div>
     </div>
