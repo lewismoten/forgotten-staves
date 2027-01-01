@@ -223,7 +223,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 14. Daisy Chain Galop (1870)
+## 14. Daisy Chain Galop (1870) — TRANSCRIBED 2027-01-01
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023813876-daisy-chain-galop`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023813876-daisy-chain-galop
@@ -1265,7 +1265,7 @@ vetted -- see the "what's left" note at the end of this section.
 | 11 | Arkansas traveller (Iucho variations) | 1851 | William Iucho | loc-american-sheet-mus-2023803842-arkansas-traveller | 6 | 12 | Piano solo | ⭐ TRANSCRIBED |
 | 12 | Carnival; March brillante | 1884 | Emile De Coen | loc-american-sheet-mus-2023852789-carnival-march-brillante | 7 | 0 | Piano solo |
 | 13 | Light Fantastic Galop | 1870 | Vienna Demorest | loc-american-sheet-mus-2023813620-light-fantastic-galop | 5 | 0 | Piano solo |
-| 14 | Daisy Chain Galop | 1870 | J. M. Lander | loc-american-sheet-mus-2023813876-daisy-chain-galop | 6 | 0 | Piano solo |
+| 14 | Daisy Chain Galop (TRANSCRIBED) | 1870 | J. M. Lander | loc-american-sheet-mus-2023813876-daisy-chain-galop | 6 | 0 | Piano solo |
 | 15 | "Our Watch" Galop | 1871 | Roe Stephens | loc-american-sheet-mus-2023814941-our-watch-galop | 5 | 0 | Piano solo |
 | 16 | Mountain Echo Galop | 1872 | Harry C. Felker | loc-american-sheet-mus-2023816435-mountain-echo-galop | 5 | 0 | Piano solo |
 | 17 | Picadilly Galop | 1872 | John J. Braham | loc-american-sheet-mus-2023816665-picadilly-galop | 6 | 0 | Piano solo |

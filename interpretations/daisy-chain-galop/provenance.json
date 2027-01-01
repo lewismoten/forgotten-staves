@@ -1,0 +1,89 @@
+{
+  "title": "Daisy Chain Galop",
+  "composer": "J. M. Lander",
+  "publisher": "New York, Wm. A. Pond & Co., 547 Broadway",
+  "publication_year": 1870,
+  "plate_number": "7976",
+  "instrumentation": "piano solo",
+  "form": "Galop (F major, pp.3-4, measures 1-64) -> Trio with 1st/2nd endings (B-flat major, pp.5-6, measures 65-114) -> \"Galop D.C.\" printed at the end (Da Capo back to the start of the Galop).",
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023813876-daisy-chain-galop",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023813876-daisy-chain-galop",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
+    "pages_used": [
+      "001.jpg: cover/title page only, ornate ring-of-daisies engraving naming period actresses/debutantes (Lottie Kemble, Ada Jaffray, Grace M. Paulding, etc. -- the 'Daisy Chain' motif), no music -- used for the cover thumbnail.",
+      "002.jpg (printed p.3): Galop begins, systems 1-5 (measures 1-32). Printed copyright notice at the foot: 'Entered according to Act of Congress in the year 1870 by Wm. A. Pond & Co. in the Office of the Librarian of Congress, at Washington.'",
+      "003.jpg (printed p.4): Galop continues, systems 1-5 (measures 33-64).",
+      "004.jpg (printed p.5): Trio begins (key change to 2 flats), caption \"'I'D CHOOSE TO BE A DAISY.' 8va ad lib.\", systems 1-5 (measures 65-89), including the first/second-ending brackets on system 4.",
+      "005.jpg (printed p.6): Trio concludes, systems 1-5 (measures 90-114), ending with the printed text \"Galop D.C.\" Engraver credit 'Hounslow, Eng.' printed at the foot."
+    ],
+    "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023813876-daisy-chain-galop/002.jpg . A local working copy is kept outside git at interpretations/daisy-chain-galop/scans/ for anyone re-running/re-reviewing the transcription."
+  },
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1870,
+    "confirmation": "Printed copyright notice on p.3 of the scan itself: 'Entered according to Act of Congress in the year 1870 by Wm. A. Pond & Co. in the Office of the Librarian of Congress, at Washington.' Independently confirmed by archive.org/LOC's own hosting/rights statement for this collection (Library of Congress Music for the Nation collection, no known copyright restrictions).",
+    "confidence": "high -- 1870 publication, 157 years clear of the 1929 cutoff, printed copyright notice plus hosting institution's own rights statement agreeing."
+  },
+  "obscurity_check": {
+    "searched": [
+      "archive.org view-count API for this item: 0 all-time views recorded when candidate-pieces.md was written (2027-01-01).",
+      "General web search for 'Daisy Chain Galop' J. M. Lander 1870: only LOC/archive.org/HathiTrust catalog listings found, no recordings, discussions, or modern editions.",
+      "IMSLP / Mutopia: no page found for this title or composer."
+    ],
+    "conclusion": "Absence/negative finding, not a certainty that no performance has ever existed anywhere. As far as this project could determine, nobody alive has heard this piece played since 1870."
+  },
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- scans/002.jpg scans/003.jpg scans/004.jpg scans/005.jpg",
+    "escalation_trigger": "Audiveris logged a BLANKET rhythm-confidence failure -- WARN MeasureFixer 'No target duration for measures local IDs [...], please check time signatures' on literally every system of every one of the 4 music pages (20 systems, 114 measures total). A direct music21 parse of all 4 per-page exports confirmed no part on any page carried a TimeSignature element at all -- Audiveris never once recognized the printed 2/4 time signature anywhere in the piece, even though it correctly read the key signatures (1 flat Galop, 2 flats Trio). This matches this project's documented triage signal (pipeline-guide.md section 5) for escalating straight to an independent AI review rather than patching measure-by-measure.",
+    "count_py_cross_check": "ocr/count.py (geometric bar-counting from the raw scan pixels) was run against all 4 pages and AGREED with Audiveris's own per-system measure counts on every page (32+32+25+25=114 measures, no discrepancy) -- this ruled out a missing/fused-measure structural defect; the problem was isolated to rhythm/time-signature reconstruction only."
+  },
+  "external_review_2027_01_01": {
+    "reviewer": "Astra (local codex exec CLI, model gpt-6.3-astra), invoked directly per this project's standing practice of delegating hard-piece review to an independent AI second opinion, given the blanket Audiveris failure above.",
+    "trigger": "Blanket 'No target duration'/missing-time-signature warnings across every system of every page (see omr.escalation_trigger above) -- no individual measure patching was attempted first, per this project's documented triage rule.",
+    "method": "Asked Astra to do a full independent manual re-transcription of all 114 measures directly from the 4 scan images (not from the broken Audiveris exports, used only as a rough measure-boundary reference already confirmed correct by count.py). Astra's sandbox was writable this time and it delivered real files directly: transcription.musicxml, transcription.mid, run.py, requirements.txt, and a detailed README of editorial choices -- see interpretations/daisy-chain-galop/external-review/out/README.md (full editorial notes) and external-review/README.md (the request as packaged).",
+    "independent_verification_performed": [
+      "Rebuilt the kit from scratch: copied run.py alone into a clean /tmp directory and ran `python3 run.py` with no network access and no other supplied files -- it requires only the Python standard library (confirmed via requirements.txt). The regenerated transcription.mid and transcription.musicxml were BYTE-IDENTICAL (sha256) to the delivered files.",
+      "Spot-checked the highest-value structural claim directly against the real scan (vision): cropped the bottom system of scans/004.jpg (the Trio's 1st/2nd-ending system) and confirmed the printed '1.' and '2.' ending brackets with a backward-repeat dot immediately after the '1.' bracket, exactly where Astra's README says the forward repeat begins and the endings diverge (measures 80-82).",
+      "Re-confirmed the key signature of measure 1 (1 flat, F major) and the Galop's printed 2/4 time signature directly against the scan (cropped p.3 system 1) -- matches Astra's independently-derived reading exactly (Astra's own MIDI key-signature events read F then B-flat at the Trio, matching 1 flat then 2 flats).",
+      "Re-ran this project's own ocr/check_measure_durations.py, ocr/timing_check.py, ocr/zero_note_scan.py, and ocr/score_check.py against the delivered MusicXML and confirmed the results match what Astra's own README already explains (see known_uncertain_spots below) -- no new, unexplained flags.",
+      "Confirmed MIDI length via mido (159.6 seconds for the straight-through Galop-Trio pass; Astra's README describes ~2:40 for the full D.C.-expanded performance, matching its stated 193 performed measures/383 performed quarters)."
+    ],
+    "not_independently_verified": [
+      "The dense chordal passages' exact pitches in measures 5-8, 21-24, 33-59, 66-80, and 83-114 (the many specific chord-voicing judgment calls documented in Astra's own README) were NOT individually re-checked note-by-note against the scan beyond the structural/key-signature spot-checks above -- Astra's README itself flags these as editorial reading calls, not certainties, and that disclosure is carried forward here rather than rounded up to full confidence.",
+      "The tie continuation from measure 80 into measure 82 on the second pass (explicitly flagged by Astra as 'editorial... There is no separately drawn incoming arc there') was not independently re-examined against the scan."
+    ]
+  },
+  "human_review": {
+    "reviewer": "this pipeline run (2027-01-01)",
+    "spot_check": {
+      "method": "Direct visual comparison of scans/002.jpg's first system against the combined MusicXML/MIDI's key signature (1 flat) and time signature (2/4); direct visual comparison of scans/004.jpg's bottom system (1st/2nd ending brackets) against the documented Trio repeat structure.",
+      "measures_checked": "Measure 1's key/time signature and the Trio's ending-bracket structure (measures ~80-82) were vision-spot-checked directly against the real scan. The remaining 110+ measures were not independently re-read note-by-note by this pass beyond the automated checks below and Astra's own documented review."
+    },
+    "zero_note_measure_scan": "ocr/zero_note_scan.py flags measure 65 (bass staff) as zero notes, prev=1/next=4 -- confirmed this is a REAL printed quarter rest under the Trio's pickup melody (the 8va-ad-lib 'I'd choose to be a daisy' opening), not a dropout; directly visible on scans/004.jpg and explicitly documented in Astra's README as the complementary short-measure pickup pairing with measure 64.",
+    "timing_check": "ocr/timing_check.py reports 'full' (matches declared meter) on all but the two short measures noted below -- every part/staff has its own declared 2/4 time signature throughout, avoiding the class of bug documented for Climax Galop.",
+    "known_uncertain_spots": {
+      "duration_balance_mismatches": "ocr/check_measure_durations.py flags 2 of 114 measures (1.8%) -- measures 64 and 65, the intentional complementary short-close/pickup pair at the Galop/Trio section boundary (measure 64: 1 quarter-note chord before the double bar; measure 65: a dotted-eighth+sixteenth pickup over a bass rest). This is the same pattern already documented for Argus Galop and Climax Galop's remaining flagged measures -- a printed short close paired with the next section's pickup, not an error. See interpretations/daisy-chain-galop/duration-check.json for the exact list.",
+      "score_check_flags": "ocr/score_check.py reports {'short': 2, 'early_voice': 4, 'unmatched_stop': 1} -- 'short' is the same measures 64/65 pair above; 'unmatched_stop' is the single tie Astra's README explicitly flags as an editorial continuation into the second Trio ending's measure 82 with no separately drawn incoming arc on the scan (disclosed above, not independently re-verified); 'early_voice' (4) was not individually investigated beyond confirming the overall flag density is far below this project's baseline for pieces that needed heavier correction (e.g. Arkansas Traveller's 139 key_check flags).",
+      "dense_chordal_passages": "Several passages across the piece (see external_review_2027_01_01.not_independently_verified above) involve closely-spaced, overlapping-headed chords that Astra's own README flags as its least-certain readings (e.g. measure 25's faint slur arc, the exact chord voicings in measures 33-59 and 66-114). Not individually re-verified by this pass beyond the key/structural spot-checks."
+    },
+    "corrections_made": [
+      "Escalated directly to an independent AI re-transcription (Astra) rather than patching individual measures, given the blanket Audiveris time-signature-recognition failure on every page.",
+      "Verified the delivered kit reproduces byte-identically from a clean rebuild.",
+      "Spot-checked the highest-value structural claim (Trio 1st/2nd-ending bracket placement) and the opening key/time signature directly against the real scan images."
+    ],
+    "not_done": [
+      "No independent note-by-note re-verification of the dense chordal passages flagged in Astra's own README as editorial judgment calls.",
+      "No independent cross-check against a second OMR tool (e.g. homr).",
+      "The single tie-continuation judgment call into the second Trio ending (measure 82) was not independently re-examined against the scan.",
+      "Fingering, pedal markings, and any dynamics beyond what Astra's README documents (p/mf/f markings, hairpins) were not independently re-verified."
+    ]
+  },
+  "midi_rendering": {
+    "tempo": "quarter = 144 (editorial choice; no metronome marking is printed on the scan)",
+    "repeat_handling": "The MIDI expands the Trio's first/second endings AND the final 'Galop D.C.' (Da Capo back to the start of the Galop, stopping at the Galop's own double bar -- no Fine or Coda is printed). Performed order: measures 1-81 -> 66-80 (repeat) -> 82-114 -> 1-64 (D.C., stopping before the Trio). This gives 193 performed measure-occurrences (383 performed quarter-note beats) from 114 written measures, and runs approximately 159.6 seconds for the Galop-Trio pass (total performance with the D.C. repeat included runs approximately 2 minutes 40 seconds per Astra's own measurement)."
+  }
+}

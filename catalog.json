@@ -208,5 +208,20 @@
     "known_issues": "Audiveris mislabeled both staves on page 2 as bass (F) clef even though the scan clearly shows a normal treble/bass grand staff \u2014 corrected in the combine script by classifying each staff by its own average pitch rather than trusting the clef label (see provenance.json). The duration-balance check flags 26 of 45 measures in BOTH parts (58%, a notably higher fraction than most shipped pieces), though every individual mismatch is small and bounded (mostly 0.125-0.5 of a beat, plausibly explained by the piece's dense grace-note/turn ornamentation being read as full-duration notes) rather than the escalating multi-beat cascades that led this project to abandon two other candidate pieces earlier in this same session. Not individually hand-corrected measure-by-measure. The piece's two separate 1st/2nd-ending repeat pairs are not expanded in the audio \u2014 it plays through once, linearly.",
     "player_url": "player/young-pupils-second-galop.html",
     "cover_thumbnail": "interpretations/young-pupils-second-galop/cover-thumb.jpg"
+  },
+  {
+    "slug": "daisy-chain-galop",
+    "title": "Daisy Chain Galop",
+    "composer": "J. M. Lander",
+    "year": 1870,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress \u2014 Music for the Nation: American Sheet Music (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2023813876-daisy-chain-galop",
+    "duration_seconds": 159.6,
+    "description": "A piano galop published by Wm. A. Pond & Co., New York, copyright 1870, with a decorative cover engraving linking period actresses' names in a chain of daisy medallions \u2014 Galop (F major), Trio with first/second endings (B-flat major, captioned \"I'd choose to be a daisy, 8va ad lib.\"), Galop D.C. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "2027-01-01: Audiveris OMR failed with a BLANKET rhythm-confidence failure on every system of every page (never once recognized the printed 2/4 time signature anywhere in the piece) \u2014 escalated directly to an independent AI re-transcription (local codex exec / Astra 6.3) per this project's standing triage rule, rather than patching measures one at a time. ocr/count.py (geometric bar-counting) had already confirmed no missing/fused measures, isolating the problem to rhythm reconstruction only. The delivered kit was independently rebuilt from scratch and reproduced byte-identically, and its highest-value structural claim (the Trio's first/second-ending bracket placement) was spot-verified directly against the scan image. The duration-balance check flags only 2 of 114 measures (1.8%) \u2014 an intentional printed short-close/pickup pair at the Galop/Trio boundary (measures 64-65), not an error. One tie continuation into the second Trio ending (measure 82) is an editorial judgment call not independently re-verified against the scan, and several dense, closely-spaced chord passages documented in the reviewer's own notes as least-certain readings were not individually re-checked note-by-note. See provenance.json and interpretations/daisy-chain-galop/external-review/out/README.md for full detail.",
+    "player_url": "player/daisy-chain-galop.html",
+    "cover_thumbnail": "interpretations/daisy-chain-galop/cover-thumb.jpg"
   }
 ]
