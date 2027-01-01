@@ -1092,7 +1092,7 @@ vetted -- see the "what's left" note at the end of this section.
 
 ---
 
-## 126. Butterfly's Wooing Gavotte (1893)
+## 126. Butterfly's Wooing Gavotte (1893) -- TRANSCRIBED 2027-01-01
 
 - **Archive.org ID:** `loc-historic-sheet-mus-2023790606-butterfly-s-wooing-gavotte`
 - **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790606-butterfly-s-wooing-gavotte
@@ -2815,7 +2815,7 @@ Continuing the sweep into 1898 (39 raw filtered hits from the fielded query, 37 
 | 69 | 1000 Island Souvenir March (A Popular 2-Step) (flag: no on-scan copyright year) | 1893 | Frank Stuebgen | loc-historic-sheet-mus-2023790444-1000-island-souvenir-march | ? | 0 | Piano solo |
 | 70 | Lady Windermere Waltzes (flag: no on-scan copyright year) | 1893 | "Joker Lewis" | loc-historic-sheet-mus-2023789454-lady-windermere-waltzes | ? | 0 | Piano solo |
 | 71 | "The Evening Star" March (TRANSCRIBED; page count corrected: 5 music pages, not "?") | 1893 | F. Fanciulli | loc-historic-sheet-mus-2023788986-the-evening-star-march | 5 | 0 | Piano solo |
-| 72 | Butterfly's Wooing Gavotte | 1893 | H. C. Verner | loc-historic-sheet-mus-2023790606-butterfly-s-wooing-gavotte | ? | 0 | Piano solo |
+| 72 | Butterfly's Wooing Gavotte (TRANSCRIBED; page count corrected: 5 music pages, not "?") | 1893 | H. C. Verner | loc-historic-sheet-mus-2023790606-butterfly-s-wooing-gavotte | 5 | 0 | Piano solo |
 | 73 | The Dragoons March (from "Two Marches for the Pianoforte") | 1893 | Charles Shill (arr. Geo. Lowell Tracy) | loc-historic-sheet-mus-2023789189-the-dragoons-march | ? | 0 | Piano solo |
 | 74 | The Old Belfry Chimes Nocturne (flag: weak copyright-line legibility) | 1893 | H. C. Verner | loc-historic-sheet-mus-2023790608-the-old-belfry-chimes-nocturne | ? | 0 | Piano solo |
 | 75 | Sounds From the Stars Nocturne (flag: isolated from a 4-piece compilation scan) | 1893 | J. Walker | loc-historic-sheet-mus-2023790638-sounds-from-the-stars-nocturne | ? | 0 | Piano solo |

@@ -1,0 +1,267 @@
+# Butterfly's Wooing. Gavotte.  H. C. Verner
+# Each @page.system gives the fifths printed after both clefs.
+# A key line marks a change inside a system. Margin previews do not change pitches.
+# Both staves show B-flat, E-flat, A-flat and D-flat before 4/4.
+@3.1 -4
+1 ea5c6e6(' ef6' qa5c6e6)' eg5d6e6(' ef6' qg5d6e6)' | wr
+2 eg5d6e6(' ef6' qg5d6e6)' ea5c6e6(' ef6' qa5c6e6)' | wr
+3 ea6('/5 ec6'/2 ebn5'/1 ec6'/2 ee6'/4 ed6'/3 ef5'/1 ed6'/4 | qa2 qe3a3c4 qd3 qf3b3d4
+4 qc6' qd5e5g5bb5' ha4c5a5)' | qr qg3d4 h_ ; he3~ he3a3c4
+@3.2 -4
+5 ea5c6e6( ef6 qa5c6e6) eg5d6e6( ef6 qg5d6e6) | wr
+6 eg4d5e5( ef5 qg4d5e5) ea4c5e5( ef5 qa4c5e5) | wr
+7 ea5(/5 ec5 ebn4 ec5 ee5 ed5 ef4 ed5 | qa2 qe3a3c4 qd3 qf3b3d4
+8 qc5 qd4e4g4bb4 hc4e4a4) | qr qg3 h_ ; he3~ he3a3
+9 eg4d5e5( ef5 qg4d5e5 ha4c5a5) | qe4 qd4 h_ ; he3~ he3c4
+@3.3 -4
+10 eg4d5e5( ee5 qg4d5e5 ha4c5a5) | qe4 qd4 h_ ; he3~ he3c4
+11 ha4c5a5 ha4c5a5~ | he3c4 he3c4~
+12 ha4c5a5~ ha4c5a5! | he3c4~ he3c4 ; ha1 ha1!
+13 ea4c5e5( ef5 qa4c5e5) eg4d5e5( ef5 qg4d5e5) | qa2 qe3a3c4 qe2 qe3g3d4
+14 ee4e5(' eg4g5' eb4b5' ed5d6' qf5f6' qe5e6)' | qe2 qe3g3d4 qa2 qe3a3c4
+15 ee5c6(' ee6)' ee5b5(' ee6)' ee5a5(' ee5g5)' qe5g5' | qa2 qe3a3c4 qe2 qe3g3d4
+@3.4 -4
+16 ee5d6(' ee6)' ee5c6(' ee6)' ee5b5(' ee5a5)' qe5a5' | qg2 qe3g3d4 qa2 qe3a3c4
+17 ea4c5e5( ef5 qa4c5e5) eg4d5e5( ef5 qg4d5e5) | qa2 qe3a3c4 qe2 qe3g3d4
+18 ee4e5(' eg4g5' eb4b5' ed5d6' qf5f6' qe5e6)' | qe2 qe3g3d4 qa2 qe3a3c4
+19 ea6(/5 ec6 ebn5 ec6 ee6 ed6 ef5 ed6 | qc3 qe3a3c4 qd3 qf3b3d4
+20 qc6 qd5e5g5bb5 ha4c5a5) | qr qg3d4 h_ ; he3~ he3a3c4
+# Three flats after the m.20 repeat preview m.21.
+@4.1 -3
+# mm.21-23,25-27,29-31,33-35 use 2.5 beats for the first melody note.
+21 q_ qg4b4e5 qb4e5g5 q_ | hg3~(/1 eg3 eb3/2 ef4/5 ee4)/4 ; qe2 h_ qr
+22 q_ qf4a4c5 qa4c5f5 q_ | hf3~(/1 ef3 ea3/2 ed4/5 ec4)/4 ; qa2 h_ qr
+23 q_ qf4a4b4 qa4b4d5 q_ | hd3~(/1 ed3 ef3/2 eb3/4 ea3)/3 ; qb2 h_ qr
+24 q_ qan4c5e5f#5 qb4e5g5 qr | hf#3(/2 qg3)/1 qr ; qe2 h._
+25 q_ qg4b4e5 qb4e5g5 q_ | hg3~(/1 eg3 eb3/2 ef4/5 ee4)/4 ; qe2 h_ qr
+@4.2 -3
+26 q_ qf4b4d5 qb4d5f5 q_ | hd4~(/3 ed4 ed4/3 ec4/1 ed4)/2 ; qf2 h_ qr
+27 q_ qf4an4e5 qa4e5f5 q_ | he4~(/3 ee4 ee4/3 ed4/2 ec4)/1 ; qf2 h_ qr
+28 q_ qb4(! qc5! qd5)! | hf4~/5 hf4 ; qb2( qb3!/2 qan3!/1 qab3)!/2
+29 q_ qg4b4e5 qb4e5g5 q_ | hg3~(/1 eg3 eb3/2 ef4/5 ee4)/4 ; qe2 h_ qr
+30 q_ qf4a4c5 qa4c5f5 q_ | hf3~(/1 ef3 ea3/2 ed4/5 ec4)/4 ; qa2 h_ qr
+@4.3 -3
+31 q_ qf4a4b4 qa4b4d5 q_ | hd3~(/1 ed3 ef3/2 eb3/4 ea3)/3 ; qb2 h_ qr
+32 q_ qan4c5e5f#5 qb4e5g5 q_ | hf#3(/2 qg3)/1 qb3/2 ; qe2 h_ qr
+33 q_ qg4b4e5 qb4e5g5 q_ | he4~(/3 ee4 ed4/2 ee4/3 een4)/4 ; qg2 h._
+34 q_ qa4c5 qa4c5f5 q_ | hf4~(/5 ef4 eeb4/3 ed4/2 ec4)/1 ; qa2 h._
+35 q_ qf4a4b4 qa4b4d5 q_ | hb3~(/4 eb3 ea3/3 eg3/2 ef3)/1 ; qb2 h._
+@4.4 -3
+36 q_ qe4g4b4 qg4b4e5 qr | he3~/2 qe3 qr ; qe2 h._
+# Both staves change after the first bar of system 4.4 (m.36).
+key -4
+37 ea4c5e5( ef5 qa4c5e5) eg4d5e5( ef5 qg4d5e5) | qa2 qe3a3c4 qe2 qe3g3d4
+38 ee4e5(' eg4g5' eb4b5' ed5d6' qf5f6' qe5e6)' | qe2 qe3g3d4 qa2 qe3a3c4
+39 ee5c6(' ee6)' ee5b5(' ee6)' ee5a5(' ee5g5)' qe5g5' | qa2 qe3a3c4 qe2 qe3g3d4
+40 ee5d6(' ee6)' ee5c6(' ee6)' ee5b5(' ee5a5)' qe5a5' | qg2 qe3g3d4 qa2 qe3a3c4
+@4.5 -4
+41 ea4c5e5( ef5 qa4c5e5) eg4d5e5( ef5 qg4d5e5) | qa2 qe3a3c4 qe2 qe3g3d4
+42 ee4e5(' eg4g5' eb4b5' ed5d6' qf5f6' qe5e6)' | qe2 qe3g3d4 qa2 qe3a3c4
+43 ea6 ec6 ebn5 ec6 ee6 ed6 ef5 ed6 | qc3 qe3a3c4 qd3 qf3b3d4
+44 qc6 qd5e5g5bb5 qc5e5a5 ef4( ea4 | qr qg3d4 h_ ; he3~ qe3a3c4 qr
+# Five flats after the m.44 double bar preview m.45.
+@5.1 -5
+45 ef5 ef4 ea4 ef5 ee5 ef4 ea4 ee5 | qd3 qf3a3d4 qa3d4f4 qr
+46 qd5 qg4a4c5) qr q_ | h._ eb3(/2 ebbb3/1 ; qa2 qg3a3c4 qg3a3c4 qr
+47 q_ qa4c5g5 qa4c5g5 q_ | ha3~/2 qa3) qe3(/1 ; qa2 h_ qr
+48 q_ qa4d5f5 qa4d5f5 ef4( ea4 | ha3~/2 qa3) qr ; qd2 h._
+@5.2 -5
+49 ef5 ef4 ea4 ef5 ee5 ef4 ea4 ee5 | qd3 qf3a3d4 qa3d4f4 qr
+50 qd5 qe4a4c5) er e_ q_ | h_ e_ ec4(/1 ed4/2 edn4/1 ; qe2 qe3a3c4 ee3a3c4 er qr
+51 q_ qgn4d5 qg4d5 q_ | he4~/2 qe4) qb3/1 ; qe2 h_ qr
+52 h_ qa4c5g5! ef4( ea4 | he4(/5 qg3e4)!/1 qr ; qa2 qr h_ ; q_ qa3/2 h_
+@5.3 -5
+53 ef5 ef4 ea4 ef5 ee5 ef4 ea4 ee5) | qd3 qf3a3d4 qa3d4f4 qr
+54 qd5 qg4a4c5 qr q_ | h._ eb3/2 ebbb3/1 ; qa2 qg3a3c4 qg3a3c4 qr
+55 q_ qa4c5g5 qa4c5g5 q_ | ha3~/2 qa3 qe3(/1 ; qa2 h_ qr
+56 q_ qa4d5f5 qa4d5f5 q_ | ha3~)/2 qa3 qa3/1 ; qd2 h_ qr
+@5.4 -5
+57 q_ qa4d5f5 qa4d5f5 q_ | hd4~/2 ed4 ec4/1 ed4/2 edn4/3 ; qf2 h_ qr
+58 q_ qg4b4e5 qg4b4e5 q_ | hf4~/5 ef4 ee4/4 edb4/3 eb3/2 ; qg2 h_ qr
+59 q_ qa4c5g5 qa4c5g5 q_ | ha3~/1 ea3 eg3/3 eb2/1 ec3/2 ; qa2 h_ qr
+60 q_ qa4d5f5 ea4d5f5 ea4( ed5' ef5' | hd3~/3 ed3 er qr ; qd2 h._
+@5.5 -5
+61 qb5' qa4d5f5a5* ea4d5f5a5*) ea4(' ed5' eg5' | qd2 qa3d4f4 qa3d4f4 qr
+62 qf5' qg4b4e5* qg4b4e5*) eb5(' ed6' | qg2 qg3b3e4 qg3b3e4 qr
+63 qc6' ee5' ef5' eg5' ea4' eb4' ec5' | qa2 qa3c4g4 qa3c4g4 qr
+64 qb4' qa4' ea4' ea4)' ed5(' ef5' | qd3 qa3d4f4 qa3d4f4 qr
+@6.1 -5
+65 qb5' qa4d5f5a5* ea4d5f5a5*) ea4(' ed5' eg5' | qd2 qa3d4f4 qa3d4f4 qr
+66 qf5' qa4c5e5* ea4c5e5*) ee4(' ea4' ed5' | qa2 qa3c4e4 qa3c4e4 qr
+67 qc5 qd4e4gn4b4* ed4e4g4b4*) ed4 ee4(' eb4' | qe2 qe3gn3 qe3g3 qr
+68 hc4e4a4! hd4e4b4! | ha2a3(! ha2gn3!
+69 hc4e4a4c5~) ec4e4a4c5! ea4(' ed5' ef5' | ha2gb3 qa1)! qr
+@6.2 -5
+70 qb5' qa4d5f5a5* ea4d5f5a5*) ea4(' ed5' eg5' | qd2 qa3d4f4 qa3d4f4 qr
+71 qf5' qg4b4e5* qg4b4e5*) eb5(' ed6' | qg2 qg3b3e4 qg3b3e4 qr
+72 qc6' ee5' ef5' eg5' ea4' eb4' ec5' | qa2 qa3c4g4 qa3c4g4 qr
+73 qb4' qa4' ea4' ea4)' ed5' ef5' | qd3 qa3d4f4 qa3d4f4 qr
+@6.3 -5
+74 qa5' qa4d5f5a5*' qgn4c5en5gn5^(' qc6)' | qf2 qa3d4f4 qgn3c4en4 qr
+75 qgb5' qa4c5g5*' qa4d5f5^( qd6) | qa2 qa3c4g4 qa3d4f4 qr
+76 ee5( ef5 eg5 eb5 ea5 ea4 ed5 ef5 | qg2 qb3d4g4 qd3 qa3d4f4
+77 qa5 qg5 ef5)' ea4' ed5' ef5' | qa2 qa3c4g4 qa3d4f4 qr
+@6.4 -5
+78 qa5' qa4d5f5a5*' qgn4c5en5gn5^(' qc6)' | qf2 qa3d4f4 qgn3c4en4 qr
+79 qgb5' qa4c5g5*' qa4d5f5^( qd6)' | qa2 qa3c4g4 qa3d4f4 qr
+80 ee5( ef5 eg5 eb5 ea5 ea4 ed5 ef5 | qg2 qb3d4g4 qd3 qa3d4f4
+81 qa5 qc5g5c6) qd5f5d6 ef4( ea4 | qa2 qa3c4g4 qa3d4f4 qr
+# No preview after m.81. Both clefs show four flats, with no cancellation.
+@6.5 -4
+82 ef5 ef4 ea4 ef5 ee5 ef4 ea4 ee5) | qd2 qf3a3d4 qa3d4f4 qr
+83 qd5 qg4a4c5 qr q_ | h._ eb3(/2 ebbb3/1 ; qa2 qg3a3c4 qg3a3c4 qr
+84 q_ qa4c5g5 qa4c5g5 q_ | ha3~/2 qa3) qe3(/1 ; qa2 h_ qr
+85 q_ qa4d5f5 qa4d5f5 ef4( ea4 | ha3~/2 qa3) qr ; qd2 h._
+# No preview after m.85. Five signs on each staff. The high fifth bass flat is read as G-flat.
+@7.1 -5
+86 ef5 ef4 ea4 ef5 ee5 ef4 ea4 ee5 | qd3 qf3a3d4 qa3d4f4 qr
+87 qd5 qe4a4c5) er e_ q_ | h_ e_ ec4( ed4 edn4 ; qe2 qe3a3c4 ee3a3c4 er qr
+88 q_ qgn4d5 qg4d5 q_ | he4~ qe4) qb3/1 ; qe2 h_ qr
+89 h_ qa4c5g5! ef4( ea4 | he4~/5 qg3e4!/1 qr ; qa2 qa3!/2 h_
+90 ef5 ef4 ea4 ef5 ee5 ef4 ea4 ee5 | qd3 qf3a3d4 qa3d4f4 qr
+@7.2 -5
+91 qd5 qg4a4c5) qr q_ | h._ eb3(/2 ebbb3/1 ; qa2 qg3a3c4 qg3a3c4 qr
+92 q_ qa4c5g5 qa4c5g5 q_ | ha3~/2 qa3) qe3/1 ; qa2 h_ qr
+93 q_ qa4d5f5 qa4d5f5 q_ | ha3~/2 qa3 qa3/1 ; qd2 h_ qr
+94 q_ qa4d5f5 qa4d5f5 q_ | hd4~/2 ed4 ec4/1 ed4/2 edn4/3 ; qf2 h_ qr
+95 q_ qg4b4e5 qg4b4e5 q_ | hf4~/5 ef4 ee4/4 edb4/3 eb3/2 ; qg2 h_ qr
+@7.3 -5
+96 q_ qa4c5g5 qa4c5g5 q_ | ha3~/1 ea3 eg3/3 eb2/1 ec3/2 ; qa2 h_ qr
+97 q_ qa4d5f5 qa4d5f5 qr | hd3~/3 qd3 qr ; qd2 h._
+# After m.97 both staves show four flats followed by a G-natural cancellation.
+key -4
+98 ea4c5e5(' ef5' qa4c5e5)' eg4d5e5(' ef5' qg4d5e5)' | qa2 qe3a3c4 qe2 qe3g3d4
+99 ee4e5(' eg4g5' eb4b5' ed5d6' qf5f6' qe5e6)' | qe2 qe3g3d4 qa2 qe3a3c4
+100 ee5c6' ee6' ee5b5' ee6' ee5a5' ee5g5' qe5g5' | qa2 qe3a3c4 qe2 qe3g3d4
+@7.4 -4
+101 ee5d6' ee6' ee5c6' ee6' ee5b5' ee5a5' qe5a5' | qg2 qe3g3d4 qa2 qe3a3c4
+102 ea4c5e5(' ef5' qa4c5e5)' eg4d5e5(' ef5' qg4d5e5)' | qa2 qe3a3c4 qe2 qe3g3d4
+103 ee4e5(' eg4g5' eb4b5' ed5d6' qf5f6' qe5e6)' | qe2 qe3g3d4 qa2 qe3a3c4
+104 ea6( ec6 ebn5 ec6 ee6 ed6 ef5 ed6 | qc3 qe3a3c4 qd3 qf3b3d4
+105 qc6 qd5e5g5bb5 ha4c5a5) | q_ qg3d4 h_ ; he3~ he3a3c4
+@7.5 -4
+106 ea5( ec5 ebn4 ec5 ee5 ed5 ef4 ed5 | qa2 qe3a3c4 qd3 qf3b3d4
+107 qc5 qd4e4g4bb4 hc4e4a4) | q_ qg3 h_ ; he3~ he3a3
+108 eg4d5e5( ef5 qg4d5e5 ha4c5a5) | qe4 qd4 h_ ; he3~ he3c4
+109 eg4d5e5( ef5 qg4d5e5 ha4c5a5) | qe4 qd4 h_ ; he3~ he3c4
+110 ha4c5a5 ha4c5a5 | he3c4 he3c4
+111 hc4a4~ hc4a4 | ha2e3~ ha2e3
+
+# Global notation, all offsets in quarter beats from zero.
+repeat 13 20
+double 36 44 60 81 97
+ottava 1 1
+ottava 15 16
+ottava 39 40
+ottava 100 101
+pedals 21-36 45-60 82-97
+# measure:offset kind value
+1:0 tempo Moderato.
+1:0 dyn pp
+5:0 dyn p
+9:0 below rit.
+10:2 pedal start
+11:0 below dim.
+12:0 dyn pp
+12:4 pedal stop
+13:0 tempo Tempo di Gavotte.
+13:0 above 2nd time f
+13:0 dyn p
+14:0 wedge crescendo
+14:2.5 wedge stop
+15:0 dyn pp
+17:0 dyn p
+21:0 below melodia marcato.
+21:1 above L.H.
+21:0 bass R.H.
+21:0 under L.H.
+25:0 below cresc.
+28:0 wedge diminuendo
+28:1 below rit.
+28:4 wedge stop
+29:0 tempo a tempo.
+29:0 dyn f
+33:0 wedge diminuendo
+34:2 wedge stop
+35:1 below rit.
+37:0 tempo a tempo.
+37:0 dyn p
+38:0 wedge crescendo
+38:2.5 wedge stop
+39:0 dyn pp
+41:0 dyn p
+42:0 wedge crescendo
+42:2.5 wedge stop
+44:0 below rit.
+45:0 tempo Animato.
+45:0 dyn mf
+46:3 bass R.H.
+46:3 bdyn f
+47:0 under L.H.
+47:1 above L.H.
+48:3 above R.H.
+48:3 dyn mf
+50:3 bass R.H.
+51:1 above L.H.
+52:0 below rit.
+52:2 above L.H.
+52:3 tempo a tempo.
+54:3 bass R.H.
+55:1 above L.H.
+57:0 wedge crescendo
+57:4 wedge stop
+59:0 wedge diminuendo
+59:4 wedge stop
+60:3 below Con -
+61:0 below Spirito.
+64:2 wedge crescendo
+64:4 wedge stop
+65:3 below dim.
+68:0 dyn f
+68:2 wedge crescendo
+69:2 wedge stop
+69:2.5 tempo a tempo
+69:3 dyn mf
+80:2 wedge crescendo
+81:2 wedge stop
+81:3 dyn mf
+83:3 bdyn f
+83:3 bass R.H.
+84:0 under L.H.
+84:1 above L.H.
+85:3 above R.H.
+85:3 dyn mf
+87:2.5 bdyn f
+87:3 bass R.H.
+88:1 above L.H.
+88:3 below rit.
+89:2 above L.H.
+89:3 tempo a tempo.
+89:3 dyn mf
+91:3 bdyn f
+91:3 bass R.H.
+92:1 above L.H.
+93:3 below cresc.
+95:3 below dim.
+98:0 dyn p
+99:0 wedge crescendo
+99:2.5 wedge stop
+100:0 dyn pp
+102:0 dyn p
+103:0 wedge crescendo
+103:2.5 wedge stop
+104:0 wedge diminuendo
+105:0.5 wedge stop
+106:0 wedge diminuendo
+106:4 wedge stop
+108:2 below dim.
+109:1 wedge diminuendo
+110:4 wedge stop
+111:0 dyn pp
+
+# Editorial quarter-note playback rates. No metronome marks in the print.
+bpm 1:0=92 9:0=84 10:0=78 11:0=72 12:0=66 12:2=48 13:0=104
+bpm 28:0=92 28:1=78 28:2=68 28:3=56 29:0=104 35:1=90 36:0=80 37:0=104
+bpm 44:0=92 44:2=82 45:0=120 52:0=100 52:2=72 52:3=120 60:3=128
+bpm 68:0=94 68:2=80 69:0=76 69:2=54 69:2.5=128 81:3=120
+bpm 88:3=102 89:1=82 89:2=68 89:3=120 98:0=104
