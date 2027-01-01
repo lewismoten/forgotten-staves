@@ -128,26 +128,21 @@
     <p>Sheet music rendering: <a href="https://opensheetmusicdisplay.org/">OpenSheetMusicDisplay</a>
     (BSD-3-Clause, npm package <code>opensheetmusicdisplay</code>) renders the combined
     MusicXML transcription as real paginated, justified, beamed notation — see
-    <code>player/js/osmd-entry.js</code> and <code>npm run build:osmd</code>. The repo's own
-    original <code>score-render.js</code> (a simplified, non-paginated, time-proportional
-    strip renderer) is kept but unused by this page pending a decision on whether to delete it.</p>
+    <code>player/js/osmd-entry.js</code> and <code>npm run build:osmd</code>.</p>
     <p>Notation glyphs: Bravura (SIL OFL 1.1) via
     <code>player/assets/music-symbols/</code> — see that folder's own README for attribution.
     Playback (MIDI parsing + WebAudio oscillator synthesis) uses the real, published
     <a href="https://www.npmjs.com/package/@avioweave/midi-player">@avioweave/midi-player</a>
     npm package instead of a from-scratch parser — see
-    <code>player/js/midi-player-entry.js</code> and <code>npm run build:player</code>.
-    The repo's own original <code>midi-parser.js</code>/<code>synth.js</code> are kept
-    but unused by this page pending a decision on whether to delete them.</p>
+    <code>player/js/midi-player-entry.js</code> and <code>npm run build:player</code>.</p>
   </div>
 
   <script src="js/vendor-midi-player.bundle.js"></script>
   <script src="js/vendor-osmd.bundle.js"></script>
-  <script src="js/score-render.js"></script>
   <script src="js/main.js"></script>
 
   <div class="static-files" id="static-files">
-    <p>Files for this piece, directly linkable (no JavaScript needed to find these):
+    <p>Files for this piece:
     <a href="../interpretations/clicquot-galop/clicquot-galop.mid">clicquot-galop.mid</a> ·
     <a href="../interpretations/clicquot-galop/clicquot-galop-combined.musicxml">clicquot-galop-combined.musicxml</a> ·
     <a href="../interpretations/clicquot-galop/provenance.json">provenance.json</a> ·

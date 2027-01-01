@@ -1,21 +1,5 @@
 // Wires together @avioweave/midi-player (real npm package, published
 // 2027-01-01 — see vendor-midi-player.bundle.js, built from
-// midi-player-entry.js via `npm run build:player`) and this repo's own
-// score-render.js. Catalog-driven: reads ?piece=<slug> from the URL,
-// looks it up in ../catalog.json for title/composer/year/description/etc,
-// and loads interpretations/<slug>/<slug>.mid -- not hardcoded to
-// a single piece, so the homepage's catalog list can link to any piece.
-//
-// HEAD START, NOT YET FINISHED: score-render.js still expects the old
-// parts/notes shape ({pitch,start,end}), so toScoreParts() below is a
-// small adapter from the package's flat ParsedSong.events into that
-// shape. midi-parser.js/synth.js are kept in the repo (unused by this
-// page) until a human decides whether to delete them or whether
-// forgotten-staves should diverge from the shared package for some
-// reason.
-
-// Wires together @avioweave/midi-player (real npm package, published
-// 2027-01-01 — see vendor-midi-player.bundle.js, built from
 // midi-player-entry.js via `npm run build:player`), OpenSheetMusicDisplay
 // (real npm package, see vendor-osmd.bundle.js, built from
 // osmd-entry.js via `npm run build:osmd`), and this page's controls.
@@ -27,10 +11,9 @@
 // for argus-galop's case).
 //
 // OSMD renders real paginated, justified, beamed sheet music from the
-// MusicXML -- this replaces the old score-render.js output for this
-// piece. score-render.js itself is left in the repo, unused (its
-// <div id="score"> is hidden in index.html), pending a human decision on
-// whether to delete it, same as midi-parser.js/synth.js already are.
+// MusicXML. toScoreParts() below adapts @avioweave/midi-player's flat
+// ParsedSong.events into the {pitch,start,end} shape some older helpers
+// in this file still expect.
 //
 // OSMD is used for VISUAL rendering only. Audio playback still goes
 // through @avioweave/midi-player + WebAudio (parseMidiFile/scheduleSong)

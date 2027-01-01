@@ -120,7 +120,7 @@ def build_static_files_block(piece, midi_url, musicxml_url):
     slug = piece["slug"]
     return f"""
   <div class="static-files" id="static-files">
-    <p>Files for this piece, directly linkable (no JavaScript needed to find these):
+    <p>Files for this piece:
     <a href="../interpretations/{esc(slug)}/{esc(slug)}.mid">{esc(slug)}.mid</a> ·
     <a href="../interpretations/{esc(slug)}/{esc(slug)}-combined.musicxml">{esc(slug)}-combined.musicxml</a> ·
     <a href="../interpretations/{esc(slug)}/provenance.json">provenance.json</a> ·
