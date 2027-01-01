@@ -13,7 +13,7 @@
     "loc_item_url": "http://www.loc.gov/item/2023820085/",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive by the Hessel Digital Library)",
     "pages_used": ["001.jpg (cover)", "002.jpg", "003.jpg", "004.jpg", "005.jpg"],
-    "page_files_in_this_folder": "scans/001.jpg .. scans/005.jpg (bit-exact copies as distributed by archive.org; not re-processed)"
+    "page_scans": "NOT stored in this repo (each original page scan is 1.5-2MB, too large to commit 5-per-piece at scale) -- linked to source instead, per https://archive.org/download/loc-american-sheet-mus-2023820085-argus-galop/<filename>, e.g. https://archive.org/download/loc-american-sheet-mus-2023820085-argus-galop/003.jpg . A local working copy is kept outside git at interpretations/argus-galop/scans/ (gitignored) for anyone re-running/re-reviewing the OMR."
   },
 
   "public_domain_basis": {
