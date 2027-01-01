@@ -1,8 +1,15 @@
 #!/usr/bin/env python3
 """
 generate_piece_pdf.py -- build a downloadable, printable PDF for one
-Forgotten Staves piece: an ornate Victorian-cover title page followed by
-compact engraved sheet music pages.
+Forgotten Staves piece: an ornate Victorian-cover title page, a back-story
+page (the piece/composer history + sources, researched in provenance.json's
+"story" field), then compact engraved sheet music pages.
+
+PAGE ORDER (fixed, 2027-01-01 restructure): page 1 = title/cover, page 2
+(and, for an unusually long story, page 3) = back-story, pages after that =
+sheet music. This is deliberate so double-sided printing always lands the
+back-story on the physical back of the title page -- never interleave
+anything else between title and back-story.
 
 DESIGN PROTOTYPE (2027-01-01): built and visually reviewed for ONE piece,
 argus-galop, before being rolled out to the other 38 pieces. Parameterized
@@ -10,6 +17,29 @@ by --slug so it can be re-pointed once the look is approved, but layout
 constants below (measures-per-system, systems-per-page, staff size) were
 tuned by eye for this one piece's measure density and may need per-piece
 tuning later -- don't assume they generalize unchanged.
+
+BACK-STORY PAGE (added 2027-01-01): renders provenance.json's
+story.paragraphs in a plain readable body serif (Times-Roman, NOT the
+display 'Rye' title font -- that stays reserved for the cover title only)
+followed by a labeled "Sources" list, and -- only where a real, checkable
+public-domain portrait/engraving of the composer could be confirmed (see
+PORTRAITS dict below and ocr/assets/portraits/README.md for the exact
+source/rationale per piece) -- a small portrait image with a one-line
+credit. Built with reportlab's Platypus flowables (not raw canvas
+drawImage/drawString calls like the title page) specifically so long
+story text reliably wraps and overflows onto a genuine second back-story
+page instead of being shrunk to an unreadable size or silently clipped.
+
+Every back-story page ends with a fixed disclaimer block (horizontal rule,
+smaller italic text, a plain repo link, and its own QR code) stating this
+piece's MIDI/back-story text came from an automated OCR/OMR + AI-research
+pipeline and inviting pencil corrections, GitHub issues, or pull requests.
+This block is wrapped in a single KeepTogether flowable appended at the end
+of each piece's back-story content -- if it doesn't fit under a long story
+on page 2, Platypus pushes the WHOLE block (never just part of it) onto a
+genuine page 3 rather than letting it run off the bottom or compressing its
+type. This is a standing, required element of every back-story page, not
+optional filler -- don't drop it to save space.
 
 Third-party tools/assets used by this script, and their license:
   - LilyPond 2.24.4 (GPL-2.0-or-later) -- the real engraving tool used to
@@ -43,6 +73,15 @@ Third-party tools/assets used by this script, and their license:
     OUTPUT -- the merged final PDF bytes -- ships; the library is a
     build-time tool, same as LilyPond/Audiveris) -- used to merge the
     title page and music pages into one PDF and set /Title, /Author.
+  - Composer portrait photos/engravings, ocr/assets/portraits/ -- used
+    ONLY where a real, checkable public-domain source/rationale exists
+    (composer died 70+ years ago AND/OR the specific image is a confirmed
+    pre-1929/pre-1931 US publication, with an explicit Wikimedia Commons
+    PD tag). See ocr/assets/portraits/README.md for the exact source URL
+    and rationale for each portrait actually used, and which composers
+    were checked and found to have no confirmable PD portrait (those
+    pieces' back-story pages render without one -- never substitute a
+    generic/unrelated stock image).
 All four corner ornaments and the center fleuron are CC0/public domain,
 so there is no attribution requirement, but the source and file names are
 recorded here and in ocr/assets/ornaments/README.md for provenance.
@@ -76,9 +115,35 @@ from datetime import date, datetime, timezone
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE_BASE = "https://lewismoten.github.io/forgotten-staves"
+REPO_URL = "https://github.com/lewismoten/forgotten-staves"
 
 LILYPOND = shutil.which("lilypond") or "/usr/bin/lilypond"
 MUSICXML2LY = shutil.which("musicxml2ly") or "/usr/bin/musicxml2ly"
+
+PORTRAITS_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "portraits")
+
+# Only pieces with a real, checkable public-domain portrait/engraving of
+# their composer, confirmed by direct research (see
+# ocr/assets/portraits/README.md for the exact source URL + rationale for
+# each). Every other slug deliberately renders its back-story page WITHOUT
+# a portrait -- do not add a generic/unrelated stand-in image here.
+PORTRAITS = {
+    "el-dorado-polka": {
+        "filename": "john-hill-hewitt-1852.jpg",
+        "caption": "John Hill Hewitt, c. 1852 engraving (Wikimedia Commons, "
+                   "public domain; Henry Mcaffrey, Baltimore, publisher).",
+    },
+    "off-for-school-galop": {
+        "filename": "thomas-westendorf-1880.jpg",
+        "caption": "Thomas Payne Westendorf, 1880 (Wikimedia Commons, public "
+                   "domain; published pre-1931).",
+    },
+    "comrades-waltz": {
+        "filename": "felix-mcglennon-1897.jpg",
+        "caption": "Felix McGlennon, 1897 (New York Public Library Digital "
+                   "Collections via Wikimedia Commons, public domain).",
+    },
+}
 
 
 # --------------------------------------------------------------------------
@@ -349,6 +414,141 @@ def build_title_page(slug, provenance, workdir, dpi_for_raster=140):
 
 
 # --------------------------------------------------------------------------
+# Back-story page (reportlab Platypus: wraps/paginates real body text)
+# --------------------------------------------------------------------------
+
+def build_backstory_pdf(slug, provenance, workdir):
+    """One (or, for a long story, two+) back-story page(s): the piece's
+    researched story.paragraphs in plain body serif, a Sources list, an
+    optional confirmed-PD composer portrait, and a fixed disclaimer+QR
+    block at the end. Uses Platypus so text wraps/paginates for real
+    rather than being shrunk to fit a fixed canvas."""
+    from reportlab.platypus import (
+        SimpleDocTemplate, Paragraph, Spacer, Image as RLImage,
+        ListFlowable, ListItem, Table, TableStyle, HRFlowable, KeepTogether,
+    )
+    from reportlab.lib.styles import ParagraphStyle
+    from reportlab.lib.pagesizes import letter
+    from reportlab.lib.units import inch
+    from reportlab.lib import colors
+    from PIL import Image as PILImage
+
+    story_data = provenance.get("story") or {}
+    paragraphs = story_data.get("paragraphs") or []
+    sources = story_data.get("sources") or []
+    composer = provenance.get("composer", "")
+    title = provenance["title"]
+
+    out_pdf = os.path.join(workdir, "backstory_page.pdf")
+    page_w, page_h = letter
+
+    def on_page(canvas, doc):
+        canvas.saveState()
+        canvas.setFillColorRGB(0.975, 0.965, 0.93)
+        canvas.rect(0, 0, page_w, page_h, fill=1, stroke=0)
+        canvas.setStrokeColorRGB(0.25, 0.18, 0.12)
+        canvas.setLineWidth(1.0)
+        canvas.rect(34, 34, page_w - 68, page_h - 68, fill=0, stroke=1)
+        canvas.restoreState()
+
+    doc = SimpleDocTemplate(
+        out_pdf, pagesize=letter,
+        topMargin=0.85 * inch, bottomMargin=0.7 * inch,
+        leftMargin=0.95 * inch, rightMargin=0.95 * inch,
+    )
+
+    ink = colors.HexColor("#1f150c")
+    heading_style = ParagraphStyle(
+        "BSHeading", fontName="Times-Bold", fontSize=16, leading=19,
+        alignment=1, textColor=ink, spaceAfter=3,
+    )
+    sub_style = ParagraphStyle(
+        "BSSub", fontName="Times-Italic", fontSize=11, leading=14,
+        alignment=1, textColor=ink, spaceAfter=10,
+    )
+    body_style = ParagraphStyle(
+        # Plain readable body serif for the researched story text -- NOT
+        # the display 'Rye' font, which is reserved for the cover title.
+        "BSBody", fontName="Times-Roman", fontSize=11, leading=15.5,
+        textColor=ink, spaceAfter=10, alignment=4,  # justified
+    )
+    sources_head_style = ParagraphStyle(
+        "BSSourcesHead", fontName="Times-Bold", fontSize=11.5, leading=14,
+        textColor=ink, spaceBefore=6, spaceAfter=6,
+    )
+    source_style = ParagraphStyle(
+        "BSSource", fontName="Times-Italic", fontSize=9, leading=12,
+        textColor=ink, spaceAfter=4,
+    )
+    credit_style = ParagraphStyle(
+        "BSCredit", fontName="Times-Italic", fontSize=8, leading=10,
+        alignment=1, textColor=ink, spaceAfter=12,
+    )
+    disclaimer_style = ParagraphStyle(
+        "BSDisclaimer", fontName="Times-Italic", fontSize=8, leading=10.8,
+        textColor=ink,
+    )
+
+    elements = [
+        Paragraph("The Story Behind This Piece", heading_style),
+        Paragraph(f"<i>{title}</i> &mdash; {composer}" if composer else f"<i>{title}</i>", sub_style),
+    ]
+
+    portrait = PORTRAITS.get(slug)
+    if portrait:
+        img_path = os.path.join(PORTRAITS_DIR, portrait["filename"])
+        pim = PILImage.open(img_path)
+        w, h = pim.size
+        disp_w = 1.55 * inch
+        disp_h = disp_w * h / w
+        rl_img = RLImage(img_path, width=disp_w, height=disp_h)
+        rl_img.hAlign = "CENTER"
+        elements.append(rl_img)
+        elements.append(Paragraph(portrait["caption"], credit_style))
+
+    for para in paragraphs:
+        elements.append(Paragraph(para, body_style))
+
+    if sources:
+        elements.append(Paragraph("Sources", sources_head_style))
+        items = [ListItem(Paragraph(s, source_style), leftIndent=8) for s in sources]
+        elements.append(ListFlowable(items, bulletType="bullet", leftIndent=14, bulletFontSize=8))
+
+    # Fixed disclaimer + repo QR block, always the last element. Wrapped in
+    # KeepTogether so it lands wholly on one page (pushing to a genuine
+    # extra back-story page if a long story leaves no room on page 2,
+    # rather than splitting or shrinking it).
+    qr_repo = os.path.join(workdir, "qr_repo.png")
+    make_qr(REPO_URL, qr_repo, box_size=3)
+    verify_qr(qr_repo, REPO_URL)
+    disclaimer_text = (
+        "This MIDI arrangement and the biography above were produced by an automated "
+        "pipeline (OCR/OMR scan-to-notation transcription plus AI research) and may "
+        "contain errors or not exactly match the original scan. Found a mistake? Mark "
+        "it up by hand on this printout, or help fix it for everyone: file an issue or "
+        f"pull request at {REPO_URL}."
+    )
+    qr_img = RLImage(qr_repo, width=0.62 * inch, height=0.62 * inch)
+    disclaimer_table = Table(
+        [[Paragraph(disclaimer_text, disclaimer_style), qr_img]],
+        colWidths=[doc.width - 0.75 * inch, 0.75 * inch],
+    )
+    disclaimer_table.setStyle(TableStyle([
+        ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+        ("LEFTPADDING", (0, 0), (-1, -1), 0),
+        ("RIGHTPADDING", (0, 0), (-1, -1), 6),
+    ]))
+    elements.append(KeepTogether([
+        HRFlowable(width="100%", thickness=0.6, color=colors.HexColor("#40331f"),
+                   spaceBefore=12, spaceAfter=6),
+        disclaimer_table,
+    ]))
+
+    doc.build(elements, onFirstPage=on_page, onLaterPages=on_page)
+    return out_pdf
+
+
+# --------------------------------------------------------------------------
 # Music engraving (musicxml2ly + lilypond), compact paper
 # --------------------------------------------------------------------------
 
@@ -407,10 +607,15 @@ def build_music_pdf(slug, workdir, staff_size=16, line_width_mm=170,
     with open(ly_path, "w") as f:
         f.write(text)
 
-    # lilypond's ghostscript PDF step needs a genuinely writable TMPDIR;
-    # the default scratch dir can reject it with a permission error.
+    # lilypond's ghostscript PDF step needs a genuinely writable TMPDIR --
+    # and specifically NOT this host's default scratch dir
+    # ($TMPDIR=~/.hermes/cache/scratch): confirmed directly that gs 10.06
+    # gets an OS-level "Permission denied" reading its own just-written
+    # temp file there (an AppArmor/sandboxing restriction on that path,
+    # not a gs software policy -- reproduced with plain `gs` run by hand,
+    # independent of lilypond). Force a fresh dir under plain /tmp instead.
     env = dict(os.environ)
-    lily_tmp = tempfile.mkdtemp(prefix="lily-tmp-")
+    lily_tmp = tempfile.mkdtemp(prefix="lily-tmp-", dir="/tmp")
     env["TMPDIR"] = lily_tmp
     out_base = os.path.join(workdir, f"{slug}-music")
     r = subprocess.run([LILYPOND, "-o", out_base, ly_path], capture_output=True, text=True, env=env)
@@ -425,11 +630,16 @@ def build_music_pdf(slug, workdir, staff_size=16, line_width_mm=170,
 # Merge + metadata + size report
 # --------------------------------------------------------------------------
 
-def merge_and_finalize(title_pdf, music_pdf, out_path, title, composer):
+def merge_and_finalize(pdf_paths, out_path, title, composer):
+    """Merge a list of PDFs, in order, into one final file. Caller is
+    responsible for ordering (title, then back-story, then music) so
+    double-sided printing lands the back-story on the physical back of
+    the title page."""
     import fitz  # pymupdf
-    doc = fitz.open(title_pdf)
-    music = fitz.open(music_pdf)
-    doc.insert_pdf(music)
+    doc = fitz.open(pdf_paths[0])
+    for p in pdf_paths[1:]:
+        with fitz.open(p) as extra:
+            doc.insert_pdf(extra)
     doc.set_metadata({
         "title": title,
         "author": composer,
@@ -439,7 +649,6 @@ def merge_and_finalize(title_pdf, music_pdf, out_path, title, composer):
     # Garbage-collect + deflate to keep the embedded font subset/images compact.
     doc.save(out_path, garbage=4, deflate=True)
     doc.close()
-    music.close()
     return out_path, len(fitz.open(out_path))
 
 
@@ -452,6 +661,10 @@ def main():
     ap.add_argument("--measures-per-system", type=int, default=5)
     ap.add_argument("--systems-per-page", type=int, default=5)
     ap.add_argument("--keep-workdir", action="store_true")
+    ap.add_argument("--backstory-only", action="store_true",
+                     help="build only title + back-story pages, skip the LilyPond "
+                          "music engraving step (for pieces without a full sheet-music "
+                          "PDF yet, to prove the back-story template)")
     args = ap.parse_args()
 
     provenance = load_provenance(args.slug)
@@ -460,13 +673,17 @@ def main():
     workdir = tempfile.mkdtemp(prefix=f"pdfgen-{args.slug}-")
     try:
         title_pdf, web_url, archive_url, qr_web, qr_src = build_title_page(args.slug, provenance, workdir)
-        music_pdf = build_music_pdf(
-            args.slug, workdir,
-            staff_size=args.staff_size, line_width_mm=args.line_width_mm,
-            measures_per_system=args.measures_per_system, systems_per_page=args.systems_per_page,
-        )
+        backstory_pdf = build_backstory_pdf(args.slug, provenance, workdir)
+        pdf_paths = [title_pdf, backstory_pdf]
+        if not args.backstory_only:
+            music_pdf = build_music_pdf(
+                args.slug, workdir,
+                staff_size=args.staff_size, line_width_mm=args.line_width_mm,
+                measures_per_system=args.measures_per_system, systems_per_page=args.systems_per_page,
+            )
+            pdf_paths.append(music_pdf)
         final_path, page_count = merge_and_finalize(
-            title_pdf, music_pdf, out_path,
+            pdf_paths, out_path,
             title=provenance["title"], composer=provenance.get("composer", ""),
         )
         size_bytes = os.path.getsize(final_path)
