@@ -259,14 +259,15 @@ Audiveris log), is a strong candidate for the same treatment. As of
 
 | piece | flagged / total | status |
 |---|---|---|
-| devils-blast-galop | 54/67 (81%) | **not yet escalated — top priority** |
-| fame-quickstep | 12/64 (19%) | borderline, not yet escalated |
 | argus-galop | 5/111 (4.5%) | escalated and fixed 2027-01-01 |
 | circus-galop | 0/56 (0%) | escalated and fixed 2027-01-01 (was 32/55, 58% -- a genuinely missing measure was found) |
 | climax-galop | 2/122 (1.6%) | escalated and fixed 2027-01-01 |
+| devils-blast-galop | 0/68 (0%) | escalated and fixed 2027-01-01 (was 54/67, 81%, the worst backlog shipped -- a fused/missing measure was found) |
+| fame-quickstep | 12/64 (19%) | borderline, not yet escalated |
 
-Keep this table updated as pieces get escalated or newly published —
-it's the project's actual worklist for this kind of review, not a guess.
+All 5 shipped pieces have now been through this review at least once.
+Keep this table updated as new pieces get published and existing ones
+get re-escalated.
 
 ### What to package for Astra
 
@@ -339,6 +340,30 @@ new or already-published:
   piece is now a standing triage signal**, not just a historical note —
   check it on every already-published piece (see the table above) as
   well as every new one, and prioritize escalation/review accordingly.
+- **Count bars from the scan image directly — don't hand-count, use
+  `ocr/count.py`.** Contributed alongside the Devil's Blast Galop review
+  (2027-01-01) after this project's own agent tried hand-counting bars
+  per system to find a Circus-Galop-style missing measure and got it
+  wrong 3 times in a row before giving up and escalating honestly.
+  `count.py` (needs `numpy` and `Pillow`, both already available in this
+  project's environment) detects staff-pair boundaries and barlines
+  **geometrically from the raw scan pixels** — no OCR, no pitch reading,
+  no OMR output required — and cross-checks the count against the raw
+  Audiveris/OMR export's own declared system breaks:
+  ```sh
+  python3 ocr/count.py scans/002.jpg scans/003.jpg scans/004.jpg --omr interpretations/<slug>/omr --out counts
+  ```
+  It found the exact real discrepancy (page 004, system 2: 4 real bars,
+  Audiveris only saw 3) that this project's own manual attempt couldn't
+  pin down. Open `counts/Count.html` afterward for a visual editor (click
+  near a line to remove it, click the image to insert a missed divider) —
+  read `ocr/count.html`'s own doc comments and
+  `interpretations/devils-blast-galop/external-review/COUNTING.md` for
+  the full workflow, including how its output feeds `page_check.py`'s
+  `--plan`. This is now the project's first-line, Astra-independent
+  defense against the "silently missing/fused measure" defect class —
+  run it on every new piece before OMR, not just on pieces already
+  suspected of a problem.
 
 ## 6. Publishing
 
