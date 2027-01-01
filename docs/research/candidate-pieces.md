@@ -3110,6 +3110,79 @@ now directly confirmed and located.
 
 ---
 
+## 266. The Baton Rouge Grand March and Quick Step (1849) -- Warren County / Front Royal local connection (FIRST qualifying piece, after three prior negative rounds)
+
+After three full rounds of direct search (round 1: Warren County/Front Royal
+place and name searches; round 2: Warren Heritage Society + broadened
+occupational categories; round 2 addendum: pre-charter town names, gaps,
+roads, and the Army remount depot; round 2 "breadbasket"/railroad/garrison-
+unit pass) all reported **zero** qualifying pieces, this one finally closes
+that search with a real, verifiable candidate.
+
+The lead did not come from another archive.org/LOC sweep -- it came from
+cross-referencing composer and piece names surfaced while researching the
+**Warren Heritage Society's own museum/archive catalog** of its collection.
+Among the items in that catalog are a diary transcription, musicale
+photographs, and a Music Study Club item honoring a "Dr. Eckhardt,"
+including one item that names "The Baton Rouge Grand March" specifically.
+Searching on that name and spelling variant ("Eckardt"/"Eckhardt") located
+the actual published piece and its composer's Front Royal connection,
+independently corroborated below.
+
+- **LOC item:** https://www.loc.gov/item/ihas.100001351 (LCCN 2023788935,
+  Edison Sheet Music Collection) -- digitized, full PDF/page-image download
+  available directly from the LOC item page.
+- **Second LOC record:** LCCN 2023802308 (same piece, separate catalog
+  record -- use the ihas.100001351 digitized copy as the working scan).
+- **Third copy:** University of Michigan / HathiTrust,
+  https://hdl.handle.net/2027/mdp.39015096449171 (useful as a cross-check
+  copy if the LOC scan has any damaged/missing pages).
+- **Composer:** Charles Eckardt.
+- **Publisher/Year:** Baltimore: George Willig, Jr., 1849.
+- **PD status:** Unambiguous -- 1849 US publication, 80 years before the
+  project's public-domain cutoff.
+- **Instrumentation:** Piano solo.
+- **Pages:** Not yet counted from the LOC item's own file listing -- confirm
+  the exact page/image count from the LOC item's download page before
+  starting transcription (per this project's own standing rule: don't trust
+  a write-up's assumed page count, fetch the real file list first).
+- **Scan quality:** Not yet directly inspected page-by-page; LOC's own
+  digitization of its Edison Sheet Music Collection is generally clean,
+  high-resolution PDF/image. Confirm directly before transcription.
+- **Obscurity:** No existing recordings, modern editions, arrangements, or
+  meaningful online discussion found in general web search -- genuinely
+  obscure, consistent with every other piece in this catalog.
+- **Local connection (Warren County / Front Royal) -- the reason for this
+  entry:** Dr. Charles Eckardt was a music teacher in Front Royal, Virginia
+  from 1860-1865. This is confirmed via a 1956 reunion memorabilia account
+  republished at
+  `robertmackayclan.com/rmc/reunion/memorabilia/1956.html`, which states he
+  was "an early music teacher of Front Royal... teacher of Mrs. Kathleen
+  Boone Samuels," and that his Civil War-period diary won the Warren Rifles
+  Chapter, United Daughters of the Confederacy's John A. Purdue Cup for best
+  period diary. A second, independent secondary source
+  (`trftimes.com/news/15187`, the Thief River Falls Times) separately
+  corroborates him as "a director of music, composer and teacher" who died
+  April 1, 1879, and covers a descendant's 2016 genealogy visit to Front
+  Royal. Crucially, the Eckardt name and "The Baton Rouge Grand March"
+  title itself were surfaced by researching the **Warren Heritage
+  Society's own museum/archive catalog**, whose collection includes a
+  diary transcription, musicale photographs, and a Music Study Club item
+  honoring Dr. Eckhardt that names this march specifically -- that catalog
+  research is the origin of this whole lead, not a coincidental
+  after-the-fact match. See `docs/research/warren-county-in-person-
+  verification.md` for related, still-unconfirmed items from that same
+  catalog research that need an in-person visit rather than web search.
+- **Why it's a good transcription candidate:** It's the first piece in
+  three full rounds of searching that actually satisfies this project's
+  bar -- a real, clean-PD, pre-1930, obscure piano solo with a genuine,
+  independently-corroborated (not speculative or retroactive) tie to
+  Warren County/Front Royal. Composer, publisher, and date are all solid;
+  the only remaining pre-transcription step is confirming the LOC scan's
+  exact page count and quality directly.
+
+---
+
 ### Named-search results not requiring promotion (already in this document)
 
 Two of the owner's three specific named searches turned out to already be
