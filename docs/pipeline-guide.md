@@ -266,11 +266,14 @@ Audiveris log), is a strong candidate for the same treatment. As of
 | fame-quickstep | 0/64 (0%) | escalated and fixed 2027-01-01 (was 12/64, 19%; count.py found NO structural defect -- root cause was 38 key_check flags from a stale constant-D-major key assumption across a scan that actually changes key G->D->G->C, fixed by Astra 6.3 and independently verified, including a byte-for-byte kit rebuild and a scan spot-check of the measure-38 C-sharp claim) |
 | sounds-from-the-sea-shore-galop | 2/99 (2%) | escalated and fixed 2027-01-01 (was 32/97, 33%) -- count.py's page-4 defect confirmed and fixed; its page-5 open question resolved: independently vision-recounted the scan, the final system really is 7 measures, not 6, overturning this project's own prior hand-reconstruction; remaining 2 flagged measures are an intentional complementary pickup pair, not errors |
 | zachary-taylors-grand-march-polka | 0/50 (0%) | fully re-transcribed by Astra 2027-01-01 (original OMR-combine attempt had NO content in 8/47 measures and one hand only in another 22, ~64% blanket dropout -- escalated immediately rather than patched) |
+| gramercy-park-polka | 15/48 (31%) | published 2027-01-01 with known issues -- Audiveris logged blanket low-confidence warnings on every system of page 2; a local Astra review fixed one confirmed real bug (a key-signature modulation at measures 12-16 that an earlier combine-script draft had wrongly corrected away) but its other claims (a possible missing measure around measures 12-17, clef errors, disputed ties) could not be independently reproduced (review package pointed at an external link instead of writing findings locally) and were not merged -- see interpretations/gramercy-park-polka/provenance.json and diagnostics/ASTRA_REVIEW.md |
 
-All 7 shipped pieces have now had this review run at least once, and as
+All 8 shipped pieces have now had this review run at least once, and as
 of 2027-01-01 6 of them have had Astra's response independently verified
 and merged; zachary-taylors-grand-march-polka was added already fully
-re-transcribed by Astra at publish time. Keep this table updated as new
+re-transcribed by Astra at publish time; gramercy-park-polka had ONE of
+Astra's claims independently verified and merged while its other claims
+were declined (see its row above). Keep this table updated as new
 pieces get published.
 
 ### What to package for Astra

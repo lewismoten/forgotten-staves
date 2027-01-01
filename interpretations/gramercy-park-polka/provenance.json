@@ -1,0 +1,64 @@
+{
+  "title": "Gramercy Park Polka",
+  "composer": "Giovanni A. Sconcia",
+  "publisher": "New York, S. Pearson, 78 Bleecker Street",
+  "publication_year": 1852,
+  "instrumentation": "piano solo",
+  "form": "Polka (Fine) - second section with internal repeat and a 1st/2nd ending - D.C. al fine (repeats the first section in full)",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023805224-gramercy-park-polka",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023805224-gramercy-park-polka",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
+    "pages_used": ["001.jpg", "002.jpg"],
+    "pages_excluded": [],
+    "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023805224-gramercy-park-polka/001.jpg . A local working copy was kept outside git at interpretations/gramercy-park-polka/scans/ while transcribing. Both scans were downscaled (to ~19 megapixels) from their archive.org native resolution before OMR, to fit Audiveris's image-size limit."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1852,
+    "confirmation": "Printed directly below the music on page 001.jpg: 'Entered according to Act of Congress A.D. 1852 by Sidney Pearson in the Clerk's Office of the District Court of the Southern District of New York.' A handwritten period deposit stamp is also visible at the bottom of the page: 'Deposited in Clerk's Office So. Dist. N.Y. Dec. 31, 1852.' Archive.org/LOC hosts this collection under its own 'no known copyright restrictions' rights statement.",
+    "confidence": "high -- printed copyright notice, handwritten contemporaneous deposit date, and the hosting institution's rights statement all agree, 77 years before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data for this item: 1 all-time view before this transcription.",
+      "IMSLP (no page found for 'Gramercy Park Polka' / Giovanni A. Sconcia)",
+      "Mutopia Project (no match)",
+      "General web search: only hit was a 2020s-era Gramercy Park neighborhood-history blog post mentioning the piece's title existed historically -- no recordings, performances, or modern re-engravings found."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance. Negative/absence finding, not a certainty."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- 001.jpg 002.jpg (both pages downscaled to ~19 megapixels first, to fit Audiveris's 20-megapixel limit)",
+    "output_format": "MusicXML, one file per page, saved at interpretations/gramercy-park-polka/omr/00{1,2}.musicxml (plus the raw .mxl container Audiveris also wrote)",
+    "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
+    "structural_detection": "Audiveris's own export for page 2 correctly detected a forward/backward repeat pair and a genuine 1st/2nd ending pair (MusicXML <repeat> and <ending> elements) independent of any manual input -- this matches direct vision inspection of the scan and was a meaningful positive signal for trusting its measure segmentation overall, though NOT a guarantee every measure boundary is right (see known_uncertain_spots)."
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run, plus one local independent review pass (see below)",
+    "method": "Combined the 2 per-page MusicXML exports with music21 (ocr/combine-musicxml-gramercy-park-polka.py). This piece has only a single Audiveris part id ('P1') per page with 2 staves (treble/bass) -- no multi-part/dummy-Voice disambiguation was needed, unlike some other pieces in this project. Ran ocr/count.py (geometric, pixel-based bar-counter, independent of OMR) against both scans and cross-checked its per-system bar counts against the OMR export's own declared system breaks via ocr/page_check.py. Ran ocr/check_measure_durations.py, ocr/timing_check.py, and ocr/score_check.py against the combined MusicXML. Ran one local independent AI review pass (codex exec / 'Astra', per the forgotten-staves-astra-review-merge procedure) and verified its single highest-value claim directly against the scan before merging anything from it -- see diagnostics/ASTRA_REVIEW.md for the full account, including why most of its claims were NOT merged (its output package could not be safely retrieved/reproduced locally).",
+    "key_and_time_signature": "Eb major (3 flats) for most of the piece, with a genuine modulation to Bb major (2 flats) for combined measures 12-16 (page 1, system 3), returning to Eb major (3 flats) at measure 17 through the end. Both the modulation and the surrounding 3-flat sections were directly vision-confirmed against the scan (see diagnostics/ASTRA_REVIEW.md) -- this was NOT assumed; an earlier draft of the combine script wrongly treated Audiveris's own correct fifths=-2 reading at measures 12-16 as one of its known spurious single-measure key glitches and over-corrected it back to 3 flats, which was itself a mistake, caught and reverted during the local Astra review pass. Time signature 2/4 throughout, vision-confirmed on page 1's first system (not reprinted on every system in this period engraving, as is typical).",
+    "corrections_made": [
+      "Corrected the key signature at combined measures 12-16 from a flat 3-flats-everywhere assumption back to Audiveris's own originally-correct 2-flats reading, after direct vision confirmation against the scan (see key_and_time_signature above).",
+      "Audiveris's raw page-2 export encoded the 1st-ending measure's closing double-bar as a plain (non-repeat-semantic) Barline rather than an actual backward <repeat>, which made music21's expandRepeats() refuse the whole stream ('badly formed repeats'). Fixed by replacing that measure's right barline with an explicit backward Repeat, matching the standard printed-music convention that a 1st-ending's close is also the repeat point -- confirmed structurally consistent with the scan's visible 1st/2nd ending bracket, though the exact visual appearance of that specific barline glyph was not itself re-inspected pixel-by-pixel."
+    ],
+    "known_uncertain_spots": {
+      "page_1_system_3_possible_missing_measure": "ocr/count.py's independent geometric bar-counter detected 6 bars in this system (the same system carrying the key-signature modulation above) while Audiveris's own OMR declared only 5 (see diagnostics/counts/systems.csv, diagnostics/page-check/systems.csv). The local Astra review independently also flagged a possible missing measure in roughly this area. This is corroborating evidence from two independent sources, but repeated direct vision inspection of this exact system (see diagnostics/counts/p1_sys3*.jpg) could not conclusively confirm a 6th measure's note content -- the crowded double-bar-plus-key-change region makes the crop boundary genuinely ambiguous. NOT fixed; flagged honestly rather than guessed at. If a measure really is missing here, it is somewhere within combined measures 12-17.",
+      "measure_duration_flags": "ocr/check_measure_durations.py flags 15 of the piece's 48 measures (31%) as not summing to their own 2/4 time signature: 4, 7, 12, 16, 17, 19, 20, 22, 28, 34, 37, 38, 44, 45, 46 (see duration-check.json). This is a meaningfully higher fraction than most already-shipped pieces in this project and is an honest signal this piece's OMR read is less reliable than average, likely connected to the same page-2 'No target duration for measures' blanket low-confidence warnings Audiveris logged on every system of that page. The local Astra review claimed all 15 are genuine errors (not pickups/triplets), but that claim could not itself be independently reproduced (see diagnostics/ASTRA_REVIEW.md) and is NOT treated as confirmed -- each of these 15 measures is a priority spot-check target for any future review pass.",
+      "astra_review_claims_not_merged": "A local independent AI review (codex exec/Astra) additionally claimed two clef-placement errors (around measures 39 and 44) and 16 'unsupported' pitch ties. These claims were NOT independently verified or merged -- the review's own output package reported the workspace as read-only and, instead of writing its findings/fixes locally as instructed, returned a link to an external hosted page with a 'copy-and-run' extraction command. That link was not followed and nothing was fetched or executed from it, per this project's standing rule to never merge an external reviewer's claim without independently reproducing/verifying it first. See diagnostics/ASTRA_REVIEW.md for the full account."
+    },
+    "not_done": [
+      "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
+      "Not every one of the 48 measures was individually hand-verified note-by-note against the scan beyond the key-signature spot checks described above and the first-system structural check -- verification effort concentrated on the measures and systems flagged by the automated checks (duration balance, geometric bar-count, the local Astra review) plus a structural pass over both pages' section labels, repeat signs, and ending brackets.",
+      "The possible missing measure at page 1 system 3 was not resolved (see known_uncertain_spots) -- no measure was inserted or removed; the shipped piece uses Audiveris's own 48-measure segmentation throughout."
+    ]
+  }
+}
