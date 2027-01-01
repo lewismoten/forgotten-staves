@@ -609,6 +609,151 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
+## 39. March Scotia (1889)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790015-march-scotia`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790015-march-scotia
+- **Composer:** Charles Puerner
+- **Publisher/Year:** Philadelphia, Harry Coleman, copyright 1889 (printed on the music page itself)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo -- cover explicitly reads "for Piano."
+- **Pages:** 6 (5 real page images + a duplicate cover scan)
+- **Scan quality:** Clean, ornate Victorian title lettering; legible throughout.
+- **Obscurity:** 0 all-time views. Web search found only LOC catalog records, no recordings or discussion.
+- **Why interesting:** Found via the new year+"sheet music" archive.org search technique (broader than the `hessel-digital-library` collection alone) -- same collection prefix (`loc-historic-sheet-mus-*`) but surfaced by a different query.
+
+---
+
+## 40. The Constance Waltz (1889)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789830-the-constance-waltz`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789830-the-constance-waltz
+- **Composer:** Louisa Morrison
+- **Publisher/Year:** New York, Geo. M. Klenk & Co, copyright 1889 (printed on both cover and music page)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo, confirmed on p.2.
+- **Pages:** 8
+- **Scan quality:** Clean, ornate engraving, dedicated "To His Excellency Lord Stanley of Preston, Governor General of Canada, By special permission."
+- **Obscurity:** 0 all-time views. Web search found only the LOC catalog record (which also lists an unrelated 1887 song by the same composer), no recordings.
+- **Why interesting:** Female composer credit, same "uncommon era credit" interest already noted for Phebe A. Little (#8) and Carrie Uhlmann (#26); a Canadian vice-regal dedication is an unusual hook for this mostly-American collection.
+
+---
+
+## 41. Soldier's Life March (1889)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789302-soldier-s-life-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789302-soldier-s-life-march
+- **Composer:** Paul Keller
+- **Publisher/Year:** White, Smith & Co, copyright 1889 (printed on the music page)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo, confirmed on p.3.
+- **Pages:** 5 music pages (the scan's pp.1-2 are reused publisher's-catalog covers for "Odor of Flowers," a 6-piece teaching collection this march belongs to -- White, Smith & Co isolated this one title into its own archive.org item, same pattern as Fame Quickstep, #9).
+- **Scan quality:** Clean, legible.
+- **Obscurity:** 0 all-time views. Web search found no recordings/discussion.
+- **Why interesting:** A short, teaching-repertoire march from the same "Latest Easy Teaching Pieces" publisher family already represented by Fame Quickstep.
+
+---
+
+## 42. General Grant's Grand March (1862, this print 1889/1890) -- note: multi-edition piece, check date carefully
+
+- **Archive.org ID:** `loc-civil-war-sheet-mu-2023782255-general-grant-s-grand-march`
+- **URL:** https://archive.org/details/loc-civil-war-sheet-mu-2023782255-general-grant-s-grand-march
+- **Composer:** E. Mack
+- **Publisher/Year:** This archive.org mirror is catalogued under year 1889 (an Oliver Ditson Co. reprint), but the scan's own printed notice reads "Entered according to Act of Congress, in the year 1862, by Lee & Walker... Copyright 1890 by Mrs. E. Mack" -- a later reissue of an 1862 original. IMSLP independently confirms 1862 (Philadelphia: Lee & Walker); Penn Libraries holds a separate 1864 printing; LOC catalogs multiple distinct editions (1862-1890) of the same piece.
+- **PD status:** Unambiguous either way (both 1862 and 1890 are comfortably pre-1929) -- flagging the discrepancy explicitly per this project's "check the scan, don't round to metadata" rule, same as Sparkle Schottische (#37).
+- **Instrumentation:** Piano solo, confirmed ("Piano." label, standard 2-staff notation).
+- **Pages:** 6
+- **Scan quality:** Clean; striking period lithograph portrait of Grant on the cover, plus a catalog of other "General Grant" march/polka/quickstep spin-offs by various composers.
+- **Obscurity:** 0 all-time views on this specific mirror. Already hosted on IMSLP (no recordings there either) -- logged medium confidence since IMSLP hosting is a step beyond "totally unknown," even though no actual performance was found anywhere.
+- **Why interesting / caution:** A genuine Civil-War-era patriotic-march subgenre (a Grant-themed march "franchise" with many spinoff titles/arrangements by different composers/publishers) -- worth noting this specific Ditson piano-solo edition if pursued, not a different arrangement of the same tune.
+
+---
+
+## 43. Gavotte, Op. 29 No. 4 (1889, from "Vier Klavierstücke")
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788585-gavotte-op-29-no-4`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788585-gavotte-op-29-no-4
+- **Composer:** W. L. Blumenschein
+- **Publisher/Year:** Boston, Arthur P. Schmidt & Co, copyright 1889 (printed on the music page)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo, confirmed on p.3.
+- **Pages:** 6 (cover is the "Vier Klaviersticke Op.29" 4-piece set title page -- Sadness/Coquetry/Reminiscence/Gavotte, each separately priced; this scan isolates the Gavotte).
+- **Scan quality:** Clean, legible German/English bilingual engraving.
+- **Obscurity:** 0 all-time views. Web search found no recordings or further discussion.
+- **Why interesting:** Dedicated "To Dr. Louis Maas, Boston Mass." -- a minor period Boston-conservatory-scene dedication; same "isolate one piece from its own numbered multi-piece set" pattern as Fame Quickstep and Soldier's Life March above.
+
+---
+
+## 44. Menuett (1889, from "4 Compositions for Piano")
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789976-menuett`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789976-menuett
+- **Composer:** Walter Petzet
+- **Publisher/Year:** Boston, Arthur P. Schmidt, copyright 1889 (printed on the music page); IMSLP independently confirms the full 4-piece set's first publication as 1889, Boston: Arthur P. Schmidt.
+- **PD status:** Unambiguous, two independent confirmations.
+- **Instrumentation:** Piano solo, confirmed on p.3.
+- **Pages:** 6 (cover is "Vier Compositionen für das Pianoforte" 4-piece set -- Menuett/Romanze/Albumblatt/Scherzo mélancolique, each separately priced; this scan isolates the Menuett).
+- **Scan quality:** Clean, ornate Art Nouveau-style title-page engraving.
+- **Obscurity:** 0 all-time views. Composer Walter Petzet has a modest modern IMSLP footprint (several works hosted, a German-American composer/pianist/Chicago Musical College faculty member), but web search found no recordings of this specific Menuett.
+- **Why interesting:** "Known-to-specialists composer, essentially unperformed piece" case, same spirit as Vim Galop/Fly Away Galop (#23, #38); dedicated "To Miss Seebass in New-York."
+
+---
+
+## 45. Sonatina (1889, by Geo. Philipp, from "Sonatinas for the Pianoforte" collection)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789977-sonatina`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789977-sonatina
+- **Composer:** Geo. Philipp
+- **Publisher/Year:** Boston, Arthur P. Schmidt & Co, copyright 1889, copyright renewed 1917 (both printed on the music page)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo, confirmed on p.3.
+- **Pages:** 5 (cover is "Sonatinas for the Pianoforte" anthology title page listing sonatinas by Beethoven/Reinecke/Ritter/Maylath/Krause/Clementi/Philipp, each sold separately; this scan isolates Philipp's own Sonatina).
+- **Scan quality:** Clean, legible, ornate border engraving on cover.
+- **Obscurity:** 0 all-time views. Web search found only LOC/getarchive catalog listings, no recordings; "Geo. Philipp" is a genuinely obscure name even relative to the (mostly far more famous) other composers in the same teaching anthology.
+- **Why interesting:** A short teaching-repertoire piece by perhaps the most obscure name in an anthology otherwise dominated by Beethoven/Clementi/Reinecke -- an interesting contrast case.
+
+---
+
+## 46. "Many a Time" Waltz / "We'd Both Been There Before" (1889) -- note: piano arrangement of a popular tune, not an original composition
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788317-many-a-time-waltz`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788317-many-a-time-waltz
+- **Composer/arranger:** Arr. Jas. J. Freeman
+- **Publisher/Year:** New York, M. Muetzler, copyright 1889 (printed as "Mdccclxxxix" on the music page)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo, confirmed on p.3.
+- **Pages:** 4
+- **Scan quality:** Clean, legible.
+- **Obscurity:** 0 all-time views. Web search found only unrelated period Freeman dance-title catalog listings (he was a prolific period arranger -- Aida Waltz, Pansy Waltz, etc.), no recordings of this specific piece.
+- **Why interesting / caution:** This is Freeman's piano-waltz arrangement of a pre-existing popular song tune ("We'd Both Been There Before"), not an original-for-piano composition -- same caution class as Clicquot Galop (#4) and The Target Galop (caution case below). Logged medium confidence for that reason; still promoted since the arrangement itself is a clean, confirmed piano solo, genuinely unheard specific print.
+
+---
+
+## 47. The Brigands March (1889, from "Gems of Comic Opera: Les Brigands," after Offenbach) -- note: opera-derived arrangement
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789900-the-brigands-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789900-the-brigands-march
+- **Composer/arranger:** Arr. Jas. J. Freeman (after Jacques Offenbach's 1869 opera-bouffe *Les Brigands*)
+- **Publisher/Year:** New York, The Standard Music Co. / Chas. J. Derner, copyright 1889 (printed on the music page)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo, confirmed on p.3.
+- **Pages:** 6 (cover is "Gems of Comic Opera -- Les Brigands" listing Waltz/March/Polka/Galop, each arranged by Freeman and sold separately; this scan isolates the March).
+- **Scan quality:** Clean, legible.
+- **Obscurity:** 0 all-time views. Web search found only LOC/getarchive image-reuse listings, no recordings of this specific 1889 arrangement.
+- **Why interesting / caution:** Same caution class as Chilperic Galop (#5) -- an opera-derived arrangement, not an original-for-piano composition, but still promoted on the same precedent (confirmed PD piano-solo edition, genuinely unheard specific print). NOTE: an *unrelated*, much older (1846) "Brigand's March" by Francis H. Brown also exists in other library catalogs (HathiTrust) -- do not conflate the two in any future citation.
+
+---
+
+## Caution case: Crown of Roses Waltz, "Revised Edition" (1889) -- simplified teaching re-arrangement, flagged not promoted
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023791684-crown-of-roses-waltz`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023791684-crown-of-roses-waltz
+- **Arranger:** H. Carmer ("Revised Edition")
+- **Publisher/Year:** New York, S.T. Gordon & Son / Hamilton S. Gordon, copyright 1889 (printed on the music page). The PD status itself is fine (1889, well outside any copyright term).
+- **Why flagged rather than promoted:** Cover is "Pleasant Hours: A Collection of Easy and Instructive Pieces, arranged by H. Carmer," a 16-title teaching anthology sold in multiple instrumentations (Piano/Organ Solo, Four Hands, Violin & Piano, Violin Solo, Flute & Piano, Flute Solo) per title. The music page itself is headed "CROWN OF ROSES WALTZ. REVISED EDITION. Arr'd by H. Carmer" -- i.e. this is a simplified teaching re-arrangement of a pre-existing waltz melody (the title and "Revised Edition" label both imply an earlier original this pass did not track down), not an original-for-piano composition. Same caution class as Clicquot Galop (#4); not promoted pending either tracking down the original or finding a cleaner alternative.
+
+---
+
 ## Candidate considered and rejected
 
 **Arion's carnival march (1888)** — `loc-american-sheet-mus-2025702122-arion-s-carnival-march` (https://archive.org/details/loc-american-sheet-mus-2025702122-arion-s-carnival-march). Despite the perfect-sounding title, this was **dropped** after inspection: page 1 is a "Banjorine: Banjo, Mandolin, Guitar and Piano" publisher's catalog cover (Fairbanks & Cole) that merely *lists* "Arion's Carnival March" among dozens of banjo/guitar/piano-combo arrangements available for purchase — it is not the piece's own title page, and the genre/instrumentation (banjo ensemble, not solo piano) is a mismatch for the project. Page 2 of the scan is also a near-blank sheet showing only ink bleed-through from the facing page — a real scan-quality problem. Flagging this rather than silently omitting it, since it surfaced repeatedly in searches for "carnival march."
@@ -657,8 +802,21 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 | 36 | "Zeta Psi" Galop | 1868 | Louis Davis | loc-historic-sheet-mus-2023788836-zeta-psi-galop | 6 | 0 | Piano solo |
 | 37 | Sparkle Schottische (flag: scan stamped 1896, catalog says 1868) | 1868 | C. T. Lockwood | loc-historic-sheet-mus-2023789474-sparkle-schottische | 6 | 0 | Piano solo |
 | 38 | "Fly Away" Galop, Op. 154 | 1866 | John M. Loretz, Jr. | loc-historic-sheet-mus-2023789484-fly-away-galop | 7 | 0 | Piano solo |
+| 39 | March Scotia | 1889 | Charles Puerner | loc-historic-sheet-mus-2023790015-march-scotia | 6 | 0 | Piano solo |
+| 40 | The Constance Waltz | 1889 | Louisa Morrison | loc-historic-sheet-mus-2023789830-the-constance-waltz | 8 | 0 | Piano solo |
+| 41 | Soldier's Life March | 1889 | Paul Keller | loc-historic-sheet-mus-2023789302-soldier-s-life-march | 5 | 0 | Piano solo |
+| 42 | General Grant's Grand March (flag: multi-edition, orig. 1862) | 1862 | E. Mack | loc-civil-war-sheet-mu-2023782255-general-grant-s-grand-march | 6 | 0 | Piano solo |
+| 43 | Gavotte, Op. 29 No. 4 | 1889 | W. L. Blumenschein | loc-historic-sheet-mus-2023788585-gavotte-op-29-no-4 | 6 | 0 | Piano solo |
+| 44 | Menuett | 1889 | Walter Petzet | loc-historic-sheet-mus-2023789976-menuett | 6 | 0 | Piano solo |
+| 45 | Sonatina | 1889 | Geo. Philipp | loc-historic-sheet-mus-2023789977-sonatina | 5 | 0 | Piano solo |
+| 46 | "Many a Time" Waltz (flag: arrangement) | 1889 | arr. Jas. J. Freeman | loc-historic-sheet-mus-2023788317-many-a-time-waltz | 4 | 0 | Piano solo |
+| 47 | The Brigands March (flag: opera arrangement) | 1889 | arr. Jas. J. Freeman | loc-historic-sheet-mus-2023789900-the-brigands-march | 6 | 0 | Piano solo |
 
-**38 verified candidates** (plus Arion's Carnival March and The Target Galop rejected/flagged as caution cases, and 24+ further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1852-1888 systematic year-by-year sweep).
+**47 verified candidates** (plus Arion's Carnival March, The Target Galop, and Crown of Roses Waltz rejected/flagged as caution cases, and 27+ further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1852-1888 systematic year-by-year sweep plus the 1889+ "year + sheet music" broad-search sweep).
+
+### 2027-01-01 addition (#39-47): "year + sheet music" broad-search sweep begins (1889+)
+
+Per Lewis's instruction, items #39-47 come from a NEW search technique: querying archive.org directly for `<year> sheet music` (via `archive.org/advancedsearch.php`) rather than restricting to the `hessel-digital-library` collection alone. This surfaces items across ALL of archive.org's collections that carry a given year, including new collection prefixes not seen in the earlier sweep (`loc-civil-war-sheet-mu-*`, `loc-baseball-sheet-mus-*`, `musihas-*`/`musbaseball-*` internal page-naming). 1889 was swept as a proof-of-concept for the new technique; 1890 onward (through the ~1923-1928 safely-PD range) remains to be swept in future passes -- see `search-log.csv` for every 1889 item opened, including the rejects.
 
 ### 2027-01-01 addition (#28-38): 1852-1868 sweep, Hessel Digital Library collection
 
