@@ -1,0 +1,78 @@
+{
+  "title": "Vim Galop",
+  "composer": "W. F. Sudds",
+  "publisher": "White, Smith & Co., Boston (Op. 75, plate 4378-5)",
+  "publication_year": 1881,
+  "instrumentation": "piano solo",
+  "form": "Introduction - Galop (with an internal simple repeat, first/second endings) - Legato/contrasting section - closing section; the supplied scan ends at an ordinary barline with an unresolved forward repeat.",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023840097-vim-galop",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023840097-vim-galop",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
+    "pages_used": ["002.jpg", "003.jpg", "004.jpg", "005.jpg"],
+    "pages_excluded": [
+      "001.jpg -- ornate title page (large ornamental 'VIM' lettering, publisher imprint), no music."
+    ],
+    "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023840097-vim-galop/003.jpg"
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1881,
+    "confirmation": "Printed directly on page 002.jpg (p.3 of the score): 'Copyright 1881 by White, Smith & Co.' Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions.'",
+    "confidence": "high"
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data: 0 all-time views for this scan before this transcription.",
+      "General web search for 'Vim Galop' W. F. Sudds -- no recordings, performances, or modern re-engravings found. Sudds himself has a sliver of modern recognition among reed-organ-revival hobbyists (several of his other works are on IMSLP), but 'Vim Galop' specifically was not found catalogued on IMSLP, recorded, or discussed anywhere."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance. Negative/absence finding, not a certainty."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- scans/002.jpg scans/003.jpg scans/004.jpg scans/005.jpg (images downscaled ~84% beforehand to fit Audiveris's 20-megapixel per-sheet limit)",
+    "output_format": "MusicXML (.mxl)",
+    "blanket_low_confidence": "Audiveris's raw OMR read was unusable for 3 of the 4 music pages: page 003 logged 'No target duration for measures, please check time signatures' on EVERY system (systems 1-5, local measures 1-27) plus two staves with 'no recognized header clef'; page 004 CRASHED during its own GRID step (ConcurrentModificationException in GridBuilder) and produced ZERO MusicXML output; page 005 logged the identical blanket 'No target duration' warning on every one of its 5 systems (local measures 1-33). Only page 002 produced a usable export, and even that logged 'Time inconsistency' on 2 measures. This matches this project's own documented triage signal for an unreliable whole-piece OMR read (docs/pipeline-guide.md section 5) -- escalation to an independent AI re-transcription was made immediately, without attempting to patch the raw Audiveris output."
+  },
+
+  "external_review_2027_01_01": {
+    "requested": "Full independent manual re-transcription from the real scans via local Astra (codex exec, model gpt-6.3-astra, -s workspace-write), made immediately rather than attempting to patch Audiveris's largely-unusable raw OMR output (see omr.blanket_low_confidence above) -- page 004 produced no OMR output at all.",
+    "delivered": "A complete, well-documented, rebuildable kit (run.py + score.txt + requirements.txt + README.md + provenance.json + SHA256SUMS) covering all 144 written measures (numbered 0-143) across the 20 printed systems on the 4 scanned pages, plus a written MIDI (transcription.mid, every bar once including both endings in succession) and a repeat-expanded MIDI (transcription-expanded.mid).",
+    "verification": [
+      "Rebuild reproduced byte-identical output: fresh venv, installed requirements.txt, ran `python run.py` and `python run.py --verify`, and `sha256sum`-confirmed all 8 delivered files (README.md, provenance.json, requirements.txt, run.py, score.txt, transcription.mid, transcription-expanded.mid, vim-galop-combined.musicxml) matched the kit's own SHA256SUMS exactly.",
+      "Spot-checked the single highest-value claim (the piece's key-signature scheme) directly against the real scan images, not the kit's own description: confirmed no sharp/flat accidentals at the clefs of scan 004 (printed page 5) systems 1-2 (claimed C major, measures 75-90) via a zoomed crop, and confirmed a 1-sharp key signature at the clefs of scan 002 (printed page 3) systems 4-5 (claimed G major, measures 26-41) via direct visual inspection. Both checks matched the kit's claims.",
+      "Independently confirmed the first/second-ending repeat location: visually observed the '1.'/'2.' volta brackets at the bottom of scan 003 (printed page 4), matching the kit's own claim of the repeat ending there (measures 73/74).",
+      "Ran this project's own check_measure_durations.py, timing_check.py, score_check.py, and zero_note_scan.py against the combined MusicXML. All flags found (4 duration-check measures: 0, 8, 9, 127; score_check 'short':4/'early_voice':8/'open_repeat':1; zero_note_scan flags on measures 0, 9, 57, 127) were cross-checked against the kit's own README and confirmed to be EXPLAINED, intentional short/pickup measures or a single-hand printed rest, not unexplained defects -- e.g. measures 0 and 9 are both documented 1-eighth-note pickups (0.5ql of a 2/4 measure), measure 8 is a documented 3-eighth-note closing bar (1.5ql), measure 127 is the documented short opening bar of a new, intentionally-left-unresolved forward repeat sign, and measure 57's bass is a documented full-measure printed rest.",
+      "ocr/count.py (geometric bar-counting from raw scan pixels) could not process these scans ('check staff grouping manually', 9 complete staves detected on scan 002 vs its expected pairing) -- this is a documented known limitation of that tool, not investigated further; system/measure boundaries rely on the kit's own manual count plus the structural/byte-level checks above, not an independent geometric recount.",
+      "Byte-level MIDI sanity check: parsed both transcription.mid and transcription-expanded.mid with mido directly -- both are type-1, first note-on event at tick 0 (no spurious silent lead-in), reported durations (106.12s / 129.38s) match the kit's own stated playback lengths."
+    ],
+    "outcome": "ACCEPTED. All verification steps passed: reproducible rebuild, scan-confirmed key signatures, scan-confirmed repeat-ending location, and every automated-check flag traced to an explained, intentional feature of the printed score rather than an unresolved defect.",
+    "lesson_for_this_project": "Audiveris can fail so completely on one page (here, page 004: a hard crash producing zero output) that there's no 'raw OMR output' left to even evaluate for blanket-low-confidence -- when even ONE music page produces zero usable export, that alone is sufficient grounds to escalate the whole piece immediately, without first trying to combine whatever partial pages DID export."
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run",
+    "method": "Audiveris OMR was attempted first but unusable (see omr.blanket_low_confidence); escalated immediately to a full independent manual re-transcription (local Astra/codex exec) rather than attempting to patch partial/blanket-failed OMR output. Verified the delivered kit per docs/pipeline-guide.md section 5: fresh-venv rebuild with sha256 match, scan spot-check of the key-signature scheme and the first/second-ending repeat location, and this project's own check_measure_durations.py/timing_check.py/score_check.py/zero_note_scan.py run against the final combined MusicXML with every flag traced to an explained feature.",
+    "key_and_time_signature": "2/4 throughout (confirmed at multiple systems against the scan). C major (no accidentals) for measures 0-25, modulating to G major (1 sharp, confirmed directly against the scan at scan 002/printed-page-3 systems 4-5) at measure 26, returning to C major (confirmed: no accidentals, scan 004/printed-page-5 systems 1-2) at measure 75, then to F major (1 flat) at measure 91 through the end of the supplied scan (measure 143).",
+    "corrections_made": [
+      "None beyond what Astra's kit itself already represents -- this was a from-scratch manual re-transcription, not a patch to a prior combine script."
+    ],
+    "known_uncertain_spots": {
+      "unresolved_forward_repeat": "The scanned edition's final system (page 6/scan 005) ends at an ordinary barline after measure 143, with a forward repeat sign opened at measure 127 left unclosed -- no final double bar, 'Fine', or D.C./Coda instruction appears anywhere on the supplied scans. Both transcription.mid and transcription-expanded.mid play the measures 111-143 passage once, straight through, rather than inventing a closing repeat or coda. This is a genuine limitation of the source scan as digitized (not a transcription error) and is disclosed here rather than guessed at.",
+      "low_confidence_accidentals": "Measures 101 and 142 (a closely-spaced, smudged treble chord) are the kit's own lowest-confidence reading: entered as F4-G#4-D5 at measure 101 and F#4-G4-D5 at measure 142, on the visual judgment that the sharp sits at a different height in each case, though the two phrases are otherwise parallel and may have been intended to agree.",
+      "uncertain_rhythm_flags": "Measures 100 and 141 (final D4 of a descending figure) lack a clearly legible rhythm flag in the print; the kit resolved both as an eighth note following the rhythm of the parallel measure 108, not a confirmed reading of the original engraving.",
+      "several_ink_legibility_notes": "The kit's own README documents additional lower-confidence readings across measures 1-8, 10-25/75-90, 26-41/58-68, 42-57, 67-74, 95-103/136-143, 107-110, and 111-126 -- mostly inner-voice notes in dense chordal textures or faint slur/pedal markings -- carried forward verbatim rather than re-summarized here; see external-review/astra-kit/README.md for the full per-passage detail."
+    },
+    "not_done": [
+      "No second independent OMR/AI pass was run for cross-checking beyond the single Astra re-transcription (Audiveris's own output was not usable as a second opinion for 3 of 4 pages).",
+      "ocr/count.py's geometric bar-counting could not run on these scans (see external_review_2027_01_01.verification above) -- system/measure boundaries were not independently recounted pixel-by-pixel.",
+      "Not every individual note was independently re-verified by this reviewer against the scan beyond the key-signature and repeat-ending spot-checks described above -- the remainder relies on Astra's own documented editorial judgment calls, carried forward honestly in known_uncertain_spots."
+    ]
+  }
+}

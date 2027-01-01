@@ -1,0 +1,106 @@
+{
+  "title": "Vim Galop, Op. 75",
+  "composer": "W. F. Sudds",
+  "edition": "White, Smith & Co., Boston, 1881, plate 4378-5",
+  "source_pages": [
+    {
+      "file": "scans/002.jpg",
+      "printed_page": 3,
+      "sha256": "61d67faee113e37e7ac71b4a13142d0b89f118fea832900324993fb2e8039ae9",
+      "system_starts": [
+        0,
+        9,
+        18,
+        26,
+        34
+      ]
+    },
+    {
+      "file": "scans/003.jpg",
+      "printed_page": 4,
+      "sha256": "26a48e16d5d65e28556a1d0d853022f7f2ed39cac5ad7c831c387d2103a7f211",
+      "system_starts": [
+        42,
+        49,
+        56,
+        62,
+        69
+      ]
+    },
+    {
+      "file": "scans/004.jpg",
+      "printed_page": 5,
+      "sha256": "3328fd8229e12bf782f3df59bcccddb176103fb1543b176510053a1813c55649",
+      "system_starts": [
+        75,
+        82,
+        89,
+        95,
+        103
+      ]
+    },
+    {
+      "file": "scans/005.jpg",
+      "printed_page": 6,
+      "sha256": "25fcfe3047494fef14b7e4e575e3f2526ca0eef70c8dc30047bcef389fffa6ae",
+      "system_starts": [
+        111,
+        118,
+        125,
+        131,
+        137
+      ]
+    }
+  ],
+  "method": "Independent manual visual reading of the four supplied scans by an AI assistant. System and detail enlargements inspected. Both staves entered in score.txt. No Audiveris notes or exports used. Deterministic MusicXML and MIDI generation.",
+  "scope": "Printed pages 3–6 only. Last barline ordinary. No continuation supplied or reconstructed.",
+  "measure_numbers": [
+    0,
+    143
+  ],
+  "short_measures_in_sixteenths": {
+    "0": 2,
+    "8": 6,
+    "9": 2,
+    "127": 2
+  },
+  "meter": "2/4 throughout, restated at 9",
+  "fifths_by_measure": {
+    "0": 0,
+    "26": 1,
+    "75": 0,
+    "91": -1
+  },
+  "repeat": {
+    "start": 42,
+    "first_ending": 73,
+    "second_ending": 74,
+    "unpaired_forward": 127
+  },
+  "written_order": "0–143",
+  "expanded_order": "0–73, 42–72, 74–143",
+  "tempo_quarter_bpm_editorial": 160,
+  "midi": {
+    "transcription.mid": {
+      "measure_visits": 144,
+      "quarter_notes": 283.0,
+      "attacks": 1623,
+      "ticks": 135840,
+      "duration_seconds": 106.125
+    },
+    "transcription-expanded.mid": {
+      "measure_visits": 175,
+      "quarter_notes": 345.0,
+      "attacks": 2001,
+      "ticks": 165600,
+      "duration_seconds": 129.375
+    }
+  },
+  "manual_data_sha256": "ba46c1ea8063fcc2de6dbf1cd64da3eb1697ff15ee4de5f3360159a457e15180",
+  "editorial_notes": "README.md",
+  "outputs": {
+    "vim-galop-combined.musicxml": "e4ef14b7335393bc525571729840e3c9b13fb481e49b3582587355671bcd181c",
+    "transcription.mid": "915b6fafd87ce918d7a19f97bc64787cdb742704ea822b9423839c3aeb19d79b",
+    "transcription-expanded.mid": "d39039c4390760a24b16b8ff09eca1a5f86777b1bc680638e92b21f8f533679c"
+  }
+}
