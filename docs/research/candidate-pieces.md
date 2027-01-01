@@ -117,18 +117,20 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 7. Key West march [and] Madge's polka (1883) — flag: accompaniment arrangement
+## 7. Key West march [and] Madge's polka (1883) — ⭐ TRANSCRIBED (see interpretations/key-west-march/ and interpretations/madges-polka/)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023850520-key-west-march-and-madge-s-polka`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023850520-key-west-march-and-madge-s-polka
 - **Composer:** Sep. Winner
 - **Publisher/Year:** Philadelphia, Sep. Winner & Son, dated "12.18.83" (Dec 1883) at foot of page
 - **PD status:** Unambiguous.
-- **Instrumentation:** Piano part is headed **"Accomp: for Violin, Flute, and Small Orchestra"** — i.e., this is the piano-conductor/accompaniment reduction for a small-orchestra march, not a freestanding piano solo. The piano line is complete and playable alone, but it was designed as accompaniment.
-- **Pages:** 5
-- **Scan quality:** Good — clear engraving, readable; page 1 is actually a Sep. Winner & Son publisher's catalog/advertisement page (violin & piano duets) with a handwritten marginal note pointing to "Madge's Polka," and the real "Key West March" title+music is on page 2. Worth noting the unusual cover-page situation for anyone prepping the scan for OMR (crop/skip page 1 or treat as front matter).
-- **Obscurity:** 0 all-time views.
-- **Why interesting:** Sep. Winner is a recognizable 19th-century American popular-song figure (he wrote "Ten Little Indians" and arranged "Listen to the Mockingbird" among others) — a "known name, unknown piece" case matching the brief's "well-recognized old tunes" angle, albeit via the composer's fame rather than the tune's.
+- **Instrumentation:** Each piano part (Key West March, page 002; Madge's Polka, page 004) is headed **"Accomp: for Violin, Flute, and Small Orchestra"**, but is itself a complete, self-contained two-hand piano score that plays start to finish with nothing missing — the heading describes a SEPARATE optional violin/flute accompaniment part (page 003) for an ensemble performance, not a reduction the piano part depends on. Transcribed 2027-01-01 as piano solo, per the project's existing pattern of transcribing the piano part and noting (not transcribing) an ad-lib ensemble part; this reverses this entry's original "edition trap" framing, which conflated "has an optional ensemble part" with "is itself a reduction."
+- **Pages:** 4 (corrected from "5" — archive.org's own file listing for this ID has 001.jpg–004.jpg only).
+- **Two pieces in one scan:** This item bundles two complete, independent compositions (different keys, meters, and material) rather than one multi-movement work. Shipped as TWO separate catalog entries — see each piece's `provenance.json` `bundling_note` for the full reasoning.
+- **Scan quality:** Good — clear engraving, readable; page 1 is a Sep. Winner & Son publisher's catalog/advertisement page ("First Class Duets" for violin & piano) with a handwritten marginal note pointing to "Madge's Polka," not a dedicated cover for either piece; the real "Key West March" title+music is on page 2, "Madge's Polka" on page 4, and a shared violin/flute accompaniment part for both pieces is on page 3.
+- **Obscurity:** 0 all-time views. No existing transcription, recording, or modern edition found for either piece.
+- **Why interesting:** Sep. Winner is a recognizable 19th-century American popular-song figure (best known, under a pseudonym, as the author of "Listen to the Mocking Bird") — a "known name, unknown piece" case matching the brief's "well-recognized old tunes" angle, albeit via the composer's fame rather than the tune's.
+- **Transcription note (2027-01-01):** Key West March's Audiveris OMR read showed blanket "no target duration" warnings across every system; Madge's Polka showed no blanket log warning but still failed this project's own duration-balance check on 65% of its measures. Both escalated to independent manual re-transcription (Astra/codex exec) rather than patched. See each piece's `provenance.json` for the full accounting.
 
 ---
 
