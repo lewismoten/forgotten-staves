@@ -55,6 +55,7 @@ Writes interpretations/magic-polka/magic-polka-combined.musicxml and
 interpretations/magic-polka/transcription.mid
 """
 import copy
+from fractions import Fraction
 from pathlib import Path
 
 import music21 as m21
@@ -88,6 +89,69 @@ def load_section(path):
     else:
         treble, bass = parts[1], parts[0]
     return treble, bass
+
+
+def realize_grace_notes_for_midi(score, steal=Fraction(1, 8)):
+    """Give every unrealized grace note (quarterLength 0) a real, short
+    MIDI duration before export -- music21's plain score.write("midi")
+    does NOT realize grace notes: it emits a note-on for a 0-duration
+    note but never emits a matching note-off (confirmed directly by
+    reproducing it in a standalone test and by tracing the raw MIDI
+    byte stream). The very first note-on with no note-off then
+    desyncs this project's FIFO note-on/off pairing (and any other
+    simple MIDI player doing the same) for every later note of that
+    same pitch for the rest of the piece -- this is the actual root
+    cause of magic-polka's "4 unclosed + 22 long notes" failure in
+    ocr/midi_integrity_check.py, not a tie-chain problem (this piece's
+    bass part has no unresolved ties at all; see combine script
+    history/provenance.json).
+
+    Every grace note in this piece sits at the SAME offset as the
+    "main" note/chord it's written against (a standard acciaccatura,
+    crushed right up against the beat it precedes). Realize it by
+    giving the grace note a short real duration at that same offset,
+    then push the co-located main note/chord's own start later by
+    that same amount while shortening it so its END time is
+    unchanged -- this borrows time from the note it's attached to
+    (not the preceding note), stays entirely within one measure (no
+    cross-measure element movement needed), and leaves every other
+    note in the measure untouched since their offsets are already
+    explicit/fixed.
+
+    Mutates `score` in place -- call this on a MIDI-only deep copy,
+    never on the score that gets written as the displayed MusicXML,
+    so OSMD still renders the real notated grace note.
+    """
+    for part in score.parts:
+        for m in part.getElementsByClass("Measure"):
+            # Operate on the measure's OWN direct elements (not a
+            # .flatten() copy) -- mutating an element's .offset after
+            # obtaining it from .flatten() does not reliably propagate
+            # back to the real nested stream music21 actually exports
+            # from (confirmed directly: an earlier version of this fix
+            # mutated offsets on flattened elements and the exported
+            # MIDI showed the "main" note never actually moved).
+            containers = list(m.voices) if m.voices else [m]
+            for container in containers:
+                elements = list(container.notesAndRests)
+                graces = [n for n in elements if getattr(n.duration, "isGrace", False)]
+                for g in graces:
+                    main_notes = [
+                        n for n in elements
+                        if n is not g and n.offset == g.offset
+                    ]
+                    if not main_notes:
+                        raise ValueError(
+                            f"grace note at measure {m.number} offset {g.offset} "
+                            "has no co-located main note to borrow time from"
+                        )
+                    amount = steal
+                    for main in main_notes:
+                        amount = min(amount, main.duration.quarterLength / 2)
+                    g.duration = m21.duration.Duration(amount)
+                    for main in main_notes:
+                        main.duration.quarterLength -= amount
+                        container.setElementOffset(main, main.offset + amount)
 
 
 def main():
@@ -138,6 +202,7 @@ def main():
     # objects on a deep copy to get a genuine single-pass MIDI, matching
     # the un-expanded visual MusicXML above (repeat signs render once).
     straight = copy.deepcopy(combined)
+    realize_grace_notes_for_midi(straight)
     for p in straight.parts:
         for m in p.getElementsByClass("Measure"):
             if isinstance(m.leftBarline, m21.bar.Repeat):
@@ -152,6 +217,7 @@ def main():
     # Also a repeats-EXPANDED MIDI for comparison/sanity (not shipped as
     # the primary file -- see provenance.json for which one plays).
     expanded = combined.expandRepeats()
+    realize_grace_notes_for_midi(expanded)
     out_mid_exp = PIECE_DIR / "transcription-repeats-expanded.mid"
     expanded.write("midi", fp=str(out_mid_exp))
     print(f"Wrote {out_mid_exp}")

@@ -19,15 +19,15 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pf14be532eaaf368832924dec4f87e781">
+    <score-part id="Peb61800aa5722ef7fa0a596f69c6d646">
       <part-name>Piano (treble)</part-name>
     </score-part>
-    <score-part id="Pf694ab1a73c2f4fecab3df52ae79e835">
+    <score-part id="P448ab9442d934b967b9fa37148825658">
       <part-name>Piano (bass)</part-name>
     </score-part>
   </part-list>
   <!--=========================== Part 1 ===========================-->
-  <part id="Pf14be532eaaf368832924dec4f87e781">
+  <part id="Peb61800aa5722ef7fa0a596f69c6d646">
     <!--========================= Measure 1 ==========================-->
     <measure implicit="no" number="1" width="150">
       <print>
@@ -8708,7 +8708,7 @@
     </measure>
   </part>
   <!--=========================== Part 2 ===========================-->
-  <part id="Pf694ab1a73c2f4fecab3df52ae79e835">
+  <part id="P448ab9442d934b967b9fa37148825658">
     <!--========================= Measure 1 ==========================-->
     <measure implicit="no" number="1" width="150">
       <print>
