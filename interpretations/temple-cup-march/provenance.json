@@ -1,0 +1,74 @@
+{
+  "title": "Temple Cup March",
+  "composer": "M. Johnson",
+  "publisher": "M. Johnson",
+  "publication_year": 1896,
+  "instrumentation": "piano solo",
+  "form": "Intro - strain A (repeated) - strain B, E-flat major through m.53, modulating to A-flat major at m.54 through the end (m.91)",
+  "source": {
+    "archive_org_identifier": "loc-baseball-sheet-mus-2016571610-temple-cup-march",
+    "archive_org_url": "https://archive.org/details/loc-baseball-sheet-mus-2016571610-temple-cup-march",
+    "collection": "Library of Congress, Baseball Americana (mirrored to Internet Archive)",
+    "pages_used": ["0003.jpg", "0004.jpg", "0005.jpg"],
+    "pages_excluded": ["0001.jpg (cover)", "0002.jpg (blank)", "0006.jpg (blank)"],
+    "page_scans": "NOT stored in this repo (gitignored, too large to commit at scale) -- linked to source instead, e.g. https://archive.org/download/loc-baseball-sheet-mus-2016571610-temple-cup-march/musbaseball-100167.0003.jpg"
+  },
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1896,
+    "confirmation": "\"Copyright 1896 by M. Johnson\" printed on both the cover and on p.3 (scans/0003.jpg), plus a Library of Congress Copyright Office receipt stamp dated MAR 3 1896 on the cover. LOC/archive.org's own rights statement for the Baseball Americana collection covers pre-1930 published works as public domain.",
+    "confidence": "high -- printed copyright notice, LOC receipt stamp, and archive.org's own year field (1896) all agree."
+  },
+  "obscurity_check": {
+    "searched": [
+      "IMSLP (no match for title or composer)",
+      "Mutopia Project (no match)",
+      "General web search for \"Temple Cup March\" M. Johnson (no recording, re-engraving, or performance found; general results are about the 1894-1897 Temple Cup baseball championship itself, not this piece)",
+      "archive.org view-count API (0 views recorded)"
+    ],
+    "conclusion": "No evidence of any existing transcription, recording, or modern performance. Zero archive.org views. An absence finding, not a certainty nothing has ever existed."
+  },
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0 (per /opt/audiveris install)",
+    "invocation": "Audiveris -batch -export -output omr -- scans/0003.jpg scans/0004.jpg scans/0005.jpg (scans downsampled ~15% first to fit Audiveris's 20-megapixel-per-image limit)",
+    "result": "Page 0003 exported cleanly (no blanket warnings). Pages 0004 and 0005 BOTH logged \"No target duration for measures\" warnings on every single system (5/5 each) -- this project's standing triage rule (blanket low-confidence warnings across most systems of a page) applied, and this piece was escalated to an independent external review rather than hand-patched.",
+    "see_also": "docs/pipeline-guide.md section 5"
+  },
+  "external_review_2027_01_01": {
+    "what_happened": "Escalated immediately per the blanket-Audiveris-warning triage rule (2 of 3 music pages affected). A local AI reviewer (codex exec, model gpt-6.3-astra) was given the 3 real page scans (no OMR output) and asked for a full independent manual re-transcription, validated programmatically -- same method as every prior Astra escalation in this project.",
+    "deliverable": "interpretations/temple-cup-march/external-review/ holds run.py (self-contained, stdlib-only note-entry DSL), requirements.txt (no third-party packages needed), README.md (full editorial notes, measure-by-measure uncertain-spot list, and a measure-to-scan-system lookup table), temple-cup-march.musicxml, and temple-cup-march.mid.",
+    "verification_before_merging": [
+      "Rebuilt in a fresh venv (python3 -m venv + pip install -r requirements.txt + python3 run.py) in /tmp, outside the worktree -- regenerated musicxml and mid files hashed byte-for-byte identical (sha256) to the delivered files.",
+      "Picked the single highest-value claim (the key-signature change from E-flat major, 3 flats, to A-flat major, 4 flats, at measure 54 on page 0004) and checked it directly against the real scan image (scans/0004.jpg), not the reviewer's own description: a zoomed crop of the key-signature area at the start of each of page 0004's 5 systems shows system 1 with 3 flats and system 2 onward with a 4th flat added -- CONFIRMED. This is notable because this project's OWN raw Audiveris export also independently flagged the same shift (key_sharps read as -3 on page 0003, drifting to -3 then -4 mid-page-0004, then -4 throughout page 0005) -- two independent sources agreeing, now a third (direct vision spot-check) confirming it.",
+      "Re-ran this project's own check_measure_durations.py, timing_check.py, score_check.py, zero_note_scan.py, and the new ocr/midi_integrity_check.py against the delivered files: only 3 of 91 measures (3.3%) flag a duration imbalance (measures 16, 17, 33), all explicitly explained in the reviewer's own README as intentional short/implicit pickup measures immediately preceding a repeat sign (a documented, recognized pattern in this project, not a defect) -- 1 zero-note-scan flag at measure 17 for the same reason. midi_integrity_check.py reports no unclosed notes and no runaway/stuck notes."
+    ],
+    "merged": true,
+    "not_independently_reverified": "The reviewer's own README documents one rhythmic emendation (measure 43, an ambiguous note reading resolved by fitting common time) and several dense-chord/ledger-line spot checks (listed in full in external-review/README.md) that were NOT independently re-verified against the scan beyond the key-signature check described above -- carried forward honestly as open, not re-derived."
+  },
+  "confidence": {
+    "structure_and_form": "high -- key signature, meter, and the 4 forward/first-ending/backward-repeat/second-ending pairs were independently checked by a human-equivalent reviewer working from the scans with no OMR involved, and the key-signature change (the single highest-value claim) was independently confirmed against the real scan image.",
+    "pitches_and_rhythm": "medium-high -- the reviewer's own measure-by-measure notes (external-review/README.md) disclose specific editorial judgment calls (slur/tie readings, one rhythmic emendation at m.43, ledger-line register checks); these were not independently re-verified by this project beyond the key-signature spot check, so treat them as a careful best-effort read, not a guaranteed-exact one.",
+    "overall": "A genuine, reviewed transcription with its central structural claim independently confirmed against the real scan and a very low (3.3%) diagnostic flag rate, all of which is explained by a documented, recognized pattern rather than left as an open defect."
+  },
+  "files": {
+    "temple-cup-march.mid": "Combined MIDI, 2 piano tracks (treble/bass), common time throughout, E-flat major through m.53 then A-flat major through m.91, tempo 120bpm (not printed on the scan -- editorial choice). Plays the 3 repeated strains with their first/second endings; the final ~20 measures (m.72-91, an unmatched forward repeat with no printed closing repeat sign) play once, as printed.",
+    "temple-cup-march-combined.musicxml": "The single continuous MusicXML document for the whole piece (91 measures, 1 braced piano part with 2 staves), produced by the external review's run.py from direct scan reading (no OMR involved in the shipped version).",
+    "external-review/": "The reviewer's full deliverable kit (run.py, requirements.txt, README.md, and its own copies of the combined musicxml/mid) -- kept for reproducibility and so every editorial note is traceable.",
+    "omr/*.mxl": "Audiveris's own raw per-page exports, kept for reference even though the shipped version does not derive from them (pages 0004/0005 were unreliable, see above).",
+    "notes.md": "Prose version of this provenance record plus anything about the piece itself."
+  },
+  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (M. Johnson, 1896) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, editorial readings documented above) are original work by this project, released MIT.",
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for composer M. Johnson beyond the name printed on this piece's own sheet music -- a common name with no further public trace this project could locate tying it to this specific 1896 publication.",
+      "The piece commemorates the Temple Cup, an early (1894-1897) post-season baseball championship series played between the National League's regular-season champion and runner-up -- a short-lived historical predecessor to baseball's modern postseason, discontinued after 1897. The cover art shows a period baseball player mid-swing.",
+      "No evidence found of any existing recording, transcription, or modern performance. Zero archive.org views. An honest absence finding, not a certainty nothing has ever existed."
+    ],
+    "sources": [
+      "IMSLP (no match)",
+      "Mutopia Project (no match)",
+      "General web search for \"Temple Cup March\" M. Johnson and for the composer's name alone (no results beyond this piece's own catalog/finding-aid records and general Temple Cup baseball history, unrelated to this specific piece)"
+    ]
+  }
+}

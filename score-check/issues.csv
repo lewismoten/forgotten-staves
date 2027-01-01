@@ -1,0 +1,11 @@
+severity,code,number,part,detail
+info,short,16,P1,3 < 4
+review,early_voice,16,P1,"('1', '1') ends at 3 of 4"
+review,early_voice,16,P1,"('2', '5') ends at 3 of 4"
+info,short,17,P1,1 < 4
+review,early_voice,17,P1,"('1', '1') ends at 1 of 4"
+review,early_voice,17,P1,"('2', '5') ends at 1 of 4"
+info,short,33,P1,3 < 4
+review,early_voice,33,P1,"('1', '1') ends at 3 of 4"
+review,early_voice,33,P1,"('2', '5') ends at 3 of 4"
+review,open_repeat,,P1,No closing repeat
