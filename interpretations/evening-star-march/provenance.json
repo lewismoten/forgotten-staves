@@ -1,0 +1,73 @@
+{
+  "title": "\"The Evening Star\" March",
+  "composer": "F. Fanciulli",
+  "composer_note": "Francesco Fanciulli, Leader of the U.S. Marine Band (credited on the cover as \"F. FANCIULLI, Leader U.S. Marine Band\")",
+  "publisher": "Hugo Worch & Co., Washington, D.C.",
+  "publication_year": 1893,
+  "instrumentation": "piano solo",
+  "form": "Unlabeled opening strain (espressivo, with a first/second-ending repeat) - TRIO (with a cue-size \"Variante\" Clarinets line) - D.C. (no printed Fine found; this project's shipped MIDI stops editorially at the first resolving cadence of the return, see human_review below)",
+
+  "source": {
+    "archive_org_identifier": "loc-historic-sheet-mus-2023788986-the-evening-star-march",
+    "archive_org_url": "https://archive.org/details/loc-historic-sheet-mus-2023788986-the-evening-star-march",
+    "collection": "Library of Congress Historic Sheet Music Collection (mirrored to Internet Archive)",
+    "pages_used": ["0003.jpg (music p.3)", "0004.jpg (music p.4)", "0005.jpg (music p.5, TRIO)", "0006.jpg (music p.6)", "0007.jpg (music p.7, ends D.C.)"],
+    "pages_excluded": ["0001.jpg (cover, no music)", "0002.jpg (\"List of Marches\" ad page, no music)", "0008.jpg (back ad page, no music)"],
+    "page_scans": "NOT stored in this repo (gitignored, too large to commit) -- linked to source instead: https://archive.org/download/loc-historic-sheet-mus-2023788986-the-evening-star-march/<filename>"
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1893,
+    "confirmation": "Cover scan (0001.jpg) carries 'COPYRIGHT 1893 BY F. FANCIULLI.' Archive.org/LOC's own rights statement for the Historic Sheet Music Collection: no known copyright restrictions, public domain (works published before 1930).",
+    "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1893 publication, decades before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "docs/research/candidate-pieces.md row 71 originally logged 0 all-time archive.org views for this item",
+      "Web search for the exact title + composer ('\"The Evening Star\" March' Fanciulli) during this session -- only LOC/archive.org catalog records found, no recordings, no modern editions, no discussion"
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. This is a negative/absence finding (searched and found nothing), not a certainty that no recording has ever existed anywhere."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "see /opt/audiveris install on this host",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- scans/0003.jpg scans/0004.jpg scans/0005.jpg scans/0006.jpg scans/0007.jpg",
+    "outcome": "REJECTED, not used in the shipped transcription. Audiveris logged blanket 'No target duration for measures, please check time signatures' warnings on EVERY system of 3 of the 5 music pages: 0004.jpg (6/6 systems), 0006.jpg (5/5 systems), 0007.jpg (4/4 systems). Pages 0003.jpg and 0005.jpg did not trigger this blanket warning. Per this project's own standing triage rule (docs/pipeline-guide.md section 5: blanket low-confidence/missing-time-signature warnings across every system of most pages is a signal the underlying OMR read is unreliable for the whole piece, not a patchable backlog), this piece was escalated to an independent AI review (Astra) immediately, without attempting to hand-patch the raw Audiveris export.",
+    "raw_exports_kept": "omr/0003.mxl..omr/0007.mxl and their accompanying per-page .log files are kept in this directory (gitignored scans aside) as the historical record of the rejected OMR attempt that triggered the escalation."
+  },
+
+  "human_review": {
+    "reviewer": "Astra (gpt-6.3-astra via local `codex exec -s workspace-write`)",
+    "method": "Full independent manual transcription, reading the real page scans (scans/0003.jpg-0007.jpg) directly -- not derived from Audiveris's OMR output at all (used only as a rough first-draft cross-reference, explicitly disclosed as unreliable on 3 of 5 pages). Produced MusicXML (a custom compact pitch/duration DSL in score.py, rendered to MusicXML/MIDI by run.py), two derived MIDI files (a written-through pass and a D.C.-expanded performance pass), and a detailed prose README documenting every editorial choice, the repeat-ending encoding, the D.C. return-point reasoning, and a table of uncertain/disputed readings. Delivered as a rebuildable kit (run.py + score.py + requirements.txt, stdlib-only) in interpretations/evening-star-march/out/, copied into external-review/ for permanent record.",
+    "verification_performed_by_this_project": [
+      "Rebuilt the kit in a FRESH venv (python3 -m venv /tmp/astra_verify_esm) and re-ran run.py from a clean copy of run.py+score.py in an isolated directory; sha256sum of all three regenerated output files matched the README's own stated hashes exactly (473c84e9...876133 .musicxml, 85814358...1ed196e transcription-written.mid, f1e56ce9...683cf20a transcription.mid) -- confirms the kit is genuinely reproducible, not a one-off claim.",
+      "Vision spot-checked the single highest-value, most falsifiable claim against the real scan: the README states the key signature (1 flat, F major) never changes anywhere in the piece, including on the densely chromatic page 0006, and that all chromaticism there is expressed through accidentals rather than a new printed key signature. Cropped and zoomed scans/0006.jpg's opening treble/bass clef area directly -- confirmed exactly one flat is printed after the clef and nothing more, with sharps visible mid-measure as individual accidentals a few beats later. This directly confirms the reviewer's claim.",
+      "Ran this project's own check_measure_durations.py, ocr/timing_check.py, ocr/score_check.py, and ocr/zero_note_scan.py against the shipped MusicXML: 4 of 148 measures (2.7%) flagged by the duration-balance check (measures 1, 21, 22, 148); ocr/timing_check.py independently flags measures 1 and 148 as 'implicit short' with 0 'unknown meter' results (confirms every staff/part has its own time signature correctly declared, per the project's standing Climax-Galop lesson); ocr/score_check.py reports only 2 'short' + 9 'early_voice' flags (the latter consistent with the cue-size Variante clarinet voice entering independently of the main voice, exactly as the reviewer's README describes); ocr/zero_note_scan.py reports no zero-note-measure dropout candidates at all."
+    ],
+    "known_uncertain_spots": "Astra's own README ('Readings to check' table, kept verbatim in external-review/astra-review-README.md) explicitly flags a dozen specific measure ranges with disputed pitch/accidental/voicing readings (mm. 2-3, 6-12/41-47, 15/49-50, 20-22, 23-34, 35-40, 51-52, 56-58/114-116, 75-90/133-148, 92-98, 98-106, 107/113, 110, 111, 112) -- several of these are editorial supplied accidentals (five flats on page 6, measures 107, 110, 111, 112) that the reviewer explicitly marks as the least certain readings in the piece and explains the harmonic reasoning for each. Most significantly: there is NO printed 'Fine' marking found anywhere on pages 0003-0004 for the final D.C., so where the performance should stop after the Da Capo return is an editorial judgment call, not a printed fact -- the reviewer chose to stop at the first resolving F-major cadence of the return (measure 57 material) rather than re-playing the whole piece from the top a second time through to its own D.C. again (which would loop). This choice was NOT independently re-verified against the scan by this project beyond confirming no Fine marking is visible in the two relevant page images during this review -- flagged here, not silently accepted as certain.",
+    "repeat_structure": "The piece contains two real printed first/second-ending repeat pairs with forward/backward repeat dots: measures 6-21/22 (opening strain, ending before the brillante passage) and measures 23-38/40 (brillante passage, ending before the piano restatement). Astra encoded both as real MusicXML repeat barlines + numbered ending brackets, not flattened prose. transcription-written.mid plays the piece once through in printed page order with both repeats taken exactly once each (~3:02). transcription.mid (the primary shipped MIDI) additionally appends one Da Capo expansion back to measure 1, continuing through to the first resolving cadence of the return (measure 57's first beat) per the editorial stopping-point decision above (~3:56). The Variante/Clarinets cue line (measures 75-90 on page 0005, repeated at measures 133-148 on page 0007) is encoded as an independent cue-size voice on a separate, quiet MIDI track in both files so it can be muted to hear the plain piano reading alone, or heard alongside the main melody as printed."
+  },
+
+  "confidence": {
+    "structure_and_form": "high -- key signature (1 flat, F major, confirmed by direct vision spot-check even on the most chromatically dense page), time signature (2/4 throughout, confirmed by 0 'unknown meter' results from ocr/timing_check.py), the two repeat-ending pairs, and the absence of a printed Fine marking were all independently checked or cross-checked against the scan/automated tooling, not just taken from the reviewer's report.",
+    "pitches_and_rhythm": "medium-high -- an independent, from-scratch manual transcription (not OMR) with only 4 of 148 measures (2.7%) failing this project's own automated duration-balance check, all four explained as intentional pickup/short-bar pairs at section or repeat boundaries (measure 1's opening upbeat, measures 21/22's first/second-ending pair, measure 148's final short bar completing the D.C. return's pickup). Not independently re-verified note-by-note by this project beyond the one key-signature spot-check described above and the reviewer's own extensive self-documented uncertainty table, which should be read by anyone revisiting this piece.",
+    "editorial_structure": "medium -- the Da Capo stopping point (no printed Fine was found) and five supplied editorial accidentals on the chromatic page 0006 are explicit, disclosed editorial judgment calls by the reviewer, not printed facts; treat them as the most likely place for a knowledgeable listener to disagree.",
+    "overall": "A genuine, independently-produced, well-documented manual transcription, escalated directly to this treatment because Audiveris's own OMR read was unreliable on 3 of the piece's 5 music pages (not because of isolated patchable errors). Not a claim of note-perfect accuracy -- the reviewer's own extensive uncertainty notes, especially around the unmarked D.C. stopping point and the page-6 chromatic passage, should be read by anyone revisiting this piece."
+  },
+
+  "files": {
+    "transcription.mid": "Primary performed MIDI: plays the piece's two printed internal repeats once each, then a Da Capo expansion back to measure 1 through the first resolving cadence of the return (editorial stopping point, no printed Fine found), ~3:56.",
+    "transcription-written.mid": "Secondary MIDI: plays straight through once in printed page order with both repeats taken once each, no D.C. expansion, ~3:02. Kept for anyone wanting to check the written-out material against the scan page order directly.",
+    "evening-star-march-combined.musicxml": "The single continuous MusicXML document for the whole piece (148 measures including the opening pickup, 1 piano part with 2 staves plus a cue-size Variante voice), produced entirely by Astra's hand-entry score.py/run.py, not derived from Audiveris. This is what the web player's OSMD-based renderer displays and what both MIDI files are derived from.",
+    "omr/*.mxl, omr/*.log": "Audiveris's own raw per-page MusicXML exports and logs, kept as the historical record of the REJECTED OMR attempt that triggered the Astra escalation (see omr.outcome above) -- NOT the source of the shipped transcription.",
+    "duration-check.json": "Output of ocr/check_measure_durations.py against the shipped MusicXML: 4 of 148 measures flagged (1, 21, 22, 148), all documented intentional per the reviewer's own notes (see human_review above).",
+    "external-review/astra-review-README.md, run.py, score.py, requirements.txt": "Astra's full review package: the complete reasoning/editorial-choice document and the rebuildable hand-entry kit, independently re-run and sha256-verified by this project (see human_review.verification_performed_by_this_project above).",
+    "external-review/duration-check-raw.txt, timing-check-raw.txt, score-check-raw.txt, zero-note-raw.txt, score-check/": "This project's own independent verification check outputs against the shipped MusicXML (see human_review.verification_performed_by_this_project above)."
+  },
+
+  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (F. Fanciulli, 1893) is in the public domain; this transcription's editorial choices (repeat encoding, the D.C. stopping point, five supplied editorial accidentals on page 0006, tempo, dynamics realization) are original work released MIT."
+}

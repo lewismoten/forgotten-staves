@@ -1,0 +1,12 @@
+severity,code,number,part,detail
+info,short,1,P1,1/2 < 2
+review,early_voice,1,P1,"('1', '1') ends at 1/2 of 2"
+review,early_voice,1,P1,"('2', '3') ends at 1/2 of 2"
+review,early_voice,20,P1,"('1', '1') ends at 3/4 of 2"
+review,early_voice,21,P1,"('2', '1') ends at 3/2 of 2"
+review,early_voice,22,P1,"('2', '1') ends at 1/2 of 2"
+review,early_voice,52,P1,"('2', '4') ends at 1 of 2"
+info,short,148,P1,3/2 < 2
+review,early_voice,148,P1,"('1', '1') ends at 3/2 of 2"
+review,early_voice,148,P1,"('2', '3') ends at 3/2 of 2"
+review,early_voice,148,P1,"('1', '5') ends at 3/2 of 2"

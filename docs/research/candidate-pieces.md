@@ -2463,7 +2463,7 @@ This continuation fetched 1896 and 1897's `search_archive_by_year_fielded.py`-fi
 | 68 | Tu-te Tu-te Polka (flag: dedicated to a mandolin club, scan itself is plain piano) | 1892 | S. P. Lachutar | loc-historic-sheet-mus-2023788980-tu-te-tu-te-polka | ? | 0 | Piano solo |
 | 69 | 1000 Island Souvenir March (A Popular 2-Step) (flag: no on-scan copyright year) | 1893 | Frank Stuebgen | loc-historic-sheet-mus-2023790444-1000-island-souvenir-march | ? | 0 | Piano solo |
 | 70 | Lady Windermere Waltzes (flag: no on-scan copyright year) | 1893 | "Joker Lewis" | loc-historic-sheet-mus-2023789454-lady-windermere-waltzes | ? | 0 | Piano solo |
-| 71 | "The Evening Star" March | 1893 | F. Fanciulli | loc-historic-sheet-mus-2023788986-the-evening-star-march | ? | 0 | Piano solo |
+| 71 | "The Evening Star" March (TRANSCRIBED; page count corrected: 5 music pages, not "?") | 1893 | F. Fanciulli | loc-historic-sheet-mus-2023788986-the-evening-star-march | 5 | 0 | Piano solo |
 | 72 | Butterfly's Wooing Gavotte | 1893 | H. C. Verner | loc-historic-sheet-mus-2023790606-butterfly-s-wooing-gavotte | ? | 0 | Piano solo |
 | 73 | The Dragoons March (from "Two Marches for the Pianoforte") | 1893 | Charles Shill (arr. Geo. Lowell Tracy) | loc-historic-sheet-mus-2023789189-the-dragoons-march | ? | 0 | Piano solo |
 | 74 | The Old Belfry Chimes Nocturne (flag: weak copyright-line legibility) | 1893 | H. C. Verner | loc-historic-sheet-mus-2023790608-the-old-belfry-chimes-nocturne | ? | 0 | Piano solo |

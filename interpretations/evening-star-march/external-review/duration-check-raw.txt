@@ -1,0 +1,12 @@
+
+=== out/evening-star-march-combined.musicxml ===
+  Piano: 4 measure(s) DON'T sum to their time signature:
+    measure 1: expected 2.000ql, got 0.500ql (-1.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 21: expected 2.000ql, got 0.500ql (-1.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 22: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 148: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+  Piano: 2 measure(s) DON'T sum to their time signature:
+    measure 1: expected 2.000ql, got 0.500ql (-1.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 148: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+
+Some measures don't balance -- treat each flagged measure as a priority spot-check against the real scan, not a confirmed error (a dropped note + an equal-duration phantom note would cancel out and NOT be caught by this check).

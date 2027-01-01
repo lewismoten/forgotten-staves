@@ -478,7 +478,8 @@
     "known_issues": "2027-01-01: Audiveris's OMR read was unusable for 3 of the 4 music pages — blanket 'No target duration for measures' warnings on every system of pages 003 and 005, and page 004 crashed outright during its own grid-detection step, producing zero MusicXML output at all — so it was escalated immediately to a full independent manual re-transcription (local codex exec / 'Astra') rather than patched measure by measure. The replacement kit was independently rebuilt from scratch and confirmed sha256-identical to Astra's delivered output; its highest-value claim (the C→G→C→F major key-signature scheme) and the first/second-ending repeat location were both independently spot-checked and confirmed against the real scan. This project's own automated checks (duration balance, timing/meter coverage, zero-note dropout, general consistency) flag only 4 of 144 measures (2.8%), all explained as documented intentional pickup/short bars or a single-hand printed rest. The scanned edition's final system ends mid-repeat with no closing double bar, Fine, or D.C./Coda marking — the transcription plays exactly what's on the page once through rather than inventing a conclusion; see provenance.json for the full accounting.",
     "player_url": "player/vim-galop.html",
     "cover_thumbnail": "interpretations/vim-galop/cover-thumb.jpg"
-,
+  },
+  {
     "slug": "off-for-school-galop",
     "title": "\"Off for School\" Galop",
     "composer": "Thos. P. Westendorf",
@@ -492,5 +493,20 @@
     "known_issues": "2027-01-01: Audiveris logged blanket low-rhythm-confidence warnings ('No target duration for measures') across every system of 2 of the piece's 3 pages, and a first-draft music21 combine built on Audiveris's own (partly spurious) key-signature detections had 34 of 80 measures (42.5%) failing this project's duration-balance check. An independent AI review (local Astra via codex exec) delivered a complete, byte-reproducible, from-scratch manual re-transcription of all 80 measures, which was verified (not accepted on trust) before merging: rebuilt byte-identical in a fresh venv; vision-spot-checked the central claim (a single key change at measure 41, F major to B-flat major, with NO further change on the final page) directly against the scan and confirmed it -- this also caught that the raw Audiveris output had invented two extra, spurious key-signature changes on the final page that the first-draft combine script had mistakenly encoded. Also vision-confirmed matching segno-like signs at measure 9 and after the final measure 80 with no written D.S./D.C./Fine direction anywhere, so the shipped transcription plays measures 1-80 once, straight through, rather than inventing a repeat. Post-merge: check_measure_durations.py 0/80 flagged (was 34/80), timing_check.py 80/80 'full', score_check.py empty. Two bass measures (8, 40) are flagged by zero_note_scan.py but confirmed intentional full-measure rests, not dropouts. One small editorial call remains undecided with full certainty: a printed dot in measure 5 that would overflow the 2/4 meter if taken literally was treated as spurious and omitted, per the parallel passage at measure 21 -- see provenance.json.",
     "player_url": "player/off-for-school-galop.html",
     "cover_thumbnail": "interpretations/off-for-school-galop/cover-thumb.jpg"
+  },
+  {
+    "slug": "evening-star-march",
+    "title": "\"The Evening Star\" March",
+    "composer": "F. Fanciulli",
+    "year": 1893,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress Historic Sheet Music Collection (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-historic-sheet-mus-2023788986-the-evening-star-march",
+    "duration_seconds": 236.0,
+    "description": "An obscure 1893 piano march by Francesco Fanciulli, Leader of the U.S. Marine Band, published by Hugo Worch & Co. of Washington, D.C. The cover is a novelty mock-up of the real Washington Evening Star newspaper's front page, tied to Fanciulli's then-recent appointment. A standard F-major march/two-step form: an espressivo opening strain and a brillante passage, each with a printed first/second-ending repeat, a Trio with a cue-size \"Variante\" Clarinets line, a chromatically dense interlude leading into a \"Bugles\" call, and a final D.C. with no printed Fine. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "2027-01-01: Audiveris logged blanket low-rhythm-confidence warnings ('No target duration for measures') across every system of 3 of the piece's 5 music pages (0004.jpg, 0006.jpg, 0007.jpg). Escalated immediately to an independent AI review (local Astra via codex exec), which delivered a complete, byte-reproducible, from-scratch manual re-transcription of all 148 measures (no OMR used for the final output) -- verified, not accepted on trust: rebuilt byte-identical in a fresh venv; vision-spot-checked the central claim (the F-major/1-flat key signature never changes, even across the densely chromatic 4th music page, with all chromaticism expressed as accidentals) directly against the scan and confirmed it. check_measure_durations.py flags 4 of 148 measures (2.7%: 1, 21, 22, 148), all documented intentional pickup/ending-bracket short bars, not errors; timing_check.py independently corroborates (0 'unknown meter' results, confirming every part has a declared time signature); score_check.py and zero_note_scan.py found no further defects. The one real open editorial question: no printed Fine was found for the final D.C., so the shipped transcription.mid stops at the first resolving cadence of the return (an editorial choice, not a printed instruction) -- see provenance.json for the reviewer's full reasoning and five supplied editorial accidentals on the chromatic page that it flags as its least certain readings.",
+    "player_url": "player/evening-star-march.html",
+    "cover_thumbnail": "interpretations/evening-star-march/cover-thumb.jpg"
   }
 ]
