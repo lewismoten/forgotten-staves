@@ -14,10 +14,15 @@
     "A font must only be mapped to the exact piece it was derived from -- never to",
     "a thematically- or collection-adjacent piece. E.g. the 'Phonograph' family is",
     "derived from the 1878 sheet-music cover of 'The Phonograph' (Francis Mueller),",
-    "which is NOT currently a catalog.json piece -- its sibling from the same",
-    "5-piece collection, 'circus-galop', is a different cover/piece and must stay",
-    "on house_font until (if ever) a font derived from circus-galop's OWN cover",
-    "ships in type-workshop."
+    "which is NOT currently a catalog.json piece -- it must not be mapped to its",
+    "sibling from the same 5-piece collection, 'circus-galop', since that font was",
+    "not derived from circus-galop's own cover lettering.",
+    "",
+    "'circus-galop' itself IS mapped below to 'Five Easy Pieces', a font derived",
+    "from page 001.jpg of loc-american-sheet-mus-2023830879-circus-galop -- the",
+    "same archive.org item already cited as circus-galop's own source -- so this",
+    "is the one real, confirmed 1:1 match for that piece, not a collection-adjacent",
+    "guess."
   ],
   "house_font": {
     "font_id": "ArgusGalopTitle",
@@ -33,6 +38,13 @@
       "file": "ArgusGalopTitle.ttf",
       "source": "github.com/lewismoten/type-workshop, families/argus-galop (MIT license, Lewis Moten)",
       "derived_from": "this piece's own hand-engraved cover lettering (its 1874 scan, loc-american-sheet-mus-2023820085-argus-galop/001.jpg)"
+    },
+    "circus-galop": {
+      "font_id": "FiveEasyPieces",
+      "family": "Five Easy Pieces",
+      "file": "FiveEasyPieces.ttf",
+      "source": "github.com/lewismoten/type-workshop, families/five-easy-pieces (MIT license; digital revival by ChatGPT/Codex via Lewis Moten's Type Workshop)",
+      "derived_from": "this piece's own archive.org item's cover page (its 1878 cover scan, loc-american-sheet-mus-2023830879-circus-galop/001.jpg)"
     }
   }
 }
