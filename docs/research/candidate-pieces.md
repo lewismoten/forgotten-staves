@@ -1110,7 +1110,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 | 63 | Gen. Sherman's Funeral March (Bennett) (flag: weaker on-scan date legibility) | 1891 | H. J. Bennett | loc-civil-war-sheet-mu-2023782023-gen-sherman-s-funeral-march | 4 | 0 | Piano solo |
 | 64 | Mazurka, Op. 58 ("Poland") | 1891 | Franz Wald | loc-historic-sheet-mus-2023790629-mazurka-op-58 | 13 | 0 | Piano solo |
 | 65 | Alma Schottische Militaire (flag: cover lists 5 editions) | 1891 | Charles A. Ware | loc-historic-sheet-mus-2023790659-alma-schottische-militaire | 6 | 0 | Piano solo |
-| 66 | Grand Commencement March | 1892 | Fr. Agthe | loc-historic-sheet-mus-2023788140-grand-commencement-march | ? | 0 | Piano solo |
+| 66 | Grand Commencement March (year corrected: scan prints 1894, not 1892) | 1894 | Fr. Agthe | loc-historic-sheet-mus-2023788140-grand-commencement-march | ? | 0 | Piano solo |
 | 67 | Bijou Waltz-Quadrille | 1892 | Frank V. Beggs | loc-historic-sheet-mus-2023788284-bijou-waltz-quadrille | ? | 0 | Piano solo |
 | 68 | Tu-te Tu-te Polka (flag: dedicated to a mandolin club, scan itself is plain piano) | 1892 | S. P. Lachutar | loc-historic-sheet-mus-2023788980-tu-te-tu-te-polka | ? | 0 | Piano solo |
 | 69 | 1000 Island Souvenir March (A Popular 2-Step) (flag: no on-scan copyright year) | 1893 | Frank Stuebgen | loc-historic-sheet-mus-2023790444-1000-island-souvenir-march | ? | 0 | Piano solo |
