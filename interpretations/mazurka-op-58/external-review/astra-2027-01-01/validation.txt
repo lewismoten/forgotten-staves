@@ -1,0 +1,25 @@
+Wald • Mazurka, Op. 58 • local validation
+178 measures, 43 systems, 9 pages, 2 staves
+541 quarter beats, 2640 ticks per quarter, playback 262.63 s
+2326 pitched noteheads including grace notes and tie continuations
+2320 MIDI attacks, 6 tie continuations
+26 measures with review notes in measures.csv
+All checks passed
+  Consecutive numbering and manually counted system lengths
+  Independent voice lengths, including three beats in m. 6
+  XML reparse, pitches, onsets, durations, chord alignment and tie continuity
+  XML signatures, tempos, final barline and absence of repeat elements
+  Balanced slurs, beams, tuplets, wedges and octave shifts
+  MIDI round trip, track lengths, attacks, releases, velocities and channels
+These tests check encoding and playback consistency. They cannot certify a visual reading.
+
+Page   Systems (inclusive measure numbers)
+   3   1–4, 5–8, 9–12, 13–16
+   4   17–20, 21–24, 25–28, 29–33, 34–38
+   5   39–42, 43–46, 47–50, 51–54, 55–58
+   6   59–63, 64–68, 69–72, 73–76, 77–80
+   7   81–84, 85–88, 89–92, 93–96, 97–100
+   8   101–104, 105–108, 109–112, 113–116, 117–120
+   9   121–124, 125–128, 129–132, 133–136, 137–140
+  10   141–144, 145–148, 149–152, 153–156
+  11   157–160, 161–164, 165–169, 170–173, 174–178

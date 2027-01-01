@@ -1002,7 +1002,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 64. Mazurka, Op. 58 (1891, "Poland," No. 4 from "Dances of the Nations")
+## 64. Mazurka, Op. 58 (1891, "Poland," No. 4 from "Dances of the Nations") — ⭐ TRANSCRIBED 2027-01-01 (see interpretations/mazurka-op-58/)
 
 - **Archive.org ID:** `loc-historic-sheet-mus-2023790629-mazurka-op-58`
 - **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790629-mazurka-op-58

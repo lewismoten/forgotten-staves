@@ -1,0 +1,80 @@
+{
+  "title": "Mazurka, Op. 58 (\"Poland\")",
+  "composer": "Franz Wald",
+  "publisher": "The John Church Co.",
+  "publication_year": 1891,
+  "instrumentation": "piano solo",
+  "form": "No. 4 (\"Mazurka. Poland.\") of Wald's 10-piece anthology \"Dances of the Nations\" -- Introduction (Maestoso, common time, mm.1-8, B minor/2 sharps) - Tempo di Mazurka A section (3/4, mm.9-56, 2 sharps) - B section (mm.57-88, 5 sharps, Grazioso/poco piu animato) - C section (mm.89-124, 4 flats, a tempo) - written-out return of the Introduction/Tempo di Mazurka material (mm.125-178, back to 2 sharps) building to a Presto climax and a fermata-capped final cadence in D major at m.178. No repeat barlines, numbered endings, D.C./D.S./segno/Fine markings anywhere in the piece -- it plays once, straight through.",
+
+  "source": {
+    "archive_org_identifier": "loc-historic-sheet-mus-2023790629-mazurka-op-58",
+    "archive_org_url": "https://archive.org/details/loc-historic-sheet-mus-2023790629-mazurka-op-58",
+    "collection": "Library of Congress, Historic Sheet Music (mirrored to Internet Archive by the Hessel Digital Library)",
+    "pages_used": [
+      "musihas-100003699.0003.jpg (printed page 3) through musihas-100003699.0011.jpg (printed page 11) -- all 9 music pages of the Mazurka, in order"
+    ],
+    "pages_excluded": [
+      "musihas-100003699.0001.jpg -- ornate anthology cover (\"Dances of the Nations\", by Franz Wald, listing all 10 pieces and their Opus numbers), no music for this piece.",
+      "musihas-100003699.0002.jpg -- one page of prose (\"THE MAZURKA\", an essay on the dance form) signed by Franz Wald, no music.",
+      "musihas-100003699.0012.jpg -- a full-page \"Monthly Bulletin of New Music\" advertisement insert, unrelated to this piece.",
+      "musihas-100003699.0013.jpg -- a second full-page advertisement/catalog insert (piano/voice/violin/mandolin/banjo sheet music for sale), unrelated to this piece."
+    ],
+    "page_scans": "NOT stored in this repo (gitignored, ~2MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-historic-sheet-mus-2023790629-mazurka-op-58/musihas-100003699.0003.jpg . A local working copy is kept outside git at interpretations/mazurka-op-58/scans/ for anyone re-running/re-reviewing the OMR."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1891,
+    "confirmation": "Printed directly on the music page itself (page 3, foot of the first system): 'Copyright, 1891, by The John Church Co.' Archive.org/LOC's own rights statement for this collection: 'Items dated 1800-1922 in this collection are in the public domain by copyright term. No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).'",
+    "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1891 publication, decades before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data: 0 all-time views recorded for this scan before this transcription (per docs/research/candidate-pieces.md entry #64).",
+      "General web search for 'Mazurka, Op. 58' Franz Wald \"Dances of the Nations\" -- no recordings, performances, or modern re-engravings found; only unrelated Chopin/Szymanowska/Scharwenka mazurka discography surfaced.",
+      "IMSLP / Mutopia Project -- no match for this specific title or opus number."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Part of a didactic anthology (each of the 10 dances subtitled with its supposed country of origin) -- an unusual conceptual framing distinct from the single-dance anthologies already in this project's catalog. Negative/absence finding, not a certainty."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- scans/0003.jpg .. scans/0011.jpg",
+    "output_format": "MusicXML (.mxl), one file per page",
+    "blanket_low_confidence": "Audiveris logged 'MeasureFixer | SystemN No target duration for measures local IDs [...], please check time signatures' warnings on EVERY system of 8 of the piece's 9 music pages (0004 through 0011) -- only page 0003 (the opening Introduction page) came back without this warning. This matches this project's documented 'blanket failure across nearly every page -> re-transcribe the whole piece, don't patch individual measures' triage signal (docs/pipeline-guide.md section 5), so no music21 combine of the raw OMR output was attempted; the piece was escalated to independent re-transcription immediately."
+  },
+
+  "external_review_2027_01_01": {
+    "requested": "Full independent manual re-transcription from the real scans via local Astra (codex exec, model gpt-6.3-astra, -s workspace-write), per the project's standing escalation policy -- no OMR output was given to Astra or used in the final file.",
+    "delivered": "A complete, well-documented, rebuildable kit (run.py + score.txt + measures.csv + requirements.txt (none needed, stdlib-only) + README.md + validation.txt) claiming all 178 measures across 43 systems on all 9 pages re-entered by hand from the scans, with 4 key-signature regions (2 sharps mm.1-56, 5 sharps mm.57-88, 4 flats mm.89-124, 2 sharps mm.125-178) and no repeat/D.C./D.S./segno/Fine markings anywhere.",
+    "verification": {
+      "reproducibility": "Rebuilt with `python3 run.py` (stdlib only, Python 3.9+) in this project's environment; the regenerated mazurka.musicxml and mazurka.mid matched the delivered files. Astra's own second pass (below) additionally reported a from-scratch rebuild in a separate invocation matching its own delivered ZIP byte-for-byte across all 8 kit members.",
+      "scan_spot_check": "FIRST spot-check of the single highest-value claim (measure 1's key signature) INITIALLY APPEARED TO FAIL: this project's own direct vision crop of scans/0003.jpg's opening clef looked like 3 sharps at first glance (a wider crop that also captured the bass-staff figure's own accidentals and a tuplet-bracket '10' numeral, which visually crowd the same region as the key signature). Astra was asked to re-verify with the exact crop coordinates and pushed back, correctly: a second, much tighter PIL crop isolating ONLY the clef/key-signature/time-signature glyphs (before any note or tuplet numeral) shows unambiguously TWO sharp symbols (F#, C#) followed directly by the common-time 'C' symbol -- confirmed independently by this project re-examining its own fresh crop, not just trusting Astra's re-assertion. This project's own INITIAL claim was the one in error, not Astra's -- recorded here in full since 'spot-check failed' precedents exist for other pieces (mountain-echo-quickstep, \"Our Watch\" Galop) and this one is the opposite outcome: the reviewer was right and the verifier's first look was wrong. Also independently vision-confirmed: (1) the measure-1-4 bass-only 'Maestoso' flourish with the treble staff resting (genuinely zero notes, not a dropout -- the piece opens with an unaccompanied virtuosic bass passage before the treble enters at m.5); (2) the m.8 full-measure fermata-marked rest in both staves (a deliberate grand pause before 'Tempo di Mazurka' begins, not a dropout); (3) the m.51 treble rest over an active bass figure (same pattern, confirmed against scans/0005.jpg).",
+      "diagnostics": "check_measure_durations.py: 5/178 measures flagged (2.8%) -- measures 1-4 (treble genuinely silent, confirmed by scan) and measure 6 (documented short measure, 3 beats instead of 4, an editorial reading Astra explains in its README as the clearest non-overflowing reading of the printed note values). timing_check.py (independent stdlib implementation): 177/178 'full', 1 'implicit short' (measure 6, the same one). zero_note_scan.py flagged measures 1-4, 8, 51, 55, 147, 151 as zero-note candidates; measures 1-4, 8 and 51 were individually vision-confirmed against the real scan as genuine intentional rests (see scan_spot_check above); 55, 147 and 151 were not individually re-vision-checked beyond Astra's own documented review (time-boxed) -- see known_uncertain_spots below. score_check.py: {'silent_staff': 4, 'short': 1, 'early_voice': 2} -- consistent with the above, not independently exhaustively re-verified measure by measure."
+    },
+    "outcome": "ACCEPTED and merged as the shipped transcription. This is the piece's only transcription attempt -- no OMR-derived combine was ever produced or shipped for this piece.",
+    "kept_for_reference": "interpretations/mazurka-op-58/external-review/astra-2027-01-01/ (README.md, measures.csv, score.txt, run.py, requirements.txt, validation.txt, key-signature-check.pdf [Astra's own rendered evidence of all 4 key-signature regions], SHA256SUMS)."
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run",
+    "method": "Audiveris OMR showed blanket low-rhythm-confidence warnings on 8 of 9 pages, triggering immediate escalation with no OMR-based combine attempted. Requested and received an independent manual re-transcription from local Astra (see external_review_2027_01_01 above); its first-reported key signature was cross-checked against the real scan via a vision crop, which initially (and wrongly) appeared to contradict Astra's claim -- a second, tighter crop resolved the discrepancy in Astra's favor. Ran this project's own duration/timing/zero-note/score checks against the delivered file and spot-checked 4 of its 6 zero-note flags directly against the scans.",
+    "key_and_time_signature": "Introduction: common time (4/4), 2 sharps (B minor), mm.1-8. Tempo di Mazurka and remainder: 3/4 throughout, with key changing to 5 sharps at m.57, 4 flats at m.89, back to 2 sharps at m.125 through the final measure 178 (D major cadence).",
+    "corrections_made": [
+      "None -- this is a first transcription with no prior OMR-based draft to correct. The only 'correction' was this project re-examining its own initial (incorrect) vision-based key-signature spot-check and confirming Astra's original claim was right after a tighter crop."
+    ],
+    "known_uncertain_spots": {
+      "measures_55_147_151_zero_note_flags": "zero_note_scan.py flags these 3 measures as zero-note candidates in addition to the 4 (mm.1-4) and 1 (m.8) and 1 (m.51) that this pipeline run individually vision-confirmed as genuine rests. These 3 were NOT individually re-vision-checked beyond Astra's own documented per-measure review notes in measures.csv -- disclosed here rather than rounded up to 'fully verified.'",
+      "measure_6_short_reading": "Astra's README documents this as the clearest non-overflowing editorial reading of a printed rhythm that would otherwise overfill the 4/4 measure; treated as an intentional short/pickup-style measure (matching this project's prior findings on other pieces about short measures at phrase boundaries), not independently re-derived from scratch by this pipeline run.",
+      "26_flagged_measures_in_astras_own_measures_csv": "Astra's own delivered measures.csv flags 26 of 178 measures with a per-measure confidence/review note (ambiguous rhythmic notation, densely printed ledger-line passages, etc. -- see external-review/astra-2027-01-01/measures.csv and README.md for the full list with exact measure numbers and reasoning). These were read and carried forward as disclosed uncertainty, not independently re-verified against the scan one by one in this pipeline run."
+    },
+    "not_done": [
+      "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
+      "A full measure-by-measure vision comparison of every one of the 178 measures against the scan was not performed by this pipeline run -- verification relied on Astra's own documented measure-by-measure method plus this run's own spot-checks of the single highest-value claim (key signature) and several of the zero-note-scan flags, plus the automated duration/timing/score checks.",
+      "ocr/count.py (geometric bar-counting) was not run against this piece's scans -- Astra's own delivered system map (measures.csv / validation.txt, 'consecutive numbering and manually counted system lengths') was used instead and not independently cross-checked with count.py."
+    ]
+  }
+}
