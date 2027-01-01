@@ -1,0 +1,1 @@
+{'short': 80, 'early_voice': 125, 'over': 62, 'rest_only': 2, 'gap': 1, 'duplicate_chord_pitch': 3, 'unmatched_stop': 3, 'implicit_repeat_start': 2, 'silent_staff': 4, 'empty': 4, 'unmatched_start': 3, 'key_check': 2, 'restarted_tie': 4, 'duration_disagreement': 91, 'append_drift': 198}

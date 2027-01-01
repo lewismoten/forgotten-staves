@@ -1,0 +1,210 @@
+# p3
+1 g | r
+2 g a =a b c' g | 2E,E GBe 2GBe GBe
+3 2b e'g' 2e'g' g | 2E,E GBe 2GBe r
+4 @2 | @2
+5 2a d'a' 2d'a' a | 2F,F FABd 2FABd r
+6 a b =b c' d' a | 2F,F FABd 2FABd FABd
+7 2c' d'a' 2d'a' a | 2B,,B, FABd 2FABd r
+8 a b =b c' e' d' | 2F,F FABd 2B,,B, FABd
+9 2g e'g' 2e'g' g | @3
+10 @2 | @2
+11 2b e'g' 3e'g' | 2E,E GBe 2GBe B,B
+12 r c' =e'g' r c' =e'g' | 3Cc 3G,G
+13 r c' f'a' 3f'a' | 2F,F Acf 2Acf Acf
+14 r c' f'a' f'a' g' f' | 2A,A Acf 2Acf r
+15 r b e'g' e'g' f' e' | 2B,B Beg 2Beg r
+16 r 2c''~ 3c'' / 6c'f' | A,A Aa Gg Ff Ee Cc
+17 2f' g' 2e' x / 3ad' 2gb b | 3B,B 2E,E r
+# p4
+18 e' b e' d' b d' / 2g g 2g g | 2E GB 2B, GB
+19 c' =b d' 2c' b / 2g g 2g g | 2E GB 2GB GB
+20 @18 | @18
+21 c' =b d' 2c' b / 2a a 2a a | 2F ABd 2ABd ABd
+22 0c' b =e f 2d' d' | 2F Bd 2Bd Bd
+23 0e' d' #c' d' f' =e' f' | 2F Bd 2F Bd
+24 =a' g' f' e' d' c' | 2F,F F=Ae 2F=Ae F=Ae
+25 0c' b =a b =b c' d' | 2B,,B, FABd 3FABd
+26 @18 | @18
+27 @19 | @19
+28 @18 | @18
+29 @21 | @21
+30 @22 | @22
+31 @23 | @22
+32 @24 | @24
+33 0c' b a f d c -c | 2Bd r 2B,FA r
+34 r dfa dfa r dfa dfa | 3B,,B, 3=B,,=B,
+35 r dfa dfa r fab fab | 3C,C 3D,D
+36 2r gb 2gb gb | 2E,E GBe 2B, GBe
+37 gb =a c' b g e | @19
+38 2d ac' 2ac' ac' | 2F,F FABd 2B, FABd
+39 ac' =b d' c' a f | @21
+40 e gbe' gbe' #f=ae' #f=ad' #f=ac' | 2E GB 2E #F=Ac
+41 @37 | @37
+42 @34 | @34
+43 @35 | @35
+44 @36 | @36
+45 @37 | @37
+46 2d gbd' 2gbd' gbd' | 2D GB 2GB GB
+47 #f=ad' e' d' c' b =a | 2D,D D#Fc 2D#Fc D#Fc
+48 g d e d B =A | 2GB r 2D r
+49 2G r 2dab B | 2G, r 2B,,B, r
+# p5
+50 e d c =B c e | 2E GB 2B, EGB
+51 2c d 2a d | 2F AB 2B, AB
+52 2g f =e f g | 2D AB 2B, AB
+53 2f e 2b g | @18
+54 c' b =a b c' d' | @18
+55 2ae' a#c' 2ad' af' | @6
+56 2ad' a=b 2ac' ad' | 2B,,B, FABd 2FABd FABd
+57 c' b e g c B | 2E,E GB 2B, DA
+58 @50 | @18
+59 @51 | @51
+60 @52 | @52
+61 2f e 2b b | @18
+62 e' d' c' =b a' g' | 2EGB r 2G=Bf r
+63 d' f' e' g d' c' | 2ce r 2EGc r
+64 3b~ 2b b | 2F ABd 2B, FABd
+65 3e~ 2e e | 2E,E EGB 2EGB r
+66 2d ac' ac' d ac' | @5
+67 2c ac' ac' c d | @7
+68 2e ge' ge' g gc' | @3
+69 2gb ge' 2gd' gc' | @36
+70 2ad' aa' 2aa' ad' | @5
+71 2ac' aa' 2aa' ac' | @7
+72 b g' e' b g b' | 2EGBe r 2EGB r
+73 g' e' b g f e | 2EGB r 2EGB r
+74 @66 | @66
+75 @67 | @67
+76 @68 | @68
+77 3gb~ gb b c' | @3
+78 -d' c' -d' e' =d' e' | 2EG-d r 2Ac r
+79 -g' f' -g' c'' b' =g' | 2=Ae-g r 2Beg r
+80 3e' 3ad'f' | 2B, GBe 2B, FABd
+81 3gbe' 0c' b =a b | 2E GBe 2r r
+# p6
+82 3bd'g' 3ad'f' | 2B,,B, B~ 3FABd
+83 @82 | @82
+84 2gbf' gbe' 2gbd' gbe' | 2E,E B~ 3GBe
+85 3gbf' 3gbe' | @84
+86 2abe' ad' 2a#c' ad' | @82
+87 @82 | @82
+88 6e' / 3g 3g / 2r b 2x b | @84
+89 e' g' c'' b' g' e' | @84
+90 @82 | @82
+91 @82 | @82
+92 @84 | @84
+93 @85 | @84
+94 @86 | @82
+95 3bd'g'~ 2bd'g' ad'f' | @82
+96 6gbe'~ | 2E,E B~ 2GBe B~
+97 2gbe' r 0g 2f =e | 2GBe r 2r r
+98 3f 2f #f | 2F,F F~ 3F=Ae
+99 2g #f 2g =a | @98
+100 3b 3b~ | 2B,,B, F~ 3FBd
+101 b =a b =b c' g' | 2F, F~ 3FBd
+102 3=ae'f' 3=ae'f'~ | 2C F~ 3F=Ae
+103 =ae'f' =a b =b c' =a' | 2F, F~ 3F=Ae
+104 3bd'g' 3bd'g'~ | @100
+105 2bd'g' r 0g 2f =e | @101
+106 @98 | @98
+107 @99 | @99
+108 @100 | @100
+109 2b b 2c' d' | @100
+110 2e' b' 3b | @84
+111 2d' b' b d' e' | 2F,F F~ 3FBd
+112 2f' r 2=ae'f' r | 2F,F r 2F=Ae r
+113 2bd'b' r 0c' b =a b | 2B,,B, FBd 2r r
+114 b =a b c' =b c' | 2Bd r 2=Ace r
+115 d' #c' d' 2e' =e' | 2ABf r 2GBe -GB-d
+116 2f' #f' 2=a' g' | 2FB=d FB=d 2FB=d FB=d
+117 =f' g' d' =f' e' c' | 2F=Ae F=Ae 2F=Ae F=Ae
+# p7
+118 b c' =a b a f | 2Bd r 2B,B r
+119 c d f d c B | 2B,A r 2B,FA r
+120 @50 | @18
+121 @51 | @51
+122 @52 | @52
+123 @53 | @53
+124 @54 | @54
+125 @55 | @55
+126 @56 | @56
+127 @57 | @57
+128 @58 | @58
+129 @59 | @59
+130 @60 | @60
+131 @61 | @61
+132 @62 | @62
+133 @63 | @63
+134 3x 2-g' e' / 2b r 3-gb | 2B,,B, r 3-GBe
+135 3abf'~ 2abf' b | 3FBd 3B,,B,
+136 @18 | @18
+137 @19 | @19
+138 @20 | @20
+139 @21 | @21
+140 @22 | @22
+141 @23 | @23
+142 @24 | @24
+143 @25 | @25
+144 @26 | @26
+145 @27 | @27
+146 @28 | @28
+147 @29 | @29
+148 @30 | @30
+149 @31 | @22
+150 @32 | @32
+151 @33 | @33
+# p8
+152 @34 | @34
+153 @35 | @35
+154 @36 | @36
+155 @37 | @37
+156 @38 | @38
+157 @39 | @39
+158 @40 | @40
+159 @41 | @41
+160 @42 | @42
+161 @43 | @43
+162 @44 | @44
+163 b =a c' b g e | @45
+164 @46 | @46
+165 @47 | @47
+166 @48 | @48
+167 @49 | @49
+168 @120 | @120
+169 @51 | @51
+170 @52 | @52
+171 @53 | @53
+172 @54 | @54
+173 @55 | @55
+174 @56 | @56
+175 @57 | @57
+176 @58 | @58
+177 @59 | @59
+# p9
+178 @60 | @60
+179 @61 | @61
+180 @62 | @62
+181 @63 | @63
+182 3b~ 2b a | @5
+183 3g~ 2g b | @3
+184 @62 | @62
+185 @63 | @63
+186 @64 | @7
+187 3e~ e =A B | 2E,E EGB EGB =A, B,
+188 e d e g d e | E D E G D E
+189 3c' b g =a | 3c B G =A
+190 b =a b d' =a b | B =A B d =A B
+191 3g' 2f' e' | 3g 3f
+192 2d' c' 2b e' | @7
+193 d' c' b a g f | @7
+194 b =B c #c d g | 2B,,B, DAB 2DAB r
+195 f =A B =B c d | B, =A, B, =B, C D
+196 e d e g #f g | E D E G #F G
+197 b =a b e' d' e' | B =A B e d e
+198 g' #f' g' a' =a' b' / g #f g a =a b | 6x
+199 2c'' 4x / 2c' r 3ad'f' | 3x 3B,B
+200 3ege' 3dfab | 3E,E 3B,,B,
+201 3egbe'~ 2egbe'~ hegbe' hGBe | 3E,E~ 2E,E~ hE,E hE,,E,
+202 6GBe~ | 3E,,E, 3E,,E,
+203 2GBe r | 3E,,E,
