@@ -378,7 +378,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 24. Company B. Galop (1881)
+## 24. Company B. Galop (1881) (TRANSCRIBED)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023842204-company-b-galop`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023842204-company-b-galop
@@ -386,7 +386,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 - **Publisher/Year:** Chester, PA, self-published by the composer, copyright 1881 (confirmed on p.2 and by LOC catalog record)
 - **PD status:** Unambiguous.
 - **Instrumentation:** Piano solo (confirmed on p.2 -- standard 2-staff notation with an ad for another of the composer's pieces at the foot of the page)
-- **Pages:** 5
+- **Pages:** 4, not 5 -- corrected 2027-01-01 during transcription: archive.org's own /metadata endpoint for this identifier lists only 001.jpg (cover) through 004.jpg; no 005.jpg exists (confirmed a direct request 404s). The cover is page 1; the music is printed pp.3-5 as 002/003/004.jpg.
 - **Scan quality:** Clean; cover features an actual period photograph of a local militia company ("Company B") on parade, dedicated "To the Charming Lady Friends of Company 'B'."
 - **Obscurity:** 0 all-time views. Web search found only LOC/getarchive public-domain-image reuse listings, no recordings or discussion.
 - **Why interesting:** A genuine small-town, self-published historical artifact with an embedded period photograph -- strong companion-page material, and a rare self-publishing composer (not a major NY/Boston house) among this batch.
@@ -2120,7 +2120,7 @@ This continuation fetched 1896 and 1897's `search_archive_by_year_fielded.py`-fi
 | 21 | Friendship Galop (TRANSCRIBED) | 1877 | R. L. Apgar | loc-american-sheet-mus-2023828949-friendship-galop | 4 | 0 | Piano solo |
 | 22 | Devil's Blast Galop | 1880 | H. B. Hart | loc-american-sheet-mus-2023836585-devil-s-blast-galop | 6 | 0 | Piano solo |
 | 23 | Vim Galop | 1881 | W. F. Sudds | loc-american-sheet-mus-2023840097-vim-galop | 5 | 0 | Piano solo |
-| 24 | Company B. Galop | 1881 | Jno. P. Dougherty | loc-american-sheet-mus-2023842204-company-b-galop | 5 | 0 | Piano solo |
+| 24 | Company B. Galop (TRANSCRIBED) | 1881 | Jno. P. Dougherty | loc-american-sheet-mus-2023842204-company-b-galop | 4 | 0 | Piano solo |
 | 25 | "Off for School" Galop | 1882 | Thos. P. Westendorf | loc-american-sheet-mus-2023845399-off-for-school-galop | 5 | 0 | Piano solo |
 | 26 | Un de Plus Galop | 1887 | Carrie Uhlmann | loc-american-sheet-mus-2024749157-un-de-plus-galop | 6 | 0 | Piano solo |
 | 27 | Artistic Galop Brillante (flag: cover-only verified) | 1884 | Frank Blackett | loc-american-sheet-mus-2023851773-artistic-galop | ? | 0 | Believed piano solo |

@@ -1,0 +1,8 @@
+=== Piano ===
+  measure 88: ZERO notes (prev=1, next=None)
+=== Piano ===
+  measure 1: ZERO notes (prev=None, next=1)
+  measure 14: ZERO notes (prev=1, next=4)  <<< FLAG (dropout candidate)
+  measure 80: ZERO notes (prev=1, next=0)
+  measure 81: ZERO notes (prev=0, next=0)
+  measure 82: ZERO notes (prev=0, next=2)

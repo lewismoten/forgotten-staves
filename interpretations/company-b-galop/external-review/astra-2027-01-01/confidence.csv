@@ -1,0 +1,89 @@
+measure,scan,printed_page,system_on_page,bar_in_system,confidence,reading_and_basis
+1,002.jpg,3,1,1,high,"Both clefs show B-flat, E-flat and A-flat only. Half rest in bass. The upper B-flat starts the trill under 8va."
+2,002.jpg,3,1,2,medium,"Four ledger-note heads in the bass. Read the top space above the third ledger as A-flat4, making a B-flat dominant seventh."
+3,002.jpg,3,1,3,high,"Bass reduces to B-flat3, E-flat4 and G4."
+4,002.jpg,3,1,4,medium,Closely printed A-flat3 and B-flat3 at the foot of the chord. Three arcs for four pitches. Sustain the whole sonority.
+5,002.jpg,3,1,5,medium,Continue all four bass tones from 4. No separate attack inferred for the displaced second.
+6,002.jpg,3,1,6,high,"Same bass as 3, freshly struck."
+7,002.jpg,3,1,7,high,Same bass as 4 with no outgoing tie.
+8,002.jpg,3,1,8,high,"Three bass ties to 9, including the inner B-flat."
+9,002.jpg,3,1,9,high,"Same bass as 8, sustained."
+10,002.jpg,3,1,10,high,Fresh four-note chord as in 7.
+11,002.jpg,3,1,11,high,Same three notes as 8 without a tie.
+12,002.jpg,3,1,12,medium,Low F3 and adjacent A-flat3 and B-flat3 under D4. Fewer distinct tie arcs than pitches.
+13,002.jpg,3,1,13,medium,Sustain all four members of the chord in 12.
+14,002.jpg,3,1,14,medium,Trill and tie reach the quarter. The upper dashed line ends around the rest. Take the last eighth at written pitch.
+15,002.jpg,3,2,1,medium,Notes and ff clear. Vivace is the inferred repeat start. A speck above and below the last bass chord may be an articulation.
+16,002.jpg,3,2,2,high,The low B-flat octave on beat two has two ledger lines under the staff.
+17,002.jpg,3,2,3,high,A-flat octaves above C and A-flat bass octaves.
+18,002.jpg,3,2,4,high,Final single B-flat follows an eighth rest.
+19,002.jpg,3,2,5,high,Offbeat bass chord ends with neighboring A-flat3 and B-flat3.
+20,002.jpg,3,2,6,high,D and E-flat bass octaves. Dotted eighth and sixteenth in the right hand on beat two.
+21,002.jpg,3,3,1,medium,Bottom of the second bass chord edges toward the F line. G3 preferred from the E-flat chord. Third treble dyad read A-flat4 and D5.
+22,002.jpg,3,3,2,high,Four accented descending bass octaves.
+23,002.jpg,3,3,3,high,"Third bass attack is B-flat, differing from 15."
+24,002.jpg,3,3,4,high,Bass pattern returns to that of 15.
+25,002.jpg,3,3,5,high,Second bass octave is E-flat. Ledger lines through the upper A-flats are visible.
+26,002.jpg,3,3,6,high,Three bass accents before the offbeat chord.
+27,002.jpg,3,4,1,high,A naturals in both registers of the third octave. The fourth octave is B-flat.
+28,002.jpg,3,4,2,high,"First ending. Bass octaves F then D. Offbeat cluster has A-flat3, B-flat3 and D4."
+29,002.jpg,3,4,3,medium,Low B-flat then C by ledger-line count. Four heads in each offbeat chord including adjacent A-flat and B-flat.
+30,002.jpg,3,4,4,high,First backward dots. Last eighth silent on both staves.
+31,002.jpg,3,4,5,high,Second ending opens with the descent in 28.
+32,002.jpg,3,4,6,high,Two low B-flat octaves in the bass. Treble ascends from B-flat3 in octaves.
+33,002.jpg,3,4,7,high,Three E-flat octaves and rest in treble. Four-flat signature announced after the double bar.
+34,003.jpg,4,1,1,medium,Crosshair over the opening interpreted as the D.S. target and this strain's start. The upper D-flat is tied over the moving alto.
+35,003.jpg,4,1,2,high,Lower treble F and G under held D-flat. Alto marcato continues.
+36,003.jpg,4,1,3,high,Upper C tied onward. Lower A-flat moves independently.
+37,003.jpg,4,1,4,high,C continues into the first quarter of 38 above E-flat.
+38,003.jpg,4,1,5,high,Soprano marcato. Natural below the staff applies to D4 and is repeated after the break.
+39,003.jpg,4,2,1,high,A-flat then F over tied D natural.
+40,003.jpg,4,2,2,high,Flat restores D-flat. Tie extends to the lower note of the second in 41.
+41,003.jpg,4,2,3,high,"Upper E-flat attacks over held D-flat. Five bass octaves in eighth, two sixteenths, two eighths."
+42,003.jpg,4,2,4,high,C4 held below E-flat and F.
+43,003.jpg,4,2,5,high,C4 continues below G and A-flat.
+44,003.jpg,4,2,6,high,A naturals in both hands. Neighboring E-flat3 and F3 on the offbeats.
+45,003.jpg,4,3,1,high,D naturals on the two staves. Bass natural persists to the last chord.
+46,003.jpg,4,3,2,medium,The upper head of the treble third grazes the G line. F4 over D-flat4 fits its center and both bass chords.
+47,003.jpg,4,3,3,high,D-flat ties to 48 under A-flat and G.
+48,003.jpg,4,3,4,high,F and G over tied D-flat. Three ledger lines under the low G.
+49,003.jpg,4,3,5,high,Bass rises from A-flat1 in octaves to C2 in octaves. Last offbeat omits the low C.
+50,003.jpg,4,3,6,high,One-bar first ending. Quarter rest in treble against continuing bass octaves.
+51,003.jpg,4,4,1,high,One-bar second ending with identical dotted rhythm in the two hands.
+52,003.jpg,4,4,2,high,Straight eighth notes replace dotted rhythm.
+53,003.jpg,4,4,3,high,"E naturals in four registers, then explicit E-flats. Last attack is a sixteenth."
+54,003.jpg,4,4,4,high,Four repetitions. Some worn noteheads have white centers but share an eighth beam.
+55,003.jpg,4,4,5,high,E-flat then D-flat octaves. Final short attack as in 53.
+56,003.jpg,4,4,6,high,Four even eighths.
+57,003.jpg,4,5,1,high,D-flat then C octaves. Final short attack as in 53.
+58,003.jpg,4,5,2,high,Four even eighths as in 56.
+59,003.jpg,4,5,3,high,A-flat to A natural. Crescendo starts around beat two.
+60,003.jpg,4,5,4,high,B-flat to B natural in both hands.
+61,003.jpg,4,5,5,high,C to D-flat. Both pairs have dotted rhythm.
+62,003.jpg,4,5,6,high,D natural to E-flat. Crescendo syllable continues onto the next page.
+63,004.jpg,5,1,1,medium,E-flat to F octaves inferred from the common ascent and ledger marks. Final crescendo syllable blurred.
+64,004.jpg,5,1,2,medium,Read five flats from the new signature and following systems. An apparent flat at the top G may be cautionary. The 8va and ff are more legible than the low A-flat octave.
+65,004.jpg,5,1,3,medium,Repeated A-flat with G-flat then E-flat above. G-flat accidental indistinct. Displaced bass head read G-flat3 beside A-flat3. Word resembles sempre.
+66,004.jpg,5,1,4,medium,"Upper F then D-flat over A-flat. Weak outlines in the two F, A-flat, D-flat offbeat chords."
+67,004.jpg,5,1,5,low,"Last two bass attacks indistinct. Read F3 then A-flat3, D-flat4, F4 from their relation to the staff and ledgers. Inner pitches especially uncertain."
+68,004.jpg,5,2,1,low,"Natural near lower A read as affecting both treble dyads. First offbeat bass interpreted as A natural, C, E-flat. Second appears lower, here G-flat, B-flat, E-flat."
+69,004.jpg,5,2,2,low,"Flat apparently restores A-flat. Two offbeat bass chords read G-flat3, B-flat3, D-flat4. Middle heads merge with the stems."
+70,004.jpg,5,2,3,low,"Read D-flat and B-flat octaves. Bass rests alternate with packed G natural, B-flat, D-flat, E-flat chords. Accidental and displaced upper head unclear."
+71,004.jpg,5,2,4,low,"Read C and A-flat octaves, then end 8va. Bass chord like 70 with G-flat restored. Second rest and inner notes very faint."
+72,004.jpg,5,2,5,low,"First ending appears to begin here. A-flat to B-flat octaves. Bass tremolo between A-flat2 and C3, E-flat3, G-flat3 inferred across all four bars. Stroke count uncertain."
+73,004.jpg,5,3,1,medium,C then D-flat octaves. The bass tremolo chord is most distinct here. Three strokes inferred.
+74,004.jpg,5,3,2,low,Take both signs on D as naturals before E-flat. Blurred bass assigned the same tremolo as 73.
+75,004.jpg,5,3,3,low,"Take both signs on E as naturals before F. Bass heads merge. The first ending and heavy rule imply a repeat, though dots are very weak."
+76,004.jpg,5,3,4,medium,"Read second ending and start an A-flat, B-flat, C, D-flat octave run in both hands. First pair of heads is blurred against the rule."
+77,004.jpg,5,3,5,medium,"Continue through E-flat, F, G-flat, A-flat. Upper ledger notes crowded. G-flat taken from the signature."
+78,004.jpg,5,4,1,medium,"Lower-staff treble clef and upper octave line. Read B-flat, A-flat, B-flat, C octaves. Volta and dashed line overlap."
+79,004.jpg,5,4,2,medium,D-flat octaves and rests. D.S. and a crosshair beside the dotted rule. No independent earlier departure cue securely legible.
+80,004.jpg,5,4,3,medium,"CODA. D-flat and A-flat triplet figures under continued 8va. Hand labels, slurs and exact grouping partly inferred."
+81,004.jpg,5,4,4,medium,F then D-flat figures. Descending end of dashed line appears to finish before 82. Take both groups up an octave.
+82,004.jpg,5,4,5,medium,A-flat then F at written pitch. Three eighths per beat interpreted as triplets. Bass staff empty.
+83,004.jpg,5,5,1,low,First two low heads nearly touch the E-flat line. Read D-flat4 twice then D-flat5 by the arpeggio pattern. The A-flat figure passes from bass to treble.
+84,004.jpg,5,5,2,low,Read F3 and D-flat3 figures with final notes an octave higher on the top staff. Hand assignment and cross-staff beams are indistinct.
+85,004.jpg,5,5,3,medium,Repeated D-flat octaves in two triplet groups. Low first bass octave read as D-flat by comparison with 84. Lower head lies near E-flat.
+86,004.jpg,5,5,4,medium,Continue treble triplets over A-flat then D-flat octaves. Upper head of second bass octave touches ledger.
+87,004.jpg,5,5,5,low,"Read a quarter on both staves, eighth rest and low offbeat chord. Bass octave taken as F. Faint mark above the treble treated as an accent, not another pitch."
+88,004.jpg,5,5,6,low,"Read D-flat3, F3, A-flat3, D-flat4 with a low F2, then quarter rests. Lowest head, inner notes, stem allocation and mark above chord need a clearer copy."
