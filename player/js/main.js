@@ -160,9 +160,83 @@ async function loadAndRender() {
   await osmd.load(musicXmlText);
   osmd.render();
   buildCursorTimestamps();
+  await highlightDurationMismatches(slug);
 
   setStatus('Ready.');
   document.getElementById('play').disabled = false;
+}
+
+// Lewis's idea: use the printed time signature as a free checksum --
+// ocr/check_measure_durations.py already sums each measure's notes+rests
+// and flags any that don't add up to their own time signature, writing
+// the result to interpretations/<slug>/duration-check.json. This draws a
+// translucent highlight rect behind every flagged measure's grand staff
+// (both treble and bass staves, since the mismatch check is per-staff but
+// a reader looks at the whole system) directly in OSMD's own rendered SVG,
+// using each GraphicalMeasure's real svgGElement.getBBox() -- not a
+// guessed unit-to-pixel conversion, which OSMD's internal units don't
+// convert to SVG pixels at a uniform ratio for both axes (checked: page
+// width converts at a clean 10x, page height does not, so any hand-rolled
+// scale factor would have silently drifted).
+//
+// This is a "go look here" signal, not a correctness verdict -- the
+// legend in player/index.html says so explicitly, and this function
+// fails soft (logs, doesn't throw) if duration-check.json is missing
+// (e.g. a future piece that hasn't had the check run on it yet).
+async function highlightDurationMismatches(slug) {
+  let data;
+  try {
+    const res = await fetch(`../interpretations/${slug}/duration-check.json`);
+    if (!res.ok) return; // no check run for this piece yet -- not an error
+    data = await res.json();
+  } catch (err) {
+    console.warn('Could not load duration-check.json:', err);
+    return;
+  }
+  const flagged = new Set(data.measures || []);
+  if (flagged.size === 0) return;
+
+  const measureList = osmd.GraphicSheet.MeasureList; // [measureIndex][staffIndex]
+  let highlightedCount = 0;
+  for (const staves of measureList) {
+    const first = staves.find(Boolean);
+    if (!first) continue;
+    const measureNumber = first.MeasureNumber;
+    if (!flagged.has(measureNumber)) continue;
+
+    // Union the bounding box across every staff of this measure (treble +
+    // bass), in that staff's own SVG's coordinate space -- every staff of
+    // one measure is always drawn in the same page/SVG.
+    let svgRoot = null;
+    let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    for (const staffMeasure of staves) {
+      if (!staffMeasure || !staffMeasure.svgGElement) continue;
+      const g = staffMeasure.svgGElement;
+      const bbox = g.getBBox();
+      if (!svgRoot) svgRoot = g.closest('svg');
+      minX = Math.min(minX, bbox.x);
+      minY = Math.min(minY, bbox.y);
+      maxX = Math.max(maxX, bbox.x + bbox.width);
+      maxY = Math.max(maxY, bbox.y + bbox.height);
+    }
+    if (!svgRoot || minX === Infinity) continue;
+
+    const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+    rect.setAttribute('x', minX - 4);
+    rect.setAttribute('y', minY - 4);
+    rect.setAttribute('width', maxX - minX + 8);
+    rect.setAttribute('height', maxY - minY + 8);
+    rect.setAttribute('class', 'duration-mismatch-highlight');
+    rect.setAttribute('data-measure', String(measureNumber));
+    // Insert as the SVG's first child so it draws *behind* the notation
+    // (OSMD renders everything else after this point in document order).
+    svgRoot.insertBefore(rect, svgRoot.firstChild);
+    highlightedCount += 1;
+  }
+  if (highlightedCount > 0) {
+    const legend = document.getElementById('duration-legend');
+    if (legend) legend.hidden = false;
+  }
 }
 
 // Walk the OSMD cursor from the very start to the very end once, recording

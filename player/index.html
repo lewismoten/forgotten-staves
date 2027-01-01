@@ -21,6 +21,9 @@
   .back-link { display: inline-block; margin-bottom: 1rem; font-size: 0.9rem; }
   .disclaimer { background: #fff7e6; border: 1px solid #e0c98a; border-radius: 6px; padding: 0.7rem 0.9rem; margin: 0.8rem 0; font-size: 0.85rem; color: #5a4a20; }
   .disclaimer strong { color: #7a3b2e; }
+  .duration-mismatch-highlight { fill: #ffd9d9; fill-opacity: 0.55; stroke: #c0392b; stroke-width: 1; stroke-opacity: 0.4; }
+  #duration-legend { margin-top: 1.5rem; font-size: 0.85rem; color: #444; border-top: 1px solid #ddd; padding-top: 0.8rem; }
+  #duration-legend .swatch { display: inline-block; width: 1.1em; height: 1.1em; vertical-align: middle; margin-right: 0.4em; background: #ffd9d9; border: 1px solid #c0392b; border-radius: 2px; }
 </style>
 </head>
 <body>
@@ -51,6 +54,16 @@
 
   <div id="osmd-score" aria-label="Paginated sheet music notation of the transcription, rendered by OpenSheetMusicDisplay"></div>
   <div id="score" aria-label="Staff notation of the transcription, treble clef on top, bass clef below" hidden></div>
+
+  <div id="duration-legend" hidden>
+    <span class="swatch"></span> Highlighted measure: this measure's notes and rests don't add up to
+    what its own time signature says it should hold — a free, automatic signal that often means a
+    note was dropped, added, or misread during OMR. It is <strong>not a confirmed error</strong> —
+    some highlighted measures turn out fine on closer inspection (e.g. a triplet/tuplet the check
+    doesn't fully model), and a highlighted measure hasn't necessarily been checked against the
+    scan yet. Treat it as "look here first," not "this is wrong." See
+    <code>docs/research/measure-duration-check-findings.md</code> for details.
+  </div>
 
   <div class="provenance" id="provenance">
     <p>Sheet music rendering: <a href="https://opensheetmusicdisplay.org/">OpenSheetMusicDisplay</a>

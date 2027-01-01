@@ -88,6 +88,7 @@ def check_file(path):
     print(f"\n=== {path} ===")
     score = m21.converter.parse(path)
     any_found = False
+    flagged_measures = set()
     for part in score.parts:
         label = part.partName or part.id
         mismatches = check_part(part, label, path)
@@ -103,7 +104,8 @@ def check_file(path):
                 f"got {m['actual_quarter_length']:.3f}ql ({sign}{m['diff']:.3f}ql) "
                 f"-- likely a dropped/extra note, wrong duration, or missing rest"
             )
-    return any_found
+            flagged_measures.add(m["measure"])
+    return any_found, sorted(flagged_measures)
 
 
 def main():
@@ -111,9 +113,25 @@ def main():
         print(__doc__)
         sys.exit(2)
     found_any = False
+    all_flagged = {}
     for path in sys.argv[1:]:
-        if check_file(path):
+        found, flagged = check_file(path)
+        if found:
             found_any = True
+        all_flagged[path] = flagged
+
+    if JSON_OUT:
+        import json
+        # Single-file invocation writes {"measures": [...]}; this is what
+        # the player (player/js/main.js) fetches to highlight measures.
+        if len(sys.argv[1:]) == 1:
+            payload = {"measures": list(all_flagged[sys.argv[1]])}
+        else:
+            payload = all_flagged
+        with open(JSON_OUT, "w") as f:
+            json.dump(payload, f, indent=2)
+        print(f"\nWrote flagged-measure list to {JSON_OUT}")
+
     if found_any:
         print(
             "\nSome measures don't balance -- treat each flagged measure as a "
@@ -127,4 +145,12 @@ def main():
 
 
 if __name__ == "__main__":
+    JSON_OUT = None
+    args = sys.argv[1:]
+    if "--json-out" in args:
+        idx = args.index("--json-out")
+        JSON_OUT = args[idx + 1]
+        del args[idx : idx + 2]
+        sys.argv = [sys.argv[0]] + args
     main()
+
