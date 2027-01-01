@@ -1027,6 +1027,210 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
+## New section (2027-01-01): the 1893-1928 plateau is solved -- fielded query results below
+
+**Key finding: the `<year> sheet music` full-text plateau documented above is a
+query-technique limitation, not a real gap in available material.** Switching
+to a FIELDED query (`year:<YYYY> AND collection:(loc-american-sheet-mus OR
+loc-historic-sheet-mus OR hessel-digital-library)`, run as a single large
+`advancedsearch.php` request -- see `ocr/search_archive_by_year_fielded.py`)
+returns genuinely year-specific result pools for every year 1893-1928 tested
+(337 for 1893, up to 2058 for 1908, down to 125 for 1928 -- real numbers, not
+a frozen ~160-192 plateau). The candidates below (#123-135) are the first
+batch pulled this way, covering 1893 and 1894; both years' full filtered
+pools are saved in `/tmp/sweep2/*.json` during this session for continuation
+(not committed -- regenerate with the new script, it's fast) and years
+1895-1928 have already been fetched and filtered but not yet manually
+vetted -- see the "what's left" note at the end of this section.
+
+---
+
+## 123. Kirmess Polka (1893)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788520-kirmess-polka`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788520-kirmess-polka
+- **Composer:** E. W. Berry
+- **Publisher/Year:** Boston/New York/Chicago, White-Smith Music Publishing Co.; "Copyright 1893 by White-Smith Music Publishing Co." printed on the music page (p.3)
+- **PD status:** Unambiguous, pre-1930, explicit 1893 copyright notice on the music page itself.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, "for Pianoforte" on cover).
+- **Scan quality:** Clean, sharp, ornate period cover lettering; legible music pages.
+- **Obscurity:** 0 all-time views (archive.org views API).
+- **Why interesting:** Dedicated "Respectfully to A.J. MacDonnell, Galveston, Tex." Web search found no recordings of this piece (only unrelated "Commodore Polka" discography hits).
+
+---
+
+## 124. Grant March (1893, No. 1 of "Our American Heroes: Six Easy Pieces for Piano")
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789223-grant-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789223-grant-march
+- **Composer:** Eduard Holst
+- **Publisher/Year:** Published by Chas. W. Held, Brooklyn, N.Y.; "Copyright MDCCCXCIII by Chas. W. Held" (=1893) printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean; ornate chromolithograph cover depicting six Civil War generals (Grant, Sherman, Sheridan, Logan, Hancock, Farragut) in medallion portraits -- this is one of six marches/dances in the collection, each presumably its own archive.org item; only the Grant March movement is in this scan.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Period "patriotic hero" pedagogical collection (six easy pieces, one per general) -- a genre not yet represented in the candidate list. Web search found no recordings.
+
+---
+
+## 125. The Shriners' March (1893) -- novelty "camel" program piece
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790907-the-shriners-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790907-the-shriners-march
+- **Composer:** Credited on the music page to "Hash-eesh prepared by Majes Ah Yarrum" (a joke pseudonym consistent with the piece's Orientalist "Mystic Shrine" novelty theme -- not treated as a real composer name; logged as printed)
+- **Publisher/Year:** Cincinnati/New York/Chicago, The John Church Company; "Copyright 1893 by The John Church Co." printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, "(With a few remarks)" spoken-cue captions printed above the staff, e.g. "The Camels are coming," "'Tis an echo of some familiar strain" -- these are performance-direction captions, not a vocal part; no separate vocal staff exists).
+- **Scan quality:** Clean; elaborate color cover, "Dedicated to the Nobles of the Mystic Shrine," depicting a Shriner rider on a camel inside a crescent moon.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** A genuine novelty/program-music oddity (Shriner fraternal-order march with camel sound-effect captions) distinct from the usual march repertoire already logged. Web search found no recordings.
+
+---
+
+## 126. Butterfly's Wooing Gavotte (1893)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790606-butterfly-s-wooing-gavotte`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790606-butterfly-s-wooing-gavotte
+- **Composer:** H. C. Verner (same composer logged previously for Prussian Dress Parade March, #61)
+- **Publisher/Year:** New York/Chicago, The S. Brainard's Sons Co.; "Copyright 1893 by H.C. Verner" printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, explicitly titled "...Gavotte. Piano." on the cover).
+- **Scan quality:** Clean; ornate title lettering with a butterfly/floral motif, "Respectfully dedicated to Amy Leslie, Chicago."
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Same composer as an existing candidate (#61) gives a second data point on H.C. Verner's output. Web search found no recordings.
+
+---
+
+## 127. Last Summer Waltz (1893)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790109-last-summer-waltz`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790109-last-summer-waltz
+- **Composer:** Lizbeth Beede Robinson
+- **Publisher/Year:** Boston, Miles & Thompson; "Copyright 1893 by Miles & Thompson" printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, "Cantabile").
+- **Scan quality:** Hand-drawn whimsical cover (owls on a branch, four-leaf clovers), legible music pages.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** A woman composer, dedicated "To 'Wee' Four"; adds to the small but growing number of women-composed candidates already logged (e.g. #50-53). Web search found no recordings.
+
+---
+
+## 128. The Dragoons March (Two Step) (1893, No. 1 of "Two Marches for the Pianoforte")
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789189-the-dragoons-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789189-the-dragoons-march
+- **Composer:** Charles S. Hill (arranged by Geo. Lowell Tracy -- same arranger credited as composer of The Boston Traveler Polka March, #119, under his own name)
+- **Publisher/Year:** Wm. A. Pond & Co., New York; "Copyright 1893 by Wm. A. Pond & Co." printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, explicit "PIANO." staff-bracket label). Cover lists this item as "Two Marches for the Pianoforte" (The Dragoons March + The Yale March) -- this scan only contains The Dragoons March movement.
+- **Scan quality:** Clean; ornate floral cover, "To Miss Marguerite Hidden."
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Same arranger (Geo. Lowell Tracy) as an already-promoted candidate gives a second data point. Web search found no recordings (only unrelated folk-tune/traditional "Dragoon" titles).
+
+---
+
+## 129. The White City Wedding March (1894)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789013-the-white-city-wedding-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789013-the-white-city-wedding-march
+- **Composer:** Newton Fitz
+- **Publisher/Year:** Washington, D.C., John F. Ellis & Co. (published for the author); "Copyright MDCCCXCIV by Newton Fitz" (=1894) printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean; plain typographic cover ("The White City Wedding March," a reference to the 1893 Chicago World's Fair's "White City"), dedicated "To Mr. and Mrs. H.S. Bailey."
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** World's Columbian Exposition ("White City") commemorative theme, a genre already represented by other 1893-adjacent pieces in this project. Web search found no recordings.
+
+---
+
+## 130. Sweet Dreamland Gavotte (1894)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790090-sweet-dreamland-gavotte`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790090-sweet-dreamland-gavotte
+- **Composer:** Chas. J. Richter
+- **Publisher/Year:** St. Louis, Mo., Bollman-Drumheller Music Co.; "Copyright MDCCCXCIV by Bollman-Drumheller Music Co." (=1894) printed on the music page.
+- **PD status:** Unambiguous pre-1930. NOTE: this is a DIFFERENT, unrelated same-titled piece from an 1884 "Sweet dreamland" also on archive.org (`loc-american-sheet-mus-2023853170-sweet-dreamland`) -- do not conflate the two.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff). CAUTION: the item's own page 2 (an inside-cover advertisement) is actually for a DIFFERENT Bollman-Drumheller piece ("Dance of the Water Nymphs" by Charles Drumheller) bound into the same pamphlet -- the real Sweet Dreamland Gavotte music starts on page 3, not page 2. Verify page numbers directly before OMR.
+- **Scan quality:** Clean, ornate Art Nouveau cover with a riverside vignette, dedicated "To Miss Josie Yeager, St. Louis."
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Distinguishing this 1894 piece from the unrelated 1884 same-titled item is itself a useful documented caution case. Web search found no recordings (only an unrelated 1884 item and an unrelated "Sweet Dreamland Faces" Victor recording).
+
+---
+
+## 131. Eulalie Schottische (1894)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790839-eulalie-schottische`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790839-eulalie-schottische
+- **Composer:** Jessie Williams
+- **Publisher/Year:** New York, Hitcock Publishing House (also Chicago: National Music Co.); "Copyright 1894 by C.A. Hitchcock" printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean; ornamental cover with torch/banner motifs.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Another woman composer candidate. Web search found no recordings (only unrelated modern namesakes -- an actor Jesse Williams and a band of the same name).
+
+---
+
+## 132. Fort Griswold March (Two-Step) (1894)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790831-the-fort-griswold-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790831-the-fort-griswold-march
+- **Composer:** Fred C. Wight
+- **Publisher/Year:** Salem, Mass., published by Jean M. Missud; "Copyright MDCCCXCIV by Jean Missud, Salem Mass." (=1894) printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, explicit "PIANO" staff-bracket label).
+- **Scan quality:** Clean; cover includes a period photograph of the Fort Griswold House hotel, New London, Conn. ("Respectfully dedicated to Mr. C. Rowe Eldridge, Proprietor of the Fort Griswold House").
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Hotel-commission commemorative march with an embedded period photograph, a distinct sub-genre from the patriotic/fraternal-order pieces already logged. Web search found no recordings.
+
+---
+
+## 133. Scintillation March (1894, No. 6 of "Representative American Marches")
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790120-scintillation-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790120-scintillation-march
+- **Composer:** T. H. Rollinson
+- **Publisher/Year:** Oliver Ditson Company, Boston/New York/Phila./London/Chicago; "Copyright MDCCCXCIV by Oliver Ditson Company. Copyright secured in England." (=1894) printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, "Piano." label). Cover lists this as one of 8 marches in the "Representative American Marches" collection (by key/measure-length); this scan isolates only the Scintillation March movement.
+- **Scan quality:** Clean.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** CAUTION for future transcription: T.H. Rollinson is a well-documented 19th/20th-century concert-band arranger whose march is still listed (title only, no audio) in at least one modern concert-band music-lending-library catalog (marshallsband.org) alongside dozens of other period marches -- this is a catalog-availability listing of printed sheet music for band directors to rent/purchase, NOT evidence of an actual modern audio recording or performance; no audio/video of this specific piece was found. Flagging explicitly since the catalog hit could be mistaken for a recording at a glance.
+
+---
+
+## 134. Iyanough Waltz (1894)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789080-iyanough-waltz`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789080-iyanough-waltz
+- **Composer:** Herbert Hallett
+- **Publisher/Year:** Hyannis, Mass., H.A. Stevens & Co.; "Copyright 1894 by Herbert Hallett" printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed on the music page (printed page number "2" -- this item's music starts one page earlier than most other candidates in this batch; verify actual page numbering directly before OMR) (2-staff).
+- **Scan quality:** Legible but visibly aged/foliated paper with scanner-bed shadow banding; no tears or missing content observed.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Cape Cod place-name theme (Iyanough was a Mashpee Wampanoag leader; Hyannis is named for him) -- a distinct regional/historical dedication theme. Web search found no recordings.
+
+---
+
+## 135. L'Estelle Waltz (1894)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790323-l-estelle-waltz`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790323-l-estelle-waltz
+- **Composer:** Hubbard T. Smith
+- **Publisher/Year:** Washington, D.C., The Hubsmith Company / John F. Ellis & Co.; "Copyright MDCCCXCIV by John F. Ellis & Co." (=1894) printed on the music page (cover's own small print reads "Copyright 1894 by Hubbard T. Smith" -- same cover-vs-music-page copyright-holder discrepancy class already documented elsewhere in this file; both say 1894 so the year is not in dispute, only the named copyright holder).
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean, ornate calligraphic cover, dedicated "To Mrs. W. Henderson Moses, Washington, D.C."
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Composer credited elsewhere on the same cover with "The Governor's March" and "The Battery Park Waltz" and "The Country Club Polka" -- a composer with an identifiable small body of similar work, useful if a later sweep wants to follow up on his other pieces. Web search found no recordings.
+
+---
+
+**What's left for a future continuation of this section:** `ocr/search_archive_by_year_fielded.py` has been run and its filtered output saved for ALL of 1893-1928 (genre-word title pre-filter applied, same as the older script) -- only 1893 (29 filtered hits) and 1894 (33 filtered hits, one rejected as a vocal song above) have actually been manually opened/vetted so far. 1895 (44 filtered hits) through 1928 are fetched but UNOPENED; re-run `python3 ocr/search_archive_by_year_fielded.py <years> --out <dir>` to regenerate their JSON (cheap, ~1-2s/year) and continue the same manual-verification loop (open cover + first music page, check piano solo + pre-1930 copyright on the music page itself, check archive.org view-count API, web-search for existing recordings) for each filtered item. Rough filtered-pool sizes seen this session, to help size future passes: 1895:44, 1896:50 (the former plateau's dominant year -- now confirmed as a genuinely large, real 1896 pool, not an artifact), 1897:37, 1898:39, 1899:30, 1900:16, 1901:42, 1902:65, 1903:31, 1904:116, 1905:68, 1906:58, 1907:52, 1908:117, 1909:74, 1910:90, 1911:94, 1912:86, 1913:50, 1914:49, 1915:80, 1916:53, 1917:50, 1918:44, 1919:23, 1920:15, 1921:18, 1922:35, 1923:64, 1924:34, 1925:5, 1926:0, 1927:1, 1928:4.
+
+---
+
 ## Caution case: Menuet Lyrique, Op. 37 No. 1 (Noskowski, 1891) -- rejected: real modern recording exists
 
 - **Archive.org ID:** `loc-historic-sheet-mus-2023789874-menuet-lyrique-op-37-no-2`
