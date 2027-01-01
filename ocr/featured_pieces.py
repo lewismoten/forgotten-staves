@@ -66,7 +66,7 @@ FEATURED_CSS = """
   .featured-section h2 { font-size: 1.15rem; margin: 0 0 0.6rem; }
   .featured-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
   .featured-card { display: flex; gap: 0.8rem; border: 1px solid #d8b370; border-radius: 6px; padding: 0.8rem 1rem; background: #fffaf0; }
-  .featured-card .cover-thumb { width: 64px; height: auto; display: block; border: 1px solid #ccc; border-radius: 3px; background: #f3f1ea; flex: 0 0 auto; }
+  .featured-card .cover-thumb { width: 64px; height: auto; aspect-ratio: 420 / 543; object-fit: cover; align-self: flex-start; display: block; border: 1px solid #ccc; border-radius: 3px; background: #f3f1ea; flex: 0 0 auto; }
   .featured-card h3 { margin: 0 0 0.15rem; font-size: 1.02rem; }
   .featured-card h3 a { color: #1a1a1a; text-decoration: none; }
   .featured-card h3 a:hover { text-decoration: underline; }
