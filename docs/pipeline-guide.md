@@ -263,11 +263,12 @@ Audiveris log), is a strong candidate for the same treatment. As of
 | circus-galop | 0/56 (0%) | escalated and fixed 2027-01-01 (was 32/55, 58% -- a genuinely missing measure was found) |
 | climax-galop | 2/122 (1.6%) | escalated and fixed 2027-01-01 |
 | devils-blast-galop | 0/68 (0%) | escalated and fixed 2027-01-01 (was 54/67, 81%, the worst backlog shipped -- a fused/missing measure was found) |
-| fame-quickstep | 12/64 (19%) | borderline, not yet escalated |
+| fame-quickstep | 12/64 (19%) | packaged for Astra 2027-01-01 -- count.py found NO structural defect; 38 key_check flags in the richer diagnostic are the open question, awaiting review |
+| sounds-from-the-sea-shore-galop | 32/97 (33%) | packaged for Astra 2027-01-01 -- count.py found a real structural defect at page 4 system 3 (scan=5 bars, XML=4); also an open question about whether our own earlier hand-reconstruction of page 5's final system is 6 or 7 measures |
 
-All 5 shipped pieces have now been through this review at least once.
-Keep this table updated as new pieces get published and existing ones
-get re-escalated.
+All 6 shipped pieces have now had this review run at least once; the
+last two are awaiting Astra's response as of 2027-01-01. Keep this table
+updated as responses land and new pieces get published.
 
 ### What to package for Astra
 
