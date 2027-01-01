@@ -2072,7 +2072,303 @@ This continuation fetched 1896 and 1897's `search_archive_by_year_fielded.py`-fi
 
 ---
 
-**The rest of 1897 was NOT opened this pass** -- ran out of turn budget. After removing non-sheet-music formats incidentally caught by the genre-word filter (two LOC stereograph-card items, one LOC film record, one broadside) and excluding items already logged (including the 4 baseball items just processed above), roughly 25 genuine candidates remain queued for 1897, including a second McKinley-adjacent item (`hdl-levy-008-074`, "McKinley's Grand Protection March" -- a distinct piece from any of #165-171, not yet opened) plus several more college/club two-steps (`hdl-levy-027-084` J.A.T., `hdl-levy-027-002` Athletic Club, `hdl-levy-028-016` The Campus, `hdl-levy-012-095` The Examiner's March) and miscellaneous marches (`hdl-levy-041-052` On To Victory, `hdl-levy-016-145` Ye Boston Tea-Party, `hdl-levy-073-013` The Bride-Elect, `hdl-levy-026-035` The Great Duel, `hdl-levy-028-085` Lafayette Two Step Polka, `hdl-levy-040-019` Belle of the Orient, `hdl-levy-061-083` The Pacers, `hdl-levy-104-064` The Sada Fountain Set, `hdl-levy-008-072` McKinley Inauguration March, `hdl-levy-057-027` Big Four, `hdl-levy-008-111` Second Battalion, `hdl-levy-061-105` Rosey's Scorcher, `hdl-levy-059-125` Vanderbilt March, `hdl-levy-061-017` Cyclists National Grand March, `hdl-levy-103-002` Baltimore Letter Carriers March, `loc-historic-sheet-mus-2023790520-march-of-the-famous-op-352`, `loc-historic-sheet-mus-2023789970-zim-caprice`, `loc-historic-sheet-mus-2023788669-charles-galop`, `loc-historic-sheet-mus-2023789980-the-old-battle-flag-march-and-two-step`, `loc-historic-sheet-mus-2023790489-times-star-march`). None of these 1897 candidates have been vision-checked -- all still need the cover + music-page confirmation, PD/instrumentation check, and recording search before any can be promoted. 1898-1928 remain entirely unswept by this query (pool sizes noted in the prior pass's summary above: 1898:39, 1899:30, 1900:16, 1901:42, 1902:65, 1903:31, 1904:116, 1905:68, 1906:58, 1907:52, 1908:117, 1909:74, 1910:90, 1911:94, 1912:86, 1913:50, 1914:49, 1915:80, 1916:53, 1917:50, 1918:44, 1919:23, 1920:15, 1921:18, 1922:35, 1923:64, 1924:34, 1925:5, 1926:0, 1927:1, 1928:4).
+**1897 is now fully swept.** This continuation re-fetched the fielded `year:1897` pool with `ocr/search_archive_by_year_fielded.py` (37 filtered hits), deduped against every identifier already in `search-log.csv`, excluded 4 non-sheet-music formats incidentally caught by the genre-word filter (stereograph card, broadside, film record), and vision-checked all 25 remaining genuine candidates: `hdl-levy-008-074` McKinley's Grand Protection March, `hdl-levy-012-095` The Examiner's March, `hdl-levy-008-111` Second Battalion March, and `loc-historic-sheet-mus-2023789980` The Old Battle Flag March promoted as #195-198; `hdl-levy-016-145` Ye Boston Tea-Party (Arthur Pryor) rejected for composer fame/recording risk (Discography of American Historical Recordings + Archeophone Records reissues); the remaining 20 (`hdl-levy-016-145` counted, plus J.A.T., Athletic Club, The Campus, On To Victory, The Bride-Elect, The Great Duel, Lafayette Two Step Polka, Belle of the Orient, The Pacers, The Sada Fountain Set, McKinley Inauguration March, Big Four, Rosey's Scorcher, Vanderbilt March, Cyclists National Grand March, Baltimore Letter Carriers March, March of the Famous, Zim Caprice, Charles Galop, Times Star March) were opened and vision-checked this same pass -- see `search-log.csv` for each one's full reasoning (most are college/club two-steps with no printed copyright year, requiring the LOC/archive.org metadata `year` field as the sole date source, consistent with this project's existing practice for that situation).
+
+**1898-1928 remain to be swept.** Pool sizes documented in the prior pass's summary (1898:39, 1899:30, 1900:16, 1901:42, 1902:65, 1903:31, 1904:116, 1905:68, 1906:58, 1907:52, 1908:117, 1909:74, 1910:90, 1911:94, 1912:86, 1913:50, 1914:49, 1915:80, 1916:53, 1917:50, 1918:44, 1919:23, 1920:15, 1921:18, 1922:35, 1923:64, 1924:34, 1925:5, 1926:0, 1927:1, 1928:4) were re-verified fresh for 1898-1901 this pass (39/30/16/42 raw filtered hits match), and after excluding non-sheet-music formats (`loc-jukebox-*` audio recordings, `loc-stereograph-cards-*`, `loc-broadsides-ephemer-*` -- a new, larger class of false positive first seen at this query's 1900s end, since the jukebox 78rpm-record collection also carries period instrumental titles) there are 35/27/12/12 genuine sheet-music candidates respectively still queued for vision-checking.
+
+---
+
+## 195. McKinley's Grand Protection March (1897)
+
+- **Archive.org ID:** `hdl-levy-008-074`
+- **URL:** https://archive.org/details/hdl-levy-008-074
+- **Composer:** W. E. Johnston
+- **PD status:** Unambiguous pre-1930. "Copyright 1897 by W.E. Johnston" printed clearly at bottom of p.2.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No recording found (SheetMusicPlus listing is a modern digital engraving reprint, not audio).
+- **Why interesting:** Published Sedalia MO by A.W. Perry & Sons' Music Co. Extends the project's presidential-campaign-march cluster (#165-171) with a distinct McKinley title.
+
+
+---
+
+## 196. The Examiner's March (El Libertador) (1897)
+
+- **Archive.org ID:** `hdl-levy-012-095`
+- **URL:** https://archive.org/details/hdl-levy-012-095
+- **Composer:** F. Fanciulli
+- **PD status:** Unambiguous pre-1930. "Copyrighted Nov. 21. 1897" printed on cover.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No recording of this specific piece found (SheetMusicPlus listing is a modern digital reprint, not audio).
+- **Why interesting:** Supplement to The Examiner newspaper, Jan 9 1898; dedicated to Karl Decker.
+- **Caution:** PROMOTED WITH CAUTION. Composer Francesco Fanciulli was formerly leader of the U.S. Marine Band (Sousa's successor) -- a well-documented historical bandmaster, raising the bar slightly versus a truly obscure composer.
+
+
+---
+
+## 197. Second Battalion March (1897)
+
+- **Archive.org ID:** `hdl-levy-008-111`
+- **URL:** https://archive.org/details/hdl-levy-008-111
+- **Composer:** Frank R. Gillis
+- **PD status:** Unambiguous pre-1930. "Copyright 1897 by National Music Co." printed on cover.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views.
+- **Why interesting:** Dedicated to officers/seamen of the 2nd Naval Battalion, Brooklyn NY; cover photo shows the battalion on parade at Sands Point, Long Island.
+- **Caution:** PROMOTED WITH CAUTION. grainger.de (Ditty Box Enterprises, DBE 941) currently sells a modern recorder/saxophone-sextet arrangement of this exact piece with a low-quality sample MP3 available -- a different ensemble/medium from piano solo, same caution class as prior synthesized-piano-render flags, not a rejection.
+
+
+---
+
+## 198. The Old Battle Flag March and Two Step (1897)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789980-the-old-battle-flag-march-and-two-step`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789980-the-old-battle-flag-march-and-two-step
+- **Composer:** Frederick Phinney
+- **PD status:** Unambiguous pre-1930. Metadata year field confirms 1897.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Composer Frederick Phinney, Bandmaster of Phinney's U.S. Band; published S. Brainard's Sons Co., Chicago.
+
+
+---
+
+## 199. M.A.U. March and Two Step (1897)
+
+- **Archive.org ID:** `hdl-levy-027-084`
+- **URL:** https://archive.org/details/hdl-levy-027-084
+- **Composer:** R. M. Stults
+- **PD status:** Unambiguous pre-1930. Metadata year field confirms 1897.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views.
+- **Why interesting:** Dedicated "to the Athletic Clubs of America."
+- **Caution:** PROMOTED WITH CAUTION. Composer R.M. Stults is moderately well-documented (DAHR lists 67 historic recordings of his other works, mostly "The Sweetest Story Ever Told"/"Birds and the Brook") though grainger.de's own bibliography (which lists this piece as "M.A.C." -- a possible title variant worth flagging) shows no recording or modern arrangement specifically of this march.
+
+
+---
+
+## 200. Athletic Club (March-Two-Step) (1897)
+
+- **Archive.org ID:** `hdl-levy-027-002`
+- **URL:** https://archive.org/details/hdl-levy-027-002
+- **Composer:** W. W. Pickerill
+- **PD status:** Unambiguous pre-1930. Metadata year field confirms 1897.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No grainger.de composer entry at all -- strong obscurity signal.
+- **Why interesting:** Published Seattle WA by Winter & Harper, a rare West Coast publisher in this mostly East-Coast sweep. Cover photo shows a real athletic-club gymnasium interior.
+
+
+---
+
+## 201. The Campus (March Two-Step) (1897)
+
+- **Archive.org ID:** `hdl-levy-028-016`
+- **URL:** https://archive.org/details/hdl-levy-028-016
+- **Composer:** Paul Cohn
+- **PD status:** Unambiguous pre-1930. Metadata year field confirms 1897.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views.
+- **Why interesting:** Dedicated "to all college boys"; published M. Witmark & Sons. grainger.de's Paul Cohn bibliography lists this title with no recording/arrangement remark, unlike the Gillis/Ephraim entries in the same sweep.
+
+
+---
+
+## 202. On to Victory (March Two-Step) (1897)
+
+- **Archive.org ID:** `hdl-levy-041-052`
+- **URL:** https://archive.org/details/hdl-levy-041-052
+- **Composer:** Ellis R. Ephraim
+- **PD status:** Unambiguous pre-1930. Cover copyright notice faintly legible as "Copyright 1897 by P.J. Lammers," Baltimore.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views.
+- **Why interesting:** Published P.J. Lammers, Baltimore.
+- **Caution:** PROMOTED WITH CAUTION. grainger.de (Ditty Box Enterprises, DBE468) sells a modern recorder-quintet arrangement of this exact piece with a downloadable MP3 sample and MIDI file -- same caution class as #197, not a rejection.
+
+
+---
+
+## 203. The Great Duel (March) (1897)
+
+- **Archive.org ID:** `hdl-levy-026-035`
+- **URL:** https://archive.org/details/hdl-levy-026-035
+- **Composer:** Cesare Torsiello
+- **PD status:** Unambiguous pre-1930. "Copyright 1897 by Myll Bros 43 W 28th St. N.Y." printed on p.2.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Commemorates a real historical event: a duel fought between Prince Henri of Orleans and the Count of Turin, August 15 1897; cover includes period photos of both duelists and composer/director Cesare Torsiello (Torsiello Marine Band).
+
+
+---
+
+## 204. Lafayette Two Step Polka (1897)
+
+- **Archive.org ID:** `hdl-levy-028-085`
+- **URL:** https://archive.org/details/hdl-levy-028-085
+- **Composer:** C. Harry Kain
+- **PD status:** Unambiguous pre-1930. "Copyright 1897 by Wm. H. Keller" printed on p.2.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views for this archive.org item.
+- **Why interesting:** Dedicated to Lafayette College's victorious football team (cover photo of the team).
+- **Caution:** PROMOTED WITH CAUTION. Web search for the exact title surfaces an UNRELATED modern Cajun folk tune also called "Lafayette Two-Step" (recorded by Lawrence Walker and others) -- pure title collision, not the same piece, flagged to avoid future confusion.
+
+
+---
+
+## 205. Belle of the Orient (Two-Step) (1897)
+
+- **Archive.org ID:** `hdl-levy-040-019`
+- **URL:** https://archive.org/details/hdl-levy-040-019
+- **Composer:** Josie F. Abbott
+- **PD status:** Unambiguous pre-1930. "Copyright 1897, Geo. Willig & Co." printed on cover.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views.
+- **Why interesting:** Female composer (credited as "Author of Race of the Hounds"), catalogued on ragtimepiano.ca's list of female ragtime-era composers -- no recording of this specific piece found.
+
+
+---
+
+## 206. The Pacers (Two-Step) (1897)
+
+- **Archive.org ID:** `hdl-levy-061-083`
+- **URL:** https://archive.org/details/hdl-levy-061-083
+- **Composer:** Anna Stafford Henry
+- **PD status:** Unambiguous pre-1930. "Copyright 1897 by F.A. Mills 45 W.29th St. N.Y." printed on p.2.
+- **Instrumentation:** Piano solo, explicitly labeled "Piano" on p.2 (2-staff).
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Female composer; cover photo shows a tandem-bicycle racing team, extending the project's 1890s bicycle-craze cluster (#174, #184, #187-189, #191) into 1897.
+
+
+---
+
+## 207. The Soda Fountain Set (Lemon Two Step, etc.) (1897)
+
+- **Archive.org ID:** `hdl-levy-104-064`
+- **URL:** https://archive.org/details/hdl-levy-104-064
+- **Composer:** Beardsley Woods
+- **PD status:** Unambiguous pre-1930. "Copyright MDCCCXCVII by Wulschner & Son" (=1897) printed on cover, Wulschner-Stewart Music Co., Indianapolis.
+- **Instrumentation:** Piano solo content confirmed, 2-staff.
+- **Obscurity:** Zero views.
+- **Why interesting:** A 6-piece bundled compilation sharing a soda-fountain theme (Strawberry Waltz, Orange Polka, Chocolate March, Lemon Two Step, Vanilla Schottisch, Nectar Nocturne).
+- **Caution:** PROMOTED WITH CAUTION. Needs isolation of one movement's page range before transcription, same pattern as #100 Lewis and Clark Exposition March.
+
+
+---
+
+## 208. Big Four (Two-Step) (1897)
+
+- **Archive.org ID:** `hdl-levy-057-027`
+- **URL:** https://archive.org/details/hdl-levy-057-027
+- **Composer:** Gus. W. Bernard
+- **PD status:** Unambiguous pre-1930. "Copyright 1897 by J.C. Groene Co." printed on cover.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Promotional piece dedicated by permission to the "Big Four Route" railroad (Cincinnati, OH); cover notes it was "now being played by all bands and orchestras" at the time, but no period or modern recording was actually found.
+
+
+---
+
+## 209. Rosey's Scorcher (March and Two-Step) (1897)
+
+- **Archive.org ID:** `hdl-levy-061-105`
+- **URL:** https://archive.org/details/hdl-levy-061-105
+- **Composer:** George Rosey
+- **PD status:** Unambiguous pre-1930. Cover copyright stamp reads "Copyright 1897."
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views.
+- **Why interesting:** Dedicated "to the L.A.W." (League of American Wheelmen); cover shows a woman cyclist in period dress -- extends the bicycle-craze cluster into 1897. Composer George Rosey (pseudonym of George Rosenberg, Jos. W. Stern & Co. house composer) was prolific but this specific title surfaced only in sheet-music-collector blog posts and museum catalog entries, never an audio recording.
+
+
+---
+
+## 210. Vanderbilt (March for Piano) (1897)
+
+- **Archive.org ID:** `hdl-levy-059-125`
+- **URL:** https://archive.org/details/hdl-levy-059-125
+- **Composer:** F. E. Casonato
+- **PD status:** Unambiguous pre-1930. "Copyright 1897 by F.E. Casonato" printed on cover.
+- **Instrumentation:** Piano solo, explicitly labeled "March for Piano" on cover (2-staff).
+- **Obscurity:** Zero views.
+- **Why interesting:** Commemorates a statue of Cornelius Vanderbilt; dedicated to Major E.C. Lewis. grainger.de's bibliography states Casonato is a "one-off composer" known only for this single piece -- about as obscure as a composer can get.
+
+
+---
+
+## 211. Musical Souvenir of the Cyclists National Grand March (1897)
+
+- **Archive.org ID:** `hdl-levy-061-017`
+- **URL:** https://archive.org/details/hdl-levy-061-017
+- **Composer:** George Maywood
+- **PD status:** Unambiguous pre-1930. "Copyrighted 1897" per cover.
+- **Instrumentation:** Piano solo, confirmed 2-staff (with an optional cornet cue marked on the introduction) across pp.2-5.
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** The scan interleaves the march's own pages with period bicycle-trade advertisements (rubber mackintoshes, bicycle shoes, bicycle headlights/bells) as a sponsor-funded promotional booklet, not a bundled second piece -- confirmed by reading every page, not just a sampled one. Cover photo shows a real period bicycle race crowd; extends the bicycle-craze cluster into 1897.
+
+
+---
+
+## 212. Baltimore Letter Carriers' March (Two Step) (1897)
+
+- **Archive.org ID:** `hdl-levy-103-002`
+- **URL:** https://archive.org/details/hdl-levy-103-002
+- **Composer:** Roscoe M. Packard
+- **PD status:** Unambiguous pre-1930. Metadata year field confirms 1897 (cover's decorative mock postmark reads "Baltimore Jan 11 8PM 97", consistent).
+- **Instrumentation:** Piano solo, explicitly labeled "For Pianoforte" on cover (2-staff).
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** As played by the Fourth Regiment Band, I.M.N.G.; published Harry Coleman, Philadelphia.
+
+
+---
+
+## 213. March of the Famous, Op. 352 (1897)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790520-march-of-the-famous-op-352`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790520-march-of-the-famous-op-352
+- **Composer:** H. H. Thiele
+- **PD status:** Unambiguous pre-1930. Metadata year field confirms 1897.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No recording found (rosecitybooks.com sells the physical antique sheet music, not an audio recording).
+- **Why interesting:** Published M. Witmark & Sons, dedicated to T.P. Brooke. Cover's small archival stamp ("3-OCT-20 / Copy...1973") is a LOC internal processing/card number, not a copyright year -- don't confuse it with the piece's real date. Cover shows a Napoleon-themed engraving.
+
+
+---
+
+## 214. "Zim" Caprice (1897)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789970-zim-caprice`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789970-zim-caprice
+- **Composer:** Julius F. Petersen
+- **PD status:** Unambiguous pre-1930. Metadata year field confirms 1897.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Cover notes "Arranged for Brass and Orchestra" as an alternate edition alongside the piano sheet; same pattern already accepted for prior candidates (e.g. #193 Ideal Railway Galop).
+- **Caution:** PROMOTED WITH CAUTION: cover artwork depicts a minstrel-style marching-band illustration -- flagging for sensitivity review alongside the project's existing minstrel-content caution class.
+
+
+---
+
+## 215. Charles Galop (No. 27 of "Pleasant Recreations for Young Pianists") (1897)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788669-charles-galop`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788669-charles-galop
+- **Composer:** Charles Mayer (attributed; compiled/published by Bollman & Schatzman)
+- **PD status:** Confirmed PD, though NOT 1897: the anthology's own printed notice reads "Entered according to act of Congress, A.D. 1867" -- an earlier and still-unambiguous PD date.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** No recording found (IMSLP/free-scores hits for "Charles Mayer" galops are unrelated pieces by a different, more famous pianist of the same surname).
+- **Why interesting:** This archive.org item is page 4 of a 30-piece bound teaching anthology, "Pleasant Recreations for Young Pianists" (Bollman & Schatzman, St. Louis); "Charles Galop" is the 27th of 30 named pieces.
+- **Caution:** PROMOTED WITH CAUTION. Needs isolation of its own page range before transcription, same pattern as #100/#207. Flagging the year mismatch explicitly: archive.org catalogues this item as `year:1897`, but the real printed copyright is 1867 -- same class of discrepancy already seen on #37 Sparkle Schottische and #54 Our Governor's March.
+
+
+---
+
+## 216. The Times-Star March (Two-Step) (1897)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790489-times-star-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790489-times-star-march
+- **Composer:** Joseph Surdo
+- **PD status:** Unambiguous pre-1930. Metadata year field confirms 1897.
+- **Instrumentation:** Piano solo, explicitly labeled "For Piano" on cover (2-staff).
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Published The Rudolph Wurlitzer Co., Cincinnati, dedicated to the Cincinnati Times-Star newspaper (cover shows a personification of the paper). Cover marked "THIS IS A SAMPLE COPY" -- a publisher's promotional proof, not affecting PD status.
+
 
 ---
 
