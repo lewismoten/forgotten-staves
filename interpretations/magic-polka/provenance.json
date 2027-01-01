@@ -1,0 +1,88 @@
+{
+  "title": "Magic Polka",
+  "composer": "Henry G. Thunder",
+  "publisher": "Henry McCaffrey, Baltimore",
+  "publication_year": 1852,
+  "instrumentation": "piano solo",
+  "form": "Introduction (mm.1-5) - Polka (mm.6-29, two repeated strains, mm.6-13 and 14-29) - Trio, unsigned/C major (mm.30-53, two repeated strains, mm.30-37 and 38-53) - Coda al Fine (mm.54-87, G major, written out once, ending at the printed 'FINE')",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023805450-magic-polka",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023805450-magic-polka",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
+    "pages_used": ["002.jpg", "003.jpg", "004.jpg"],
+    "pages_excluded": [
+      "001.jpg -- the title page ('Magic Polka / Composed for the Piano Forte / And Respectfully Dedicated to Miss Cecelia Cunningham / by Henry G. Thunder'), no music. Also carries a handwritten 'Copyright secured April 26th 1852 / Publication deposited same day' note."
+    ],
+    "page_scans": "NOT stored in this repo (gitignored, 3.2-4.9MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023805450-magic-polka/002.jpg . A local working copy was kept outside git while transcribing. Original scans exceed Audiveris's 20-megapixel input limit (~42MP each) and were downscaled in place (Lanczos resample to fit under 19MP) before OMR -- noted here since the locally-kept working copies are therefore NOT byte-identical to the archive.org originals; re-download from archive.org for a fresh full-resolution copy."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1852,
+    "confirmation": "Printed at the foot of the music page (002.jpg, p.3 of the print): 'Entered according to Act of Congress in the year 1852 by H. McCaffrey in the Clerk's Office of the District Court of Maryland.' The cover (001.jpg) also carries a handwritten contemporaneous deposit note. Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain.'",
+    "confidence": "high -- the piece's own printed copyright notice, a handwritten contemporaneous deposit annotation, and the hosting institution's rights statement all agree on 1852 publication, 77 years before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data for this item: 3 all-time views before this transcription.",
+      "IMSLP (no page found for 'Magic Polka' / Henry G. Thunder)",
+      "Mutopia Project (no match)",
+      "General web/YouTube search for 'Magic Polka' Henry Thunder 1852 -- found only a contemporaneous, unrelated Thunder piece ('The Empire Hook & Ladder Polka') with modern LOC/Levy catalog records; no recordings, discussion, or modern edition of this specific piece was found anywhere."
+    ],
+    "conclusion": "No evidence of any existing recording, modern engraving, or performance of this piece. Negative/absence finding, not a certainty. Dedicated 'to Miss Cecelia Cunningham' in ornate period calligraphy on the title page -- no independent trace of the dedicatee was sought."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0 (as already installed in this environment)",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- scans/002.jpg scans/003.jpg scans/004.jpg (scans pre-downscaled to fit Audiveris's 20-megapixel input limit, see source.page_scans above)",
+    "output_format": "MusicXML (.mxl), one file per page -- 002.jpg split into 2 movements (Introduction, Polka), 003.jpg split into 2 movements (Trio, first 4 measures of Coda), 004.jpg as a single file (rest of Coda). Saved at interpretations/magic-polka/omr/*.mxl.",
+    "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
+    "outcome_002": "002.mvt1 (Introduction) and 002.mvt2 (Polka) are Audiveris's clean, unreplaced exports -- every measure in both parts has non-zero note content. Used as-is in the combine script.",
+    "outcome_003_004": "003.mvt1 (Trio) and 004.mxl (Coda) DISCARDED as unreliable -- see escalation below. For roughly half of both sections' systems, Audiveris serialized the two simultaneous staves of one printed measure as TWO CONSECUTIVE measures in a single part object (one holding genuine treble-register pitches, the next holding genuine bass-register pitches), while leaving that part's sibling completely empty for the same span -- not a rhythm-confidence issue (each individual 'measure' it produced locally balanced its own arithmetic), but a real, substantial note-content misattribution. Found directly: 003.mvt1 had content ONLY in dummy P3-Staff1/P3-Staff2 parts for its first 4 measures, then this merged-into-consecutive-measures pattern for roughly 20 of its remaining 30 measures; 004.mxl showed the identical pattern in measures 1-20 of 39 (~51%)."
+  },
+
+  "escalation": {
+    "trigger": "Audiveris's raw Trio and Coda exports showed a genuine, substantial (~50-60%) note-content misattribution defect across both sections (see omr.outcome_003_004 above) that this project's own duration-balance checkers would NOT catch on their own, since each individual malformed 'measure' still summed correctly against 2/4 -- the defect is structural (wrong measure count per system from two staves counted as consecutive bars), not a rhythm-confidence shortfall. Per docs/pipeline-guide.md section 5 and this session's explicit standing instruction, this was escalated rather than patched measure-by-measure.",
+    "method": "Independent re-transcription by 'Astra' (the LOCAL `codex exec` CLI, model gpt-6.3-astra, not an external service) reading the real page scans (002.jpg used as a reference, 003.jpg and 004.jpg read directly) -- NO OMR used for the Trio/Coda replacement. Invoked via `codex exec -s workspace-write --skip-git-repo-check` with a prompt (interpretations/magic-polka/astra-review/README.md) describing the exact defective measure ranges and asking for a rebuildable kit (run.py + requirements.txt + README). Astra wrote its output to interpretations/magic-polka/astra-review/out/.",
+    "real_structural_finding": "Astra's own account (astra-review/out/FINDINGS.md) confirms the root cause directly: 'the export has serialized two simultaneous staves as consecutive five-bar blocks in P2' at the defective systems, with matching system widths corroborating the printed barlines (e.g. 003.mvt1 measures 5 and 10 are both ~220-230 units wide, matching the same physical system). Astra's real printed bar count is 24 for the Trio (not Audiveris's raw 34) and 34 for the Coda (not Audiveris's raw 4+39=43) -- astra-review/out/concordance.csv maps every one of Audiveris's original measure numbers to the corrected bar it actually represents."
+  },
+
+  "verification": {
+    "method": "Per this project's standing rule, Astra's output was NOT merged on trust. Two checks were run before accepting it: (1) a full independent rebuild -- Astra's run.py was copied into a fresh, separate directory and run with a fresh Python venv; its own --check flag reported 'All outputs match', and a SEPARATE sha256sum of the independently-rebuilt Trio.musicxml/Coda.musicxml/concordance.csv against the files delivered in astra-review/out/ matched byte-for-byte; (2) the single highest-value, most falsifiable claim (the Trio carries NO printed key signature, despite the Polka before it and the Coda after it both being in G major/1-sharp) was vision-spot-checked directly against scans/003.jpg -- confirmed: no sharp or flat glyph appears next to either clef at the 'TRIO' brace, matching Astra's claim exactly.",
+    "confirmed": [
+      "Trio key signature is unsigned (0 sharps/flats) at the TRIO brace on page 003 -- vision-confirmed directly against the scan image, a tight crop of the opening clefs/time-signature area shows no accidental glyph of any kind next to either clef.",
+      "Rebuild reproducibility: running astra-review/out/run.py in a fresh, independent venv/directory reproduces astra-review/out/Trio.musicxml, Coda.musicxml, and concordance.csv byte-for-byte (sha256 match on all three files)."
+    ],
+    "not_independently_rechecked": [
+      "Astra's note-by-note pitch content for the Trio and Coda was not independently re-verified measure-by-measure against the scan beyond the one key-signature spot-check above, per this project's 'pick the single highest-value claim' verification standard, not a full from-scratch re-check.",
+      "Astra's own FINDINGS.md flags several specific passages as genuinely uncertain readings (see known_uncertain_spots below) -- these were carried forward honestly, not independently resolved."
+    ]
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run",
+    "method": "Combined score (interpretations/magic-polka/magic-polka-combined.musicxml) merges 4 sections: Introduction and Polka from Audiveris's clean raw exports (omr/002.mvt1.mxl, omr/002.mvt2.mxl), Trio and Coda from Astra's independently re-transcribed, verified MusicXML (astra-review/out/Trio.musicxml, Coda.musicxml). Combine script: ocr/combine-musicxml-magic-polka.py (classifies each section's 2 parts as treble/bass by actual average pitch, not part id/clef label, per project convention; renumbers measures sequentially across the whole piece).",
+    "key_and_time_signature": "2/4 throughout. Introduction and Polka: G major (1 sharp), vision-confirmed against page 002. Trio: unsigned/C major (0 sharps/flats), vision-confirmed against page 003 (see verification above). Coda al Fine: G major (1 sharp), matching the Introduction/Polka, per Astra's own reading of pages 003/004 (not independently re-vision-checked beyond the Trio spot-check).",
+    "repeats": "The Polka (omr/002.mvt2.mxl) and Trio (astra-review/out/Trio.musicxml) both carry genuine printed backward/forward repeat barlines (Polka: close at m.8/open at m.9 of its own 24-measure numbering; Trio: close at m.8/open at m.9 and close at m.24 of its own 24-measure numbering) -- these are REAL <repeat> elements in the source files, not editorial additions. The Coda al Fine is written out once, ending at the printed 'FINE', with no repeat.",
+    "diagnostics": "ocr/check_measure_durations.py on the final combined score (87 measures total) flags 13 of 87 measures (~15%): 10 in the treble part, 3 in the bass part. All 13 fall within the Introduction+Polka range (measures 1-29) except ONE (measure 30, the Trio's own measure 1, over by 0.25 beats -- matching Astra's own FINDINGS.md note that this exact measure's opening grace-note figure is 'the least certain rhythmic detail' it read). None of the 13 are zero-note-measure dropouts (ocr/zero_note_scan.py reports none). The Introduction+Polka flags correspond to measures where Audiveris's OWN per-page log (omr/002-*.log) logged 'no correct rhythm' / Voice-too-long warnings -- carried forward honestly as real, pre-existing Audiveris uncertainty rather than hand-corrected measure-by-measure.",
+    "corrections_made": [
+      "Discarded Audiveris's raw Trio/Coda exports (omr/003.mvt1.mxl, omr/003.mvt2.mxl, omr/004.mxl) in favor of Astra's independent re-transcription, per the escalation above -- these raw files are kept in omr/ for transparency but are NOT what ships.",
+      "Classified each section's 2 exported parts as treble/bass by actual average note pitch rather than trusting Audiveris's own part id/clef label (project standard practice)."
+    ],
+    "known_uncertain_spots": {
+      "measure_30_grace_note": "Astra's own FINDINGS.md (section 'T01-04 and T17-20') flags the small grace-note figure opening the Trio (and its T17 counterpart) as read with 'some uncertainty ... because the head touches the top line' -- this is the one measure (combined m.30) still flagged by this project's own duration check after the Trio/Coda replacement.",
+      "introduction_measure_1": "Measure 1 of the Introduction sums to only 0.5 of the expected 2.0 beats (2 short notes). This was NOT independently re-verified against the scan at higher resolution (vision call budget on this page was exhausted during this pass) -- plausibly a printed pickup/anacrusis figure (a common period convention for a piece's opening), but this is a guess, not a confirmed reading. Flag for a future pass.",
+      "trio_bass_held_notes": "Astra's FINDINGS.md flags several specific bass-staff passages (T04, T10, T20, C08 and others) as 'the least certain rhythmic detail' -- extra upward stems read as a dotted quarter held against moving eighths. Carried forward here, not independently re-resolved.",
+      "astra_not_rechecked": "Per verification.not_independently_rechecked above, Astra's full note-by-note pitch content for the Trio and Coda (30 of the piece's 87 measures) was accepted on the strength of the rebuild/hash verification and ONE vision spot-check (the Trio key signature), not a measure-by-measure scan re-read."
+    },
+    "not_done": [
+      "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
+      "The 13 remaining duration-check flags in the Introduction/Polka section were not hand-corrected measure-by-measure; they are carried forward honestly as known, Audiveris-originated rhythm uncertainty, matching the 'don't over-claim confidence on genuinely hard passages' guidance in docs/pipeline-guide.md section 4.",
+      "Repeats are NOT expanded in the shipped transcription.mid (plays the Polka and Trio strains once each, straight through) -- see transcription-repeats-expanded.mid for the physically-repeated version."
+    ]
+  }
+}

@@ -463,7 +463,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 30. Magic Polka (1852)
+## 30. Magic Polka (1852) — ⭐ TRANSCRIBED (see interpretations/magic-polka/)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023805450-magic-polka`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023805450-magic-polka
