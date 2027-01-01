@@ -1,0 +1,1566 @@
+[
+  {
+    "slug": "argus-galop",
+    "title": "Argus Galop",
+    "note_events": 1571,
+    "best_fit_pc": 7,
+    "best_fit_key_name": "G major",
+    "best_fit_pct": 0.9007001909611713,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 0,
+    "segment_detail": [
+      {
+        "sharps": 1,
+        "n_events": 782,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9246
+      },
+      {
+        "sharps": 0,
+        "n_events": 275,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9636
+      },
+      {
+        "sharps": 1,
+        "n_events": 220,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9455
+      },
+      {
+        "sharps": 0,
+        "n_events": 34,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9412
+      },
+      {
+        "sharps": 1,
+        "n_events": 260,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9615
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "circus-galop",
+    "title": "Circus Galop",
+    "note_events": 568,
+    "best_fit_pc": 0,
+    "best_fit_key_name": "C major",
+    "best_fit_pct": 0.9419014084507042,
+    "distinct_key_signatures": 3,
+    "real_modulation_points": 3,
+    "segment_detail": [
+      {
+        "sharps": 0,
+        "n_events": 144,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 1.0
+      },
+      {
+        "sharps": 1,
+        "n_events": 156,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9936
+      },
+      {
+        "sharps": 0,
+        "n_events": 72,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 1.0
+      },
+      {
+        "sharps": -1,
+        "n_events": 196,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 1.0
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "climax-galop",
+    "title": "Climax Galop",
+    "note_events": 1492,
+    "best_fit_pc": 3,
+    "best_fit_key_name": "D#/Eb major",
+    "best_fit_pct": 0.8337801608579088,
+    "distinct_key_signatures": 4,
+    "real_modulation_points": 3,
+    "segment_detail": [
+      {
+        "sharps": -3,
+        "n_events": 247,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9393
+      },
+      {
+        "sharps": -4,
+        "n_events": 261,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.8544
+      },
+      {
+        "sharps": -3,
+        "n_events": 189,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.963
+      },
+      {
+        "sharps": -4,
+        "n_events": 270,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.9037
+      },
+      {
+        "sharps": -1,
+        "n_events": 256,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.9648
+      },
+      {
+        "sharps": -2,
+        "n_events": 187,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.9626
+      },
+      {
+        "sharps": -3,
+        "n_events": 82,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9634
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "fame-quickstep",
+    "title": "Fame Quickstep",
+    "note_events": 613,
+    "best_fit_pc": 7,
+    "best_fit_key_name": "G major",
+    "best_fit_pct": 0.9184339314845025,
+    "distinct_key_signatures": 3,
+    "real_modulation_points": 3,
+    "segment_detail": [
+      {
+        "sharps": 1,
+        "n_events": 159,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9748
+      },
+      {
+        "sharps": 2,
+        "n_events": 154,
+        "best_fit_pc": 2,
+        "best_fit_key": "D",
+        "best_fit_pct": 0.9935
+      },
+      {
+        "sharps": 1,
+        "n_events": 156,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9744
+      },
+      {
+        "sharps": 0,
+        "n_events": 144,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 1.0
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "devils-blast-galop",
+    "title": "Devil's Blast Galop",
+    "note_events": 821,
+    "best_fit_pc": 7,
+    "best_fit_key_name": "G major",
+    "best_fit_pct": 0.881851400730816,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 1,
+    "segment_detail": [
+      {
+        "sharps": 1,
+        "n_events": 253,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.8893
+      },
+      {
+        "sharps": 4,
+        "n_events": 220,
+        "best_fit_pc": 4,
+        "best_fit_key": "E",
+        "best_fit_pct": 0.95
+      },
+      {
+        "sharps": 1,
+        "n_events": 348,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9713
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "sounds-from-the-sea-shore-galop",
+    "title": "Sounds from the Sea Shore Galop",
+    "note_events": 1532,
+    "best_fit_pc": 7,
+    "best_fit_key_name": "G major",
+    "best_fit_pct": 0.9484334203655352,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 2,
+    "segment_detail": [
+      {
+        "sharps": 1,
+        "n_events": 367,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9619
+      },
+      {
+        "sharps": 2,
+        "n_events": 260,
+        "best_fit_pc": 2,
+        "best_fit_key": "D",
+        "best_fit_pct": 0.9769
+      },
+      {
+        "sharps": 1,
+        "n_events": 905,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9635
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "chilperic-galop",
+    "title": "Chilperic Galop",
+    "note_events": 768,
+    "best_fit_pc": 10,
+    "best_fit_key_name": "A#/Bb major",
+    "best_fit_pct": 0.7682291666666666,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 0,
+    "segment_detail": [
+      {
+        "sharps": -3,
+        "n_events": 370,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.7432
+      },
+      {
+        "sharps": -2,
+        "n_events": 238,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.7773
+      },
+      {
+        "sharps": -3,
+        "n_events": 160,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9375
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "comrades-waltz",
+    "title": "Comrades Waltz",
+    "note_events": 1161,
+    "best_fit_pc": 10,
+    "best_fit_key_name": "A#/Bb major",
+    "best_fit_pct": 0.9517657192075797,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 2,
+    "segment_detail": [
+      {
+        "sharps": -2,
+        "n_events": 601,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.9534
+      },
+      {
+        "sharps": -3,
+        "n_events": 185,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9784
+      },
+      {
+        "sharps": -2,
+        "n_events": 375,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.9653
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "zachary-taylors-grand-march-polka",
+    "title": "Gen. Zachary Taylor's Grand March Polka",
+    "note_events": 801,
+    "best_fit_pc": 2,
+    "best_fit_key_name": "D major",
+    "best_fit_pct": 0.9800249687890137,
+    "distinct_key_signatures": 1,
+    "real_modulation_points": 0,
+    "segment_detail": [
+      {
+        "sharps": 2,
+        "n_events": 801,
+        "best_fit_pc": 2,
+        "best_fit_key": "D",
+        "best_fit_pct": 0.98
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "gramercy-park-polka",
+    "title": "Gramercy Park Polka",
+    "note_events": 741,
+    "best_fit_pc": 8,
+    "best_fit_key_name": "G#/Ab major",
+    "best_fit_pct": 0.8758434547908233,
+    "distinct_key_signatures": 3,
+    "real_modulation_points": 2,
+    "segment_detail": [
+      {
+        "sharps": -3,
+        "n_events": 115,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9565
+      },
+      {
+        "sharps": -2,
+        "n_events": 131,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 1.0
+      },
+      {
+        "sharps": -3,
+        "n_events": 112,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9554
+      },
+      {
+        "sharps": -4,
+        "n_events": 383,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.8956
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "mountain-echo-quickstep",
+    "title": "Mountain Echo Quickstep",
+    "note_events": 2012,
+    "best_fit_pc": 8,
+    "best_fit_key_name": "G#/Ab major",
+    "best_fit_pct": 0.672962226640159,
+    "distinct_key_signatures": 6,
+    "real_modulation_points": 1,
+    "segment_detail": [
+      {
+        "sharps": -3,
+        "n_events": 814,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.6609
+      },
+      {
+        "sharps": 0,
+        "n_events": 84,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9762
+      },
+      {
+        "sharps": 4,
+        "n_events": 357,
+        "best_fit_pc": 6,
+        "best_fit_key": "F#/Gb",
+        "best_fit_pct": 0.7339
+      },
+      {
+        "sharps": 0,
+        "n_events": 292,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.7295
+      },
+      {
+        "sharps": -4,
+        "n_events": 178,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.9157
+      },
+      {
+        "sharps": -1,
+        "n_events": 154,
+        "best_fit_pc": 1,
+        "best_fit_key": "C#/Db",
+        "best_fit_pct": 0.8052
+      },
+      {
+        "sharps": -5,
+        "n_events": 133,
+        "best_fit_pc": 1,
+        "best_fit_key": "C#/Db",
+        "best_fit_pct": 0.9925
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "mountain-echo-galop",
+    "title": "Mountain Echo Galop",
+    "note_events": 1224,
+    "best_fit_pc": 7,
+    "best_fit_key_name": "G major",
+    "best_fit_pct": 0.9264705882352942,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 2,
+    "segment_detail": [
+      {
+        "sharps": 1,
+        "n_events": 200,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.965
+      },
+      {
+        "sharps": 0,
+        "n_events": 174,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9425
+      },
+      {
+        "sharps": 1,
+        "n_events": 167,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9581
+      },
+      {
+        "sharps": 0,
+        "n_events": 339,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9587
+      },
+      {
+        "sharps": 1,
+        "n_events": 170,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9588
+      },
+      {
+        "sharps": 0,
+        "n_events": 174,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9425
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "arkansas-traveller-iucho-variations",
+    "title": "Arkansas Traveller: Introduction and Easy Variations",
+    "note_events": 1124,
+    "best_fit_pc": 0,
+    "best_fit_key_name": "C major",
+    "best_fit_pct": 0.895017793594306,
+    "distinct_key_signatures": 1,
+    "real_modulation_points": 0,
+    "segment_detail": [
+      {
+        "sharps": 2,
+        "n_events": 1124,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.895
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "river-side-schottische",
+    "title": "River-side Schottische",
+    "note_events": 969,
+    "best_fit_pc": 5,
+    "best_fit_key_name": "F major",
+    "best_fit_pct": 0.9226006191950464,
+    "distinct_key_signatures": 3,
+    "real_modulation_points": 4,
+    "segment_detail": [
+      {
+        "sharps": -1,
+        "n_events": 147,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.9728
+      },
+      {
+        "sharps": 0,
+        "n_events": 127,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9764
+      },
+      {
+        "sharps": -1,
+        "n_events": 146,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.9726
+      },
+      {
+        "sharps": -2,
+        "n_events": 396,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.9621
+      },
+      {
+        "sharps": -1,
+        "n_events": 153,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.9739
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "young-pupils-second-galop",
+    "title": "The Young Pupil's Second Galop",
+    "note_events": 598,
+    "best_fit_pc": 0,
+    "best_fit_key_name": "C major",
+    "best_fit_pct": 0.9966555183946488,
+    "distinct_key_signatures": 1,
+    "real_modulation_points": 0,
+    "segment_detail": [
+      {
+        "sharps": 0,
+        "n_events": 598,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9967
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "daisy-chain-galop",
+    "title": "Daisy Chain Galop",
+    "note_events": 1248,
+    "best_fit_pc": 10,
+    "best_fit_key_name": "A#/Bb major",
+    "best_fit_pct": 0.9142628205128205,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 0,
+    "segment_detail": [
+      {
+        "sharps": -1,
+        "n_events": 652,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.9233
+      },
+      {
+        "sharps": -2,
+        "n_events": 596,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.9715
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "el-dorado-polka",
+    "title": "El Dorado Polka",
+    "note_events": 918,
+    "best_fit_pc": 10,
+    "best_fit_key_name": "A#/Bb major",
+    "best_fit_pct": 0.9531590413943355,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 1,
+    "segment_detail": [
+      {
+        "sharps": -2,
+        "n_events": 401,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.9476
+      },
+      {
+        "sharps": -3,
+        "n_events": 212,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9811
+      },
+      {
+        "sharps": -2,
+        "n_events": 305,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.9803
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "clicquot-galop",
+    "title": "Clicquot Galop",
+    "note_events": 2211,
+    "best_fit_pc": 0,
+    "best_fit_key_name": "C major",
+    "best_fit_pct": 0.9217548620533695,
+    "distinct_key_signatures": 3,
+    "real_modulation_points": 2,
+    "segment_detail": [
+      {
+        "sharps": 0,
+        "n_events": 467,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9572
+      },
+      {
+        "sharps": 1,
+        "n_events": 294,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.983
+      },
+      {
+        "sharps": 0,
+        "n_events": 367,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9891
+      },
+      {
+        "sharps": -1,
+        "n_events": 874,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.9176
+      },
+      {
+        "sharps": 0,
+        "n_events": 209,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9091
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "light-fantastic-galop",
+    "title": "The Light Fantastic Galop",
+    "note_events": 1543,
+    "best_fit_pc": 5,
+    "best_fit_key_name": "F major",
+    "best_fit_pct": 0.9254698639014906,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 2,
+    "segment_detail": [
+      {
+        "sharps": -1,
+        "n_events": 437,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.9634
+      },
+      {
+        "sharps": -2,
+        "n_events": 559,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.9714
+      },
+      {
+        "sharps": -1,
+        "n_events": 547,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.9634
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "magic-polka",
+    "title": "Magic Polka",
+    "note_events": 1283,
+    "best_fit_pc": 7,
+    "best_fit_key_name": "G major",
+    "best_fit_pct": 0.9064692127825409,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 0,
+    "segment_detail": [
+      {
+        "sharps": 1,
+        "n_events": 316,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9778
+      },
+      {
+        "sharps": 0,
+        "n_events": 439,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.8975
+      },
+      {
+        "sharps": 1,
+        "n_events": 528,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9375
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "key-west-march",
+    "title": "Key West March",
+    "note_events": 303,
+    "best_fit_pc": 0,
+    "best_fit_key_name": "C major",
+    "best_fit_pct": 0.9735973597359736,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 1,
+    "segment_detail": [
+      {
+        "sharps": 0,
+        "n_events": 149,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9933
+      },
+      {
+        "sharps": -1,
+        "n_events": 154,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.9935
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "madges-polka",
+    "title": "Madge's Polka",
+    "note_events": 321,
+    "best_fit_pc": 7,
+    "best_fit_key_name": "G major",
+    "best_fit_pct": 0.9657320872274143,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 1,
+    "segment_detail": [
+      {
+        "sharps": 1,
+        "n_events": 210,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 1.0
+      },
+      {
+        "sharps": 0,
+        "n_events": 111,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.982
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "picadilly-galop",
+    "title": "Picadilly Galop",
+    "note_events": 1431,
+    "best_fit_pc": 9,
+    "best_fit_key_name": "A major",
+    "best_fit_pct": 0.8874912648497554,
+    "distinct_key_signatures": 3,
+    "real_modulation_points": 0,
+    "segment_detail": [
+      {
+        "sharps": 3,
+        "n_events": 266,
+        "best_fit_pc": 9,
+        "best_fit_key": "A",
+        "best_fit_pct": 0.9023
+      },
+      {
+        "sharps": 4,
+        "n_events": 252,
+        "best_fit_pc": 4,
+        "best_fit_key": "E",
+        "best_fit_pct": 0.9563
+      },
+      {
+        "sharps": 3,
+        "n_events": 193,
+        "best_fit_pc": 9,
+        "best_fit_key": "A",
+        "best_fit_pct": 0.9171
+      },
+      {
+        "sharps": 2,
+        "n_events": 720,
+        "best_fit_pc": 2,
+        "best_fit_key": "D",
+        "best_fit_pct": 0.9319
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "winchester-storm-march-galop",
+    "title": "The Winchester Storm March Galop",
+    "note_events": 1600,
+    "best_fit_pc": 3,
+    "best_fit_key_name": "D#/Eb major",
+    "best_fit_pct": 0.910625,
+    "distinct_key_signatures": 3,
+    "real_modulation_points": 2,
+    "segment_detail": [
+      {
+        "sharps": -3,
+        "n_events": 239,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.954
+      },
+      {
+        "sharps": -2,
+        "n_events": 222,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.9099
+      },
+      {
+        "sharps": -3,
+        "n_events": 219,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9498
+      },
+      {
+        "sharps": -4,
+        "n_events": 220,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.9773
+      },
+      {
+        "sharps": -3,
+        "n_events": 220,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9091
+      },
+      {
+        "sharps": -4,
+        "n_events": 220,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.9773
+      },
+      {
+        "sharps": -3,
+        "n_events": 260,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9577
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "carnival-march-brillante",
+    "title": "Carnival; March Brillante",
+    "note_events": 3323,
+    "best_fit_pc": 3,
+    "best_fit_key_name": "D#/Eb major",
+    "best_fit_pct": 0.9133313271140535,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 0,
+    "segment_detail": [
+      {
+        "sharps": -3,
+        "n_events": 1341,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9224
+      },
+      {
+        "sharps": -4,
+        "n_events": 1254,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.9609
+      },
+      {
+        "sharps": -3,
+        "n_events": 728,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9272
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "fifth-avenue-galop",
+    "title": "Fifth Avenue Galop",
+    "note_events": 2016,
+    "best_fit_pc": 3,
+    "best_fit_key_name": "D#/Eb major",
+    "best_fit_pct": 0.9181547619047619,
+    "distinct_key_signatures": 3,
+    "real_modulation_points": 3,
+    "segment_detail": [
+      {
+        "sharps": -3,
+        "n_events": 602,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9734
+      },
+      {
+        "sharps": -4,
+        "n_events": 146,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.9315
+      },
+      {
+        "sharps": -3,
+        "n_events": 350,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9686
+      },
+      {
+        "sharps": -2,
+        "n_events": 207,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.9614
+      },
+      {
+        "sharps": -4,
+        "n_events": 275,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.9709
+      },
+      {
+        "sharps": -3,
+        "n_events": 436,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9541
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "belles-of-the-kitchen-galop",
+    "title": "Belles of the Kitchen Galop (Brilliant)",
+    "note_events": 1541,
+    "best_fit_pc": 7,
+    "best_fit_key_name": "G major",
+    "best_fit_pct": 0.8981181051265412,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 0,
+    "segment_detail": [
+      {
+        "sharps": 1,
+        "n_events": 678,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9646
+      },
+      {
+        "sharps": 0,
+        "n_events": 782,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9258
+      },
+      {
+        "sharps": 1,
+        "n_events": 81,
+        "best_fit_pc": 2,
+        "best_fit_key": "D",
+        "best_fit_pct": 0.8025
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "our-watch-galop",
+    "title": "\"Our Watch\" Galop",
+    "note_events": 902,
+    "best_fit_pc": 0,
+    "best_fit_key_name": "C major",
+    "best_fit_pct": 0.9135254988913526,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 0,
+    "segment_detail": [
+      {
+        "sharps": 0,
+        "n_events": 355,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.8958
+      },
+      {
+        "sharps": -3,
+        "n_events": 300,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.95
+      },
+      {
+        "sharps": 0,
+        "n_events": 247,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.8947
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "night-spirit-polka",
+    "title": "The Night Spirit Polka",
+    "note_events": 469,
+    "best_fit_pc": 7,
+    "best_fit_key_name": "G major",
+    "best_fit_pct": 0.9189765458422174,
+    "distinct_key_signatures": 3,
+    "real_modulation_points": 3,
+    "segment_detail": [
+      {
+        "sharps": 1,
+        "n_events": 88,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9659
+      },
+      {
+        "sharps": 2,
+        "n_events": 214,
+        "best_fit_pc": 2,
+        "best_fit_key": "D",
+        "best_fit_pct": 0.9626
+      },
+      {
+        "sharps": 1,
+        "n_events": 87,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9655
+      },
+      {
+        "sharps": 0,
+        "n_events": 80,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9875
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "friendship-galop",
+    "title": "Friendship Galop",
+    "note_events": 1462,
+    "best_fit_pc": 8,
+    "best_fit_key_name": "G#/Ab major",
+    "best_fit_pct": 0.9398084815321477,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 5,
+    "segment_detail": [
+      {
+        "sharps": -3,
+        "n_events": 324,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9846
+      },
+      {
+        "sharps": -4,
+        "n_events": 227,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 1.0
+      },
+      {
+        "sharps": -3,
+        "n_events": 217,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.977
+      },
+      {
+        "sharps": -4,
+        "n_events": 233,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.9828
+      },
+      {
+        "sharps": -3,
+        "n_events": 230,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9783
+      },
+      {
+        "sharps": -4,
+        "n_events": 231,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.9567
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "company-b-galop",
+    "title": "Company B. Galop",
+    "note_events": 998,
+    "best_fit_pc": 8,
+    "best_fit_key_name": "G#/Ab major",
+    "best_fit_pct": 0.906813627254509,
+    "distinct_key_signatures": 3,
+    "real_modulation_points": 1,
+    "segment_detail": [
+      {
+        "sharps": -3,
+        "n_events": 362,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9945
+      },
+      {
+        "sharps": -4,
+        "n_events": 375,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.904
+      },
+      {
+        "sharps": -5,
+        "n_events": 261,
+        "best_fit_pc": 1,
+        "best_fit_key": "C#/Db",
+        "best_fit_pct": 0.9655
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "vim-galop",
+    "title": "Vim Galop",
+    "note_events": 1632,
+    "best_fit_pc": 0,
+    "best_fit_key_name": "C major",
+    "best_fit_pct": 0.9178921568627451,
+    "distinct_key_signatures": 3,
+    "real_modulation_points": 2,
+    "segment_detail": [
+      {
+        "sharps": 0,
+        "n_events": 278,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9604
+      },
+      {
+        "sharps": 1,
+        "n_events": 582,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9639
+      },
+      {
+        "sharps": 0,
+        "n_events": 209,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 0.9856
+      },
+      {
+        "sharps": -1,
+        "n_events": 563,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.9147
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "off-for-school-galop",
+    "title": "\"Off for School\" Galop",
+    "note_events": 991,
+    "best_fit_pc": 5,
+    "best_fit_key_name": "F major",
+    "best_fit_pct": 0.9455095862764884,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 1,
+    "segment_detail": [
+      {
+        "sharps": -1,
+        "n_events": 456,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.9956
+      },
+      {
+        "sharps": -2,
+        "n_events": 535,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.9551
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "evening-star-march",
+    "title": "\"The Evening Star\" March",
+    "note_events": 1709,
+    "best_fit_pc": 5,
+    "best_fit_key_name": "F major",
+    "best_fit_pct": 0.9069631363370392,
+    "distinct_key_signatures": 1,
+    "real_modulation_points": 0,
+    "segment_detail": [
+      {
+        "sharps": -1,
+        "n_events": 1709,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.907
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "bijou-waltz-quadrille",
+    "title": "Bijou Waltz-Quadrille",
+    "note_events": 2193,
+    "best_fit_pc": 10,
+    "best_fit_key_name": "A#/Bb major",
+    "best_fit_pct": 0.9243046055631555,
+    "distinct_key_signatures": 3,
+    "real_modulation_points": 13,
+    "segment_detail": [
+      {
+        "sharps": 0,
+        "n_events": 74,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 1.0
+      },
+      {
+        "sharps": -1,
+        "n_events": 145,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.9862
+      },
+      {
+        "sharps": -2,
+        "n_events": 175,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.9543
+      },
+      {
+        "sharps": -1,
+        "n_events": 126,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.9921
+      },
+      {
+        "sharps": -2,
+        "n_events": 234,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.9744
+      },
+      {
+        "sharps": -1,
+        "n_events": 234,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.953
+      },
+      {
+        "sharps": -2,
+        "n_events": 138,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.9638
+      },
+      {
+        "sharps": 0,
+        "n_events": 85,
+        "best_fit_pc": 0,
+        "best_fit_key": "C",
+        "best_fit_pct": 1.0
+      },
+      {
+        "sharps": -1,
+        "n_events": 132,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.9924
+      },
+      {
+        "sharps": -2,
+        "n_events": 155,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.9548
+      },
+      {
+        "sharps": -1,
+        "n_events": 143,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.986
+      },
+      {
+        "sharps": -2,
+        "n_events": 120,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.9833
+      },
+      {
+        "sharps": -1,
+        "n_events": 193,
+        "best_fit_pc": 5,
+        "best_fit_key": "F",
+        "best_fit_pct": 0.9845
+      },
+      {
+        "sharps": -2,
+        "n_events": 239,
+        "best_fit_pc": 10,
+        "best_fit_key": "A#/Bb",
+        "best_fit_pct": 0.9874
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "butterflys-wooing-gavotte",
+    "title": "Butterfly's Wooing Gavotte",
+    "note_events": 1595,
+    "best_fit_pc": 8,
+    "best_fit_key_name": "G#/Ab major",
+    "best_fit_pct": 0.9285266457680251,
+    "distinct_key_signatures": 3,
+    "real_modulation_points": 4,
+    "segment_detail": [
+      {
+        "sharps": -4,
+        "n_events": 320,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.9906
+      },
+      {
+        "sharps": -3,
+        "n_events": 182,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9451
+      },
+      {
+        "sharps": -4,
+        "n_events": 156,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.9936
+      },
+      {
+        "sharps": -5,
+        "n_events": 518,
+        "best_fit_pc": 1,
+        "best_fit_key": "C#/Db",
+        "best_fit_pct": 0.9595
+      },
+      {
+        "sharps": -4,
+        "n_events": 49,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.9796
+      },
+      {
+        "sharps": -5,
+        "n_events": 140,
+        "best_fit_pc": 1,
+        "best_fit_key": "C#/Db",
+        "best_fit_pct": 0.9643
+      },
+      {
+        "sharps": -4,
+        "n_events": 230,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.9913
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "dragoons-march",
+    "title": "The Dragoons March (Two Step)",
+    "note_events": 2777,
+    "best_fit_pc": 3,
+    "best_fit_key_name": "D#/Eb major",
+    "best_fit_pct": 0.9287000360100828,
+    "distinct_key_signatures": 1,
+    "real_modulation_points": 0,
+    "segment_detail": [
+      {
+        "sharps": -3,
+        "n_events": 2777,
+        "best_fit_pc": 3,
+        "best_fit_key": "D#/Eb",
+        "best_fit_pct": 0.9287
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "mazurka-op-58",
+    "title": "Mazurka, Op. 58 (\"Poland\")",
+    "note_events": 2326,
+    "best_fit_pc": 2,
+    "best_fit_key_name": "D major",
+    "best_fit_pct": 0.7149613069647464,
+    "distinct_key_signatures": 3,
+    "real_modulation_points": 0,
+    "segment_detail": [
+      {
+        "sharps": 2,
+        "n_events": 738,
+        "best_fit_pc": 2,
+        "best_fit_key": "D",
+        "best_fit_pct": 0.8997
+      },
+      {
+        "sharps": 5,
+        "n_events": 405,
+        "best_fit_pc": 11,
+        "best_fit_key": "B",
+        "best_fit_pct": 0.921
+      },
+      {
+        "sharps": -4,
+        "n_events": 520,
+        "best_fit_pc": 8,
+        "best_fit_key": "G#/Ab",
+        "best_fit_pct": 0.8731
+      },
+      {
+        "sharps": 2,
+        "n_events": 663,
+        "best_fit_pc": 2,
+        "best_fit_key": "D",
+        "best_fit_pct": 0.9487
+      }
+    ],
+    "error": null
+  },
+  {
+    "slug": "nestor-march",
+    "title": "Nestor March",
+    "note_events": 1111,
+    "best_fit_pc": 7,
+    "best_fit_key_name": "G major",
+    "best_fit_pct": 0.8973897389738974,
+    "distinct_key_signatures": 2,
+    "real_modulation_points": 0,
+    "segment_detail": [
+      {
+        "sharps": 2,
+        "n_events": 587,
+        "best_fit_pc": 2,
+        "best_fit_key": "D",
+        "best_fit_pct": 0.9727
+      },
+      {
+        "sharps": 1,
+        "n_events": 524,
+        "best_fit_pc": 7,
+        "best_fit_key": "G",
+        "best_fit_pct": 0.9485
+      }
+    ],
+    "error": null
+  }
+]
