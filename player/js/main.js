@@ -178,6 +178,59 @@ async function loadAndRender() {
   sourceP.append(provLink, ' · ', notesLink, '.');
   provEl.insertBefore(sourceP, provEl.firstChild);
 
+  // Fame badge: catalog.json's optional fame_label flags a piece built on
+  // a genuinely well-known tune/song whose underlying fame shouldn't be
+  // silently implied away just because THIS specific arrangement is an
+  // obscure find (e.g. Comrades Waltz, Arkansas Traveller). See
+  // docs/pipeline-guide.md section 1 and each piece's own provenance.json
+  // obscurity_check block for the research behind the label.
+  const fameBadgeEl = document.getElementById('fame-badge');
+  if (piece.fame_label) {
+    fameBadgeEl.textContent = piece.fame_label;
+    fameBadgeEl.hidden = false;
+  }
+
+  // Composer/piece "story" section: a short, cited research writeup lives
+  // in provenance.json's own `story` field (not catalog.json, since it's
+  // prose-heavy and piece-specific) — fetch it non-fatally so a missing/
+  // malformed provenance.json never blocks the player from loading.
+  try {
+    const provRes = await fetch(`../interpretations/${slug}/provenance.json`);
+    if (provRes.ok) {
+      const prov = await provRes.json();
+      if (prov.story && Array.isArray(prov.story.paragraphs) && prov.story.paragraphs.length) {
+        const storyEl = document.getElementById('story');
+        const h2 = document.createElement('h2');
+        h2.textContent = 'Composer & piece history';
+        storyEl.append(h2);
+        for (const para of prov.story.paragraphs) {
+          const p = document.createElement('p');
+          p.textContent = para;
+          storyEl.append(p);
+        }
+        if (Array.isArray(prov.story.sources) && prov.story.sources.length) {
+          const details = document.createElement('details');
+          details.className = 'story-sources';
+          const summary = document.createElement('summary');
+          summary.textContent = 'Sources checked';
+          details.append(summary);
+          const ul = document.createElement('ul');
+          for (const src of prov.story.sources) {
+            const li = document.createElement('li');
+            li.textContent = src;
+            ul.append(li);
+          }
+          details.append(ul);
+          storyEl.append(details);
+        }
+        storyEl.hidden = false;
+      }
+    }
+  } catch (e) {
+    // Non-fatal: the story section is a research bonus, not required for playback.
+    console.warn('Could not load story section from provenance.json:', e);
+  }
+
   setStatus(`Fetching ${slug}.mid…`);
   const midiUrl = `../interpretations/${slug}/${slug}.mid`;
   const res = await fetch(midiUrl);
