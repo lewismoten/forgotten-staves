@@ -1,0 +1,8 @@
+=== 138704631773376 ===
+  measure 88: ZERO notes (prev=2, next=6)  <<< FLAG (dropout candidate)
+  measure 202: ZERO notes (prev=4, next=1)  <<< FLAG (dropout candidate)
+=== 138704630818576 ===
+  measure 1: ZERO notes (prev=None, next=3)
+  measure 95: ZERO notes (prev=2, next=4)  <<< FLAG (dropout candidate)
+  measure 97: ZERO notes (prev=4, next=3)  <<< FLAG (dropout candidate)
+  measure 198: ZERO notes (prev=6, next=1)  <<< FLAG (dropout candidate)

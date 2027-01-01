@@ -1,0 +1,82 @@
+{
+  "title": "The Dragoons March (Two Step)",
+  "composer": "Charles S. Hill (arranged by Geo. Lowell Tracy)",
+  "publisher": "New York, Wm. A. Pond & Co., 25 Union Square; plate 12,795",
+  "publication_year": 1893,
+  "instrumentation": "piano solo, labeled \"PIANO.\" on the first system (p.3)",
+  "form": "Continuous 6/8 two-step march, 203 written measures. Opens with a one-eighth-note pickup (m.1) under \"Tempo di Promenade\", restates meter at \"Tempo di Marcia Allegro\" from p.4 (m.18). A forward repeat sign precedes m. 82 (top of p.6/printed page 6) with a first/second-ending bracket pair at mm. 108-117 (ending 1 spans mm. 108-113, ending 2 begins at m. 114). Ends \"Fine\" at the final bar (m. 203, a short 1.5ql bar). No Trio, D.C., D.S., or Coda heading anywhere -- confirmed by direct visual scan of every system. Key signature 3 flats (confirmed p.3, m.1, both staves) throughout; time signature 6/8 throughout.",
+
+  "source": {
+    "archive_org_identifier": "loc-historic-sheet-mus-2023789189-the-dragoons-march",
+    "archive_org_url": "https://archive.org/details/loc-historic-sheet-mus-2023789189-the-dragoons-march",
+    "collection": "Library of Congress (Music Division), mirrored by the Hessel Digital Library",
+    "pages_used": ["0002.jpg", "0003.jpg", "0004.jpg", "0005.jpg", "0006.jpg", "0007.jpg", "0008.jpg"],
+    "pages_excluded": [
+      "0001.jpg (engraved cover/title page for \"Two Marches for the Pianoforte\", no music)",
+      "0009.jpg (back-cover publisher ad for an unrelated title, \"Two Grand Waltzes\" by Ivan di Lenski, no music for this piece)"
+    ],
+    "page_scans": "NOT stored in this repo (gitignored) -- linked to the source above instead. A local working copy was kept outside git at interpretations/dragoons-march/scans/ while transcribing.",
+    "note_on_candidate_row": "docs/research/candidate-pieces.md row #128 (catalog candidate-pieces.md row 73 in the project's numbered candidate table) correctly identifies this as item #1 of 2 in the \"Two Marches for the Pianoforte\" cover -- this archive.org scan only contains The Dragoons March; The Yale March (the cover's item #2) is not present in this scan and is out of scope here."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1893,
+    "confirmation": "Printed directly below the music on p.3 (scans/0002.jpg) and again on every subsequent music page: \"Copyright 1893 by Wm. A. Pond & Co.\" Archive.org/LOC hosts this collection (Hessel Digital Library mirror of the Library of Congress Music Division) under its own statement: \"Items dated 1800-1922 in this collection are in the public domain by copyright term... No known copyright restrictions.\"",
+    "confidence": "high -- printed copyright notice and the hosting institution's rights statement agree, 36 years before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data for this item: 0 all-time views before this transcription (per docs/research/candidate-pieces.md row #128).",
+      "General web search for 'The Dragoons March' + 'Charles S. Hill' / 'Charles Shill' -- only unrelated folk-tune/traditional 'Dragoon' titles found; no recordings, performances, IMSLP listing, or modern re-engraving of this specific 1893 piece."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Negative/absence finding, not a certainty."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0 (installed at /opt/audiveris)",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- scans/0002.jpg scans/0003.jpg scans/0004.jpg scans/0005.jpg scans/0006.jpg scans/0007.jpg scans/0008.jpg",
+    "output_format": "MusicXML (.mxl), one file per page, saved at interpretations/dragoons-march/omr/000{2-8}.mxl plus per-page run logs",
+    "result": "Mixed. Pages 0002/0003 (printed pp.3-4) were relatively clean (0 'No target duration' warnings). Pages 0004-0008 (printed pp.5-9) ALL logged blanket 'No target duration for measures' WARN across every system (5-6 warnings per page), and pages 0004/0005 additionally split their multi-voice passages into duplicate dummy 'Voice' parts (every measure had real notes in exactly one of the main-staff part or the Voice part, never both -- the combine script merges these per measure by note presence, not by part id).",
+    "combine_script": "ocr/combine-dragoons-march.py (kept alongside the per-page omr/*.mxl exports in this directory) -- merges the 4-part pages down to 2 parts per-measure by real-note presence, strips any pure-rest bookkeeping Voice sub-streams, concatenates all 7 pages' measures in printed order, and inserts the 3-flat key signature + 6/8 time signature on measure 1 of both parts. Produced a first-draft combined MusicXML with 55 of 203 measures (27%) failing check_measure_durations.py -- this crossed the project's documented escalation threshold (roughly a quarter or more flagged, combined with blanket Audiveris warnings on most pages)."
+  },
+
+  "escalation": {
+    "trigger": "Audiveris logged blanket 'No target duration for measures' warnings on 5 of 7 pages (0004-0008), and the first-draft combine script's output had 55 of 203 measures (27%) failing check_measure_durations.py, plus 5 measures flagged by zero_note_scan.py as a hand silent between two non-silent neighbors. Matches docs/pipeline-guide.md section 5's 'escalate, don't patch measure by measure' triage signal.",
+    "method": "Full independent manual re-transcription via the local codex exec CLI (model gpt-6.3-astra, 'Astra'), run with -s workspace-write so it wrote real local files directly into interpretations/dragoons-march/out/ (promoted here into external-review/). Astra was given the real page scan images, the first-draft combined MusicXML, and the exact flagged-measure lists from check_measure_durations.py/zero_note_scan.py/score_check.py, and asked to read the scans directly (walking all 38 systems, entering both staves into a plain-text reading.txt) and deliver a rebuildable kit (run.py + requirements.txt + README.md) producing a corrected MusicXML plus straight-through and repeat-expanded MIDI.",
+    "verification_performed": [
+      "Rebuilt the kit from scratch in a fresh /tmp venv (python3 -m venv, pip install music21==10.5.3 mido==1.3.3, python run.py) and confirmed the regenerated dragoons-march-corrected.musicxml, dragoons-march-straight.mid, dragoons-march-expanded.mid, changes.csv, merge.csv, and review.csv are BYTE-IDENTICAL (sha256) to what Astra originally delivered: musicxml b8ff4783...054e0aeb, straight.mid efca04d7...3b01b4da, expanded.mid 9318f3f0...07290a37, changes.csv 50709d73...be4fbb21, merge.csv 9357e817...bebfdccf, review.csv 9a884987...73daa4c5.",
+      "Vision-spot-checked the single highest-value claim directly against the real scan: the printed key signature (3 flats) and 6/8 time signature on p.3 (scans/0002.jpg) measure 1 -- CONFIRMED on both staves. Also directly vision-confirmed the printed 'Fine.' on the final system of p.9 (scans/0008.jpg), matching Astra's claim that the first-draft combine had a final barline but silently omitted the word.",
+      "Re-verified the repeat structure on p.6 (scans/0005.jpg) against the full page image already inspected during scan triage: a thick/bold barline immediately opens the first system (consistent with Astra's claim of an un-printed-as-dots-but-structurally-implied forward repeat at m.82), and the 1st/2nd ending brackets are visible in the fifth and sixth systems exactly where Astra's README places them (ending 1 closing, ending 2 opening at the next system) -- the first-draft combine had instead closed ending 1 one bar early and assigned ending 2 twice.",
+      "Ran this project's own automated checks against the delivered corrected MusicXML, before vs. after: check_measure_durations.py 2/203 flagged (was 55/203, 27% -> 1%; the 2 remaining are measure 1, the documented opening pickup, and measure 203, the documented short final Fine bar); score_check.py {'short': 2, 'early_voice': 4} total 6 hits (was 14 categories totalling several hundred hits including 198 'append_drift' and 91 'duration_disagreement'); zero_note_scan.py 1/203 flagged (measure 198 only, was 5) -- measure 198's blank lower staff is disclosed by Astra as a genuine printed feature (both moving octave lines sit on the treble staff at that bar), not a dropout."
+    ],
+    "not_independently_verified": [
+      "Full measure-by-measure note-by-note re-verification beyond the spot-checks above was not performed independently -- Astra's own review.csv (406 staff-measure rows) and changes.csv (398 rows) document every comparison it made against the first-draft combine; these were read and cross-referenced against the automated check deltas above, but not re-derived from scratch note-by-note against the scan for every measure.",
+      "The exact editorial tempo curve (q=120 opening, slowing to 102/85 at mm.16-17, 156 at m.18, accelerating to 172 at m.198) and the specific sustained-pitch choices on the curved bass figures of p.6 (disclosed explicitly in Astra's README 'Editorial choices' section) are carried forward as documented editorial judgment calls, not independently re-derived."
+    ]
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run, relying on one local independent AI review pass (Astra/codex exec) for the measure-by-measure correction of the first-draft Audiveris-derived combine, per the escalation block above",
+    "method": "See 'escalation' above for the full account.",
+    "key_and_time_signature": "3 flats (read directly off p.3/scans/0002.jpg, both staves) and 6/8, throughout -- vision-confirmed directly at measure 1.",
+    "repeat_structure": "One forward/backward repeat pair spanning mm. 82-113/117, with a first-ending (mm. 108-113) and second-ending (mm. 114 onward) bracket pair -- see Astra's README table for the exact page/system/bar breakdown. The visual MusicXML keeps the printed repeat un-expanded (renders once, normally); transcription.mid (dragoons-march-straight.mid from the review, copied here) plays all 203 written measures once straight through including both endings in sequence, about 3:58. A second file, dragoons-march-expanded.mid (kept in external-review/ as an alternate render), expands the backward repeat via music21's expandRepeats(), playing mm. 1-113, 82-107, 114-203 (229 measures, about 4:28) -- the shipped transcription.mid is the straight-through reading; the expanded alternative is documented here for anyone who wants the full-repeat listening experience.",
+    "known_uncertain_spots": {
+      "editorial_tempo_and_dynamics": "The print gives only verbal tempo directions (Tempo di Promenade, Tempo di Marcia Allegro, rall., poco a poco accel e cresc.); the shipped MIDI's exact numeric tempo curve and the echo/accent velocity choices on repeated figures are editorial interpretations documented in Astra's README, not literal transcriptions of a printed number.",
+      "bass_figure_ties_on_p6": "Astra's README discloses sustaining a common Bb3 or F3 into the following chord on certain curved bass figures on p.6 as an editorial reading of ambiguous slur/tie marks, not independently re-derived by a second method here.",
+      "measure_198_blank_lower_staff": "Confirmed a real printed feature (both moving lines sit on the treble staff at this bar) rather than a dropout, per Astra's disclosure and the post-fix zero_note_scan.py result, but not independently re-verified against the scan beyond that disclosure."
+    },
+    "corrections_made": [
+      "Replaced the first-draft Audiveris-derived combine (55/203 measures, 27%, failing duration balance) with Astra's from-scratch scan re-transcription after independent verification: byte-reproducible rebuild, vision spot-check of the key/time signature and 'Fine' placement, and a confirmed drop in every automated check's flagged-measure count (see escalation block above for exact before/after numbers).",
+      "Fixed the first-draft combine's mis-assigned repeat-ending brackets (ending 1 had been closed one bar early, ending 2 assigned twice) and restored the omitted 'Fine' text at the final bar."
+    ],
+    "not_done": [
+      "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
+      "ocr/count.py's geometric bar-counter was not run on this piece's scans -- Astra's own full 38-system manual read (documented in external-review/reading.txt) was relied on instead for measure/system segmentation.",
+      "The editorial tempo curve and bass-figure tie choices (see known_uncertain_spots) were not independently re-derived by a second method."
+    ]
+  }
+}
