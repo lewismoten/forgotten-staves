@@ -2957,3 +2957,174 @@ This pass also re-confirmed the now-familiar rejection patterns from every prior
 **New top pick from the 1892-1905 sweep: the three baseball pieces (#85 Over the Fence Is Out Waltz, #88 Temple Cup March, #91 Western League March).** All three are clean, single, self-contained piano solos (no bundling/isolation needed), all carry explicit on-scan copyright years, all are confirmed zero-recording obscure, and all come from LOC's own "Baseball Americana" collection -- a genre the project hasn't touched yet, distinct from the circus/carnival/galop idiom of prior picks, and a good occasion to start threading a light "historical curio" angle (early baseball rules/leagues) alongside the dance-music focus.
 
 **Prior top pick from the 1870-1891 sweep: Devil's Blast Galop (1880, H. B. Hart, #22).** It is a clean, fully-confirmed piano solo (unlike several compilation/duet traps found alongside it), unambiguously public domain, zero views, completely unfound anywhere on the web, and -- unlike most of the other candidates here, which are generic dance-title galops -- it has a genuinely striking, on-brand cover illustration (a devil blowing a trumpet) that fits the project's carnival/circus-adjacent aesthetic even better than some of the literal "circus"/"carnival" titles already logged. It is also a single, self-contained piece (no bundled multi-piece isolation needed, unlike Circus Galop), making it a faster, lower-friction next transcription if the project wants a quick win before tackling the bundled Circus Galop set.
+
+---
+
+## 2027-01-01 addition: four targeted research threads (Civil War 1861-65, waltz/schottische, women composers, three named searches)
+
+Per Lewis's explicit request, this pass did NOT continue the chronological
+year sweep. Instead it ran a fielded `year:1861..1865 AND collection:(...)`
+query (see `ocr/search_archive_by_year_fielded.py`'s own note: the plain
+query returned an absurd 6562-item `numFound` for 1861 because
+`hessel-digital-library` alone carries that many 1861-dated items of every
+kind; adding a `title:(march OR galop OR polka OR waltz OR schottische OR
+...)` clause into the same fielded query, run directly against
+`advancedsearch.php`, narrowed each year to 117-148 real hits), filtered
+against `search-log.csv` for already-evaluated items, and restricted to
+genuine sheet-music collection prefixes (`loc-civil-war-sheet-mu-*`,
+`loc-historic-sheet-mus-*`, `loc-american-sheet-mus-*`, `hdl-levy-*` --
+excluding `loc-broadsides-ephemer-*`, `loc-civil-war-maps-*`,
+`loc-liljenquist-civil-*`, `loc-brady-handy-*`, `loc-stereograph-cards-*`,
+which all matched on the word "March" as a calendar month, not a genre).
+554 genuinely new, unevaluated items turned up this way across 1861-1865;
+a representative sample weighted toward waltzes and schottisches (this
+pass's second priority) was opened and vision-checked. **Women composers
+were checked FIRST, per the task's own instruction**: of the 39 pieces
+currently in `catalog.json` (published pieces, not candidates), exactly
+**2 have a clearly female composer** -- Phebe A. Little (river-side-schottische)
+and Vienna Demorest (light-fantastic-galop, confirmed via LOC's own
+`Demorest, W. Vienna J.` contributor credit on a same-year, same-publisher
+companion piece -- "Vienna" here is a given name, Vienna Willamina Demorest
+Gano, 1847-1913, not a misattributed place name). 2/39 is low, so this pass
+also deliberately sought more; see #260-261 below, both found via the same
+Civil War-era sweep.
+
+### 1861-1865 Civil War-era sweep: 6 promoted (#259-264), all also waltz or schottische
+
+All 6 were opened and vision-checked (cover + at least one interior music
+page), cross-checked against archive.org's view-count API (all showed
+0 all-time views / `have_data: false`) and a web search for any existing
+recording.
+
+## 259. Confederate Schottisch (1861)
+
+- **Archive.org ID:** `hdl-levy-094-019`
+- **URL:** https://archive.org/details/hdl-levy-094-019
+- **Composer:** F. Southgate
+- **Publisher/Year:** Baltimore, Henry McCaffrey, 1861 (confirmed via LOC's own catalog record, `loc.gov/item/ihas.200000699`, which dates this specific item 1861; this on-scan cover itself carries no legible printed year, so PD status rests on the LOC catalog date plus the clearly-1861-context dedication -- "To the Ladies of the Confederacy" -- flagged explicitly since it's a slightly weaker evidence chain than an on-scan printed notice).
+- **PD status:** Pre-1929 via LOC catalog date; comfortably outside any remaining term either way given the subject matter dates it to the Civil War.
+- **Instrumentation:** Piano solo, confirmed on the interior music page (clean 2-staff notation, Introduction-Schottisch-Trio form, "Fine" ending).
+- **Scan quality:** Clean, ornate engraved title-page lettering ("CONFEDERATE SCHOTTISCH"), ribbon banner reading "To the Ladies of the Confederacy."
+- **Obscurity:** 0 all-time views. Web search found only LOC/FSU/library catalog listings of this and Southgate's other McCaffrey-published schottisches (Keepsake Schottisch, Cora Schottisch) -- a separate IMSLP article exists (category "Scores from Duke University") hosting a scanned score, but no recording or synthesized performance was found there or anywhere else, unlike the "Contraband" Schottische below.
+- **Why interesting:** A genuine Confederate-side piece (most of this project's existing Civil War-adjacent candidates, e.g. General Grant's Grand March #42, lean Union) -- balances that tilt, and the dedication line is a direct, unambiguous period artifact of Confederate civilian culture.
+
+---
+
+## 260. Loyal Schottische (1864)
+
+- **Archive.org ID:** `loc-civil-war-sheet-mu-2023781995-loyal-schottische`
+- **URL:** https://archive.org/details/loc-civil-war-sheet-mu-2023781995-loyal-schottische
+- **Composer:** Jennie Abbey
+- **Publisher/Year:** Philadelphia, J. Marsh, 1102 Chestnut St.; "Ent'd according to Act of Congress A.D. 1864 by J. Marsh in the Clerk's Office of the District Court for the Eastern Dist. of Penn'a" printed on the cover.
+- **PD status:** Unambiguous, explicit 1864 on-scan notice.
+- **Instrumentation:** Piano solo, confirmed on the interior music page (4-flat key signature, clean 2-staff notation, "Loyal Schot." printed at the foot).
+- **Scan quality:** Clean, ornate calligraphic title-page engraving, dedicated "To Miss Lizzie A. Martin."
+- **Obscurity:** 0 all-time views. Web search found only LOC catalog/migration records (Performing Arts Encyclopedia Database, "Songs of America," Civil War Sheet Music Collection) -- no recordings, IMSLP entry, or discussion.
+- **Why interesting:** **Female composer** -- directly addresses this pass's women-composer thread. "Jennie Abbey" was not found with any other catalogued works in this search, making her (like Phebe A. Little and Vienna Demorest before her) a genuinely obscure named woman composer rather than a pseudonym or arranger credit.
+
+---
+
+## 261. Major Anderson's Waltz (1861)
+
+- **Archive.org ID:** `loc-civil-war-sheet-mu-2023782334-major-anderson-s-waltz`
+- **URL:** https://archive.org/details/loc-civil-war-sheet-mu-2023782334-major-anderson-s-waltz
+- **Composer:** Mrs. S. W. Powell
+- **Publisher/Year:** Chicago, H. M. Higgins, 117 Randolph St.; "Entered according to Act of Congress A.D. 1861 by H.M. Higgins..." printed on the cover, plus a handwritten "Filed May 7th 1861" note and a Library copyright-office stamp dated "July 3 1862" (the later stamp is a registration/deposit artifact, not the composition date -- flagged per this project's "check the scan, don't round to metadata" rule, same pattern as Sparkle Schottische #37 and General Grant's Grand March #42).
+- **PD status:** Unambiguous, 1861.
+- **Instrumentation:** Piano solo, confirmed on the interior music page (clean 2-staff notation, "Fine" ending).
+- **Scan quality:** Clean, ornate engraved title lettering with an illustrated coastal-fort/cannon vignette.
+- **Obscurity:** 0 all-time views. Web search found only LOC/Levy Collection catalog listings -- no recordings, IMSLP entry, or discussion.
+- **Why interesting:** **Female composer** -- second new women-composer find this pass. Named for Major Robert Anderson, commander of the Union garrison at Fort Sumter in April 1861 -- a direct, named tie to the single most famous opening event of the Civil War, composed and published the same year it happened.
+
+---
+
+## 262. The Southern States Waltz (1863)
+
+- **Archive.org ID:** `loc-civil-war-sheet-mu-2023782567-the-southern-states-waltz`
+- **URL:** https://archive.org/details/loc-civil-war-sheet-mu-2023782567-the-southern-states-waltz
+- **Composer/arranger:** Joseph Jimenes ("Arranged for the Piano")
+- **Publisher/Year:** New Orleans, Louis Grunewald, 26 Chartres St.; "Entered according to act of Congress, by L. Grunewald, in the year 1863, in the Clerk's office of the District Court for the District of Louisiana" printed on the cover.
+- **PD status:** Unambiguous, 1863.
+- **Instrumentation:** Piano solo, confirmed on the interior music page (clean 2-staff notation, first/second endings).
+- **Scan quality:** Clean, ornate engraved border, legible throughout.
+- **Obscurity:** 0 all-time views. Web search found no recordings, IMSLP entry, or discussion of this specific piece (search noise only surfaced an unrelated 20th-century conjunto accordionist also named Jimenez/Jimenes).
+- **Why interesting:** A Confederate-published (New Orleans, 1863, before the city's 1862 occupation complicates the usual reading -- worth noting Grunewald continued operating under Union occupation) waltz explicitly titled for the Confederacy as a whole, a second Confederate-side candidate alongside #259.
+
+---
+
+## 263. Sounds from Fort Delaware, Grand Waltz (1863, deposited 1864)
+
+- **Archive.org ID:** `loc-civil-war-sheet-mu-2023782443-sounds-from-fort-delaware-grand-waltz`
+- **URL:** https://archive.org/details/loc-civil-war-sheet-mu-2023782443-sounds-from-fort-delaware-grand-waltz
+- **Composer:** T. M. Todd
+- **Publisher/Year:** Philadelphia, Lee & Walker, 722 Chestnut St.; cover annotated "Deposited May 21st/63" and stamped "COPYRIGHT Jan 21 1864 LIBRARY."
+- **PD status:** Unambiguous either way (1863 deposit or 1864 stamp, both comfortably pre-1929).
+- **Instrumentation:** "Composed for the Piano," confirmed on the interior music page (clean 2-staff notation, trill ornaments, octave markings).
+- **Scan quality:** Clean; cover is a photographic-style lithograph of the actual fort.
+- **Obscurity:** 0 all-time views on this mirror. A modern Sheet Music Plus digital reprint (PDF sale, not a recording) and a Fort Delaware Cornet Band living-history group's own page about the piece's history were found -- no actual recording or performance audio anywhere, so this is logged honestly as "has some modern print/historical-society presence, no performance" rather than a clean zero-presence case.
+- **Why interesting:** T. M. Todd was the real principal musician/cornetist of the Fort Delaware Cornet Band (a Union POW-camp garrison band on Pea Patch Island, Delaware) and -- per the Fort Delaware Cornet Band's own history page -- a relative of Mary Todd Lincoln. A genuine, documented historical figure's only known piano composition, dedicated to his own battery commander (Major H.S. Burton).
+
+---
+
+## 264. Signal Corps Schottische (1863)
+
+- **Archive.org ID:** `loc-civil-war-sheet-mu-2023782535-signal-corps-schottische`
+- **URL:** https://archive.org/details/loc-civil-war-sheet-mu-2023782535-signal-corps-schottische
+- **Composer:** Mason M. Bunow
+- **Publisher/Year:** Augusta, GA, Blackmar & Bro., 199 Broad St.; "Entered according to act of Congress A.D. 1863 by Blackmar & Bro. in the office of the S.D. Dist. Court for the Southern D. of Georgia" printed on the cover.
+- **PD status:** Unambiguous, 1863.
+- **Instrumentation:** "For Piano Forte," confirmed on the interior music page (clean 2-staff notation, D.C. ending).
+- **Scan quality:** Clean, ornate calligraphic title-page engraving.
+- **Obscurity:** 0 all-time views on this mirror. Widely catalogued (Levy Collection, FSU Confederate Sheet Music Collection) but no recording, IMSLP entry, or performance found anywhere.
+- **Why interesting:** A third Confederate-side piece this pass (alongside #259, #262), dedicated to a named Confederate Signal Corps lieutenant (Emmett F. Ruffin) -- a genuinely obscure branch-specific military dedication distinct from the many generic "Grand March" dedications already logged.
+
+---
+
+### Caution case (not promoted): The "Contraband" Schottische (1861)
+
+- **Archive.org ID:** `hdl-levy-091-069` (also logged as `hdl-levy-091-070`, a "New Edition")
+- **Composer:** Sep. Winner (already a catalog composer via Key West March/Madge's Polka, #21-22, and Barn-Yard Waltz, #51)
+- **Why flagged rather than promoted:** Piano solo, confirmed PD (1861, Lee & Walker, dedicated to Maj. Gen. B.F. Butler, whose "contraband" policy toward escaped enslaved people the title directly references). Two real, separate reasons this fails the project's usual bar: (1) the cover art is an explicit minstrel-style racial caricature (enslaved men and boys depicted falling down stairs as Butler watches), the same sensitivity class this project has bypassed in prior sweeps rather than transcribed; (2) unlike every other candidate in this document, it is NOT "essentially unheard" -- IMSLP hosts both the score AND a synthesized MIDI performance (uploaded 2024 by a named IMSLP contributor, CC BY 4.0), plus a second independent synthesized MIDI at `dirkncl.github.io/pdmusic_org`. Logging this explicitly (with its archive.org/IMSLP/MIDI trail) rather than silently omitting it, per this project's "log everything evaluated" rule -- but not promoting it.
+
+---
+
+## 265. Flour City March (1870) -- owner-requested search: Phebe A. Little's other piece
+
+Direct answer to the owner's specific question: **yes, it exists.** Phebe A.
+Little (composer of River-side Schottische, #8, already transcribed and
+published) wrote a second piece, "Flour City March," published the same
+year by the same Rochester, NY publisher. River-side Schottische's own
+cover line ("Author of Flour City March") already implied this, and it is
+now directly confirmed and located.
+
+- **Archive.org ID:** `hdl-levy-033-067`
+- **URL:** https://archive.org/details/hdl-levy-033-067
+- **Composer:** Phebe A. Little ("Author of the River Side Schottisch" -- printed directly on this piece's own cover, explicitly cross-referencing River-side Schottische)
+- **Publisher/Year:** Rochester, NY, Joseph P. Shaw, 43 State St. (same publisher as River-side Schottische); "Entered according to Act of Congress A.D. 1870 by Jos. P. Shaw in the Clerk's Office of the U.S. District Court for the Northern District of New York" printed on the cover.
+- **PD status:** Unambiguous, 1870.
+- **Instrumentation:** "For the Piano," confirmed on the interior music page (clean 2-staff notation, bass-clef melody opening, first/second endings, "con espressione"/"rall." expression markings).
+- **Pages:** 6 (1 title page + 5 music/ad pages per archive.org's own file listing: 01-05.jpg).
+- **Scan quality:** Clean, sharp engraving; title-page illustration of a domed public building (likely Rochester's old City Hall/county courthouse, matching the "Flour City" -- Rochester's historical nickname from its 19th-century flour-milling industry -- subject).
+- **Obscurity:** 0 all-time views (archive.org views API). Web search found only a Levy Collection catalog record, a BYU Special Collections physical-holdings record, and a Sheet Music Plus modern digital-reprint PDF listing -- no recording, IMSLP entry, or discussion of this specific piece anywhere.
+- **Why it's a good transcription candidate:** Same composer, same publisher, same era as the project's already-published River-side Schottische -- a natural, low-risk companion piece with a built-in cross-reference ("Author of Flour City March" is printed on River-side Schottische's own cover, and this piece's own cover prints the reverse credit). Dedicated "To Willis C. Hadley." No instrumentation or bundling traps found; clean standalone piano solo.
+
+---
+
+### Named-search results not requiring promotion (already in this document)
+
+Two of the owner's three specific named searches turned out to already be
+answered by this document as it stands -- reported here for completeness
+rather than re-promoted:
+
+- **"Boston Traveler Polka March":** Confirmed real and distinct (George
+  Lowell Tracy, 1896, Oliver Ditson Co. -- cover reproduces an actual
+  front page of the real *Boston Traveler* newspaper). **Already logged as
+  candidate #119** above and in `search-log.csv` (decision: candidate,
+  confidence: high) -- not yet transcribed, not missing from this document.
+  Tracy is also the arranger credited on The Dragoons March (#128, already
+  transcribed), making this a known-arranger tie-in already noted in that
+  entry's own write-up.
+- **"General Banks' March":** Confirmed real (T. H. Rollinson, 1890,
+  Oliver Ditson Co., dedicated to Gen. Nathaniel P. Banks). **Already
+  logged as candidate #49** above and in `search-log.csv` -- not missing
+  from this document, contrary to the premise of the question.
