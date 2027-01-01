@@ -117,6 +117,15 @@ let rafHandle = null;
 let osmd = null;
 let cursorTimestamps = []; // quarter-note RealValue at each cursor stop, in order
 let cursorIndex = -1; // which stop the OSMD cursor is currently sitting at (-1 = reset/hidden)
+// Reverse mapping for click-to-seek: printed MeasureNumber -> the whole-note
+// RealValue of the FIRST cursor stop inside that measure (built alongside
+// cursorTimestamps in buildCursorTimestamps() below, the same walk --
+// deliberately not a second independent system). Clicking a measure looks
+// up its stored whole-note position here, multiplies by
+// osmdSecondsPerWholeNote (same constant buildCursorTimestamps'
+// companion, updateCursorForElapsed, already uses for the time->cursor
+// direction) to get a playback time in seconds, then calls play(seconds).
+let measureStartWholeNotes = new Map();
 
 function setStatus(text) {
   document.getElementById('status').textContent = text;
@@ -202,6 +211,12 @@ async function loadAndRender() {
   buildCursorTimestamps();
   await highlightDurationMismatches(slug);
 
+  // Set via JS (not the per-piece generated pages' own <style> block --
+  // there are 39 of them and main.js is the one file shared by all) so a
+  // hovering pointer cursor signals the score itself is clickable.
+  document.getElementById('osmd-score').style.cursor = 'pointer';
+  document.getElementById('osmd-score').title = 'Click a measure to start playback from there.';
+
   setStatus('Ready.');
   document.getElementById('play').disabled = false;
 }
@@ -286,13 +301,28 @@ async function highlightDurationMismatches(slug) {
 // which OSMD's cursor doesn't have.
 function buildCursorTimestamps() {
   cursorTimestamps = [];
+  measureStartWholeNotes = new Map();
   osmd.cursor.reset();
   osmd.cursor.show();
   // The cursor starts at the first position already; record it, then step.
   while (true) {
-    const ts = osmd.cursor.iterator && osmd.cursor.iterator.currentTimeStamp;
-    if (ts) cursorTimestamps.push(ts.RealValue);
-    if (osmd.cursor.iterator && osmd.cursor.iterator.EndReached) break;
+    const iterator = osmd.cursor.iterator;
+    const ts = iterator && iterator.currentTimeStamp;
+    if (ts) {
+      cursorTimestamps.push(ts.RealValue);
+      // Record the FIRST cursor stop seen for each printed measure number --
+      // this is the click-to-seek reverse mapping's data source (see the
+      // global declaration above). iterator.CurrentMeasure.MeasureNumber is
+      // the same printed measure number highlightDurationMismatches() above
+      // already keys off of (GraphicalMeasure.MeasureNumber), so a click
+      // resolved to a measure number via that same bbox approach looks up
+      // cleanly here.
+      const measureNumber = iterator.CurrentMeasure && iterator.CurrentMeasure.MeasureNumber;
+      if (measureNumber != null && !measureStartWholeNotes.has(measureNumber)) {
+        measureStartWholeNotes.set(measureNumber, ts.RealValue);
+      }
+    }
+    if (iterator && iterator.EndReached) break;
     osmd.cursor.next();
     if (osmd.cursor.iterator && osmd.cursor.iterator.EndReached) break;
   }
@@ -301,15 +331,71 @@ function buildCursorTimestamps() {
   cursorIndex = -1;
 }
 
-function play() {
+// Resolve a mouse click (viewport coordinates, i.e. clientX/clientY) to the
+// printed MeasureNumber of whichever measure's grand staff (treble + bass
+// union, same bbox-union approach as highlightDurationMismatches() above)
+// contains that point, or null if the click missed every measure (e.g. a
+// click in the page margin, or before OSMD has rendered anything yet).
+// Deliberately uses getBoundingClientRect() (real screen pixels, already
+// accounts for SVG viewBox scaling/CSS sizing) rather than SVG user-unit
+// bboxes + a hand-derived CTM, since clientX/clientY from the click event
+// are already in that same screen-pixel space.
+function findMeasureNumberAtPoint(clientX, clientY) {
+  if (!osmd || !osmd.GraphicSheet) return null;
+  const PAD = 4; // a few px of forgiveness around each measure's tight bbox
+  for (const staves of osmd.GraphicSheet.MeasureList) {
+    const first = staves.find(Boolean);
+    if (!first) continue;
+    let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    let found = false;
+    for (const staffMeasure of staves) {
+      if (!staffMeasure || !staffMeasure.svgGElement) continue;
+      const rect = staffMeasure.svgGElement.getBoundingClientRect();
+      minX = Math.min(minX, rect.left);
+      minY = Math.min(minY, rect.top);
+      maxX = Math.max(maxX, rect.right);
+      maxY = Math.max(maxY, rect.bottom);
+      found = true;
+    }
+    if (!found) continue;
+    if (clientX >= minX - PAD && clientX <= maxX + PAD && clientY >= minY - PAD && clientY <= maxY + PAD) {
+      return first.MeasureNumber;
+    }
+  }
+  return null;
+}
+
+// Step the OSMD cursor forward (cursor.next(), the only direction OSMD's
+// cursor supports) until it's sitting at the last recorded stop whose
+// whole-note position is <= targetWholeNotes. Shared by both directions of
+// this page's time<->cursor sync: updateCursorForElapsed() (time -> cursor,
+// called every animation frame during playback) and playFrom-a-click below
+// (also time -> cursor, just driven by a seek instead of elapsed audio
+// time) -- kept as one function so there's exactly one cursor-stepping
+// implementation, not two that could drift apart.
+function advanceCursorTo(targetWholeNotes) {
+  while (
+    cursorIndex + 1 < cursorTimestamps.length &&
+    cursorTimestamps[cursorIndex + 1] <= targetWholeNotes
+  ) {
+    osmd.cursor.next();
+    cursorIndex += 1;
+  }
+}
+
+function play(seekSeconds = 0) {
   // Guard against overlapping playback: if Play is clicked again while a
-  // previous playback is still running (e.g. a piece hasn't finished, or
-  // a double-click), stop() the old scheduledVoices FIRST. Previously this
-  // just overwrote the scheduledVoices reference, orphaning the old
-  // oscillators -- they kept sounding with no way back to them, so the
-  // Stop button could only ever silence the LATEST playback, not earlier
-  // overlapping ones. That's what "the stop button isn't working" looks
-  // like from the outside: press Stop, some audio keeps playing anyway.
+  // previous playback is still running (e.g. a piece hasn't finished, a
+  // double-click, or a click-to-seek during active playback), stop() the
+  // old scheduledVoices FIRST. Previously this just overwrote the
+  // scheduledVoices reference, orphaning the old oscillators -- they kept
+  // sounding with no way back to them, so the Stop button could only ever
+  // silence the LATEST playback, not earlier overlapping ones. That's what
+  // "the stop button isn't working" looks like from the outside: press
+  // Stop, some audio keeps playing anyway. Reusing this exact
+  // stop()-then-play() pattern is also how a click during active playback
+  // restarts cleanly from the new position instead of layering on top of
+  // whatever was already sounding.
   if (scheduledVoices) {
     stop();
   }
@@ -318,15 +404,65 @@ function play() {
   if (audioCtx.state === 'suspended') audioCtx.resume();
 
   const startTime = audioCtx.currentTime + 0.15;
-  playbackStartCtxTime = startTime;
-  scheduledVoices = AvioweaveMidiPlayer.scheduleSong(audioCtx, parsedSong, { startAt: startTime });
-  setStatus('Playing…');
+  // seekSeconds > 0 means "start playback from partway through the piece"
+  // (click-to-seek). @avioweave/midi-player's scheduleSong() has no
+  // built-in seek/offset option -- it always schedules every event in
+  // song.events at `startAt + event.start` (see vendor-midi-player.bundle.js).
+  // To start from seekSeconds we (a) drop every event that starts before
+  // that point so earlier notes don't sound, (b) shift the remaining
+  // events' start times back by seekSeconds so the EARLIEST kept event now
+  // starts at offset 0 again, and (c) set playbackStartCtxTime to
+  // startTime - seekSeconds (NOT startTime) so tick()'s elapsed calculation
+  // (audioCtx.currentTime - playbackStartCtxTime) still reports position on
+  // the FULL piece's original timeline -- this is what
+  // updateCursorForElapsed()/the "Finished" check in tick() both assume,
+  // and it's what keeps cursor sync correct after a seek for exactly the
+  // same reason the tempo-sync fix above reads each piece's own real tempo:
+  // one absolute elapsed-time basis, never two.
+  playbackStartCtxTime = startTime - seekSeconds;
+  const songToSchedule = seekSeconds > 0
+    ? {
+      ...parsedSong,
+      events: parsedSong.events
+        .filter((event) => event.start >= seekSeconds)
+        .map((event) => ({ ...event, start: event.start - seekSeconds })),
+    }
+    : parsedSong;
+  scheduledVoices = AvioweaveMidiPlayer.scheduleSong(audioCtx, songToSchedule, { startAt: startTime });
+  setStatus(seekSeconds > 0 ? 'Playing (from clicked position)…' : 'Playing…');
   if (osmd && cursorTimestamps.length) {
     cursorIndex = 0;
     osmd.cursor.reset();
     osmd.cursor.show();
+    if (seekSeconds > 0) {
+      // Jump the cursor to match immediately, rather than waiting for the
+      // next animation frame's updateCursorForElapsed() call to catch up
+      // one stop at a time -- same advanceCursorTo() stepping helper,
+      // just called with the seek target instead of elapsed audio time.
+      advanceCursorTo(seekSeconds / osmdSecondsPerWholeNote);
+    }
   }
   tick();
+}
+
+// Click-to-seek-and-play: resolve the click to a measure, look up that
+// measure's recorded whole-note position in measureStartWholeNotes (built
+// by buildCursorTimestamps() during load), convert to seconds using this
+// piece's own real tempo (osmdSecondsPerWholeNote -- the same per-piece
+// value the existing time->cursor sync already reads from the MusicXML,
+// see the 2027-01-02 tempo bug fix above), then (re)start playback there.
+// Works identically whether playback is currently stopped (play() just
+// starts fresh at the new position) or already running (play() calls
+// stop() first, per the existing guard above, then starts fresh) --
+// deliberately the same stop()-then-play() restart path already used for
+// the overlapping-Play-click case, not a second bespoke restart system.
+function handleScoreClick(event) {
+  const measureNumber = findMeasureNumberAtPoint(event.clientX, event.clientY);
+  if (measureNumber == null) return;
+  const wholeNotes = measureStartWholeNotes.get(measureNumber);
+  if (wholeNotes == null) return;
+  const seekSeconds = wholeNotes * osmdSecondsPerWholeNote;
+  play(seekSeconds);
 }
 
 // Advance the OSMD cursor to the stop matching the given elapsed playback
@@ -358,13 +494,7 @@ function play() {
 function updateCursorForElapsed(elapsedSeconds) {
   if (!osmd || !cursorTimestamps.length || cursorIndex < 0) return;
   const elapsedWholeNotes = elapsedSeconds / osmdSecondsPerWholeNote;
-  while (
-    cursorIndex + 1 < cursorTimestamps.length &&
-    cursorTimestamps[cursorIndex + 1] <= elapsedWholeNotes
-  ) {
-    osmd.cursor.next();
-    cursorIndex += 1;
-  }
+  advanceCursorTo(elapsedWholeNotes);
   const lastKnownWholeNotes = cursorTimestamps[cursorTimestamps.length - 1];
   const CURSOR_TAIL_BUFFER_WHOLE_NOTES = 1; // let the final displayed note ring out before hiding
   if (
@@ -424,8 +554,15 @@ function stop() {
 }
 
 window.addEventListener('DOMContentLoaded', () => {
-  document.getElementById('play').addEventListener('click', play);
+  document.getElementById('play').addEventListener('click', () => play());
   document.getElementById('stop').addEventListener('click', stop);
+  // Click-to-seek-and-play: delegate from the score container (its <svg>
+  // pages don't exist yet at this point -- OSMD renders them into
+  // #osmd-score asynchronously in loadAndRender() below) rather than
+  // attaching per-note/per-measure listeners after every render.
+  // handleScoreClick() no-ops safely if OSMD hasn't rendered yet or the
+  // click missed every measure.
+  document.getElementById('osmd-score').addEventListener('click', handleScoreClick);
   loadAndRender().catch((err) => {
     console.error(err);
     setStatus('Error: ' + err.message);

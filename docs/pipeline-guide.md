@@ -406,3 +406,99 @@ new or already-published:
    confirm it loads/plays with zero console errors. Then commit, push,
    and re-verify against the deployed GitHub Pages URL (it can take ~1-2
    minutes to redeploy after a push — poll, don't assume).
+
+## 7. Player: click-to-seek-and-play (built 2027-01-01)
+
+Clicking anywhere on a rendered measure in `player/js/main.js` now
+(re)starts playback from that measure's own position, reusing the existing
+WebAudio scheduling path and OSMD cursor machinery rather than inventing a
+second system. This is shared by every player page (`main.js` is the one
+script all 39+ pages load), so it needed verifying on more than one piece.
+
+**How the click maps to a playback time** (the reverse of the existing
+time->cursor walk):
+
+- `buildCursorTimestamps()` already walks the OSMD cursor from start to end
+  once at load time, recording each stop's whole-note `RealValue`. It now
+  ALSO records, in a `measureStartWholeNotes` map, the first such RealValue
+  seen for each printed `MeasureNumber` — same walk, one extra line, not a
+  second pass.
+- A click resolves to a measure via `findMeasureNumberAtPoint(clientX,
+  clientY)`: for each entry in `osmd.GraphicSheet.MeasureList` (one entry
+  per measure, across all its staves), union the real `getBoundingClientRect()`
+  of each staff's `svgGElement` and test whether the click point falls
+  inside (± 4px). This is the same per-measure bbox union the existing
+  duration-mismatch highlight already uses, reused rather than duplicated,
+  and `getBoundingClientRect()` is in screen pixels already, so no SVG
+  user-unit/CTM conversion is needed the way it is for drawing the
+  highlight rect itself.
+- The matched measure's `measureStartWholeNotes` value, multiplied by
+  `osmdSecondsPerWholeNote` (the same per-piece real-tempo constant the
+  existing time->cursor sync reads from each piece's own MusicXML —
+  see the 2027-01-02 tempo-sync fix above), gives a playback time in
+  seconds. `play(seekSeconds)` is called with that value.
+- `play(seekSeconds)`: `@avioweave/midi-player`'s `scheduleSong()` has no
+  seek/offset option — it always schedules every `song.events` entry at
+  `startAt + event.start`. So a seek filters out every event whose `start`
+  is before `seekSeconds`, shifts the rest back by `seekSeconds` so the
+  earliest kept event starts at offset 0 again, and sets
+  `playbackStartCtxTime = startTime - seekSeconds` (not `startTime`) so
+  `tick()`'s elapsed-time math keeps reporting position on the FULL
+  piece's original timeline — exactly what `updateCursorForElapsed()` and
+  the "Finished" check already assume, so cursor sync and the natural-end
+  detection keep working unmodified after a seek.
+- A click during active playback reuses the existing overlapping-Play-click
+  guard (`play()` calls `stop()` first if `scheduledVoices` is already set)
+  — restart-from-new-position is the same code path as "Play clicked
+  again while already playing," not a second bespoke restart system.
+- A shared `advanceCursorTo(targetWholeNotes)` helper (step `cursor.next()`
+  until the next stop's RealValue would exceed the target) now backs BOTH
+  directions: `updateCursorForElapsed()` (time -> cursor, every animation
+  frame) and the immediate cursor jump on a seek click — again to avoid two
+  independently-written, driftable implementations of the same stepping
+  logic.
+
+**Tested for real** (headless browser, click dispatched at the clicked
+measure's real screen coordinates, not simulated): a mid-piece measure
+click on Argus Galop (120bpm) started audio within ~0.2s of the expected
+computed time (expected 43.0s, first scheduled voice landed at exactly
+43.0s after `playbackStartCtxTime`), with the OSMD cursor visibly at that
+same measure and zero console errors. Repeated on Comrades Waltz (144bpm,
+expected 70.0s, actual 70.0s) and Gramercy Park Polka (112bpm, expected
+31.07s, actual ~31.2s — the small gap is the nearest real note-onset at or
+after the click point, not drift) to specifically re-confirm the
+2027-01-01 tempo-sync fix still holds after this change, since all three
+pieces use a different real tempo. Also verified a second click during
+active playback (a different, earlier measure) correctly restarts from the
+new position rather than layering on top of the old audio.
+
+**Not built, by design**: true per-note resolution. OSMD's DOM structure
+makes an individual notehead's own SVG element reachable, but resolving
+"was the click within a few px of THIS specific note vs. its neighbor"
+reliably across dense chords/beamed groups was judged too fiddly for the
+value over per-measure — per the task's own explicit fallback. Revisit if
+a future ask specifically wants finer-than-measure seek granularity.
+
+## 8. MusicXML `<lyric>` rendering — verified, not yet needed by any shipped piece
+
+Checked directly (2027-01-01) because none of the 39 currently-published
+pieces have printed lyrics to retrofit, but a future vocal-piece
+transcription will need to know this without re-deriving it: **OpenSheetMusicDisplay
+renders `<lyric>` elements under the staff completely out of the box, with
+this project's own default OSMD setup and zero extra code or options.**
+
+Verified by constructing a tiny 4-note MusicXML test file with a `<lyric>`
+element (`<syllabic>`/`<text>`) on each note, loading it through
+`vendor-osmd.bundle.js` (this repo's actual built OSMD bundle, the same one
+`player/js/main.js` uses) with the same `OpenSheetMusicDisplay` options
+already used on every player page (`backend: 'svg'`, `drawTitle: false`,
+nothing lyric-related set), then rendering and screenshotting it in a real
+browser: the syllables appeared correctly positioned under their own
+noteheads with no configuration beyond what every player page already has.
+
+**For the next agent transcribing a vocal piece with real printed lyrics**:
+just include `<lyric><syllabic>...</syllabic><text>...</text></lyric>`
+inside each relevant `<note>` in the combined MusicXML (music21 can attach
+lyrics to a `note.Note` via `note.lyric = "..."` before `.write("musicxml")`,
+or hand-edit the XML directly) — no change needed to `player/js/main.js`,
+`osmd-entry.js`, or the OSMD constructor options. Nothing else to build.
