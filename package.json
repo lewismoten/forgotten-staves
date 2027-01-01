@@ -6,7 +6,8 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "build:player": "esbuild player/js/midi-player-entry.js --bundle --outfile=player/js/vendor-midi-player.bundle.js --format=iife --global-name=AvioweaveMidiPlayer --target=es2020 --sourcemap"
+    "build:player": "esbuild player/js/midi-player-entry.js --bundle --outfile=player/js/vendor-midi-player.bundle.js --format=iife --global-name=AvioweaveMidiPlayer --target=es2020 --sourcemap",
+    "build:osmd": "esbuild player/js/osmd-entry.js --bundle --outfile=player/js/vendor-osmd.bundle.js --format=iife --global-name=OSMDVendor --target=es2020 --sourcemap"
   },
   "repository": {
     "type": "git",
@@ -17,7 +18,8 @@
   },
   "homepage": "https://github.com/lewismoten/forgotten-staves#readme",
   "dependencies": {
-    "@avioweave/midi-player": "^0.2.0"
+    "@avioweave/midi-player": "^0.2.0",
+    "opensheetmusicdisplay": "^3.0.0"
   },
   "devDependencies": {
     "esbuild": "^0.28.2"

@@ -14,6 +14,36 @@
 // forgotten-staves should diverge from the shared package for some
 // reason.
 
+// Wires together @avioweave/midi-player (real npm package, published
+// 2027-01-01 — see vendor-midi-player.bundle.js, built from
+// midi-player-entry.js via `npm run build:player`), OpenSheetMusicDisplay
+// (real npm package, see vendor-osmd.bundle.js, built from
+// osmd-entry.js via `npm run build:osmd`), and this page's controls.
+// Catalog-driven: reads ?piece=<slug> from the URL, looks it up in
+// ../catalog.json for title/composer/year/description/etc, and loads
+// interpretations/<slug>/transcription.mid for audio playback plus
+// interpretations/<slug>/<slug>-combined.musicxml for visual notation
+// (both per-piece, named by convention -- see ocr/combine-musicxml.py
+// for argus-galop's case).
+//
+// OSMD renders real paginated, justified, beamed sheet music from the
+// MusicXML -- this replaces the old score-render.js output for this
+// piece. score-render.js itself is left in the repo, unused (its
+// <div id="score"> is hidden in index.html), pending a human decision on
+// whether to delete it, same as midi-parser.js/synth.js already are.
+//
+// OSMD is used for VISUAL rendering only. Audio playback still goes
+// through @avioweave/midi-player + WebAudio (parseMidiFile/scheduleSong)
+// against transcription.mid, same as before. The "what's playing"
+// highlight during playback uses OSMD's own Cursor API
+// (https://opensheetmusicdisplay.org/docs/cursor), driven by elapsed
+// WebAudio time converted to quarter-note position using this piece's
+// fixed 120bpm tempo assumption (see provenance.json -- no tempo marking
+// on the source). OSMD's cursor only supports sequential next()/
+// previous() (no direct seek-to-time), so this page precomputes each
+// cursor stop's timestamp once after loading, then steps the cursor
+// forward to match elapsed playback time on each animation frame.
+
 const CATALOG_URL = '../catalog.json';
 const DEFAULT_SLUG = 'argus-galop';
 const GLYPH_ASSET_BASE = 'assets/music-symbols';
@@ -28,36 +58,25 @@ const GLYPH_IDS = [
   'accidentalNatural',
 ];
 
+// Matches ocr/combine-musicxml.py's TEMPO_BPM -- not printed on the
+// source scan, chosen as a reasonable galop tempo. Needed here only to
+// convert WebAudio elapsed seconds into OSMD cursor quarter-note steps.
+// (Named distinctly from score-render.js's own SECONDS_PER_QUARTER
+// constant -- both files are loaded as plain, non-module <script> tags
+// sharing one global scope, so identical top-level const names collide.)
+const OSMD_SECONDS_PER_QUARTER = 60 / 120;
+
 let audioCtx = null;
-let renderer = null;
 let parsedSong = null;
-let scoreParts = null;
 let scheduledVoices = null;
 let playbackStartCtxTime = null;
 let rafHandle = null;
+let osmd = null;
+let cursorTimestamps = []; // quarter-note RealValue at each cursor stop, in order
+let cursorIndex = -1; // which stop the OSMD cursor is currently sitting at (-1 = reset/hidden)
 
 function setStatus(text) {
   document.getElementById('status').textContent = text;
-}
-
-// Adapter: @avioweave/midi-player's parseMidiFile() returns a flat
-// ParsedSong.events[] (each with trackIndex/note/start/duration, seconds).
-// score-render.js expects parts[0]=treble/parts[1]=bass, each
-// {notes: [{pitch, start, end}]}. Group by trackIndex (ascending, tracks
-// with no notes dropped) to rebuild that shape.
-function toScoreParts(song) {
-  const byTrack = new Map();
-  for (const event of song.events) {
-    if (!byTrack.has(event.trackIndex)) byTrack.set(event.trackIndex, []);
-    byTrack.get(event.trackIndex).push({
-      pitch: event.note,
-      start: event.start,
-      end: event.start + event.duration,
-    });
-  }
-  return [...byTrack.keys()]
-    .sort((a, b) => a - b)
-    .map((trackIndex) => ({ notes: byTrack.get(trackIndex) }));
 }
 
 async function loadAndRender() {
@@ -102,19 +121,52 @@ async function loadAndRender() {
 
   setStatus('Parsing MIDI (via @avioweave/midi-player)…');
   parsedSong = AvioweaveMidiPlayer.parseMidiFile(buf);
-  scoreParts = toScoreParts(parsedSong);
   document.getElementById('meta').textContent =
-    `${scoreParts.length} part(s), ${parsedSong.events.length} notes, ` +
+    `${parsedSong.events.length} notes, ` +
     `${parsedSong.duration.toFixed(1)}s, ${parsedSong.division} ticks/beat`;
 
-  setStatus('Loading notation glyphs…');
-  const glyphs = await loadGlyphs(GLYPH_ASSET_BASE, GLYPH_IDS);
+  setStatus('Fetching combined MusicXML…');
+  const musicXmlUrl = `../interpretations/${slug}/${slug}-combined.musicxml`;
+  const xmlRes = await fetch(musicXmlUrl);
+  if (!xmlRes.ok) throw new Error('Could not fetch MusicXML file: ' + xmlRes.status);
+  const musicXmlText = await xmlRes.text();
 
-  renderer = new ScoreRenderer(document.getElementById('score'), glyphs);
-  renderer.render(scoreParts);
+  setStatus('Rendering sheet music (OpenSheetMusicDisplay)…');
+  osmd = new OSMDVendor.OpenSheetMusicDisplay(document.getElementById('osmd-score'), {
+    autoResize: true,
+    backend: 'svg',
+    drawTitle: false, // this page already shows title/composer above the score
+    pageFormat: 'Letter_P', // real 8.5x11-style paginated layout with page breaks,
+    // not OSMD's default single endless page
+  });
+  await osmd.load(musicXmlText);
+  osmd.render();
+  buildCursorTimestamps();
 
   setStatus('Ready.');
   document.getElementById('play').disabled = false;
+}
+
+// Walk the OSMD cursor from the very start to the very end once, recording
+// each stop's quarter-note position (Iterator.currentTimeStamp.RealValue),
+// then reset it to the start and hide it. This lets tick() step the cursor
+// forward to match elapsed playback time without needing a "seek" API,
+// which OSMD's cursor doesn't have.
+function buildCursorTimestamps() {
+  cursorTimestamps = [];
+  osmd.cursor.reset();
+  osmd.cursor.show();
+  // The cursor starts at the first position already; record it, then step.
+  while (true) {
+    const ts = osmd.cursor.iterator && osmd.cursor.iterator.currentTimeStamp;
+    if (ts) cursorTimestamps.push(ts.RealValue);
+    if (osmd.cursor.iterator && osmd.cursor.iterator.EndReached) break;
+    osmd.cursor.next();
+    if (osmd.cursor.iterator && osmd.cursor.iterator.EndReached) break;
+  }
+  osmd.cursor.reset();
+  osmd.cursor.hide();
+  cursorIndex = -1;
 }
 
 function play() {
@@ -125,17 +177,39 @@ function play() {
   playbackStartCtxTime = startTime;
   scheduledVoices = AvioweaveMidiPlayer.scheduleSong(audioCtx, parsedSong, { startAt: startTime });
   setStatus('Playing…');
+  if (osmd && cursorTimestamps.length) {
+    cursorIndex = 0;
+    osmd.cursor.reset();
+    osmd.cursor.show();
+  }
   tick();
+}
+
+// Advance the OSMD cursor to the stop matching the given elapsed playback
+// time (in seconds), using the one-time precomputed timestamp list. Only
+// ever steps forward with cursor.next() -- matches how this page plays
+// (no seeking/scrubbing controls), and OSMD's cursor itself has no
+// direct seek.
+function updateCursorForElapsed(elapsedSeconds) {
+  if (!osmd || !cursorTimestamps.length || cursorIndex < 0) return;
+  const elapsedQuarters = elapsedSeconds / OSMD_SECONDS_PER_QUARTER;
+  while (
+    cursorIndex + 1 < cursorTimestamps.length &&
+    cursorTimestamps[cursorIndex + 1] <= elapsedQuarters
+  ) {
+    osmd.cursor.next();
+    cursorIndex += 1;
+  }
 }
 
 function tick() {
   const elapsed = audioCtx.currentTime - playbackStartCtxTime;
-  renderer.updateCursor(Math.max(0, elapsed));
+  updateCursorForElapsed(Math.max(0, elapsed));
   if (elapsed < parsedSong.duration + 0.5) {
     rafHandle = requestAnimationFrame(tick);
   } else {
     setStatus('Finished.');
-    renderer.hideCursor();
+    if (osmd) osmd.cursor.hide();
   }
 }
 
@@ -149,7 +223,11 @@ function stop() {
     }
   }
   if (rafHandle) cancelAnimationFrame(rafHandle);
-  if (renderer) renderer.hideCursor();
+  if (osmd) {
+    osmd.cursor.reset();
+    osmd.cursor.hide();
+  }
+  cursorIndex = -1;
   setStatus('Stopped.');
 }
 
