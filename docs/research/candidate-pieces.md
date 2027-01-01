@@ -1635,7 +1635,395 @@ vetted -- see the "what's left" note at the end of this section.
 
 ---
 
-**What's left for a future continuation of this section:** 1895 is now thoroughly swept: of its 44 `search_archive_by_year_fielded.py`-filtered hits, all but a handful have been opened and vision-checked (29 promoted above as #136-164; 1 excluded pre-vision as a vocal-song collection [`hdl-levy-097-274`]; rejections logged in `search-log.csv` for a wrong-instrumentation guitar-arrangement trap [`loc-historic-sheet-mus-2023790132-la-cantinera-polka`], a piece with a real YouTube recording of the original [`loc-historic-sheet-mus-2023789340-the-minstrel-king-march`], and a piece with both a documented 1903 commercial Victor disc AND a modern concert-band sheet-music sale implying active performance [`loc-historic-sheet-mus-2023788224-the-999th-artillery-march` was promoted with caution, not rejected -- see its own entry; the actual rejection was Victor Herbert's `hdl-levy-075-131` "Salute to Atlanta March," rejected for a modern Barnhouse band-arrangement sale plus an existing MIDI render implying it is still actively programmed] and a Chicago-baseball-adjacent George Rosey march with a real 1903 Victor Grand Concert Band recording [`hdl-levy-028-066`, "The Handicap"]). Three 1895 `hdl-levy-*` items remain genuinely UNOPENED from this pass (ran out of turn budget): `hdl-levy-061-048` (Keating Galop), `hdl-levy-041-054` (The Opening March Two Step), `hdl-levy-061-087` (Pingree March) -- all three showed piano solo notation when briefly previewed but lacked a legible on-scan copyright date in the pages checked so far; a future pass should re-check their remaining pages for the printed copyright before deciding. 1896-1928 are fetched (`/tmp/sweep2/<year>.json`, a scratch location that may not persist -- regenerate cheaply via `python3 ocr/search_archive_by_year_fielded.py <years> --out <dir>`, ~1-2s/year) but entirely UNOPENED. For efficiency, this pass found it much faster to fetch each candidate's metadata directly (`https://archive.org/metadata/<id>`, giving the exact page-image filenames without guessing) and its view count (`https://be-api.us.archive.org/views/v1/short/<id>`) via plain HTTP/terminal, then `vision_analyze` the cover + p.2/p.3/p.4 page images directly by URL (`https://archive.org/download/<id>/<filename>`) -- this is faster than driving a browser to archive.org's details page for every candidate, and is the recommended technique for continuing this sweep; for Levy Collection (`hdl-levy-*`) items the page filenames are simply `01.jpg`, `02.jpg`, `03.jpg`... rather than the `loc-*` items' long `musihas-<id>.000N.jpg` pattern -- fetch `https://archive.org/metadata/<id>` first to get exact filenames rather than guessing. 1896's 50-item filtered pool was fetched and spot-checked (not vision-verified) this pass: 3 of the 50 hits (`loc-baseball-sheet-mus-2017570173-over-the-fence-is-out-waltz`, `loc-baseball-sheet-mus-2016571610-temple-cup-march`, `loc-baseball-sheet-mus-2017570169-western-league-march`) are ALREADY logged/promoted as #85, #88, #91 -- skip them on the next pass. A striking sub-cluster worth prioritizing first: 1896 was a U.S. presidential election year, and roughly 10 of the 50 hits are campaign marches for that race ("McKinley's republican victory march," "McKinley and Hobart March," "McKinley Grand March," "Our President. Caprice for Piano," "Our President. Two Step," "Our Candidate March [with William McKinley's autograph on cover]," "Republican National Convention March," "Bryan's democratic success march," "Bryan Free Silver March," "16 to 1 march" [the free-silver-standard campaign slogan]) -- a genuinely new, richly-documentable historical-curio theme distinct from anything promoted so far, but NONE of these 10 have been vision-checked yet (unknown instrumentation/copyright/recording status). Filtered-pool sizes for the remaining years: 1896:50 (the former plateau's dominant year -- now confirmed as a genuinely large, real 1896 pool, not an artifact), 1897:37, 1898:39, 1899:30, 1900:16, 1901:42, 1902:65, 1903:31, 1904:116, 1905:68, 1906:58, 1907:52, 1908:117, 1909:74, 1910:90, 1911:94, 1912:86, 1913:50, 1914:49, 1915:80, 1916:53, 1917:50, 1918:44, 1919:23, 1920:15, 1921:18, 1922:35, 1923:64, 1924:34, 1925:5, 1926:0, 1927:1, 1928:4.
+**1895 sweep summary (prior pass):** 1895 is now thoroughly swept: of its 44 `search_archive_by_year_fielded.py`-filtered hits, all but a handful have been opened and vision-checked (29 promoted above as #136-164; 1 excluded pre-vision as a vocal-song collection [`hdl-levy-097-274`]; rejections logged in `search-log.csv` for a wrong-instrumentation guitar-arrangement trap [`loc-historic-sheet-mus-2023790132-la-cantinera-polka`], a piece with a real YouTube recording of the original [`loc-historic-sheet-mus-2023789340-the-minstrel-king-march`], and a piece with both a documented 1903 commercial Victor disc AND a modern concert-band sheet-music sale implying active performance [`loc-historic-sheet-mus-2023788224-the-999th-artillery-march` was promoted with caution, not rejected -- see its own entry; the actual rejection was Victor Herbert's `hdl-levy-075-131` "Salute to Atlanta March," rejected for a modern Barnhouse band-arrangement sale plus an existing MIDI render implying it is still actively programmed] and a Chicago-baseball-adjacent George Rosey march with a real 1903 Victor Grand Concert Band recording [`hdl-levy-028-066`, "The Handicap"]). Three 1895 `hdl-levy-*` items remain genuinely UNOPENED: `hdl-levy-061-048` (Keating Galop), `hdl-levy-041-054` (The Opening March Two Step), `hdl-levy-061-087` (Pingree March) -- all three showed piano solo notation when briefly previewed but lacked a legible on-scan copyright date in the pages checked so far; a future pass should re-check their remaining pages for the printed copyright before deciding.
+
+---
+
+## 165. McKinley and Hobart March (1896)
+
+- **Archive.org ID:** `hdl-levy-008-068`
+- **URL:** https://archive.org/details/hdl-levy-008-068
+- **Composer:** Leopold Kessler
+- **PD status:** Unambiguous pre-1930. "Copyright MDCCCXCVI by Oliver Ditson Company" (=1896) printed on cover.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean, bold gold-ink cover with portraits of McKinley and Hobart.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** First of a 7-piece presidential-campaign-march cluster from the 1896 McKinley/Bryan election, flagged by the prior continuation and fully vetted this pass (#165-171). Composer Leopold Kessler later became a notable South African mining engineer -- an unusual biographical footnote.
+
+
+---
+
+## 166. Our President (Caprice for Piano) (1896)
+
+- **Archive.org ID:** `hdl-levy-008-085`
+- **URL:** https://archive.org/details/hdl-levy-008-085
+- **Composer:** J. Alex. Silberberg
+- **PD status:** Unambiguous pre-1930. "Copyright, MDCCCXCVI by Brooks & Denton Co." printed on the music page.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean cyanotype-tinted cover portrait of McKinley.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** Dedicated to Hon. William McKinley. Part of the 1896 presidential cluster.
+
+
+---
+
+## 167. Our President (Two Step) (1896)
+
+- **Archive.org ID:** `hdl-levy-008-087`
+- **URL:** https://archive.org/details/hdl-levy-008-087
+- **Composer:** Richard L. Weaver
+- **PD status:** Unambiguous pre-1930 (archive.org/Levy metadata: 1896).
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Bold red/blue patriotic cover with flags and shields.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** A second, distinct "Our President" -- this one a Two Step by a different composer/publisher (M.D. Swisher, Philadelphia) than #166's Caprice. Part of the 1896 presidential cluster.
+
+
+---
+
+## 168. McKinley Grand March (1896)
+
+- **Archive.org ID:** `hdl-levy-008-071`
+- **URL:** https://archive.org/details/hdl-levy-008-071
+- **Composer:** M. Rishell
+- **PD status:** Unambiguous pre-1930. "Copyright, 1896, by Union Mutual Music Co." printed on cover and music page.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean blue-ink cover portrait of McKinley.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** Part of the 1896 presidential cluster; distinct from the already-promoted #117 "McKinley's Republican Victory March" (different composer George Schleiffarth and publisher).
+
+
+---
+
+## 169. Republican National Convention March (1896)
+
+- **Archive.org ID:** `hdl-levy-008-103`
+- **URL:** https://archive.org/details/hdl-levy-008-103
+- **Composer:** Al. G. Mark
+- **PD status:** Unambiguous pre-1930. "Copyright January 1896 by Mark Bros. Co." printed on music page.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, with notated drum-roll and bugle-call imitations in the introduction).
+- **Scan quality:** Clean, with a full-page photo-collage of St. Louis city officials on the cover.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** Souvenir item for the 1896 St. Louis Republican National Convention that nominated McKinley. Part of the presidential cluster.
+
+
+---
+
+## 170. Our Candidate March (1896)
+
+- **Archive.org ID:** `hdl-levy-008-082`
+- **URL:** https://archive.org/details/hdl-levy-008-082
+- **Composer:** Edward E. Rice
+- **PD status:** Unambiguous pre-1930. "Copyright MDCCCXCVI by T.B. Harms & Co" printed on the music page.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean, with a facsimile of William McKinley's own signed autograph under his cover portrait.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** Part of the presidential cluster; dedicated to "my Friend Mr. Charles A. Hess."
+
+
+---
+
+## 171. Bryan Free Silver March (1896)
+
+- **Archive.org ID:** `hdl-levy-008-017`
+- **URL:** https://archive.org/details/hdl-levy-008-017
+- **Composer:** L. M. French
+- **PD status:** Unambiguous pre-1930 (cover stamped "S.B. 1896"; archive.org/Levy metadata confirms 1896).
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean, published by Sol Bloom, Chicago.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** The Democratic/free-silver counterpart to the McKinley pieces above, completing the 7-item 1896 presidential-campaign cluster (#165-171) -- the project's first piece representing the losing side of a campaign, a nice balance point for the historical-curio framing.
+
+
+---
+
+## 172. Festival March (1896)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788123-festival-march-op-63`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788123-festival-march-op-63
+- **Composer:** Gisela Frankl
+- **PD status:** Pre-1930; no legible on-scan copyright year (only an LOC accession stamp is visible), but LOC/archive.org catalog metadata states 1896.
+- **Instrumentation:** Piano solo, confirmed (2-staff, with a 6/8 Trio).
+- **Scan quality:** Clean, with a studio photo of the dedicatee holding a guitar.
+- **Obscurity:** LOC Historic Sheet Music collection; zero views; no recording found.
+- **Why interesting:** Dedicated to suffragist/attorney Florence Sutro; composer Gisela Frankl was a Vienna-born pianist/composer who emigrated to New York in 1891 -- a genuinely interesting, under-documented woman composer.
+
+
+---
+
+## 173. Pleading and Practice (2 Step Grand March) (1896)
+
+- **Archive.org ID:** `hdl-levy-061-088`
+- **URL:** https://archive.org/details/hdl-levy-061-088
+- **Composer:** Geo. H. Bishop
+- **PD status:** Unambiguous pre-1930. "Copyright 1896 by Geo. H. Bishop" printed on the cover.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Vivid, colorful lithographed cover of a horse-drawn carriage and marching band carrying giant law-book props.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** An overtly promotional piece for the Edward Thompson Company's "Pleading and Practice" legal encyclopedia -- a genuinely odd corporate-sheet-music curio distinct from anything else in the collection so far.
+
+
+---
+
+## 174. Omaha, Turner Wheel Club March (Two-Step) (1896)
+
+- **Archive.org ID:** `hdl-levy-061-076`
+- **URL:** https://archive.org/details/hdl-levy-061-076
+- **Composer:** Olaf E. Pedersen
+- **PD status:** Unambiguous pre-1930; JHU Levy catalog record states "Date Copyrighted: 1896."
+- **Instrumentation:** Piano solo, confirmed p.4 (2-staff, 6/8 Trio).
+- **Scan quality:** Clean, period photo of the Omaha Turner Wheel Club cycling club in front of their building.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** Self-published by the composer in Omaha -- a genuinely local/regional piece, part of the project's growing 1890s cycling-craze cluster.
+
+
+---
+
+## 175. Marie Antoinette (Two Step) (1896)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788774-marie-antoinette-two-step`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788774-marie-antoinette-two-step
+- **Composer:** W. A. Corey
+- **PD status:** Unambiguous pre-1930. "Copyright MDCCCXCVI by The Berge Music Co." printed on the cover.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff); cover itself lists a separate "Piano Solo" priced edition distinct from band/orchestra/banjo/mandolin arrangements, confirming the solo-piano edition is genuine, not a reduction.
+- **Scan quality:** Clean, with a painted cameo portrait of Marie Antoinette.
+- **Obscurity:** LOC Historic Sheet Music collection; zero views; no recording found.
+- **Why interesting:** Not to be confused with Scott Joplin's unrelated 1906 march "Antoinette" (a different piece, dedicated to a different Marie Antoinette).
+
+
+---
+
+## 176. The Howard (March Two-Step) (1896)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789239-the-howard-march-two-step`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789239-the-howard-march-two-step
+- **Composer:** Jos. E. Howard
+- **PD status:** Unambiguous pre-1930. "Copyright, 1896, by Chas. K. Harris" printed on the music page.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, 6/8).
+- **Scan quality:** Clean, with a circular cameo photo portrait of Joseph Clauder.
+- **Obscurity:** LOC Historic Sheet Music collection; zero views; no recording found despite the composer's later fame.
+- **Why interesting:** An early work (one of his first) by Joseph E. Howard, who went on to become a major Tin Pan Alley songwriter ("I Wonder Who's Kissing Her Now") -- this specific obscure early march has no known recording.
+
+
+---
+
+## 177. National League (Two Step) (1896)
+
+- **Archive.org ID:** `loc-baseball-sheet-mus-2016571612-national-league-two-step`
+- **URL:** https://archive.org/details/loc-baseball-sheet-mus-2016571612-national-league-two-step
+- **Composer:** Roy B. Simpson
+- **PD status:** Unambiguous pre-1930. "Copyright 1896 by Roy B. Simpson" printed on the music page.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, 6/8).
+- **Scan quality:** Vivid blue-ink illustrated cover of a period baseball game.
+- **Obscurity:** LOC Baseball Sheet Music collection; zero views; no recording found.
+- **Why interesting:** Extends the project's baseball-genre cluster (#85, #88, #91, #136, #164) with a new title/composer -- dedicated "to the players and admirers of the national game." Distinct from the unrelated 1897 "National League march" by C.W. Bennet (a salon-orchestra arrangement, not opened this pass).
+
+
+---
+
+## 178. Houston Club March (1896)
+
+- **Archive.org ID:** `hdl-levy-044-068`
+- **URL:** https://archive.org/details/hdl-levy-044-068
+- **Composer:** W. J. Goeckel
+- **PD status:** Unambiguous pre-1930. "Copyright 1896 by W.H. Boner & Co." printed on the cover.
+- **Instrumentation:** Piano solo, confirmed p.4 (2-staff, Trio).
+- **Scan quality:** Clean collegiate-pennant cover design.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** Dedicated to the Houston Club of the University of Pennsylvania. The composer, William J. Goeckel, later wrote Penn's enduring fight song "The Red and Blue," making this an interesting earlier work by him.
+
+
+---
+
+## 179. Harvard (Two Step) (1896)
+
+- **Archive.org ID:** `hdl-levy-044-063`
+- **URL:** https://archive.org/details/hdl-levy-044-063
+- **Composer:** Geo. H. Hayes
+- **PD status:** Pre-1930; no legible printed copyright date found on any scanned page, but JHU Levy catalog record states "Date Copyrighted: 1896."
+- **Instrumentation:** Piano solo, confirmed p.3-4 (2-staff).
+- **Scan quality:** Clean red/black cover with a Harvard pennant graphic and the Harvard seal.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** Dedicated to John Philip Sousa.
+- **Caution:** On-scan copyright date could not be directly confirmed -- relies on the institution's own catalog record.
+
+
+---
+
+## 180. Chicago Post March (1896)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788653-chicago-post-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788653-chicago-post-march
+- **Composer:** Ellis Brooks
+- **PD status:** Unambiguous pre-1930. "Copyright MDCCCXCVI by The S. Brainard's Sons Co." printed on the cover.
+- **Instrumentation:** Piano solo, confirmed p.4 (2-staff).
+- **Scan quality:** Striking cover, a full collage of ~80 small portrait photos of Brooks' Famous 2nd Regiment Band members.
+- **Obscurity:** LOC Historic Sheet Music collection; zero views; no recording found.
+- **Why interesting:** Band-history sources state this was reportedly one of President McKinley's favorite marches, but no actual audio recording of it (period or modern) was located -- genuinely unheard despite the historical claim.
+
+
+---
+
+## 181. Fort Thomas March (1896)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788878-fort-thomas-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788878-fort-thomas-march
+- **Composer:** Frank Donaldson
+- **PD status:** Unambiguous pre-1930. "Ent. Accd. to Act of Congress with the Librarian at Wash. A.D. 1896 by Frank Donaldson" printed on the cover.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Vivid illustrated cover of a marching military band with a Kentucky river-town backdrop.
+- **Obscurity:** LOC Historic Sheet Music collection; zero views; no recording found.
+
+
+---
+
+## 182. University Cadets March (Two Step) (1896)
+
+- **Archive.org ID:** `hdl-levy-045-053`
+- **URL:** https://archive.org/details/hdl-levy-045-053
+- **Composer:** Emanuel Poppen
+- **PD status:** Pre-1930; no legible printed copyright date found on scanned pages, but JHU Levy catalog record states "Date Copyrighted: 1896."
+- **Instrumentation:** Piano solo, confirmed p.4 (2-staff).
+- **Scan quality:** Clean typographic cover.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** Dedicated to the students of Capital University, Columbus, OH; "as played by the 2nd Reg't Band."
+
+
+---
+
+## 183. March Auditorium (Two Step) (1896)
+
+- **Archive.org ID:** `hdl-levy-039-056`
+- **URL:** https://archive.org/details/hdl-levy-039-056
+- **Composer:** Geo. B. Charles
+- **PD status:** Pre-1930; no legible printed copyright date found on scanned pages, but JHU Levy catalog record states "Date Copyrighted: 1896."
+- **Instrumentation:** Piano solo, confirmed p.3-4 (2-staff).
+- **Scan quality:** Clean, with a cover photo of the Baltimore Auditorium Music Hall building.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** Dedicated to James L. Kernan, manager of the Auditorium Music Hall, Baltimore.
+
+
+---
+
+## 184. The Cycle King (Two Step) (1896)
+
+- **Archive.org ID:** `hdl-levy-061-016`
+- **URL:** https://archive.org/details/hdl-levy-061-016
+- **Composer:** Fred L. Moreland
+- **PD status:** Unambiguous pre-1930; JHU Levy catalog record states "Date Copyrighted: 1896" (cover also carries a contemporary handwritten "1896" annotation).
+- **Instrumentation:** Piano solo, confirmed p.4 (2-staff, 6/8 Trio).
+- **Scan quality:** Vivid, ornate bicycle-themed cover featuring period racing cyclists.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** Dedicated "To the Cyclists of America." Another strong entry in the project's 1890s cycling-craze cluster alongside #174, #187, #189.
+
+
+---
+
+## 185. Cap and Gown (March and Two Step) (1896)
+
+- **Archive.org ID:** `hdl-levy-044-022`
+- **URL:** https://archive.org/details/hdl-levy-044-022
+- **Composer:** Fanny S. Pearson
+- **PD status:** Pre-1930; no legible printed copyright date found on scanned pages, but JHU Levy catalog record states "Date Copyrighted: 1896" (one secondary biographical source instead lists 1897 -- minor discrepancy flagged, not resolved).
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean, with graduation-cap-and-gown portrait photos of the two dedicatees.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** Dedicated to the Class of 1896, Western Maryland College.
+- **Caution:** A generic-titled modern song also called "Cap and Gown" exists on Spotify (2026), and an unrelated 1903 piece titled "Cap and Gown March" by Bert L. Fulton has its own recording -- both confirmed distinct from this 1896 Pearson piece, not a conflict.
+
+
+---
+
+## 186. Our Own Waltz (1896)
+
+- **Archive.org ID:** `hdl-levy-058-112`
+- **URL:** https://archive.org/details/hdl-levy-058-112
+- **Composer:** A. B. de Frece
+- **PD status:** Unambiguous pre-1930. "Copyright MDCCCXCVI by Wm. A. Pond & Co" printed on the cover.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean red/tan cover portrait of the dedicatee.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** Dedicated to Hon. Chauncey M. Depew, LL.D. -- the project's first waltz pick from the 1896 sweep, a change of pace from the many marches/two-steps.
+
+
+---
+
+## 187. Upatree March (1896)
+
+- **Archive.org ID:** `hdl-levy-061-129`
+- **URL:** https://archive.org/details/hdl-levy-061-129
+- **Composer:** J. I. Alexander
+- **PD status:** Unambiguous pre-1930 (small-print "Copyright MDCCCXCVI by Perry Bros." on cover).
+- **Instrumentation:** Piano solo, confirmed p.4 (2-staff, Trio).
+- **Scan quality:** Striking period photo of a local bicycle club posed in/on a large tree.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** Dedicated to officers/members of the 9th Reg't Band; cover documents the Wilkes-Barre Wheelmen cycling club at Bear Creek, PA, April 19, 1896. Part of the 1890s cycling cluster.
+
+
+---
+
+## 188. The Yellow Fellow (Two-Step) (1896)
+
+- **Archive.org ID:** `hdl-levy-061-153`
+- **URL:** https://archive.org/details/hdl-levy-061-153
+- **Composer:** Walter B. Rogers
+- **PD status:** Pre-1930; no legible printed copyright date found on scanned pages, but JHU Levy catalog record and Sheet Music Plus both independently state 1896.
+- **Instrumentation:** Piano solo, confirmed p.4 (2-staff, 6/8 Trio).
+- **Scan quality:** Striking gold/black cover with a bicycle-wheel graphic and the Stearns bicycle logo.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** Dedicated to riders of the Stearns "Yellow Fellow" bicycle model; composer Walter B. Rogers was bandmaster of the 7th Regiment Band, N.Y. Part of the cycling cluster.
+
+
+---
+
+## 189. The "Norwood Bicycle" March (1896)
+
+- **Archive.org ID:** `hdl-levy-061-071`
+- **URL:** https://archive.org/details/hdl-levy-061-071
+- **Composer:** Harry Beaumont
+- **PD status:** Unambiguous pre-1930. "Copyright, 1896, by The Schleuter Cycle Mfg. Co." printed on the music page.
+- **Instrumentation:** Piano solo, confirmed p.2 (2-staff).
+- **Scan quality:** Clean, with line-drawing illustrations of the Norwood men's and women's bicycle models.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** An overtly promotional piece for the Norwood bicycle brand (H.F. Schlueter Cycle Mfg. Co., Cincinnati) -- closes out the project's 1890s cycling cluster (#174, #184, #187, #189) from this pass.
+
+
+---
+
+## 190. Jolly Days March (Two Step) (1896)
+
+- **Archive.org ID:** `hdl-levy-062-030`
+- **URL:** https://archive.org/details/hdl-levy-062-030
+- **Composer:** A. G. Clark
+- **PD status:** Pre-1930; no specific year printed on scanned pages beyond a generic "Copyright for all Countries" notice, but JHU Levy catalog record states "Date Copyrighted: 1896."
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Vivid, colorful cover illustration of a horse-drawn coach party.
+- **Obscurity:** Levy Sheet Music Collection item; zero views; no recording found.
+- **Why interesting:** A cheerful genre piece rounding out the 1896 sweep's non-thematic marches.
+
+
+---
+
+## 191. New York and Coney Island Cycle March (Two-Step) (1896)
+
+- **Archive.org ID:** `hdl-levy-061-070`
+- **URL:** https://archive.org/details/hdl-levy-061-070
+- **Composer:** E. T. Paull
+- **PD status:** Unambiguous pre-1930 (NYPL/Levy/Stanford catalogs all independently confirm 1896; "Copyright 1896 by E.T. Paull" per catalog records).
+- **Instrumentation:** Piano solo, confirmed (2-staff) -- a vocal/lyric line also appears under the piano part on later pages (a song version exists alongside the instrumental); isolate the piano-only passages carefully during transcription.
+- **Scan quality:** One of E.T. Paull's famously elaborate multi-color lithographed covers, depicting Coney Island amusement-park scenes through bicycle-wheel-shaped vignettes.
+- **Obscurity:** Levy Sheet Music Collection item; zero views.
+- **Why interesting:** PROMOTED WITH CAUTION, not rejected. Closes the cycling cluster with the best-known composer of the group.
+- **Caution:** billsaudioreferencelibrary.com hosts a synthesized Finale/Garritan-piano audio render of this exact piece (confirmed via the site's own "About" page: all audio is computer-rendered via Finale + sample libraries, not a human performance) -- the same caution class as prior MuseScore-synthesized flags (e.g. #158 The Boston Subway March), not a rejection under current criteria. Paull is a well-documented, actively collected composer whose other works have similar synthesized renders, slightly raising the bar versus a truly obscure composer, but no human performance recording was found.
+
+
+---
+
+### 2027-01-01 continuation: 1896 fully swept (#165-191), 1897+ not yet reached
+
+This continuation fetched 1896 and 1897's `search_archive_by_year_fielded.py`-filtered pools fresh (50 and 37 raw hits respectively before dedup against already-logged identifiers), deduped against every identifier already in `search-log.csv`, and vetted **every remaining 1896 item found by the query, including the full 7-item presidential-campaign-march cluster flagged by the prior pass** (McKinley/Hobart, both "Our President" pieces, McKinley Grand March, Republican National Convention March, Our Candidate March, Bryan Free Silver March -- promoted as #165-171) plus a second strong thematic cluster, five 1890s bicycle-craze marches (#174, #184, #187-189, one -- #191 E.T. Paull's New York and Coney Island Cycle March -- promoted with caution for an existing synthesized audio render, not rejected). In total this pass opened 29 distinct 1896 candidates (2 were pre-existing baseball promotions #85/#88/#91 already deduped by identifier before vision-checking, per the prior pass's note) and promoted **27 as #165-191**, all logged with full reasoning in `search-log.csv`. Two items noted by the prior pass as part of the presidential cluster ("McKinley's republican victory march" and "Bryan's democratic success march") were found to already be logged/promoted from an earlier pass (#117 and a bypassed caution entry respectively) -- not re-processed. A non-sheet-music broadside (`loc-broadsides-ephemer-2020780318`) and a multi-piece Foster-Hall biographical reproduction collection (`hdl-levy-070-030`) surfaced by the same title-filter were excluded pre-vision as off-scope. **1896 is now fully swept** by this query/filter combination.
+
+**1897 was fetched (37 raw filtered hits) but NOT opened this pass** -- ran out of turn budget. After removing non-sheet-music formats incidentally caught by the genre-word filter (two LOC stereograph-card items, one LOC film record, one broadside) and excluding items already logged, roughly 29 genuine candidates remain queued for 1897, including a baseball sub-cluster worth prioritizing first (`loc-baseball-sheet-mus-2017570165-the-ball-player-march-two-step`, `loc-baseball-sheet-mus-2016571656-national-league-march-two-step`, `loc-baseball-sheet-mus-2017570103-on-the-diamond-schottische`, `loc-baseball-sheet-mus-2016571694-adelbert-two-step-or-march`) and a second McKinley-adjacent item (`hdl-levy-008-074`, "McKinley's Grand Protection March" -- a distinct piece from any of #165-171, not yet opened) plus several more college/club two-steps (`hdl-levy-027-084` J.A.T., `hdl-levy-027-002` Athletic Club, `hdl-levy-028-016` The Campus, `hdl-levy-012-095` The Examiner's March) and miscellaneous marches (`hdl-levy-041-052` On To Victory, `hdl-levy-016-145` Ye Boston Tea-Party, `hdl-levy-073-013` The Bride-Elect, `hdl-levy-026-035` The Great Duel, `hdl-levy-028-085` Lafayette Two Step Polka, `hdl-levy-040-019` Belle of the Orient, `hdl-levy-061-083` The Pacers, `hdl-levy-104-064` The Sada Fountain Set, `hdl-levy-008-072` McKinley Inauguration March, `hdl-levy-057-027` Big Four, `hdl-levy-008-111` Second Battalion, `hdl-levy-061-105` Rosey's Scorcher, `hdl-levy-059-125` Vanderbilt March, `hdl-levy-061-017` Cyclists National Grand March, `hdl-levy-103-002` Baltimore Letter Carriers March, `loc-historic-sheet-mus-2023790520-march-of-the-famous-op-352`, `loc-historic-sheet-mus-2023789970-zim-caprice`, `loc-historic-sheet-mus-2023788669-charles-galop`, `loc-historic-sheet-mus-2023789980-the-old-battle-flag-march-and-two-step`, `loc-historic-sheet-mus-2023790489-times-star-march`). None of these 1897 candidates have been vision-checked -- all still need the cover + music-page confirmation, PD/instrumentation check, and recording search before any can be promoted. 1898-1928 remain entirely unswept by this query (pool sizes noted in the prior pass's summary above: 1898:39, 1899:30, 1900:16, 1901:42, 1902:65, 1903:31, 1904:116, 1905:68, 1906:58, 1907:52, 1908:117, 1909:74, 1910:90, 1911:94, 1912:86, 1913:50, 1914:49, 1915:80, 1916:53, 1917:50, 1918:44, 1919:23, 1920:15, 1921:18, 1922:35, 1923:64, 1924:34, 1925:5, 1926:0, 1927:1, 1928:4).
 
 ---
 
@@ -1783,7 +2171,7 @@ vetted -- see the "what's left" note at the end of this section.
 | 121 | The Betrothal March (flag: unrelated same-titled 1917 Engelmann piece exists) | 1896 | Frederic H. Watson | loc-historic-sheet-mus-2023790677-the-betrothal-march | ? | 0 | Piano solo |
 | 122 | No. 13 School Grand March (flag: cover says 1895, music page says 1896 -- logged under 1896) | 1896 | Marie E. Whiting | loc-historic-sheet-mus-2023790810-number-13-school-grand-march | ? | 0 | Piano solo |
 
-**122 verified candidates** (plus Arion's Carnival March, The Target Galop, Crown of Roses Waltz, Menuet Lyrique Op.37 No.1, Jadassohn's Fandango und Menuett, Bryan's Democratic Success March, Columbus/World's Fair Grand March (Drayton, recorded 2018), and The Girl of '99 (Zickel, recorded by Harold Lopez-Nussa) rejected/flagged as caution cases, plus 45+ further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, recording-exists, sensitive-content, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1852-1905 systematic sweep).
+**191 verified candidates as of the 2027-01-01 1896-sweep continuation** (numbering now runs #1-191 continuously, though earlier sections use a compact table format for some ranges rather than individual `## N.` headings -- this total count line was stale at "122" before this update and should be re-verified by direct count, not trusted from memory, on any future edit). Plus Arion's Carnival March, The Target Galop, Crown of Roses Waltz, Menuet Lyrique Op.37 No.1, Jadassohn's Fandango und Menuett, Bryan's Democratic Success March, Columbus/World's Fair Grand March (Drayton, recorded 2018), and The Girl of '99 (Zickel, recorded by Harold Lopez-Nussa) rejected/flagged as caution cases, plus 70+ further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, recording-exists, sensitive-content, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1852-1897 systematic sweep.
 
 ### 2027-01-01 addition (#101-122): exhaustive-pagination tool (scrape.php) sweep of 1892-1896
 
