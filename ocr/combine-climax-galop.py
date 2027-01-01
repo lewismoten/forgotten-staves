@@ -216,6 +216,7 @@ def build_combined_score():
             cleaned = clean_measure(meas, bass_counter)
             if bass_counter == 1:
                 cleaned.insert(0, m21.clef.BassClef())
+                cleaned.insert(0, m21.meter.TimeSignature(TIME_SIG))
             bass_part.append(cleaned)
 
         section_boundaries.append((label, start, measure_counter))

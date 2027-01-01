@@ -170,6 +170,24 @@ This is the step most tempting to skip or fake. Don't.
   calibration's rest-accuracy numbers) -- a hand that goes fully silent
   between two non-silent neighbors with no rest marking is almost always
   a dropout, not real music.
+- **Timing/meter-coverage check (free, dependency-free, run this too):**
+  `python3 ocr/timing_check.py <piece>.musicxml` -- a lean, stdlib-only
+  alternative/companion to `check_measure_durations.py` (no music21
+  dependency), contributed alongside an independent Argus Galop
+  transcription review 2027-01-01. Reports each part+measure's real
+  note/rest endpoint against its declared time signature as `full`
+  (matches), `over`/`short` (doesn't match -- same signal as the
+  duration-balance check, from different code), or `unknown meter`.
+  **`unknown meter` is itself a real finding, not a shrug**: it caught a
+  genuine bug in `combine-climax-galop.py` where only the treble part's
+  measure 1 had a `<time>` signature inserted, leaving the bass part's
+  119 measures with NO declared meter at all -- meaning
+  `check_measure_durations.py` had silently been checking only half the
+  piece's measures (42 of 119 looked fine only because the other 119
+  weren't being checked at all, not because they balanced). Fixed by
+  inserting the time signature on both parts' measure 1, not just one --
+  worth checking for on every multi-part piece, since it's an easy
+  mistake to repeat.
 - Record all of this in `provenance.json`'s `human_review` and `confidence`
   blocks, following the Argus Galop structure (`known_uncertain_spots`,
   `corrections_made`, `not_done`, per-aspect `confidence` ratings). Set
