@@ -1,0 +1,92 @@
+{
+  "title": "River-side Schottische",
+  "composer": "Phebe A. Little",
+  "publisher": "Joseph P. Shaw, Rochester, NY",
+  "publication_year": 1870,
+  "instrumentation": "piano solo",
+  "form": "Strain A (mm.1-8, repeated) - Strain A' \"Scherzando\" (mm.9-16, repeated) - Strain B \"Leggiero\" (mm.17-24, repeated) - Strain B' (mm.25-32, repeated) - Strain C \"Animato\" (mm.33-48, repeated) - Coda \"Poco piano\" (mm.49-56, written out once)",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023812784-river-side-schottische",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023812784-river-side-schottische",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
+    "pages_used": ["003.jpg", "004.jpg", "005.jpg"],
+    "pages_excluded": [
+      "001.jpg -- the piece's own title page (\"RIVERSIDE SCHOTTISCHE! FOR THE PIANO, BY PHEBE A. LITTLE\"), no music.",
+      "002.jpg -- a J.P. Shaw publisher's advertisement page (list of other 'new and beautiful songs'), not music for this piece.",
+      "006.jpg -- a J.P. Shaw 'Bulletin of New and Popular Vocal and Instrumental Music' catalog page, not music for this piece."
+    ],
+    "page_count_correction": "candidate-pieces.md's original research pass logged this item as '7 pages'; the live archive.org item actually has only 6 images (001-006.jpg), of which only 3 (003-005.jpg) are music -- corrected here and in candidate-pieces.md, matching the pattern already seen on several other candidates in this project (Circus Galop, Sounds from the Sea Shore Galop).",
+    "page_scans": "NOT stored in this repo (gitignored, 1.4-4.5MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023812784-river-side-schottische/003.jpg . A local working copy was kept outside git while transcribing."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1870,
+    "confirmation": "Printed directly on the title page (001.jpg) and repeated at the foot of page 003.jpg: 'Entered according to act of Congress A.D. 1870 by Jos. P. Shaw, in the Clerk's Office of the U.S. District Court for the Northern District of New York.' Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain.'",
+    "confidence": "high -- both the piece's own printed copyright notice (repeated twice, on the cover and the first music page) and the hosting institution's rights statement agree on 1870 publication, 59 years before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data for this item: 3 all-time views before this transcription.",
+      "IMSLP (no page found for 'River-side Schottische' / Phebe A. Little)",
+      "Mutopia Project (no match)",
+      "General web search for 'River-side Schottische' Phebe A. Little -- no recordings, performances, or modern re-engravings found."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. Negative/absence finding, not a certainty. Phebe A. Little is credited on the cover only as 'Author of Flour City March', another apparently-unrecorded period piece -- no independent trace of the composer beyond this item and that cross-reference."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0 (as already installed in this environment)",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- 003.jpg 004.jpg 005.jpg",
+    "output_format": "MusicXML (.mxl), one file per page, saved at interpretations/river-side-schottische/omr/00{3,4,5}.mxl / .musicxml",
+    "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
+    "outcome": "DISCARDED as unreliable for this piece -- see escalation below. Audiveris's own per-page log repeatedly reported 'Time inconsistency' / 'no correct rhythm' / 'Voice ... too long' warnings on pages 004 and 005, and also mis-segmented page 005 into 8 systems where the real printed layout is 5 (a mid-staff clef change, the period's left-hand-to-treble-clef convention for a high passage, was misread as a system break). The combined MusicXML built from the raw Audiveris export (ocr/combine-musicxml-river-side-schottische.py, KEPT IN THE REPO for transparency even though its output was not shipped) flagged 49 of 67 combined measures (73%) as failing a basic 2/4 duration-balance check -- far beyond this project's 'roughly a quarter or more' escalation threshold, and a blanket-failure pattern matching the documented Argus/Climax/Circus/Devil's Blast Galop precedent for 'the underlying OMR read itself is unreliable, not a backlog of patchable measures.'"
+  },
+
+  "escalation": {
+    "trigger": "73% duration-balance flag rate (49/67) on an Audiveris-derived combine, concentrated on pages 004-005; Audiveris's own per-page log showed blanket rhythm-confidence warnings across both of those pages.",
+    "method": "Independent re-transcription by 'Astra' (confirmed 2027-01-01 per this project's standing note: this is the LOCAL `codex exec` CLI, model gpt-6.3-astra, not an external tool) reading the 3 real page scans directly -- NO OMR used for the replacement. Invoked via `codex exec --skip-git-repo-check -s workspace-write -` with a prompt asking for a from-scratch visual transcription, real printed-barline counts per system, and explicit encoding of any genuine printed repeat signs. A first attempt (default read-only sandbox) completed its visual analysis and produced correct-looking MIDI/MusicXML content in its own reasoning trace but could not actually write files to disk (it said so itself rather than falsely claiming success) -- re-run with `-s workspace-write`, which did write real files this time.",
+    "real_structural_finding": "Astra's bar-by-bar count (16 + 20 + 20 = 56 measures across pages 003/004/005) is SUBSTANTIALLY SHORTER than Audiveris's own measure count (16 + 24 + 26 = 66), because Audiveris had misread several genuine printed REPEAT BARLINES (vision-confirmed directly against the scan at two of Astra's claimed locations -- see verification below) as ordinary barlines / extra measure content, inflating its own measure count and destabilizing its rhythm reconstruction for everything downstream. Astra encoded these as real MusicXML <repeat> elements: backward repeats closing mm.8, 16, 24, 32, 48, with an editorial forward-repeat start added at mm.9 and 17 (the print shows the backward-repeat dots clearly but the matching forward-repeat start is implicit/unmarked at a plain barline, per Astra's own changes.csv -- flagged as editorial, not claimed as directly printed)."
+  },
+
+  "verification": {
+    "method": "Per this project's standing rule, Astra's claims were NOT merged on trust. The single highest-value, most falsifiable claim (repeat barlines existing where Audiveris found none) was checked directly against the real scan image with vision_analyze, at two separate locations, before accepting the new measure/repeat structure.",
+    "confirmed": [
+      "Page 003, end of system 2 (combined measure 8): direct zoomed crop shows a genuine thick-and-thin double barline with two repeat dots immediately to its left, on both staves -- a real printed backward repeat, exactly as Astra claimed. Audiveris's own export had NOT flagged any repeat barline anywhere in this piece.",
+      "Page 004, start of system 3 ('Leggiero. 2d time 8va. pp', combined measure 25): direct zoomed crop confirms a genuine forward-repeat-style double barline with two dots immediately after the clef/key signature, matching Astra's claim of a real printed forward repeat at this point."
+    ],
+    "corrected_after_verification": [
+      "Astra's README/changes.csv claimed the key signature changes to 2 FLATS at measure 25 ('Leggiero'). A tight, repeated zoomed crop of the actual treble clef + key signature at this exact system shows only ONE flat symbol, not two -- this specific claim does NOT hold up against the scan and is flagged as likely wrong. An attempted correction (forcing the encoded KeySignature object back to 1 flat while leaving Astra's note spellings unchanged) was tried and then REVERTED: score_check.py's key_check immediately flagged ~24 E-natural/E-flat note-spelling mismatches once the signature no longer matched the notes Astra had actually encoded (Astra's note-level pitches in mm.25-48 consistently use E-flat, i.e. were transcribed AS IF the key were 2 flats, not 1). Rather than guess at which side is right and silently rewrite ~24 individual note pitches, the ORIGINAL, internally-consistent 2-flat reading (signature AND notes) was kept as shipped, and this conflict between the vision spot-check (1 flat) and the note-level content (consistently spelled as if 2 flats) is left here as an explicit, UNRESOLVED known_uncertain_spot -- see below. This is the single largest open question in this transcription.",
+      "Astra's README claims the opening 1-flat signature is cancelled to 0 flats (C major / A minor reading) at measure 9 ('Scherzando. 2d time 8va.'). A tight zoomed crop of the treble clef at this exact system shows NO flat symbol after the clef -- this claim DOES hold up and was kept as shipped."
+    ]
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run",
+    "method": "Combined score shipped is Astra's from-scratch visual transcription (interpretations/river-side-schottische/river-side-schottische-combined.musicxml), not the discarded Audiveris combine. Ran this project's own diagnostics against the shipped file after the escalation: ocr/check_measure_durations.py, ocr/timing_check.py, ocr/score_check.py, ocr/zero_note_scan.py.",
+    "key_and_time_signature": "2/4 throughout (vision-confirmed on pages 003 and 004; no time signature is re-printed on page 005, consistent with the established convention of an unchanged meter carrying over). Key signature: 1 flat (F major/D minor) at m.1, cancelled to 0 flats at m.9 (both vision-confirmed directly against the scan), returning to 1 flat at m.17 (vision-confirmed), with Astra's own note-level content using 2 flats from m.25 through (at least) m.47 -- see verification.corrected_after_verification above for why this last region is shipped as 2 flats despite a conflicting vision spot-check, and is flagged as an open question rather than resolved.",
+    "diagnostics_before_escalation": "Audiveris-derived combine (discarded): 49/67 measures (73%) flagged by check_measure_durations.py; widespread 'Voice ... too long' / 'no correct rhythm' warnings in Audiveris's own log on pages 004-005.",
+    "diagnostics_after_escalation": "Astra's re-transcription (shipped): 0/56 measures flagged by check_measure_durations.py or timing_check.py (both report every measure balances exactly against 2/4). ocr/zero_note_scan.py: no zero-note-measure dropout candidates found. ocr/score_check.py: 1 'implicit_repeat_start' advisory (the editorial forward-repeat starts at mm.9/17 noted above -- expected, not a defect) and, after the key-signature revert described above, 0 key_check flags (the 23-24 key_check flags seen during the attempted 1-flat-at-m25 fix are NOT present in the shipped, reverted file).",
+    "corrections_made": [
+      "Discarded the Audiveris-derived combine entirely rather than patch individual flagged measures, per this project's 'blanket OMR failure -> re-transcribe, don't patch' triage rule (73% flag rate, concentrated on 2 of 3 pages, with Audiveris's own log showing blanket rhythm-confidence failure).",
+      "Ran Astra (local codex exec CLI) twice: first attempt used the default read-only sandbox and could not persist its output to disk (reported this honestly rather than claiming success); second attempt used `-s workspace-write` and produced real, on-disk files.",
+      "Spot-checked Astra's two most consequential claims (both repeat barlines) directly against the scan with vision_analyze before accepting its measure/repeat restructuring -- both held up.",
+      "Spot-checked Astra's key-signature claim at m.25 and found it contradicted by a direct, repeated zoomed crop (1 flat visible, not 2) -- attempted a signature-only fix, found it broke self-consistency with Astra's own note spellings (which are internally consistent with 2 flats), and reverted rather than silently rewrite ~24 note pitches on an unverified assumption. Documented as an open conflict, not silently resolved either way."
+    ],
+    "known_uncertain_spots": {
+      "measures_25_48_key_signature": "UNRESOLVED CONFLICT: a direct, repeated zoomed vision crop of the real scan at the start of the 'Leggiero' system (m.25) shows only 1 flat in the printed key signature, but Astra's independently-transcribed note content throughout this span is internally consistent with a 2-flat (E-flat) reading. Both cannot be right. The shipped file keeps Astra's self-consistent 2-flat version (signature + notes) rather than a half-corrected, internally-INconsistent file. A future pass should re-examine this specific passage at higher resolution or against a second scan copy to resolve which is actually printed.",
+      "ornament_and_grace_note_timing": "Astra's own changes.csv flags several specific grace-note/turn/ornament passages (mm.9, 11, 13, 15, 31, 34, 36, 38, 41, 43, 45, 53-54, 56) as genuinely ambiguous readings of small/ledger-line noteheads at the available scan resolution -- see interpretations/river-side-schottische/external-review/changes.csv for the full, honest per-measure reasoning on every one of these.",
+      "2d_time_8va_performance_marking": "The printed 'Scherzando. 2d time 8va.' (m.9) and 'Leggiero. 2d time 8va. pp' (m.25) markings are taken by Astra to mean the right hand plays an octave higher on the SECOND pass through each repeated strain, with the softer dynamic also applying only to that second pass. This is a reasonable, commonly-used period convention but is an interpretive choice, not a certainty -- the print gives no precise bracket showing exactly where the 8va begins/ends within the strain.",
+      "audiveris_combine_kept_for_transparency": "ocr/combine-musicxml-river-side-schottische.py and interpretations/river-side-schottische/omr/*.musicxml (the raw, per-page Audiveris exports) are kept in the repo per this project's standing rule (never ship a derived file with no reproducible path back to the raw OMR), even though this combine script's OWN OUTPUT was discarded and is NOT what ships as transcription.mid. Running the script reproduces the DISCARDED, duration-unbalanced version, not the shipped piece -- do not confuse the two."
+    },
+    "not_done": [
+      "Astra's note-by-note pitch content was not independently re-verified measure-by-measure against the scan beyond the two structural (repeat-barline) spot-checks and the one key-signature spot-check documented above -- per this project's 'pick the single highest-value claim' verification standard, not a full from-scratch re-check.",
+      "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
+      "The exact octave scope of the final m.56 '8va' marking over a rolled chord is Astra's own best-effort reading (applied to only the second of two rolled chords) -- flagged as uncertain in its own changes.csv."
+    ]
+  }
+}

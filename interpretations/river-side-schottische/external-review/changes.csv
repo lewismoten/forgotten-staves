@@ -1,0 +1,41 @@
+page,system,measure,scan_observation,reasoning
+3,1,1,One flat and 2/4 appear in both staves. The first C has a full eighth stem.,Start with a complete bar. The small D–C pair leads into B natural and takes no metrical time.
+3,1,2,The bass octave precedes a G clef. An F clef follows the last stack.,Read the three high chords as C4–E4–G4–B♭4. The clef changes do not divide the measure.
+3,1,3,Three separate little upper neighbours precede the descending eighths. A fourth precedes the dotted figure.,Use four slashed graces over the three eighths and the dotted sixteenth–32nd pair.
+3,2,4,The lower staff changes to treble after F octaves. The high stacks have three heads.,Use C4–F4–A4 and restore bass clef at the end.
+3,2,6,Two low B-flat heads share the first left-hand stem.,Use B♭1 and B♭2. The parallel passage at m. 22 has only the upper note.
+3,2,7,The two bass C octaves alternate with close chords. The middle heads are offset.,Retain both B♭3 and C4 in G3–B♭3–C4–E4.
+3,2,8,Dots are on the left of the heavy closing line in both staves.,Backward repeat to the beginning. The first eight bars form a complete strain.
+3,3,9,B natural follows each clef. Scherzando and “2d time 8va. p” appear above. There are no forward dots.,Cancel the flat. Infer a new repeat start here and raise the right hand on the softer second pass.
+3,3,9,A small A–G pair sits above a sixteenth rest following G5.,Keep the rest and attach the small notes to E5. Six more full-size sixteenths complete the bar.
+3,3,11,Four pairs of small notes lead to two Bs and two As with dots above.,Read the pairs as D5–F5 graces and the four main notes as staccato eighths.
+3,4,13,A curl touches the ledger lines above dotted C6.,Read as a turn. The MIDI uses D6–C6–B5–C6 inside that note.
+3,4,15,A sharp precedes the little ascending group. A natural is printed on the descent.,Read F♯5–G5–A5 into B5 and restore F natural. The small dot by the last grace is faint.
+3,4,16,Three upper Cs and an eighth rest precede a dotted closing double bar.,Repeat mm. 9–16. The rest completes the bar.
+4,1,17,One flat returns in both staves. The opening theme is written out with f and no forward dots.,Restore B-flat and supply an editorial repeat start for the written return.
+4,1,18,The lower staff stays in bass clef here and in m. 19.,Use G3–B♭3–C4–E4. The opening uses a higher voicing in treble clef.
+4,2,22,The first low note is a single B-flat with no lower ledger-line head.,Retain B♭2 alone despite the doubled octaves in mm. 6 and 54.
+4,2,23,A G clef follows the C octave. There is no F clef until the next bar.,Keep the treble reading through the first left-hand dyad of m. 24.
+4,2,24,The F clef falls between the first two left-hand attacks. Repeat dots precede the closing lines.,Read F4–A4 then two F2–F3 octaves. Close the repeat of mm. 17–24.
+4,3,25,"Two flats, right-side repeat dots and “Leggiero. 2d time 8va. pp” open the system.",Add E-flat and start a printed forward repeat. Raise the right hand and reduce both velocities on pass two.
+4,3,26,Sixteenth rests alternate with dyads above and single notes below.,Offset the right-hand attacks by one sixteenth from the left throughout mm. 25–28.
+4,4,30,A sharp is immediately left of the high F in the penultimate dyad.,Apply F♯5 locally. Keep E-flat in the bass octave.
+4,4,31,At the last eighth a downward flag on A sits below two upward beamed notes.,Use a separate upper-staff voice for A4 sounding under E♭5–C5.
+4,4,32,A fermata and left-side repeat dots close the system.,End the Leggiero repeat after the second quarter.
+4,5,33,A heavy line with dots on its right follows the same two flats. Small threes mark two groups.,Begin the Animato repeat and retain the key signature. Two sixteenth triplets fill beat one.
+4,5,34,Sharps occur separately at the upper G and the lower F. The last chord adds a ledger-line note.,"Read G♯4, F♯3 and a final C4 above the D-major triad."
+4,5,36,"A detached G and two short notes lead into a group marked 3, a hairpin and a sustained D.","Use a sixteenth and two 32nds, then a sixteenth triplet B♭–C–C♯. D5 takes beat two."
+5,1,37,A small D precedes the a tempo figure. The left hand uses lower chord positions than at m. 33.,Keep the grace and the D3–G3–B♭3 voicing. Continue the repeat across the page.
+5,1,38,A partial third beam connects D–C. A 3 appears above B natural–C–D. Both staves cancel B-flat locally.,Read a sixteenth and two 32nds followed by a sixteenth triplet. The final group is an eighth and two sixteenths.
+5,1,39,Two separate pedal indications accompany the risoluto figures.,Change pedal at beat two under the D7 chord.
+5,1,40,Both chords have fermatas. The bar ends with a single plain line.,Continue into m. 41 within the same repeat. Neither fermata is a repeat mark.
+5,2,41,The upper part begins with a detached dyad and has three dotted short pairs.,Use an eighth followed by three dotted sixteenth–32nd pairs.
+5,2,43,A natural precedes the high B of the fourth dyad.,Use D5–B5 for this 32nd. B-flat resumes at the next bar.
+5,3,45,The ascending figure differs from m. 41 after the first three dyads.,Retain E♭5–G5 then C5–A5 before the ascending sixths.
+5,3,47,The B natural returns. The final pair has only one beam.,End with two even eighths in place of the short dotted figure of m. 43.
+5,3,48,An open dyad spans the bar over three lower attacks. The lower fermata precedes a backward repeat.,Hold D5–B♭5 for a half note. Repeat all of mm. 33–48.
+5,4,49,B-flat and an E natural appear at the clefs. Poco piano is above the staff and f is below.,Cancel E-flat only. Preserve both directions and moderate the MIDI attack.
+5,4,50,The return to bass clef is printed immediately after the barline at the start of m. 51.,Place the clef at the shared boundary so the new C octave sounds in the bass.
+5,5,53,The upper note of the bass octave sits in the lowest space and the lower note on the third ledger line.,Use A1–A2 instead of the F octave in mm. 5 and 21.
+5,5,56,A single F precedes two rolled chords. The 8va is over the second roll. The bass falls another octave.,"Raise only the second roll to F5–A5–C6–F6. End the bass on F1–F2, then an eighth rest."
+5,5,56,Fermatas accompany the ending. The final lines have no repeat dots.,Use a final double bar and play mm. 49–56 once.

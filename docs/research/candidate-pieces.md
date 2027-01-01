@@ -132,7 +132,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 8. River-side schottische (1870)
+## 8. River-side schottische (1870) — ⭐ TRANSCRIBED (see interpretations/river-side-schottische/)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023812784-river-side-schottische`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023812784-river-side-schottische
@@ -140,10 +140,11 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 - **Publisher/Year:** Rochester, NY, Joseph P. Shaw, entered 1870
 - **PD status:** Unambiguous.
 - **Instrumentation:** Piano solo ("Riverside Schottische! for the Piano")
-- **Pages:** 7
+- **Pages:** **Correction (post-transcription):** the archive.org item actually has only 6 images, not 7 -- 001.jpg is the title page, 002.jpg and 006.jpg are J.P. Shaw publisher advertisement pages (no music), and 003-005.jpg are the 3 real music pages. Confirmed by opening all 6 pages directly before OMR.
 - **Scan quality:** Clean, sharp, undamaged title page with decorative border engraving; very legible.
 - **Obscurity:** 3 all-time views.
 - **Why interesting:** Female composer (uncommon credit line for the era/genre), a schottische broadens the project beyond galops/marches into another dance-hall genre that would have been heard at the same fairs/carnivals.
+- **Status:** Transcribed and published. Audiveris's OMR read failed badly (73% of measures duration-flagged on pages 4-5, caused by missing several real printed repeat barlines) and was discarded in favor of an independent from-scratch visual re-transcription, spot-verified against the scan; see `interpretations/river-side-schottische/provenance.json` for full detail, including one still-unresolved key-signature disagreement around measure 25.
 
 ---
 
@@ -1054,7 +1055,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 | 5 | Chilperic galop | 1881 | Chas. D. Blake | loc-american-sheet-mus-2023839953-chilperic-galop | 7 | 0 | Piano solo |
 | 6 | Gen. Zachary Taylor's grand march polka (TRANSCRIBED) | 1848 | Samuel Ackerman | loc-american-sheet-mus-2023800815-gen-zachary-taylor-s-grand-march-polka | 2 | 10 | Piano solo |
 | 7 | Key West march [and] Madge's polka | 1883 | Sep. Winner | loc-american-sheet-mus-2023850520-key-west-march-and-madge-s-polka | 5 | 0 | Piano (orchestra accompaniment reduction) |
-| 8 | River-side schottische | 1870 | Phebe A. Little | loc-american-sheet-mus-2023812784-river-side-schottische | 7 | 3 | Piano solo |
+| 8 | River-side schottische (TRANSCRIBED) | 1870 | Phebe A. Little | loc-american-sheet-mus-2023812784-river-side-schottische | 6 (3 music pages) | 3 | Piano solo |
 | 9 | Fame quickstep | 1880 | E. Mack | loc-american-sheet-mus-2023838224-fame-quickstep | 5 | 0 | Piano solo |
 | 10 | Mountain echo quickstep (TRANSCRIBED) | 1880 | J. A. Buxton | loc-american-sheet-mus-2023835681-mountain-echo-quickstep | 5 (4 music pages) | 0 | Piano solo |
 | 11 | Arkansas traveller (Iucho variations) | 1851 | William Iucho | loc-american-sheet-mus-2023803842-arkansas-traveller | 6 | 12 | Piano solo | ⭐ TRANSCRIBED |

@@ -1,0 +1,8 @@
+{
+  "piece": "river-side-schottische",
+  "checked_with": ["ocr/check_measure_durations.py", "ocr/timing_check.py"],
+  "total_measures": 56,
+  "flagged_measures": [],
+  "flagged_count": 0,
+  "note": "0/56 measures flagged after the independent re-transcription pass (see provenance.json); the original Audiveris-derived combine had ~49/67 (73%) flagged before it was discarded as unreliable."
+}
