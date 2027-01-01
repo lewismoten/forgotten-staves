@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "argus-galop",
+    "title": "Argus Galop",
+    "composer": "Ethelbert Baron",
+    "year": 1874,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress \u2014 Music for the Nation: American Sheet Music, ca. 1870-1885 (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2023820085-argus-galop",
+    "duration_seconds": 93.2,
+    "description": "A showy 1874 piano galop \u2014 Introduction, Galop, Trio, Scherzo, Galop D.C. \u2014 published by Geo. von Kameke, Brooklyn NY. No existing transcription, recording, or modern edition was found anywhere; as far as this project could determine, nobody alive has heard it played.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "A confirmed ~6 second silent lead-in bug not present in the source (see provenance.json); pitch/rhythm in the busiest chordal passages not independently re-verified note-by-note.",
+    "player_url": "player/index.html?piece=argus-galop"
+  }
+]

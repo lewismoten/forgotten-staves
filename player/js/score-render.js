@@ -19,6 +19,40 @@ const STAFF_SPACE = 250; // SVG units per staff line gap (per catalog.json)
 const STEP = STAFF_SPACE / 2; // vertical distance per diatonic step (125)
 const LETTER_INDEX = { C: 0, D: 1, E: 2, F: 3, G: 4, A: 5, B: 6 };
 
+// Fixed tempo assumption for this piece/pipeline (120bpm, chosen -- not
+// printed on the source; see provenance.json). Needed to classify each
+// note's duration into a real note value (half/quarter/eighth/etc.) and
+// detect augmentation dots. A future multi-tempo piece will need this
+// passed in per-piece instead of hardcoded here.
+const SECONDS_PER_QUARTER = 0.5;
+
+// Standard note-value lengths in quarter-note units, longest first, each
+// checked both plain and dotted (dotted = base * 1.5). Used to pick a
+// notehead shape (open for half/whole, filled for quarter-or-shorter) and
+// whether to draw an augmentation dot -- rendering every note as an
+// identical filled blob with no dots was the literal complaint that
+// prompted this (notes "not looking normal" compared to real engraving).
+const NOTE_VALUE_BASES = [4, 2, 1, 0.5, 0.25, 0.125, 0.0625];
+const DURATION_TOLERANCE = 0.08; // quarter-note units; OMR durations aren't exact
+
+function classifyDuration(durationSeconds) {
+  const units = durationSeconds / SECONDS_PER_QUARTER;
+  for (const base of NOTE_VALUE_BASES) {
+    if (Math.abs(units - base * 1.5) < DURATION_TOLERANCE) return { base, dotted: true };
+    if (Math.abs(units - base) < DURATION_TOLERANCE) return { base, dotted: false };
+  }
+  // Doesn't cleanly match a standard value (OMR rhythm uncertainty, or a
+  // tie/tuplet this renderer doesn't model) -- fall back to a plain filled
+  // notehead, no dot, rather than guessing.
+  return { base: null, dotted: false };
+}
+
+function noteheadGlyphId(base) {
+  if (base === 4) return 'noteheadWhole';
+  if (base === 2) return 'noteheadHalf';
+  return 'noteheadBlack';
+}
+
 // Sharp-preferred MIDI pitch-class -> {letter, accidental} spelling, aware of
 // this piece's 1-sharp (F#) key signature: plain "F" pitch class is spelled
 // as a natural-sign F (since F# is the in-key default), F# itself needs no
@@ -123,13 +157,15 @@ class ScoreRenderer {
     body += this.staffLinesMarkup(this.leftMargin - 40, width - 40, this.staffGapY);
     body += this.glyphMarkup('gClef', this.leftMargin - 30, CLEFS.treble.referenceY, 0.55);
     body += this.glyphMarkup('fClef', this.leftMargin - 30, this.staffGapY + CLEFS.bass.referenceY - 125, 0.55);
-    // Key signature: one sharp (F#) on both staves, placed on the F5 line
-    // position for treble and the F4-equivalent position for bass.
+    // Key signature: one sharp (F#) on both staves. Standard engraving
+    // position: treble = top line (F5); bass = second line from top (F3,
+    // NOT F4 -- an earlier version of this code placed it an octave too
+    // high, a real bug caught by comparing against the actual scan).
     body += this.glyphMarkup('accidentalSharp', this.leftMargin + 90, noteY(5 * 7 + 3, 'treble') - 62, 0.45);
     body += this.glyphMarkup(
       'accidentalSharp',
       this.leftMargin + 90,
-      this.staffGapY + noteY(4 * 7 + 3, 'bass') - 62,
+      this.staffGapY + noteY(3 * 7 + 3, 'bass') - 62,
       0.45
     );
 
@@ -151,17 +187,28 @@ class ScoreRenderer {
         // header), direction following the standard convention of flipping
         // at the staff's middle line, since a stem-less notehead reads as
         // visibly abnormal compared to real engraving (this was the exact
-        // complaint that prompted adding stems at all).
+        // complaint that prompted adding stems at all). Whole notes get no
+        // stem (standard convention).
+        const { base, dotted } = classifyDuration(n.end - n.start);
         const stemUp = diatonicIndex < MIDDLE_LINE_DIATONIC[clefName];
         const stemLength = STAFF_SPACE * 3.2;
         const stemX = x + (stemUp ? 95 : -95);
         const stemY1 = y;
         const stemY2 = y + (stemUp ? -stemLength : stemLength);
-        out += `<line x1="${stemX.toFixed(1)}" y1="${stemY1.toFixed(1)}" x2="${stemX.toFixed(1)}" y2="${stemY2.toFixed(1)}" stroke="#111" stroke-width="10"/>`;
+        if (base !== 4) {
+          out += `<line x1="${stemX.toFixed(1)}" y1="${stemY1.toFixed(1)}" x2="${stemX.toFixed(1)}" y2="${stemY2.toFixed(1)}" stroke="#111" stroke-width="10"/>`;
+        }
 
         out += `<g class="note" data-start="${n.start.toFixed(3)}" data-end="${n.end.toFixed(3)}">`;
-        out += this.glyphMarkup('noteheadBlack', x, y - 63, 0.5);
+        out += this.glyphMarkup(noteheadGlyphId(base), x, y - 63, 0.5);
         out += '</g>';
+        if (dotted) {
+          // Augmentation dot beside the notehead. Not nudged into the
+          // nearest space when the note sits on a line (a further
+          // engraving refinement, not done here) -- still a real
+          // improvement over no dot at all.
+          out += this.glyphMarkup('augmentationDot', x + 80, y - 63, 0.5);
+        }
       }
       return out;
     };

@@ -1,21 +1,32 @@
 // Wires together @avioweave/midi-player (real npm package, published
 // 2027-01-01 — see vendor-midi-player.bundle.js, built from
 // midi-player-entry.js via `npm run build:player`) and this repo's own
-// score-render.js for interpretations/argus-galop/transcription.mid.
+// score-render.js. Catalog-driven: reads ?piece=<slug> from the URL,
+// looks it up in ../catalog.json for title/composer/year/description/etc,
+// and loads interpretations/<slug>/transcription.mid -- not hardcoded to
+// a single piece, so the homepage's catalog list can link to any piece.
 //
-// HEAD START, NOT YET FINISHED: this replaces the from-scratch
-// midi-parser.js + synth.js with the real shared library, but score-render.js
-// still expects the old parts/notes shape ({pitch,start,end}), so
-// toScoreParts() below is a small adapter from the package's flat
-// ParsedSong.events into that shape. midi-parser.js/synth.js are kept in the
-// repo (unused by this page) until a human decides whether to delete them or
-// whether forgotten-staves should diverge from the shared package for some
-// reason. This is deliberately a single fixed piece for now (see
-// docs/progress.md).
+// HEAD START, NOT YET FINISHED: score-render.js still expects the old
+// parts/notes shape ({pitch,start,end}), so toScoreParts() below is a
+// small adapter from the package's flat ParsedSong.events into that
+// shape. midi-parser.js/synth.js are kept in the repo (unused by this
+// page) until a human decides whether to delete them or whether
+// forgotten-staves should diverge from the shared package for some
+// reason.
 
-const MIDI_URL = '../interpretations/argus-galop/transcription.mid';
+const CATALOG_URL = '../catalog.json';
+const DEFAULT_SLUG = 'argus-galop';
 const GLYPH_ASSET_BASE = 'assets/music-symbols';
-const GLYPH_IDS = ['gClef', 'fClef', 'noteheadBlack', 'accidentalSharp', 'accidentalNatural'];
+const GLYPH_IDS = [
+  'gClef',
+  'fClef',
+  'noteheadBlack',
+  'noteheadHalf',
+  'noteheadWhole',
+  'augmentationDot',
+  'accidentalSharp',
+  'accidentalNatural',
+];
 
 let audioCtx = null;
 let renderer = null;
@@ -50,8 +61,42 @@ function toScoreParts(song) {
 }
 
 async function loadAndRender() {
+  const params = new URLSearchParams(window.location.search);
+  const slug = params.get('piece') || DEFAULT_SLUG;
+
+  setStatus('Loading catalog…');
+  const catalogRes = await fetch(CATALOG_URL);
+  if (!catalogRes.ok) throw new Error('Could not fetch catalog.json: ' + catalogRes.status);
+  const catalog = await catalogRes.json();
+  const piece = catalog.find((p) => p.slug === slug);
+  if (!piece) throw new Error(`No catalog entry for piece "${slug}"`);
+
+  document.title = `Forgotten Staves — ${piece.title} (${piece.year})`;
+  document.getElementById('title').textContent = piece.title;
+  document.getElementById('subtitle').textContent =
+    `${piece.composer}, ${piece.year} — ${piece.instrumentation}. ${piece.description}`;
+  const provEl = document.getElementById('provenance');
+  const sourceP = document.createElement('p');
+  // Built with textContent/createElement, not innerHTML -- catalog.json is
+  // repo-controlled today, but this avoids assuming that forever (e.g. if a
+  // contributor-authored piece's description ever has unexpected markup).
+  sourceP.append('Source scan: ');
+  const sourceLink = document.createElement('a');
+  sourceLink.href = piece.source_url;
+  sourceLink.textContent = piece.source_url.replace('https://', '');
+  sourceP.append(sourceLink, ` (${piece.source_name}). Full provenance, OMR tool/version, and what was hand-reviewed vs. not: `);
+  const provLink = document.createElement('a');
+  provLink.href = `../interpretations/${slug}/provenance.json`;
+  provLink.textContent = 'provenance.json';
+  const notesLink = document.createElement('a');
+  notesLink.href = `../interpretations/${slug}/notes.md`;
+  notesLink.textContent = 'notes.md';
+  sourceP.append(provLink, ' · ', notesLink, '.');
+  provEl.insertBefore(sourceP, provEl.firstChild);
+
   setStatus('Fetching transcription.mid…');
-  const res = await fetch(MIDI_URL);
+  const midiUrl = `../interpretations/${slug}/transcription.mid`;
+  const res = await fetch(midiUrl);
   if (!res.ok) throw new Error('Could not fetch MIDI file: ' + res.status);
   const buf = await res.arrayBuffer();
 

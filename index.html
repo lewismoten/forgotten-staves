@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Forgotten Staves — old, public-domain sheet music brought back to sound</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="OCR public-domain sheet music from Internet Archive into MIDI, played in-browser with WebAudio synthesis. Restoring obscure old music nobody alive has heard.">
+<style>
+  body { font-family: Georgia, 'Times New Roman', serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; background: #fbfaf7; }
+  h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
+  .tagline { color: #555; margin-top: 0; }
+  #search { width: 100%; box-sizing: border-box; font-size: 1.05rem; padding: 0.6rem 0.8rem; margin: 1.2rem 0; border: 1px solid #ccc; border-radius: 4px; font-family: inherit; }
+  .card { display: block; border: 1px solid #ddd; border-radius: 6px; padding: 1rem 1.2rem; margin-bottom: 1rem; text-decoration: none; color: inherit; background: #fff; transition: box-shadow 0.15s; }
+  .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+  .card h2 { margin: 0 0 0.2rem; font-size: 1.25rem; color: #1a1a1a; }
+  .card .byline { color: #7a3b2e; font-size: 0.9rem; margin-bottom: 0.5rem; }
+  .card .desc { font-size: 0.92rem; color: #333; margin: 0.4rem 0; }
+  .card .meta-row { font-size: 0.82rem; color: #666; margin-top: 0.5rem; }
+  .card .status-reviewed { color: #2a6b2a; }
+  .card .status-issues { color: #a06a00; }
+  #empty { color: #777; font-style: italic; padding: 1rem 0; }
+  .repo-links { margin-top: 2.5rem; font-size: 0.85rem; color: #555; border-top: 1px solid #ddd; padding-top: 1rem; }
+  a { color: #7a3b2e; }
+</style>
+</head>
+<body>
+  <script>
+    window.__errors = [];
+    window.addEventListener('error', (e) => window.__errors.push(String(e.message || e.error)));
+    window.addEventListener('unhandledrejection', (e) => window.__errors.push('unhandledrejection: ' + String(e.reason)));
+  </script>
+
+  <h1>🐴 Forgotten Staves</h1>
+  <p class="tagline">Old, public-domain sheet music — OCR'd off Internet Archive scans, turned back into sound.
+  The point isn't completeness, it's finding pieces nobody alive has heard played. A human reviews every
+  transcription before it's called finished; nothing here claims machine-OCR output is automatically correct.</p>
+
+  <input id="search" type="search" placeholder="Search by title, composer, year…" aria-label="Search pieces">
+
+  <div id="list"></div>
+  <div id="empty" style="display:none">No pieces match that search.</div>
+
+  <div class="repo-links">
+    <p>Source: <a href="https://github.com/lewismoten/forgotten-staves">github.com/lewismoten/forgotten-staves</a> (MIT).
+    Part of the <a href="https://github.com/lewismoten/barrelwright">Barrelwright</a> barrel-organ project's search
+    for public-domain accompaniment music, now its own thing.</p>
+  </div>
+
+  <script>
+    let allPieces = [];
+
+    function formatDuration(seconds) {
+      if (!seconds && seconds !== 0) return '';
+      const m = Math.floor(seconds / 60);
+      const s = Math.round(seconds % 60);
+      return `${m}:${String(s).padStart(2, '0')}`;
+    }
+
+    function renderList(pieces) {
+      const list = document.getElementById('list');
+      const empty = document.getElementById('empty');
+      list.innerHTML = '';
+      empty.style.display = pieces.length === 0 ? 'block' : 'none';
+
+      for (const piece of pieces) {
+        const card = document.createElement('a');
+        card.className = 'card';
+        card.href = piece.player_url;
+
+        const h2 = document.createElement('h2');
+        h2.textContent = piece.title;
+        card.appendChild(h2);
+
+        const byline = document.createElement('div');
+        byline.className = 'byline';
+        byline.textContent = `${piece.composer} · ${piece.year} · ${piece.instrumentation}`;
+        card.appendChild(byline);
+
+        const desc = document.createElement('div');
+        desc.className = 'desc';
+        desc.textContent = piece.description;
+        card.appendChild(desc);
+
+        const metaRow = document.createElement('div');
+        metaRow.className = 'meta-row';
+        const statusClass = piece.transcription_status === 'reviewed, known issues' ? 'status-issues' : 'status-reviewed';
+        const durationText = formatDuration(piece.duration_seconds);
+        metaRow.innerHTML = ''; // built piece by piece below, no raw HTML from data
+        metaRow.append(
+          `Source: ${piece.source_name}`,
+          document.createElement('br'),
+          durationText ? `Duration: ${durationText} · ` : '',
+        );
+        const statusSpan = document.createElement('span');
+        statusSpan.className = statusClass;
+        statusSpan.textContent = piece.transcription_status;
+        metaRow.append('Transcription: ', statusSpan);
+        card.appendChild(metaRow);
+
+        list.appendChild(card);
+      }
+    }
+
+    function applySearch() {
+      const q = document.getElementById('search').value.trim().toLowerCase();
+      if (!q) return renderList(allPieces);
+      const filtered = allPieces.filter((p) =>
+        [p.title, p.composer, String(p.year), p.description].some((field) =>
+          String(field || '').toLowerCase().includes(q)
+        )
+      );
+      renderList(filtered);
+    }
+
+    async function init() {
+      const res = await fetch('catalog.json');
+      allPieces = await res.json();
+      renderList(allPieces);
+      document.getElementById('search').addEventListener('input', applySearch);
+    }
+
+    init().catch((err) => {
+      console.error(err);
+      document.getElementById('list').textContent = 'Error loading catalog: ' + err.message;
+    });
+  </script>
+</body>
+</html>
