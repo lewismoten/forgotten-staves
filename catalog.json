@@ -12,5 +12,19 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "A confirmed ~6 second silent lead-in bug not present in the source (see provenance.json); pitch/rhythm in the busiest chordal passages not independently re-verified note-by-note.",
     "player_url": "player/index.html?piece=argus-galop"
+  },
+  {
+    "slug": "circus-galop",
+    "title": "Circus Galop",
+    "composer": "Francis Mueller",
+    "year": 1878,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress \u2014 Music for the Nation: American Sheet Music, ca. 1870-1885 (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2023830879-circus-galop",
+    "duration_seconds": 70.9,
+    "description": "A light 1878 piano galop \u2014 Galop (C major modulating to G major), Trio (F major), D.C. al Fine \u2014 the 2nd of Francis Mueller's 'Five Easy Pieces for Piano,' published by Oliver Ditson & Co., Boston. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "Two key-signature judgment calls were needed where Audiveris's per-page/per-staff exports disagreed or were missing a header (see provenance.json); Audiveris logged its own rhythm-confidence warnings on both pages; pitch content was spot-checked for shape/register/chords on the first system only, not a guaranteed letter-for-letter match; printed D.C. al Fine repeat is not expanded.",
+    "player_url": "player/index.html?piece=circus-galop"
   }
 ]
