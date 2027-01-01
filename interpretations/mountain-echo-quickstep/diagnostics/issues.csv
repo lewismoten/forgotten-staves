@@ -1,0 +1,648 @@
+severity,code,number,part,detail
+info,rest_only,1,P04c122938514c7713692528c17793258,Check against the source
+review,key_check,2,P04c122938514c7713692528c17793258,A4 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,3,P04c122938514c7713692528c17793258,A4 at 0 changes alteration from -1 to 0 without a printed mark
+error,over,3,P04c122938514c7713692528c17793258,3 > 2
+review,key_check,4,P04c122938514c7713692528c17793258,B4 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,5,P04c122938514c7713692528c17793258,E5 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,6,P04c122938514c7713692528c17793258,E4 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,6,P04c122938514c7713692528c17793258,E5 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,6,P04c122938514c7713692528c17793258,B4 at 1 changes alteration from -1 to 0 without a printed mark
+review,key_check,6,P04c122938514c7713692528c17793258,B5 at 1 changes alteration from -1 to 0 without a printed mark
+review,key_check,7,P04c122938514c7713692528c17793258,A4 at 1 changes alteration from -1 to 0 without a printed mark
+review,key_check,7,P04c122938514c7713692528c17793258,A5 at 1 changes alteration from -1 to 0 without a printed mark
+review,key_check,7,P04c122938514c7713692528c17793258,A3 at 3/2 changes alteration from -1 to 0 without a printed mark
+review,key_check,8,P04c122938514c7713692528c17793258,E4 at 2/3 changes alteration from -1 to 0 without a printed mark
+error,short,8,P04c122938514c7713692528c17793258,5/3 < 2
+review,key_check,9,P04c122938514c7713692528c17793258,B4 at 1 changes alteration from -1 to 0 without a printed mark
+review,key_check,9,P04c122938514c7713692528c17793258,B5 at 1 changes alteration from -1 to 0 without a printed mark
+review,key_check,11,P04c122938514c7713692528c17793258,A2 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,11,P04c122938514c7713692528c17793258,A3 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,11,P04c122938514c7713692528c17793258,E4 at 1/2 changes alteration from -1 to 0 without a printed mark
+review,key_check,12,P04c122938514c7713692528c17793258,E4 at 1/4 changes alteration from -1 to 0 without a printed mark
+review,key_check,12,P04c122938514c7713692528c17793258,B3 at 3/4 changes alteration from -1 to 0 without a printed mark
+review,key_check,13,P04c122938514c7713692528c17793258,A4 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,14,P04c122938514c7713692528c17793258,B3 at 1/2 changes alteration from -1 to 0 without a printed mark
+review,key_check,15,P04c122938514c7713692528c17793258,A3 at 0 changes alteration from -1 to 0 without a printed mark
+review,tie_gap,15,P04c122938514c7713692528c17793258,"(('1', '2'), ('B', Fraction(0, 1), '3'))"
+review,tie_gap,15,P04c122938514c7713692528c17793258,"(('1', '2'), ('D', Fraction(0, 1), '4'))"
+error,over,15,P04c122938514c7713692528c17793258,9/4 > 2
+review,key_check,16,P04c122938514c7713692528c17793258,A2 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,16,P04c122938514c7713692528c17793258,A3 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,16,P04c122938514c7713692528c17793258,E4 at 1/2 changes alteration from -1 to 0 without a printed mark
+review,key_check,17,P04c122938514c7713692528c17793258,D6 at 0 changes alteration from 0 to -1 without a printed mark
+review,tie_gap,20,P04c122938514c7713692528c17793258,"(('1', '2'), ('B', Fraction(-1, 1), '5'))"
+review,key_check,20,P04c122938514c7713692528c17793258,D6 at 2 changes alteration from 0 to -1 without a printed mark
+error,over,20,P04c122938514c7713692528c17793258,5/2 > 2
+review,key_check,22,P04c122938514c7713692528c17793258,G5 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,23,P04c122938514c7713692528c17793258,D6 at 1 changes alteration from 0 to -1 without a printed mark
+review,key_check,24,P04c122938514c7713692528c17793258,G5 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,25,P04c122938514c7713692528c17793258,D6 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,28,P04c122938514c7713692528c17793258,D4 at 1/3 changes alteration from 0 to -1 without a printed mark
+review,key_check,28,P04c122938514c7713692528c17793258,D5 at 1/3 changes alteration from 0 to -1 without a printed mark
+error,short,28,P04c122938514c7713692528c17793258,11/6 < 2
+review,early_voice,28,P04c122938514c7713692528c17793258,"('1', '1') ends at 2/3 of 2"
+review,early_voice,28,P04c122938514c7713692528c17793258,"('1', '2') ends at 11/6 of 2"
+review,key_check,32,P04c122938514c7713692528c17793258,D5 at 0 changes alteration from 0 to -1 without a printed mark
+review,early_voice,32,P04c122938514c7713692528c17793258,"('1', '1') ends at 2/3 of 2"
+error,over,33,P04c122938514c7713692528c17793258,7/3 > 2
+error,over,35,P04c122938514c7713692528c17793258,3 > 2
+review,key_check,36,P04c122938514c7713692528c17793258,D4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,36,P04c122938514c7713692528c17793258,D5 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,39,P04c122938514c7713692528c17793258,D6 at 0 changes alteration from 0 to -1 without a printed mark
+info,rest_only,41,P04c122938514c7713692528c17793258,Check against the source
+info,rest_only,42,P04c122938514c7713692528c17793258,Check against the source
+review,key_check,43,P04c122938514c7713692528c17793258,G5 at 1 changes alteration from 0 to -1 without a printed mark
+review,key_check,46,P04c122938514c7713692528c17793258,A4 at 3/2 changes alteration from -1 to 0 without a printed mark
+review,tie_gap,46,P04c122938514c7713692528c17793258,"(('1', '2'), ('F', Fraction(0, 1), '5'))"
+error,over,46,P04c122938514c7713692528c17793258,9/4 > 2
+review,key_check,47,P04c122938514c7713692528c17793258,A4 at 1/2 changes alteration from -1 to 0 without a printed mark
+review,key_check,47,P04c122938514c7713692528c17793258,A5 at 1/2 changes alteration from -1 to 0 without a printed mark
+review,key_check,49,P04c122938514c7713692528c17793258,A4 at 3/2 changes alteration from -1 to 0 without a printed mark
+review,gap,50,P04c122938514c7713692528c17793258,"('1', '2') 2 to 3"
+error,over,50,P04c122938514c7713692528c17793258,4 > 2
+error,over,51,P04c122938514c7713692528c17793258,3 > 2
+review,tie_gap,53,P04c122938514c7713692528c17793258,"(('1', '1'), ('A', Fraction(-1, 1), '4'))"
+review,tie_gap,53,P04c122938514c7713692528c17793258,"(('1', '1'), ('F', Fraction(0, 1), '5'))"
+error,over,53,P04c122938514c7713692528c17793258,5/2 > 2
+review,tie_gap,57,P04c122938514c7713692528c17793258,"(('1', '1'), ('A', Fraction(-1, 1), '4'))"
+error,over,57,P04c122938514c7713692528c17793258,9/4 > 2
+review,tie_gap,60,P04c122938514c7713692528c17793258,"(('1', '1'), ('G', Fraction(0, 1), '5'))"
+error,over,60,P04c122938514c7713692528c17793258,3 > 2
+review,gap,61,P04c122938514c7713692528c17793258,"('1', '2') 2 to 7/3"
+error,over,61,P04c122938514c7713692528c17793258,17/6 > 2
+review,early_voice,61,P04c122938514c7713692528c17793258,"('1', '1') ends at 2/3 of 2"
+error,over,62,P04c122938514c7713692528c17793258,7/3 > 2
+review,gap,63,P04c122938514c7713692528c17793258,"('1', '5') 2 to 3"
+error,over,63,P04c122938514c7713692528c17793258,7/2 > 2
+error,over,64,P04c122938514c7713692528c17793258,3 > 2
+review,key_check,69,P04c122938514c7713692528c17793258,G4 at 1 changes alteration from 1 to 0 without a printed mark
+review,key_check,70,P04c122938514c7713692528c17793258,C3 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,70,P04c122938514c7713692528c17793258,G3 at 1/2 changes alteration from 1 to 0 without a printed mark
+review,key_check,72,P04c122938514c7713692528c17793258,D4 at 1/32 changes alteration from 1 to 0 without a printed mark
+review,key_check,74,P04c122938514c7713692528c17793258,G4 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,74,P04c122938514c7713692528c17793258,D5 at 7/4 changes alteration from 1 to 0 without a printed mark
+review,key_check,75,P04c122938514c7713692528c17793258,G4 at 3/2 changes alteration from 1 to 0 without a printed mark
+review,key_check,77,P04c122938514c7713692528c17793258,D5 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,78,P04c122938514c7713692528c17793258,D5 at 1 changes alteration from 1 to 0 without a printed mark
+review,key_check,79,P04c122938514c7713692528c17793258,A4 at 3/2 changes alteration from 0 to 1 without a printed mark
+review,tie_gap,80,P04c122938514c7713692528c17793258,"(('1', '1'), ('A', Fraction(1, 1), '4'))"
+error,over,80,P04c122938514c7713692528c17793258,5/2 > 2
+review,key_check,82,P04c122938514c7713692528c17793258,A4 at 0 changes alteration from 0 to 1 without a printed mark
+review,key_check,82,P04c122938514c7713692528c17793258,E5 at 1 changes alteration from 0 to 1 without a printed mark
+review,key_check,83,P04c122938514c7713692528c17793258,A4 at 3/4 changes alteration from 0 to 1 without a printed mark
+review,key_check,84,P04c122938514c7713692528c17793258,E4 at 1/2 changes alteration from 0 to 1 without a printed mark
+review,key_check,84,P04c122938514c7713692528c17793258,A4 at 3/2 changes alteration from 0 to 1 without a printed mark
+review,key_check,86,P04c122938514c7713692528c17793258,E4 at 1 changes alteration from 0 to 1 without a printed mark
+review,key_check,86,P04c122938514c7713692528c17793258,E5 at 1 changes alteration from 0 to 1 without a printed mark
+review,tie_gap,89,P04c122938514c7713692528c17793258,"(('1', '1'), ('C', Fraction(1, 1), '5'))"
+review,tie_gap,89,P04c122938514c7713692528c17793258,"(('1', '1'), ('C', Fraction(1, 1), '6'))"
+error,over,89,P04c122938514c7713692528c17793258,5/2 > 2
+review,key_check,90,P04c122938514c7713692528c17793258,A4 at 49/32 changes alteration from 0 to 1 without a printed mark
+error,over,90,P04c122938514c7713692528c17793258,5/2 > 2
+review,key_check,92,P04c122938514c7713692528c17793258,E5 at 0 changes alteration from 0 to 1 without a printed mark
+review,key_check,93,P04c122938514c7713692528c17793258,B4 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,93,P04c122938514c7713692528c17793258,E4 at 3/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,94,P04c122938514c7713692528c17793258,C4 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,94,P04c122938514c7713692528c17793258,E4 at 1 changes alteration from 0 to -1 without a printed mark
+review,key_check,94,P04c122938514c7713692528c17793258,G4 at 3/2 changes alteration from 1 to 0 without a printed mark
+review,key_check,95,P04c122938514c7713692528c17793258,C5 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,95,P04c122938514c7713692528c17793258,B4 at 3/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,96,P04c122938514c7713692528c17793258,B4 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,96,P04c122938514c7713692528c17793258,C5 at 1/4 changes alteration from 1 to 0 without a printed mark
+review,tie_gap,96,P04c122938514c7713692528c17793258,"(('1', '2'), ('B', Fraction(-1, 1), '4'))"
+review,key_check,96,P04c122938514c7713692528c17793258,A4 at 5/2 changes alteration from 0 to -1 without a printed mark
+error,over,96,P04c122938514c7713692528c17793258,3 > 2
+review,key_check,97,P04c122938514c7713692528c17793258,F4 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,97,P04c122938514c7713692528c17793258,A4 at 1 changes alteration from 0 to -1 without a printed mark
+review,key_check,98,P04c122938514c7713692528c17793258,F4 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,98,P04c122938514c7713692528c17793258,A4 at 1 changes alteration from 0 to -1 without a printed mark
+review,key_check,98,P04c122938514c7713692528c17793258,D5 at 7/4 changes alteration from 1 to 0 without a printed mark
+review,key_check,99,P04c122938514c7713692528c17793258,F5 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,99,P04c122938514c7713692528c17793258,E5 at 3/2 changes alteration from 0 to -1 without a printed mark
+error,over,100,P04c122938514c7713692528c17793258,5/2 > 2
+review,unmatched_stop,102,P04c122938514c7713692528c17793258,"(('1', '1'), ('E', Fraction(0, 1), '4'))"
+error,over,102,P04c122938514c7713692528c17793258,5/2 > 2
+review,unmatched_stop,114,P04c122938514c7713692528c17793258,"(('1', '1'), ('F', Fraction(0, 1), '5'))"
+review,unmatched_stop,114,P04c122938514c7713692528c17793258,"(('1', '1'), ('A', Fraction(0, 1), '5'))"
+review,unmatched_stop,114,P04c122938514c7713692528c17793258,"(('1', '1'), ('D', Fraction(0, 1), '6'))"
+error,over,114,P04c122938514c7713692528c17793258,9/4 > 2
+review,key_check,115,P04c122938514c7713692528c17793258,B4 at 3/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,115,P04c122938514c7713692528c17793258,B5 at 3/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,116,P04c122938514c7713692528c17793258,B4 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,116,P04c122938514c7713692528c17793258,B5 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,117,P04c122938514c7713692528c17793258,B5 at 3/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,118,P04c122938514c7713692528c17793258,B5 at 0 changes alteration from 0 to -1 without a printed mark
+error,over,118,P04c122938514c7713692528c17793258,9/4 > 2
+review,key_check,120,P04c122938514c7713692528c17793258,B5 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,121,P04c122938514c7713692528c17793258,B5 at 0 changes alteration from 0 to -1 without a printed mark
+review,unmatched_stop,125,P04c122938514c7713692528c17793258,"(('1', '1'), ('F', Fraction(0, 1), '5'))"
+review,tie_gap,126,P04c122938514c7713692528c17793258,"(('1', '1'), ('F', Fraction(0, 1), '5'))"
+error,over,126,P04c122938514c7713692528c17793258,9/4 > 2
+info,rest_only,132,P04c122938514c7713692528c17793258,Check against the source
+review,restarted_tie,133,P04c122938514c7713692528c17793258,"(('1', '2'), ('F', Fraction(0, 1), '5'))"
+review,unmatched_stop,133,P04c122938514c7713692528c17793258,"(('1', '5'), ('F', Fraction(0, 1), '5'))"
+review,early_voice,133,P04c122938514c7713692528c17793258,"('1', '5') ends at 1 of 2"
+review,unmatched_stop,134,P04c122938514c7713692528c17793258,"(('1', '1'), ('F', Fraction(0, 1), '5'))"
+error,over,134,P04c122938514c7713692528c17793258,25/12 > 2
+review,key_check,144,P04c122938514c7713692528c17793258,A5 at 1/3 changes alteration from 0 to -1 without a printed mark
+review,key_check,144,P04c122938514c7713692528c17793258,E5 at 1 changes alteration from 0 to -1 without a printed mark
+review,key_check,144,P04c122938514c7713692528c17793258,D5 at 5/4 changes alteration from 0 to -1 without a printed mark
+review,key_check,145,P04c122938514c7713692528c17793258,A4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,146,P04c122938514c7713692528c17793258,A4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,147,P04c122938514c7713692528c17793258,A4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,148,P04c122938514c7713692528c17793258,A4 at 3/4 changes alteration from 0 to -1 without a printed mark
+review,key_check,148,P04c122938514c7713692528c17793258,E4 at 1 changes alteration from 0 to -1 without a printed mark
+review,key_check,148,P04c122938514c7713692528c17793258,D5 at 1 changes alteration from 0 to -1 without a printed mark
+review,key_check,148,P04c122938514c7713692528c17793258,E5 at 2 changes alteration from 0 to -1 without a printed mark
+error,over,148,P04c122938514c7713692528c17793258,3 > 2
+review,unmatched_start,101,P04c122938514c7713692528c17793258,"(('1', '2'), ('E', Fraction(0, 1), '4'))"
+review,unmatched_start,133,P04c122938514c7713692528c17793258,"(('1', '2'), ('F', Fraction(0, 1), '5'))"
+review,unmatched_start,113,P04c122938514c7713692528c17793258,"(('1', '2'), ('A', Fraction(0, 1), '5'))"
+review,unmatched_start,113,P04c122938514c7713692528c17793258,"(('1', '2'), ('D', Fraction(0, 1), '6'))"
+info,rest_only,1,Pe4f2c289cf10cd499090e6dab980c5c7,Check against the source
+info,rest_only,3,Pe4f2c289cf10cd499090e6dab980c5c7,Check against the source
+info,rest_only,5,Pe4f2c289cf10cd499090e6dab980c5c7,Check against the source
+info,rest_only,6,Pe4f2c289cf10cd499090e6dab980c5c7,Check against the source
+review,key_check,7,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,7,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,8,Pe4f2c289cf10cd499090e6dab980c5c7,A2 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,8,Pe4f2c289cf10cd499090e6dab980c5c7,B1 at 2/3 changes alteration from -1 to 0 without a printed mark
+review,key_check,8,Pe4f2c289cf10cd499090e6dab980c5c7,B2 at 2/3 changes alteration from -1 to 0 without a printed mark
+error,short,8,Pe4f2c289cf10cd499090e6dab980c5c7,3/2 < 2
+review,key_check,10,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1 changes alteration from -1 to 0 without a printed mark
+error,duplicate_chord_pitch,10,Pe4f2c289cf10cd499090e6dab980c5c7,"('D', Fraction(0, 1), '4') at 2"
+error,over,10,Pe4f2c289cf10cd499090e6dab980c5c7,5/2 > 2
+review,unmatched_stop,12,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('D', Fraction(0, 1), '4'))"
+review,key_check,12,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 3/4 changes alteration from -1 to 0 without a printed mark
+error,over,12,Pe4f2c289cf10cd499090e6dab980c5c7,5/2 > 2
+review,key_check,13,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/4 changes alteration from -1 to 0 without a printed mark
+review,key_check,14,Pe4f2c289cf10cd499090e6dab980c5c7,B3 at 1/2 changes alteration from -1 to 0 without a printed mark
+review,tie_gap,15,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('B', Fraction(0, 1), '3'))"
+review,tie_gap,15,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('D', Fraction(0, 1), '4'))"
+review,tie_gap,15,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('G', Fraction(0, 1), '4'))"
+review,key_check,15,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/2 changes alteration from -1 to 0 without a printed mark
+error,over,15,Pe4f2c289cf10cd499090e6dab980c5c7,9/4 > 2
+review,key_check,16,Pe4f2c289cf10cd499090e6dab980c5c7,B3 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,16,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,17,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/2 changes alteration from -1 to 0 without a printed mark
+review,key_check,18,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/4 changes alteration from -1 to 0 without a printed mark
+review,key_check,19,Pe4f2c289cf10cd499090e6dab980c5c7,A2 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,19,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,19,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/2 changes alteration from -1 to 0 without a printed mark
+review,key_check,20,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/4 changes alteration from -1 to 0 without a printed mark
+review,key_check,21,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/4 changes alteration from -1 to 0 without a printed mark
+review,key_check,22,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1 changes alteration from -1 to 0 without a printed mark
+review,unmatched_stop,23,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('E', Fraction(0, 1), '4'))"
+review,unmatched_stop,23,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('G', Fraction(0, 1), '4'))"
+review,key_check,23,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1 changes alteration from -1 to 0 without a printed mark
+error,over,23,Pe4f2c289cf10cd499090e6dab980c5c7,5/2 > 2
+review,key_check,24,Pe4f2c289cf10cd499090e6dab980c5c7,A2 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,24,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,24,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/2 changes alteration from -1 to 0 without a printed mark
+review,restarted_tie,24,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '6'), ('E', Fraction(0, 1), '4'))"
+review,restarted_tie,24,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '6'), ('G', Fraction(0, 1), '4'))"
+review,unmatched_stop,25,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('E', Fraction(0, 1), '4'))"
+review,unmatched_stop,25,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('G', Fraction(0, 1), '4'))"
+error,over,25,Pe4f2c289cf10cd499090e6dab980c5c7,5/2 > 2
+review,key_check,26,Pe4f2c289cf10cd499090e6dab980c5c7,A2 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,26,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/4 changes alteration from -1 to 0 without a printed mark
+review,key_check,26,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/2 changes alteration from -1 to 0 without a printed mark
+review,key_check,27,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,27,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,28,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from -1 to 0 without a printed mark
+error,short,28,Pe4f2c289cf10cd499090e6dab980c5c7,3/2 < 2
+review,key_check,29,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,29,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,30,Pe4f2c289cf10cd499090e6dab980c5c7,A2 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,30,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/4 changes alteration from -1 to 0 without a printed mark
+review,key_check,30,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/4 changes alteration from -1 to 0 without a printed mark
+review,key_check,31,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,31,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,32,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from -1 to 0 without a printed mark
+error,short,32,Pe4f2c289cf10cd499090e6dab980c5c7,3/2 < 2
+review,key_check,33,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,33,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,34,Pe4f2c289cf10cd499090e6dab980c5c7,A2 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,34,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/4 changes alteration from -1 to 0 without a printed mark
+review,key_check,35,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,35,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,36,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from -1 to 0 without a printed mark
+review,key_check,37,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/4 changes alteration from -1 to 0 without a printed mark
+review,key_check,37,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/4 changes alteration from -1 to 0 without a printed mark
+error,over,37,Pe4f2c289cf10cd499090e6dab980c5c7,11/4 > 2
+review,key_check,39,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 0 changes alteration from 0 to -1 without a printed mark
+info,rest_only,41,Pe4f2c289cf10cd499090e6dab980c5c7,Check against the source
+review,key_check,42,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,42,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,43,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,43,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,43,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 1 changes alteration from 0 to -1 without a printed mark
+error,over,43,Pe4f2c289cf10cd499090e6dab980c5c7,13/4 > 2
+review,key_check,44,Pe4f2c289cf10cd499090e6dab980c5c7,G2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,44,Pe4f2c289cf10cd499090e6dab980c5c7,G3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,44,Pe4f2c289cf10cd499090e6dab980c5c7,G4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,44,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 3/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,45,Pe4f2c289cf10cd499090e6dab980c5c7,G2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,45,Pe4f2c289cf10cd499090e6dab980c5c7,G3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,45,Pe4f2c289cf10cd499090e6dab980c5c7,G4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,tie_gap,46,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('B', Fraction(-1, 1), '3'))"
+review,tie_gap,46,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('E', Fraction(-1, 1), '4'))"
+review,tie_gap,46,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('G', Fraction(-1, 1), '4'))"
+error,over,46,Pe4f2c289cf10cd499090e6dab980c5c7,9/4 > 2
+review,key_check,47,Pe4f2c289cf10cd499090e6dab980c5c7,G4 at 3/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,48,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,48,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,48,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,49,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,49,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,49,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,50,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,50,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,50,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 1/2 changes alteration from 0 to -1 without a printed mark
+error,over,50,Pe4f2c289cf10cd499090e6dab980c5c7,4 > 2
+review,key_check,51,Pe4f2c289cf10cd499090e6dab980c5c7,G2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,51,Pe4f2c289cf10cd499090e6dab980c5c7,G3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,51,Pe4f2c289cf10cd499090e6dab980c5c7,G4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,52,Pe4f2c289cf10cd499090e6dab980c5c7,G2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,52,Pe4f2c289cf10cd499090e6dab980c5c7,G3 at 0 changes alteration from 0 to -1 without a printed mark
+review,tie_gap,52,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('B', Fraction(-1, 1), '3'))"
+review,key_check,52,Pe4f2c289cf10cd499090e6dab980c5c7,G4 at 3/4 changes alteration from 0 to -1 without a printed mark
+error,over,52,Pe4f2c289cf10cd499090e6dab980c5c7,9/4 > 2
+review,key_check,55,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,55,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,56,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,56,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,57,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,57,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,58,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,58,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+error,over,63,Pe4f2c289cf10cd499090e6dab980c5c7,3 > 2
+error,over,64,Pe4f2c289cf10cd499090e6dab980c5c7,9/4 > 2
+review,key_check,65,Pe4f2c289cf10cd499090e6dab980c5c7,C4 at 1/2 changes alteration from 1 to 0 without a printed mark
+review,key_check,65,Pe4f2c289cf10cd499090e6dab980c5c7,F4 at 1 changes alteration from 1 to 0 without a printed mark
+review,key_check,66,Pe4f2c289cf10cd499090e6dab980c5c7,C2 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,66,Pe4f2c289cf10cd499090e6dab980c5c7,C3 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,66,Pe4f2c289cf10cd499090e6dab980c5c7,G3 at 1/2 changes alteration from 1 to 0 without a printed mark
+review,key_check,67,Pe4f2c289cf10cd499090e6dab980c5c7,G3 at 1/4 changes alteration from 1 to 0 without a printed mark
+review,key_check,68,Pe4f2c289cf10cd499090e6dab980c5c7,F2 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,68,Pe4f2c289cf10cd499090e6dab980c5c7,F3 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,68,Pe4f2c289cf10cd499090e6dab980c5c7,C4 at 1/2 changes alteration from 1 to 0 without a printed mark
+review,key_check,68,Pe4f2c289cf10cd499090e6dab980c5c7,F4 at 1/2 changes alteration from 1 to 0 without a printed mark
+review,key_check,71,Pe4f2c289cf10cd499090e6dab980c5c7,G2 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,71,Pe4f2c289cf10cd499090e6dab980c5c7,G3 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,71,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 1 changes alteration from 1 to 0 without a printed mark
+info,rest_only,72,Pe4f2c289cf10cd499090e6dab980c5c7,Check against the source
+review,key_check,73,Pe4f2c289cf10cd499090e6dab980c5c7,F3 at 1 changes alteration from 1 to 0 without a printed mark
+review,key_check,73,Pe4f2c289cf10cd499090e6dab980c5c7,C4 at 1 changes alteration from 1 to 0 without a printed mark
+review,key_check,74,Pe4f2c289cf10cd499090e6dab980c5c7,C3 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,74,Pe4f2c289cf10cd499090e6dab980c5c7,G3 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,75,Pe4f2c289cf10cd499090e6dab980c5c7,C3 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,75,Pe4f2c289cf10cd499090e6dab980c5c7,G3 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,76,Pe4f2c289cf10cd499090e6dab980c5c7,C3 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,76,Pe4f2c289cf10cd499090e6dab980c5c7,F3 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,77,Pe4f2c289cf10cd499090e6dab980c5c7,C3 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,77,Pe4f2c289cf10cd499090e6dab980c5c7,F3 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,78,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 1 to 0 without a printed mark
+review,key_check,78,Pe4f2c289cf10cd499090e6dab980c5c7,G3 at 1/2 changes alteration from 1 to 0 without a printed mark
+review,key_check,80,Pe4f2c289cf10cd499090e6dab980c5c7,A2 at 1 changes alteration from 0 to 1 without a printed mark
+review,key_check,82,Pe4f2c289cf10cd499090e6dab980c5c7,E3 at 0 changes alteration from 0 to 1 without a printed mark
+review,key_check,83,Pe4f2c289cf10cd499090e6dab980c5c7,E3 at 0 changes alteration from 0 to 1 without a printed mark
+review,key_check,84,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/2 changes alteration from 0 to 1 without a printed mark
+review,key_check,85,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/2 changes alteration from 0 to 1 without a printed mark
+review,key_check,86,Pe4f2c289cf10cd499090e6dab980c5c7,A1 at 0 changes alteration from 0 to 1 without a printed mark
+review,key_check,86,Pe4f2c289cf10cd499090e6dab980c5c7,A2 at 0 changes alteration from 0 to 1 without a printed mark
+review,key_check,86,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/2 changes alteration from 0 to 1 without a printed mark
+info,rest_only,87,Pe4f2c289cf10cd499090e6dab980c5c7,Check against the source
+review,key_check,89,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from 0 to 1 without a printed mark
+review,key_check,90,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 49/32 changes alteration from 0 to 1 without a printed mark
+error,over,90,Pe4f2c289cf10cd499090e6dab980c5c7,5/2 > 2
+review,tie_gap,91,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('D', Fraction(1, 1), '4'))"
+review,key_check,91,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 67/96 changes alteration from 0 to 1 without a printed mark
+review,key_check,91,Pe4f2c289cf10cd499090e6dab980c5c7,E5 at 33/32 changes alteration from 0 to 1 without a printed mark
+error,over,91,Pe4f2c289cf10cd499090e6dab980c5c7,65/32 > 2
+review,key_check,92,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/2 changes alteration from 0 to 1 without a printed mark
+review,key_check,93,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/2 changes alteration from 0 to 1 without a printed mark
+review,key_check,94,Pe4f2c289cf10cd499090e6dab980c5c7,A2 at 0 changes alteration from 0 to 1 without a printed mark
+review,key_check,94,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from 0 to 1 without a printed mark
+review,key_check,94,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/2 changes alteration from 0 to 1 without a printed mark
+review,key_check,95,Pe4f2c289cf10cd499090e6dab980c5c7,A2 at 0 changes alteration from 0 to 1 without a printed mark
+review,key_check,95,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from 0 to 1 without a printed mark
+review,key_check,95,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/2 changes alteration from 0 to 1 without a printed mark
+review,key_check,96,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 2 changes alteration from 0 to 1 without a printed mark
+error,over,96,Pe4f2c289cf10cd499090e6dab980c5c7,3 > 2
+review,key_check,97,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 2/3 changes alteration from 0 to 1 without a printed mark
+review,key_check,98,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1 changes alteration from 0 to 1 without a printed mark
+review,key_check,99,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1 changes alteration from 0 to 1 without a printed mark
+error,over,100,Pe4f2c289cf10cd499090e6dab980c5c7,5/2 > 2
+error,over,106,Pe4f2c289cf10cd499090e6dab980c5c7,17/8 > 2
+info,rest_only,107,Pe4f2c289cf10cd499090e6dab980c5c7,Check against the source
+review,unmatched_stop,113,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '5'), ('B', Fraction(0, 1), '3'))"
+review,unmatched_stop,113,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '5'), ('E', Fraction(0, 1), '4'))"
+review,unmatched_stop,113,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '5'), ('G', Fraction(0, 1), '4'))"
+error,over,113,Pe4f2c289cf10cd499090e6dab980c5c7,9/4 > 2
+review,tie_gap,114,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '6'), ('A', Fraction(0, 1), '3'))"
+error,over,114,Pe4f2c289cf10cd499090e6dab980c5c7,9/4 > 2
+review,key_check,115,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,115,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,115,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,115,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,116,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,116,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,116,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,116,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,117,Pe4f2c289cf10cd499090e6dab980c5c7,A2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,117,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,117,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,117,Pe4f2c289cf10cd499090e6dab980c5c7,G4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,118,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,118,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,118,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,119,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,119,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,119,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,119,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,120,Pe4f2c289cf10cd499090e6dab980c5c7,G2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,120,Pe4f2c289cf10cd499090e6dab980c5c7,G3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,120,Pe4f2c289cf10cd499090e6dab980c5c7,B3 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,120,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,120,Pe4f2c289cf10cd499090e6dab980c5c7,G4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,120,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 5/4 changes alteration from 0 to -1 without a printed mark
+review,key_check,121,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,121,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,tie_gap,121,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('B', Fraction(-1, 1), '3'))"
+review,tie_gap,121,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('E', Fraction(-1, 1), '4'))"
+review,tie_gap,121,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('G', Fraction(-1, 1), '4'))"
+review,key_check,121,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 3/4 changes alteration from 0 to -1 without a printed mark
+review,key_check,121,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 5/4 changes alteration from 0 to -1 without a printed mark
+error,over,121,Pe4f2c289cf10cd499090e6dab980c5c7,9/4 > 2
+review,unmatched_stop,122,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '5'), ('A', Fraction(-1, 1), '3'))"
+error,over,122,Pe4f2c289cf10cd499090e6dab980c5c7,9/4 > 2
+info,rest_only,126,Pe4f2c289cf10cd499090e6dab980c5c7,Check against the source
+review,restarted_tie,127,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('F', Fraction(0, 1), '5'))"
+review,tie_gap,128,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('B', Fraction(-1, 1), '3'))"
+review,tie_gap,128,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('F', Fraction(0, 1), '5'))"
+error,over,128,Pe4f2c289cf10cd499090e6dab980c5c7,9/4 > 2
+review,key_check,129,Pe4f2c289cf10cd499090e6dab980c5c7,G4 at 1 changes alteration from 0 to -1 without a printed mark
+error,short,133,Pe4f2c289cf10cd499090e6dab980c5c7,3/2 < 2
+review,early_voice,133,Pe4f2c289cf10cd499090e6dab980c5c7,"('1', '1') ends at 1 of 2"
+review,early_voice,133,Pe4f2c289cf10cd499090e6dab980c5c7,"('1', '6') ends at 3/2 of 2"
+review,key_check,134,Pe4f2c289cf10cd499090e6dab980c5c7,G2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,134,Pe4f2c289cf10cd499090e6dab980c5c7,G3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,134,Pe4f2c289cf10cd499090e6dab980c5c7,G4 at 1 changes alteration from 0 to -1 without a printed mark
+review,key_check,135,Pe4f2c289cf10cd499090e6dab980c5c7,G2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,135,Pe4f2c289cf10cd499090e6dab980c5c7,G3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,135,Pe4f2c289cf10cd499090e6dab980c5c7,G4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,136,Pe4f2c289cf10cd499090e6dab980c5c7,A2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,136,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,136,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,136,Pe4f2c289cf10cd499090e6dab980c5c7,G4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,137,Pe4f2c289cf10cd499090e6dab980c5c7,A2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,137,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,138,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,138,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,139,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,139,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,140,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,140,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,140,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,140,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1 changes alteration from 0 to -1 without a printed mark
+review,key_check,141,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,141,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,141,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,141,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1 changes alteration from 0 to -1 without a printed mark
+review,key_check,142,Pe4f2c289cf10cd499090e6dab980c5c7,G2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,142,Pe4f2c289cf10cd499090e6dab980c5c7,G3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,142,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,142,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 5/4 changes alteration from 0 to -1 without a printed mark
+review,key_check,142,Pe4f2c289cf10cd499090e6dab980c5c7,G4 at 5/4 changes alteration from 0 to -1 without a printed mark
+review,key_check,143,Pe4f2c289cf10cd499090e6dab980c5c7,G2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,143,Pe4f2c289cf10cd499090e6dab980c5c7,G3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,143,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,143,Pe4f2c289cf10cd499090e6dab980c5c7,G4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,144,Pe4f2c289cf10cd499090e6dab980c5c7,A2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,144,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,144,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,144,Pe4f2c289cf10cd499090e6dab980c5c7,G4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,145,Pe4f2c289cf10cd499090e6dab980c5c7,A2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,145,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,145,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,145,Pe4f2c289cf10cd499090e6dab980c5c7,G4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,146,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,146,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,146,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 3/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,146,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 2 changes alteration from 0 to -1 without a printed mark
+error,over,146,Pe4f2c289cf10cd499090e6dab980c5c7,5/2 > 2
+review,key_check,147,Pe4f2c289cf10cd499090e6dab980c5c7,A2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,147,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,147,Pe4f2c289cf10cd499090e6dab980c5c7,E4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,147,Pe4f2c289cf10cd499090e6dab980c5c7,G4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,148,Pe4f2c289cf10cd499090e6dab980c5c7,D2 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,148,Pe4f2c289cf10cd499090e6dab980c5c7,D3 at 0 changes alteration from 0 to -1 without a printed mark
+review,key_check,148,Pe4f2c289cf10cd499090e6dab980c5c7,D4 at 1/2 changes alteration from 0 to -1 without a printed mark
+review,key_check,148,Pe4f2c289cf10cd499090e6dab980c5c7,A3 at 1 changes alteration from 0 to -1 without a printed mark
+info,rest_only,155,Pe4f2c289cf10cd499090e6dab980c5c7,Check against the source
+error,duplicate_chord_pitch,160,Pe4f2c289cf10cd499090e6dab980c5c7,"('D', Fraction(-1, 1), '3') at 2"
+error,over,160,Pe4f2c289cf10cd499090e6dab980c5c7,4 > 2
+review,unmatched_start,11,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '2'), ('D', Fraction(0, 1), '4'))"
+review,unmatched_start,24,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '6'), ('E', Fraction(0, 1), '4'))"
+review,unmatched_start,24,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '6'), ('G', Fraction(0, 1), '4'))"
+review,unmatched_start,112,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('B', Fraction(0, 1), '3'))"
+review,unmatched_start,112,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('E', Fraction(0, 1), '4'))"
+review,unmatched_start,112,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('G', Fraction(0, 1), '4'))"
+review,unmatched_start,121,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('A', Fraction(-1, 1), '3'))"
+review,unmatched_start,132,Pe4f2c289cf10cd499090e6dab980c5c7,"(('1', '1'), ('F', Fraction(0, 1), '5'))"
+error,duration_disagreement,3,,"['3', '2']"
+review,append_drift,4,,1 quarter beats if appended separately
+review,append_drift,5,,1 quarter beats if appended separately
+review,append_drift,6,,1 quarter beats if appended separately
+review,append_drift,7,,1 quarter beats if appended separately
+error,duration_disagreement,8,,"['5/3', '3/2']"
+review,append_drift,8,,1 quarter beats if appended separately
+review,append_drift,9,,7/6 quarter beats if appended separately
+error,duration_disagreement,10,,"['2', '5/2']"
+review,append_drift,10,,7/6 quarter beats if appended separately
+review,append_drift,11,,2/3 quarter beats if appended separately
+error,duration_disagreement,12,,"['2', '5/2']"
+review,append_drift,12,,2/3 quarter beats if appended separately
+review,append_drift,13,,1/6 quarter beats if appended separately
+review,append_drift,14,,1/6 quarter beats if appended separately
+review,append_drift,15,,1/6 quarter beats if appended separately
+review,append_drift,16,,1/6 quarter beats if appended separately
+review,append_drift,17,,1/6 quarter beats if appended separately
+review,append_drift,18,,1/6 quarter beats if appended separately
+review,append_drift,19,,1/6 quarter beats if appended separately
+error,duration_disagreement,20,,"['5/2', '2']"
+review,append_drift,20,,1/6 quarter beats if appended separately
+review,append_drift,21,,2/3 quarter beats if appended separately
+review,append_drift,22,,2/3 quarter beats if appended separately
+error,duration_disagreement,23,,"['2', '5/2']"
+review,append_drift,23,,2/3 quarter beats if appended separately
+review,append_drift,24,,1/6 quarter beats if appended separately
+error,duration_disagreement,25,,"['2', '5/2']"
+review,append_drift,25,,1/6 quarter beats if appended separately
+review,append_drift,26,,1/3 quarter beats if appended separately
+review,append_drift,27,,1/3 quarter beats if appended separately
+error,duration_disagreement,28,,"['11/6', '3/2']"
+review,append_drift,28,,1/3 quarter beats if appended separately
+error,duration_disagreement,32,,"['2', '3/2']"
+error,duration_disagreement,33,,"['7/3', '2']"
+review,append_drift,33,,1/2 quarter beats if appended separately
+review,append_drift,34,,5/6 quarter beats if appended separately
+error,duration_disagreement,35,,"['3', '2']"
+review,append_drift,35,,5/6 quarter beats if appended separately
+review,append_drift,36,,11/6 quarter beats if appended separately
+error,duration_disagreement,37,,"['2', '11/4']"
+review,append_drift,37,,11/6 quarter beats if appended separately
+review,append_drift,38,,13/12 quarter beats if appended separately
+review,append_drift,39,,13/12 quarter beats if appended separately
+review,append_drift,40,,13/12 quarter beats if appended separately
+review,append_drift,41,,13/12 quarter beats if appended separately
+review,append_drift,42,,13/12 quarter beats if appended separately
+error,duration_disagreement,43,,"['2', '13/4']"
+review,append_drift,43,,13/12 quarter beats if appended separately
+review,append_drift,44,,1/6 quarter beats if appended separately
+review,append_drift,45,,1/6 quarter beats if appended separately
+review,append_drift,46,,1/6 quarter beats if appended separately
+review,append_drift,47,,1/6 quarter beats if appended separately
+review,append_drift,48,,1/6 quarter beats if appended separately
+review,append_drift,49,,1/6 quarter beats if appended separately
+review,append_drift,50,,1/6 quarter beats if appended separately
+error,duration_disagreement,51,,"['3', '2']"
+review,append_drift,51,,1/6 quarter beats if appended separately
+error,duration_disagreement,52,,"['2', '9/4']"
+review,append_drift,52,,5/6 quarter beats if appended separately
+error,duration_disagreement,53,,"['5/2', '2']"
+review,append_drift,53,,7/12 quarter beats if appended separately
+review,append_drift,54,,13/12 quarter beats if appended separately
+review,append_drift,55,,13/12 quarter beats if appended separately
+review,append_drift,56,,13/12 quarter beats if appended separately
+error,duration_disagreement,57,,"['9/4', '2']"
+review,append_drift,57,,13/12 quarter beats if appended separately
+review,append_drift,58,,4/3 quarter beats if appended separately
+review,append_drift,59,,4/3 quarter beats if appended separately
+error,duration_disagreement,60,,"['3', '2']"
+review,append_drift,60,,4/3 quarter beats if appended separately
+error,duration_disagreement,61,,"['17/6', '2']"
+review,append_drift,61,,7/3 quarter beats if appended separately
+error,duration_disagreement,62,,"['7/3', '2']"
+review,append_drift,62,,19/6 quarter beats if appended separately
+error,duration_disagreement,63,,"['7/2', '3']"
+review,append_drift,63,,7/2 quarter beats if appended separately
+error,duration_disagreement,64,,"['3', '9/4']"
+review,append_drift,64,,4 quarter beats if appended separately
+review,append_drift,65,,19/4 quarter beats if appended separately
+review,append_drift,66,,19/4 quarter beats if appended separately
+review,append_drift,67,,19/4 quarter beats if appended separately
+review,append_drift,68,,19/4 quarter beats if appended separately
+review,append_drift,69,,19/4 quarter beats if appended separately
+review,append_drift,70,,19/4 quarter beats if appended separately
+review,append_drift,71,,19/4 quarter beats if appended separately
+review,append_drift,72,,19/4 quarter beats if appended separately
+review,append_drift,73,,19/4 quarter beats if appended separately
+review,append_drift,74,,19/4 quarter beats if appended separately
+review,append_drift,75,,19/4 quarter beats if appended separately
+review,append_drift,76,,19/4 quarter beats if appended separately
+review,append_drift,77,,19/4 quarter beats if appended separately
+review,append_drift,78,,19/4 quarter beats if appended separately
+review,append_drift,79,,19/4 quarter beats if appended separately
+error,duration_disagreement,80,,"['5/2', '2']"
+review,append_drift,80,,19/4 quarter beats if appended separately
+review,append_drift,81,,21/4 quarter beats if appended separately
+review,append_drift,82,,21/4 quarter beats if appended separately
+review,append_drift,83,,21/4 quarter beats if appended separately
+review,append_drift,84,,21/4 quarter beats if appended separately
+review,append_drift,85,,21/4 quarter beats if appended separately
+review,append_drift,86,,21/4 quarter beats if appended separately
+review,append_drift,87,,21/4 quarter beats if appended separately
+review,append_drift,88,,21/4 quarter beats if appended separately
+error,duration_disagreement,89,,"['5/2', '2']"
+review,append_drift,89,,21/4 quarter beats if appended separately
+review,append_drift,90,,23/4 quarter beats if appended separately
+error,duration_disagreement,91,,"['2', '65/32']"
+review,append_drift,91,,23/4 quarter beats if appended separately
+review,append_drift,92,,183/32 quarter beats if appended separately
+review,append_drift,93,,183/32 quarter beats if appended separately
+review,append_drift,94,,183/32 quarter beats if appended separately
+review,append_drift,95,,183/32 quarter beats if appended separately
+review,append_drift,96,,183/32 quarter beats if appended separately
+review,append_drift,97,,183/32 quarter beats if appended separately
+review,append_drift,98,,183/32 quarter beats if appended separately
+review,append_drift,99,,183/32 quarter beats if appended separately
+review,append_drift,100,,183/32 quarter beats if appended separately
+review,append_drift,101,,183/32 quarter beats if appended separately
+error,duration_disagreement,102,,"['5/2', '2']"
+review,append_drift,102,,183/32 quarter beats if appended separately
+review,append_drift,103,,199/32 quarter beats if appended separately
+review,append_drift,104,,199/32 quarter beats if appended separately
+review,append_drift,105,,199/32 quarter beats if appended separately
+error,duration_disagreement,106,,"['2', '17/8']"
+review,append_drift,106,,199/32 quarter beats if appended separately
+review,append_drift,107,,195/32 quarter beats if appended separately
+review,append_drift,108,,195/32 quarter beats if appended separately
+review,append_drift,109,,195/32 quarter beats if appended separately
+review,append_drift,110,,195/32 quarter beats if appended separately
+review,append_drift,111,,195/32 quarter beats if appended separately
+review,append_drift,112,,195/32 quarter beats if appended separately
+error,duration_disagreement,113,,"['2', '9/4']"
+review,append_drift,113,,195/32 quarter beats if appended separately
+review,append_drift,114,,187/32 quarter beats if appended separately
+review,append_drift,115,,187/32 quarter beats if appended separately
+review,append_drift,116,,187/32 quarter beats if appended separately
+review,append_drift,117,,187/32 quarter beats if appended separately
+error,duration_disagreement,118,,"['9/4', '2']"
+review,append_drift,118,,187/32 quarter beats if appended separately
+review,append_drift,119,,195/32 quarter beats if appended separately
+review,append_drift,120,,195/32 quarter beats if appended separately
+error,duration_disagreement,121,,"['2', '9/4']"
+review,append_drift,121,,195/32 quarter beats if appended separately
+error,duration_disagreement,122,,"['2', '9/4']"
+review,append_drift,122,,187/32 quarter beats if appended separately
+review,append_drift,123,,179/32 quarter beats if appended separately
+review,append_drift,124,,179/32 quarter beats if appended separately
+review,append_drift,125,,179/32 quarter beats if appended separately
+error,duration_disagreement,126,,"['9/4', '2']"
+review,append_drift,126,,179/32 quarter beats if appended separately
+review,append_drift,127,,187/32 quarter beats if appended separately
+error,duration_disagreement,128,,"['2', '9/4']"
+review,append_drift,128,,187/32 quarter beats if appended separately
+review,append_drift,129,,179/32 quarter beats if appended separately
+review,append_drift,130,,179/32 quarter beats if appended separately
+review,append_drift,131,,179/32 quarter beats if appended separately
+review,append_drift,132,,179/32 quarter beats if appended separately
+error,duration_disagreement,133,,"['2', '3/2']"
+review,append_drift,133,,179/32 quarter beats if appended separately
+error,duration_disagreement,134,,"['25/12', '2']"
+review,append_drift,134,,195/32 quarter beats if appended separately
+review,append_drift,135,,593/96 quarter beats if appended separately
+review,append_drift,136,,593/96 quarter beats if appended separately
+review,append_drift,137,,593/96 quarter beats if appended separately
+review,append_drift,138,,593/96 quarter beats if appended separately
+review,append_drift,139,,593/96 quarter beats if appended separately
+review,append_drift,140,,593/96 quarter beats if appended separately
+review,append_drift,141,,593/96 quarter beats if appended separately
+review,append_drift,142,,593/96 quarter beats if appended separately
+review,append_drift,143,,593/96 quarter beats if appended separately
+review,append_drift,144,,593/96 quarter beats if appended separately
+review,append_drift,145,,593/96 quarter beats if appended separately
+error,duration_disagreement,146,,"['2', '5/2']"
+review,append_drift,146,,593/96 quarter beats if appended separately
+review,append_drift,147,,545/96 quarter beats if appended separately
+error,duration_disagreement,148,,"['3', '2']"
+review,append_drift,148,,545/96 quarter beats if appended separately
+review,append_drift,149,,641/96 quarter beats if appended separately
+review,append_drift,150,,641/96 quarter beats if appended separately
+review,append_drift,151,,641/96 quarter beats if appended separately
+review,append_drift,152,,641/96 quarter beats if appended separately
+review,append_drift,153,,641/96 quarter beats if appended separately
+review,append_drift,154,,641/96 quarter beats if appended separately
+review,append_drift,155,,641/96 quarter beats if appended separately
+review,append_drift,156,,641/96 quarter beats if appended separately
+review,append_drift,157,,641/96 quarter beats if appended separately
+review,append_drift,158,,641/96 quarter beats if appended separately
+review,append_drift,159,,641/96 quarter beats if appended separately
+error,duration_disagreement,160,,"['2', '4']"
+review,append_drift,160,,641/96 quarter beats if appended separately
+review,append_drift,161,,449/96 quarter beats if appended separately
+review,append_drift,162,,449/96 quarter beats if appended separately
+review,append_drift,163,,449/96 quarter beats if appended separately

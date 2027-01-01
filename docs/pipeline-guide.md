@@ -267,14 +267,17 @@ Audiveris log), is a strong candidate for the same treatment. As of
 | sounds-from-the-sea-shore-galop | 2/99 (2%) | escalated and fixed 2027-01-01 (was 32/97, 33%) -- count.py's page-4 defect confirmed and fixed; its page-5 open question resolved: independently vision-recounted the scan, the final system really is 7 measures, not 6, overturning this project's own prior hand-reconstruction; remaining 2 flagged measures are an intentional complementary pickup pair, not errors |
 | zachary-taylors-grand-march-polka | 0/50 (0%) | fully re-transcribed by Astra 2027-01-01 (original OMR-combine attempt had NO content in 8/47 measures and one hand only in another 22, ~64% blanket dropout -- escalated immediately rather than patched) |
 | gramercy-park-polka | 15/48 (31%) | published 2027-01-01 with known issues -- Audiveris logged blanket low-confidence warnings on every system of page 2; a local Astra review fixed one confirmed real bug (a key-signature modulation at measures 12-16 that an earlier combine-script draft had wrongly corrected away) but its other claims (a possible missing measure around measures 12-17, clef errors, disputed ties) could not be independently reproduced (review package pointed at an external link instead of writing findings locally) and were not merged -- see interpretations/gramercy-park-polka/provenance.json and diagnostics/ASTRA_REVIEW.md |
+| mountain-echo-quickstep | 45/163 (28%) | Astra review attempted 2027-01-01 and REJECTED (no reproducible output, central key-signature claim failed scan spot-check) -- shipped as a plain OMR-derived transcription with known issues, not escalated further |
 
 All 8 shipped pieces have now had this review run at least once, and as
 of 2027-01-01 6 of them have had Astra's response independently verified
 and merged; zachary-taylors-grand-march-polka was added already fully
 re-transcribed by Astra at publish time; gramercy-park-polka had ONE of
 Astra's claims independently verified and merged while its other claims
-were declined (see its row above). Keep this table updated as new
-pieces get published.
+were declined (see its row above); mountain-echo-quickstep had its own
+Astra attempt rejected outright after a failed scan spot-check and ships
+as a plain OMR transcription (see its row above). Keep this table
+updated as new pieces get published.
 
 ### What to package for Astra
 

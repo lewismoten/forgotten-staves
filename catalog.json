@@ -148,5 +148,20 @@
     "known_issues": "2027-01-01: the measure-duration-balance check flags 15 of 48 measures (31%), a higher-than-usual fraction, and Audiveris logged blanket low-confidence 'No target duration for measures' warnings on every system of page 2. A local independent AI review (codex exec/Astra) caught and fixed one real mistake (a genuine key-signature modulation at measures 12-16 that an earlier draft had wrongly corrected away), confirmed directly against the scan. Its other claims (a possibly-missing measure around measures 12-17, specific clef errors, several disputed ties) could not be independently verified -- its output package pointed at an external link instead of writing findings locally, so it was declined rather than merged on trust. See provenance.json and diagnostics/ASTRA_REVIEW.md for the full accounting.",
     "player_url": "player/gramercy-park-polka.html",
     "cover_thumbnail": "interpretations/gramercy-park-polka/cover-thumb.jpg"
+  },
+  {
+    "slug": "mountain-echo-quickstep",
+    "title": "Mountain Echo Quickstep",
+    "composer": "J. A. Buxton",
+    "year": 1880,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress — Music for the Nation: American Sheet Music, ca. 1870-1885 (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2023835681-mountain-echo-quickstep",
+    "duration_seconds": 155.5,
+    "description": "A harmonically adventurous 1880 piano quickstep — Introduction, Allegretto (Eb major), a modulating Trio, and a closing section that moves through Ab major and Db major — published by John Church & Co., Cincinnati, with a charming illustrated title vignette of two figures overlooking a mountain valley. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "Audiveris's own log shows blanket 'No target duration for measures' rhythm-confidence warnings on every system of every page -- it never recognized the printed 2/4 time signature anywhere. An independent Astra/codex review was attempted given this pattern but was REJECTED: it could not write any reproducible output into the workspace (only unreachable external links), and its one concrete, checkable claim (that the piece opens in Db major/5 flats) was spot-checked directly against the scan and found wrong (the scan clearly shows 3 flats) -- see provenance.json's external_review_attempt_2027_01_01. The duration-balance check flags 45 of 163 measures (~28%, a notably higher fraction than most already-shipped pieces); the richer score_check.py diagnostic reports 312 key-signature-consistency disagreements (mostly OMR cross-page noise, not 312 individual wrong notes) plus many duration/tie/voice flags, all left unresolved and honestly reported rather than patched over. The Trio section's exact key is unresolved (shipped as E major/4 sharps; Audiveris's own independently-exported parts suggest F# major/6 sharps instead). Treble measure 1 is a confirmed OMR dropout (two real notes visible on the scan, not recognized by Audiveris, and not confidently re-readable at available scan resolution) and currently plays as a rest. The printed 1st/2nd-ending repeat near measure 56-58 is not expanded in the audio.",
+    "player_url": "player/mountain-echo-quickstep.html",
+    "cover_thumbnail": "interpretations/mountain-echo-quickstep/cover-thumb.jpg"
   }
 ]

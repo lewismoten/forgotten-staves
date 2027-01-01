@@ -162,7 +162,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 10. Mountain echo quickstep (1880)
+## 10. Mountain echo quickstep (1880) — ✅ TRANSCRIBED 2027-01-01
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023835681-mountain-echo-quickstep`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023835681-mountain-echo-quickstep
@@ -170,10 +170,11 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 - **Publisher/Year:** Cincinnati, John Church & Co., copyright 1880
 - **PD status:** Unambiguous.
 - **Instrumentation:** Piano solo
-- **Pages:** 6
+- **Pages:** 5 total (1 title page + 4 music pages) — corrected from this entry's original "6" note, which didn't match the actual archive.org item (only 001.jpg-005.jpg exist).
 - **Scan quality:** Very clean — illustrated title vignette (two figures looking at mountains) is crisp, no fading/skew.
 - **Obscurity:** 0 all-time views.
 - **Why interesting:** Attractive period illustration for any companion web-playback page; good engraving quality to test OMR against illustrated (not purely typographic) covers.
+- **Transcription result:** see `interpretations/mountain-echo-quickstep/` — shipped with known issues. Audiveris logged blanket rhythm-confidence failures across every system of every page; an Astra/codex independent review was attempted and rejected after its central claim failed a scan spot-check. Duration-balance check flags 45/163 measures (~28%). Full detail in `provenance.json`.
 
 ---
 
@@ -1055,7 +1056,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 | 7 | Key West march [and] Madge's polka | 1883 | Sep. Winner | loc-american-sheet-mus-2023850520-key-west-march-and-madge-s-polka | 5 | 0 | Piano (orchestra accompaniment reduction) |
 | 8 | River-side schottische | 1870 | Phebe A. Little | loc-american-sheet-mus-2023812784-river-side-schottische | 7 | 3 | Piano solo |
 | 9 | Fame quickstep | 1880 | E. Mack | loc-american-sheet-mus-2023838224-fame-quickstep | 5 | 0 | Piano solo |
-| 10 | Mountain echo quickstep | 1880 | J. A. Buxton | loc-american-sheet-mus-2023835681-mountain-echo-quickstep | 6 | 0 | Piano solo |
+| 10 | Mountain echo quickstep (TRANSCRIBED) | 1880 | J. A. Buxton | loc-american-sheet-mus-2023835681-mountain-echo-quickstep | 5 (4 music pages) | 0 | Piano solo |
 | 11 | Arkansas traveller (Iucho variations) | 1851 | William Iucho | loc-american-sheet-mus-2023803842-arkansas-traveller | 6 | 12 | Piano solo |
 | 12 | Carnival; March brillante | 1884 | Emile De Coen | loc-american-sheet-mus-2023852789-carnival-march-brillante | 7 | 0 | Piano solo |
 | 13 | Light Fantastic Galop | 1870 | Vienna Demorest | loc-american-sheet-mus-2023813620-light-fantastic-galop | 5 | 0 | Piano solo |

@@ -1,0 +1,80 @@
+{
+  "title": "Mountain Echo Quickstep",
+  "composer": "J. A. Buxton",
+  "publisher": "John Church & Co., Cincinnati (also listed: S. Brainard's Sons, Cleveland; Root & Sons Music Co., Chicago; Wm. A. Pond & Co., New York)",
+  "publication_year": 1880,
+  "instrumentation": "piano solo",
+  "form": "Introduction - Allegretto (Quickstep, Eb major) - Trio (sharp key) - reprise (flat keys) - Fine",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023835681-mountain-echo-quickstep",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023835681-mountain-echo-quickstep",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
+    "pages_used": ["002.jpg", "003.jpg", "004.jpg", "005.jpg"],
+    "pages_excluded": [
+      "001.jpg -- title page only (illustrated vignette of two figures looking at mountains, publisher list, copyright stamp). No music. Used instead to generate cover-thumb.jpg."
+    ],
+    "page_scans": "NOT stored in this repo (gitignored, 2.6-3.0MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023835681-mountain-echo-quickstep/003.jpg . A local working copy was kept outside git at interpretations/mountain-echo-quickstep/scans/ while transcribing. Note: the item has only 5 page scans total (001-005), not 6 as originally logged in candidate-pieces.md -- that page-count note has been corrected."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1880,
+    "confirmation": "Printed directly on page 001.jpg (title page): copyright stamp dated 'MAR 25 1880' and 'Copyright 1880 by J. Church & Co.' also printed under the title on page 002.jpg. Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions; see the LOC collection statement.'",
+    "confidence": "high -- both the piece's own printed copyright notice/stamp and the hosting institution's rights statement agree on 1880 publication, decades before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data for this item: 0 all-time views before this transcription.",
+      "IMSLP (no page found for 'Mountain Echo Quickstep' / J. A. Buxton)",
+      "Mutopia Project (no match)",
+      "General web/YouTube search for 'Mountain Echo Quickstep' J.A. Buxton -- no recordings, performances, or modern re-engravings found. Not to be confused with the unrelated, already-logged 'Mountain Echo Galop' (1872, Harry C. Felker, candidate #16 in candidate-pieces.md) -- a different piece, different composer, different year, both independently obscure."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific 1880 piano piece. Negative/absence finding, not a certainty."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- <page.jpg> (all 4 pages together in one batch run)",
+    "output_format": "MusicXML (.mxl), one file per page, saved at interpretations/mountain-echo-quickstep/omr/00{2,3,4,5}.mxl",
+    "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
+    "resize_note": "All 4 scans (4.6-4.7k x 6.0k px, ~28 megapixels) exceed Audiveris's 20-megapixel hard limit and were rejected outright ('Too large image') at native resolution. Resized to ~19.0 megapixels (approx. 83% of native linear dimension) with Pillow/LANCZOS before OMR; these resized working copies are NOT committed (gitignored alongside scans/).",
+    "blanket_warnings": "Audiveris's own per-page log shows 'No target duration for measures ... please check time signatures' on EVERY system of ALL 4 pages (23 systems total), and multiple 'Time inconsistency' warnings per page -- it never once recognized the printed 2/4 time signature anywhere in this piece, and no page's MusicXML export carries a <time> element at all. Per this project's established triage rule (docs/pipeline-guide.md section 5), this blanket failure pattern is the standing signal to escalate for an independent external review rather than hand-patch individual measures -- see external_review_attempt_2027_01_01 below for what was tried.",
+    "key_signature_noise": "Audiveris's own per-part key-signature detections are noisy and frequently self-contradictory within a single page (e.g. page 003 part 0 reports -5, -2, -3, 0, 4, 2 sharps/flats across 6 different measure ranges on one page). Two points directly confirmed against the real scan image by this project (not just inferred from OMR output): page 002 measure 1 = 3 flats (Eb major), and page 005 measure 1 (local) = 4 flats (Ab major). All other key-signature boundaries in the shipped transcription are Audiveris's own best cross-page-agreement reading, NOT independently scan-confirmed -- see known_uncertain_spots below.",
+    "page_005_split_parts": "Page 005 exported 4 parts (2 treble + 2 bass) instead of 2 -- the familiar 'real-content part pair plus a second, mostly-rest dummy part pair' pattern seen on prior pieces (Argus Galop, Devil's Blast Galop). Handled the same way: per-measure role assignment picks whichever candidate has more real (non-rest, non-blob) content."
+  },
+
+  "external_review_attempt_2027_01_01": {
+    "tool": "codex exec (model gpt-6.3-astra), invoked locally per docs/pipeline-guide.md section 5 / the forgotten-staves-astra-review-merge skill, given this piece's blanket Audiveris failure pattern above",
+    "prompt_summary": "Asked Astra to independently determine the real key structure from the scans, restore the dropped measure-1 treble notes, and produce a rebuildable out/ package (corrected MusicXML + MIDI + README + changes.csv + run.py), matching the shape used successfully on Argus/Circus/Climax/Devil's Blast Galop.",
+    "outcome": "REJECTED -- not merged. Two independent problems: (1) Astra reported it could not write to this (read-only-to-it) workspace and could not populate a local out/ directory; its 'deliverables' were links to external chatgpt.com/space pages that are not accessible from this environment, so there was nothing reproducible to rebuild or hash-verify, violating this project's 'never merge on trust' rule before even reaching a content check. (2) Its single concrete, checkable headline claim -- that the piece's opening and closing sections are in Db major (5 flats), not Eb major -- was spot-checked directly against the real scan image (vision, zoomed crop of the measure-1 key signature, see the omr.key_signature_noise note above) and found WRONG: the scan unambiguously shows 3 flat symbols at the very start, not 5. Because the one falsifiable claim failed verification and no other output was reproducible, this review was discarded entirely rather than partially merged. The OMR-derived transcription below is this project's own best-effort reading, not an Astra-reviewed one.",
+    "lesson_for_this_project": "An Astra/codex invocation can itself fail to produce a usable, rebuildable package (sandbox/workspace permission limits meant it could only describe a fix via an unreachable external link, not produce one) -- always confirm real files landed in the expected out/ path before trusting ANY of the review's other claims, even ones that sound confident and specific."
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run",
+    "method": "Combined the 4 per-page MusicXML exports with music21 (ocr/combine-musicxml-mountain-echo-quickstep.py), using the established per-measure treble/bass role assignment by mean pitch (not by Audiveris's self-reported part id/clef) and page005's real-content-vs-dummy-pair disambiguation. Directly vision-inspected the real scan at full zoom for: the opening key/time signature (confirmed 3 flats, 2/4), the page 005 opening key signature (confirmed 4 flats), and the very first measure's content (confirmed Audiveris dropped 2 real treble notes there, leaving only a rest in the OMR export). Attempted and then REJECTED an external Astra/codex review (see external_review_attempt_2027_01_01) after spot-checking its central claim against the scan and finding it wrong. Ran check_measure_durations.py, timing_check.py, and score_check.py; all three are documented honestly below rather than patched over.",
+    "key_and_time_signature": "2/4 throughout (directly confirmed on the scan at page 002's opening, and visually consistent on every following system). Key signature, to the best of this pass's reconstruction: Eb major (3 flats, DIRECTLY CONFIRMED on scan) for measures 1-58 (Introduction + Allegretto quickstep, pages 002-003 up to a 1st/2nd-ending repeat point); a short C major (no sharps/flats) bridge at measure 59; a sharp-key Trio from measure 65 through page 004 (read here as E major/4 sharps -- Audiveris's own two independently-exported page-004 parts instead agree with EACH OTHER on 6 sharps/F# major at that page's start, a genuine unresolved disagreement, see known_uncertain_spots); a C major bridge at measure 86; Ab major (4 flats, DIRECTLY CONFIRMED on scan) from measure 108 (page 005 opening); F major (1 flat) at measure 122; and Db major (5 flats) from measure 135 to the final measure 163. This is a considerably more harmonically adventurous modulation chain than this project's prior galops/quicksteps, and is NOT independently scan-confirmed at every boundary -- only the two points noted as DIRECTLY CONFIRMED above were actually vision-verified against the real page pixels.",
+    "corrections_made": [
+      "Picked, per measure, whichever Audiveris-exported candidate (across however many parts/voices Audiveris split a page into) has total duration closest to 2.0 quarter-lengths (the 2/4 measure), then assigned treble/bass by relative mean pitch -- the same rule established for Chilperic Galop after 'most notes wins' was found to badly backfire on blob/multi-measure-merge exports.",
+      "Replaced any measure whose best-available candidate duration was still wildly over (>=3.5ql, an un-split multi-measure OMR blob) or exactly zero with a plain 2.0ql rest before final write, rather than guess at its content -- consistent with the established pipeline pattern (this also avoids the known MusicXML-reserialization bug where an oversized measure can corrupt its correctly-balanced neighbors).",
+      "Stripped all non-plain barlines (the printed 1st/2nd-ending repeat visible on the scan around combined measures 56-58 did not survive OMR as a matched repeat pair) before MIDI export, to avoid music21's automatic repeat-expansion choking on a badly-formed repeat structure. The repeat is therefore NOT expanded in transcription.mid -- see not_done below."
+    ],
+    "known_uncertain_spots": {
+      "blanket_rhythm_confidence": "Audiveris logged 'No target duration for measures' on every single system of all 4 pages and never recognized the printed 2/4 time signature in any page's own export -- the single biggest honesty flag for this piece. An Astra/codex independent review was attempted specifically because of this and was rejected after failing verification (see external_review_attempt_2027_01_01). No further escalation was performed in this pass.",
+      "duration_balance_check": "check_measure_durations.py flags 28 of 163 treble measures and 28 of 163 bass measures (45 distinct measure numbers total, see duration-check.json) as not summing to 2/4. This is a larger fraction (~28%) than most already-shipped pieces before their own Astra-review fixes (e.g. Argus Galop was 43/111 before review) -- flagged here explicitly as NOT reviewed/fixed by an external pass in this case.",
+      "score_check_diagnostics": "ocr/score_check.py (the richer per-issue-type diagnostic) reports far more issue categories than the duration check alone: 312 key_check disagreements (almost entirely the cross-page/cross-part key-signature noise described in the omr section above, not 312 independent wrong notes), 50 'over' and 6 'short' duration flags, 27 tie_gap and 4 restarted_tie flags, 12 unmatched_start / 16 unmatched_stop (likely slur/tie endpoints Audiveris didn't pair across measures), 38 duration_disagreement rows, and 156 append_drift rows (combine-script measure-renumbering artifacts, not necessarily real musical errors). These numbers are reported honestly and UNREDUCED -- no attempt was made to hand-patch them individually in this pass given the scope of the blanket OMR failure documented above.",
+      "trio_key_disagreement": "The Trio section's exact key (E major/4 sharps, as shipped, vs. F# major/6 sharps, as Audiveris's two independently-exported page-004 parts agree with each other on) was not resolved by direct vision inspection in this pass (limited vision-call budget was spent confirming the two DIRECTLY CONFIRMED points above instead). This is a real, open uncertainty, not a typo.",
+      "measure_1_dropout": "Combined measure 1 (treble) is a confirmed real content gap: the real scan clearly shows two beamed notes in the treble staff's first measure (directly vision-confirmed, cropped at full native resolution), but Audiveris's own OMR export for this measure contains only a fragment of rests (no notes at all) in BOTH staves. The exact pitches were not confidently legible at the available crop resolution to commit to specific notes without risking confidently-wrong data (consistent with the Chilperic Galop precedent for this same situation) -- it currently plays as a plain rest in transcription.mid. This is an honest, known content gap, not a silent omission."
+    },
+    "not_done": [
+      "The printed 1st/2nd-ending repeat visible on the scan (around combined measures 56-58, page 003) is not expanded in transcription.mid -- it did not survive OMR as a matched repeat pair, and rather than guess where it belongs, transcription.mid plays straight through once.",
+      "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
+      "Not every one of the 163 measures was individually hand-verified note-by-note against the scan -- verification effort concentrated on the two key-signature anchor points, the confirmed measure-1 dropout, and running all three automated diagnostics (duration-balance, timing, score_check) honestly rather than selectively.",
+      "An Astra/codex external review was attempted and explicitly rejected after failing its own spot-check (see external_review_attempt_2027_01_01) -- this piece has NOT had the benefit of a successful external review pass that several other shipped pieces in this catalog have had."
+    ]
+  }
+}
