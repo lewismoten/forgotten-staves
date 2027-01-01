@@ -375,6 +375,25 @@
           </articulations>
         </notations>
       </note>
+      <note default-x="137">
+        <chord/>
+        <pitch>
+          <step>C</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-52">down</stem>
+        <staff>1</staff>
+        <beam number="1">end</beam>
+        <notations>
+          <!-- forgotten-staves homr cross-check 2027-01-01: Audiveris dropped
+               this C6 chord tone; scan shows an octave-doubled C5+C6 pair
+               matching the rest of this phrase. See provenance.json
+               omr_cross_check_homr_2027_01_01 -> page_003_m2. -->
+        </notations>
+      </note>
       <backup>
         <duration>24</duration>
       </backup>
@@ -537,6 +556,24 @@
           <articulations>
             <tenuto placement="above" default-y="14"></tenuto>
           </articulations>
+        </notations>
+      </note>
+      <note default-x="58">
+        <chord/>
+        <pitch>
+          <step>G</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-54">down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+        <notations>
+          <!-- forgotten-staves homr cross-check 2027-01-01: Audiveris dropped
+               this G6 chord tone; confirmed on scan (octave-doubled pair).
+               See provenance.json omr_cross_check_homr_2027_01_01 -> page_003_m3. -->
         </notations>
       </note>
       <note default-x="96">
@@ -764,6 +801,26 @@
           </articulations>
         </notations>
       </note>
+      <note default-x="61">
+        <chord/>
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-63">down</stem>
+        <staff>1</staff>
+        <beam number="1">continue</beam>
+        <notations>
+          <!-- forgotten-staves homr cross-check 2027-01-01: Audiveris dropped
+               this D6 chord tone (this is the measure it itself logged a
+               "Time inconsistency" warning for); confirmed octave-doubled
+               pair on scan. See provenance.json
+               omr_cross_check_homr_2027_01_01 -> page_003_m4. -->
+        </notations>
+      </note>
       <note default-x="98">
         <pitch>
           <step>F</step>
@@ -806,6 +863,24 @@
           <articulations>
             <tenuto placement="above" default-y="12"></tenuto>
           </articulations>
+        </notations>
+      </note>
+      <note default-x="135">
+        <chord/>
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>6</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem default-y="-58">down</stem>
+        <staff>1</staff>
+        <beam number="1">end</beam>
+        <notations>
+          <!-- forgotten-staves homr cross-check 2027-01-01: Audiveris dropped
+               this D6 chord tone; confirmed octave-doubled pair on scan.
+               See provenance.json omr_cross_check_homr_2027_01_01 -> page_003_m4. -->
         </notations>
       </note>
       <backup>

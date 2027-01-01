@@ -22,15 +22,15 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P4d594383cb60213e401a198a610cc3b9">
+    <score-part id="P57578ecc1c699949864779f3aeca5317">
       <part-name>Piano (treble)</part-name>
     </score-part>
-    <score-part id="P2f4bce1f179afd3c15026b16753b2e3e">
+    <score-part id="P7e4d35ca72eab983e6e04250be9115e2">
       <part-name>Piano (bass)</part-name>
     </score-part>
   </part-list>
   <!--=========================== Part 1 ===========================-->
-  <part id="P4d594383cb60213e401a198a610cc3b9">
+  <part id="P57578ecc1c699949864779f3aeca5317">
     <!--========================= Measure 1 ==========================-->
     <measure implicit="no" number="1" width="189">
       <print>
@@ -2408,13 +2408,23 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem default-y="-52">down</stem>
+        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
             <tenuto default-y="13" placement="above" />
           </articulations>
         </notations>
+      </note>
+      <note default-x="137">
+        <chord />
+        <pitch>
+          <step>C</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <stem>down</stem>
       </note>
     </measure>
     <!--========================= Measure 27 =========================-->
@@ -2446,13 +2456,23 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem default-y="-54">down</stem>
+        <stem>down</stem>
         <beam number="1">continue</beam>
         <notations>
           <articulations>
             <tenuto default-y="14" placement="above" />
           </articulations>
         </notations>
+      </note>
+      <note default-x="58">
+        <chord />
+        <pitch>
+          <step>G</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <stem>down</stem>
       </note>
       <note default-x="96">
         <pitch>
@@ -2524,7 +2544,7 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem default-y="-63">down</stem>
+        <stem>down</stem>
         <beam number="1">continue</beam>
         <notations>
           <articulations>
@@ -2532,6 +2552,16 @@
             <tenuto default-y="12" placement="above" />
           </articulations>
         </notations>
+      </note>
+      <note default-x="61">
+        <chord />
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <stem>down</stem>
       </note>
       <note default-x="98">
         <pitch>
@@ -2562,13 +2592,23 @@
         </pitch>
         <duration>5040</duration>
         <type>eighth</type>
-        <stem default-y="-58">down</stem>
+        <stem>down</stem>
         <beam number="1">end</beam>
         <notations>
           <articulations>
             <tenuto default-y="12" placement="above" />
           </articulations>
         </notations>
+      </note>
+      <note default-x="135">
+        <chord />
+        <pitch>
+          <step>D</step>
+          <octave>6</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <stem>down</stem>
       </note>
     </measure>
     <!--========================= Measure 29 =========================-->
@@ -9932,7 +9972,7 @@
     </measure>
   </part>
   <!--=========================== Part 2 ===========================-->
-  <part id="P2f4bce1f179afd3c15026b16753b2e3e">
+  <part id="P7e4d35ca72eab983e6e04250be9115e2">
     <!--========================= Measure 1 ==========================-->
     <measure implicit="no" number="1" width="188">
       <print>
