@@ -165,9 +165,28 @@ write anything, they only report.
 
 ## Site-adjacent tooling
 
-- `make_cover_thumbnails.py` (Pillow) -- generates the small,
-  contrast-corrected cover-page thumbnails used on the homepage and each
-  piece's player page (`interpretations/<slug>/cover-thumb.jpg`), trimming
-  the scanner-bed border and autocontrast-stretching faded old paper. See
-  the script's own docstring for why these are a separate, deliberately
-  small derived asset from the full (gitignored) scans.
+- `make_cover_thumbnails.py` (Pillow) -- original, simpler cover-thumbnail
+  generator (single-bbox border trim + autocontrast). Superseded by
+  `clean_cover_thumbnails.py` below for any scan with a black border,
+  adjacent-page sliver, skew, rounded/damaged corners, or an oversized
+  white margin with scanner specks -- kept in the repo for reference/the
+  simplest possible case, but don't reach for it on a new piece.
+- `clean_cover_thumbnails.py` (Pillow + numpy) -- the real cover-thumbnail
+  generator to use (`interpretations/<slug>/cover-thumb.jpg`, same output
+  path/format as the original script). Deskews via a projection-profile
+  angle search, crops out a scanner-bed border AND an adjacent-page
+  sliver/gutter line via a run-length-based page-boundary scan (robust to
+  a single stray bright/dark outlier pixel, unlike a naive single global
+  bbox), denoises scanner specks with a small median filter, crops
+  tightly to the real ink/engraving content (not just the physical page
+  edge -- trims an oversized white margin too), pads (never stretches) to
+  a consistent ~0.773 (US-letter-ish) portrait aspect ratio, then
+  autocontrast-stretches and resizes same as before. Flags (prints, does
+  not silently ship) any piece where it can't find confident bounds or
+  where the deskew search hit its own angle limit (a sign of a likely
+  false positive, not a genuinely crooked page -- it skips rotating in
+  that case rather than shipping a guaranteed-wrong extreme rotation).
+  `--review-dir <dir>` writes a side-by-side before/after PNG per piece
+  for a human to spot-check. See the script's own docstring for the full
+  pipeline order and why these are a separate, deliberately small derived
+  asset from the full (gitignored) scans.
