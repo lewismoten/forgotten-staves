@@ -26,5 +26,19 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "Two key-signature judgment calls were needed where Audiveris's per-page/per-staff exports disagreed or were missing a header (see provenance.json); Audiveris logged its own rhythm-confidence warnings on both pages; pitch content was spot-checked for shape/register/chords on the first system only, not a guaranteed letter-for-letter match; printed D.C. al Fine repeat is not expanded.",
     "player_url": "player/index.html?piece=circus-galop"
+  },
+  {
+    "slug": "climax-galop",
+    "title": "Climax Galop",
+    "composer": "Gaylord B. White",
+    "year": 1881,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress \u2014 Music for the Nation: American Sheet Music, ca. 1870-1885 (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2023839238-climax-galop",
+    "duration_seconds": 257.3,
+    "description": "A showy, modulating 1881 piano galop \u2014 Galop (Eb major with 1st/2nd endings), Trio, D.C. al Coda \u2014 published by Wm. A. Pond & Co., New York. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "Audiveris logged extensive rhythm-confidence warnings on all 4 pages and never recognized a time signature header on any page (2/4 inserted manually, confirmed correct by eye); an automated duration-balance check flags 42 of 119 measures (35%, treble part only) as not summing to their time signature, a real and not-yet-individually-hand-corrected backlog (see duration-check.json / provenance.json); 2 genuine whole-measure dropouts were found via a zero-note-measure scan and fixed directly after checking the real scan; pitch content was spot-checked on the first system only; printed D.C. al Coda repeat is not expanded.",
+    "player_url": "player/index.html?piece=climax-galop"
   }
 ]
