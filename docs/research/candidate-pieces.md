@@ -904,6 +904,137 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
+## 58. Comrades Waltz (1891)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789690-comrades-waltz`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789690-comrades-waltz
+- **Composer:** Felix McGlennon (arr. L. Raymond)
+- **Publisher/Year:** New York, Wm. A. Pond & Co., copyright 1891 (printed on the music page itself)
+- **PD status:** Unambiguous; also independently confirmed in the 1891 Catalog of Copyright Entries.
+- **Instrumentation:** Piano solo, confirmed on p.2.
+- **Pages:** 5 (cover is the "Instrumental Gems" anthology title page, Wm. A. Pond & Co; this scan isolates "Comrades Waltz")
+- **Scan quality:** Clean, legible.
+- **Obscurity:** 0 all-time views. Web search found only catalog/finding-aid records and one MuseScore user-submitted "piano tutorial" of the title (thin modern digital presence -- a synthesized amateur video, not a real recording -- logged honestly per the same precedent as Fly Away Galop, #38).
+- **Why interesting:** Found via the new 1891 year+sheet-music broad-search sweep; a standard Pond anthology piece with solid paper trail.
+
+---
+
+## 59. Nestor March (1891)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790119-nestor-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790119-nestor-march
+- **Composer:** T. H. Rollinson
+- **Publisher/Year:** Boston, Oliver Ditson Company; "Copyright MDCCCXCI by Oliver Ditson Company" printed on the music page itself
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo, confirmed on p.3.
+- **Pages:** 3 (cover is "T.H. Rollinson's Popular Concert Programme," a catalog listing 6 separately-sold titles including Nestor March; this scan isolates just the march)
+- **Scan quality:** Clean, legible.
+- **Obscurity:** 0 all-time views. Web search found only LOC catalog records, no recordings.
+- **Why interesting:** Same composer (T.H. Rollinson) already logged via General Banks' March (#49) -- a second piece by a prolific, still largely-unrecorded period bandmaster/arranger.
+
+---
+
+## 60. Evening Star Polka (1891) -- note: an unrelated, much older same-titled piece also exists
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788927-evening-star-polka`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788927-evening-star-polka
+- **Composer:** J. M. Dungan
+- **Publisher/Year:** LaFayette, IN, The Echo Music Company; "Copyrighted, 1891, by The Echo Music Company" printed on the cover
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo ("for Piano or Cabinet Organ"), confirmed on p.2.
+- **Pages:** 3 (cover + 2 music pages)
+- **Scan quality:** Clean, bold lettering.
+- **Obscurity:** 0 all-time views. Web search found no recordings of this 1891 piece. CAUTION: a different, much older "The evening star polka" by Francis Rziha (Boston: A. and J.P. Ordway, 1848) also exists in LOC's catalog -- do not conflate the two in any future citation.
+- **Why interesting:** Dedicated "To my Friends of the E.S.Q. of 1890-1891"; composer's wife Helen Silcott Dungan was a locally notable hymn-lyric writer, a minor period family-history hook.
+
+---
+
+## 61. Prussian Dress Parade March (1891) -- note: possible composer tie to Circus Galop
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789844-prussian-dress-parade-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789844-prussian-dress-parade-march
+- **Composer/arranger:** Arr. Francis Mueller, Sr.
+- **Publisher/Year:** Chicago, The S. Brainard's Sons Co.; "Copyrighted MDCCCXCI by The S. Brainard's Sons Co." printed on the collection cover
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano/organ teaching piece ("Pupils very first little Pieces for the Piano or Organ"), standard 2-staff notation confirmed on p.3 (the scan's own p.2 is an unrelated publisher advertisement page, not the music).
+- **Pages:** 3 (cover is "Sunbeams for Little Folks," a 9-piece teaching set; this scan isolates piece #7, "Prussian Dress Parade March")
+- **Scan quality:** Clean, legible.
+- **Obscurity:** 0 all-time views. Web search found only LOC/PICRYL catalog listings, no recordings.
+- **Why interesting / caution:** Arranger credited as "Francis Mueller, Sr." -- the same surname as Francis Mueller, composer of Circus Galop (already transcribed, Forgotten Staves' 2nd piece). Not confirmed whether this is the same person (possibly father/son, given the "Sr." suffix here and none on the Circus Galop credit), but worth a footnote for anyone researching attribution.
+
+---
+
+## 62. Gen. Sherman's Funeral March (Basler, 1891) -- note: two other same-titled 1891 pieces also exist, see #63
+
+- **Archive.org ID:** `loc-civil-war-sheet-mu-2023782022-general-sherman-s-funeral-march`
+- **URL:** https://archive.org/details/loc-civil-war-sheet-mu-2023782022-general-sherman-s-funeral-march
+- **Composer:** Horace R. Basler
+- **Publisher/Year:** Pittsburgh, PA, self-published by H. R. Basler; "Copyright, 1891, by H. R. Basler" printed on the music page, plus a contemporaneous "COPYRIGHT APR[...] 1891" office stamp on the cover
+- **PD status:** Unambiguous, two independent on-scan confirmations.
+- **Instrumentation:** Piano solo ("Tempo di Marcia Funebra," pedal markings throughout), confirmed.
+- **Pages:** 4
+- **Scan quality:** Clean; cover is a lithograph portrait of Gen. William T. Sherman.
+- **Obscurity:** 0 all-time views. Web search found only a 1905 newspaper account of an unspecified "Gen. Sherman's Funeral March" being played at an unrelated funeral procession -- no modern recording of this specific Basler edition found anywhere.
+- **Why interesting / caution:** At least THREE different, unrelated 1891 pieces share near-identical titles: this Basler edition, a Bennett edition (White-Smith Music Publishing Co, logged separately as #63), and Susan McFarland Parkhurst/"Mrs. Parkhurst Duer"'s "General Sherman's Funeral March" (Brooklyn: Alphonzo Smith, 1891 -- hosted on IMSLP with a PD tag, no recording found there either). Do not conflate any of the three in future citation.
+
+---
+
+## 63. Gen. Sherman's Funeral March (Bennett, 1891) -- caution: weaker on-scan date legibility, see #62 for the same-title trap
+
+- **Archive.org ID:** `loc-civil-war-sheet-mu-2023782023-gen-sherman-s-funeral-march`
+- **URL:** https://archive.org/details/loc-civil-war-sheet-mu-2023782023-gen-sherman-s-funeral-march
+- **Composer:** H. J. Bennett
+- **Publisher/Year:** Boston, White-Smith Music Publishing Co.; cover carries a copyright-office stamp whose year is partially worn/torn ("COPYRIGHT APR[...] 1891" -- the exact day is illegible on this specific copy, but "1891" itself is legible). LOC's own independent catalog record (item 2023782023) confirms "Date: 1891," White-Smith Music Publishing Co. as publisher.
+- **PD status:** Unambiguous (1891 is confirmed by two sources -- the partial on-scan stamp plus LOC's independent catalog record -- though the on-scan evidence alone is weaker/less legible than most entries in this document; flagged explicitly per the same precedent as Sparkle Schottische, #37, and Zeta Psi Galop, #36).
+- **Instrumentation:** Piano solo ("For Pianofurte"), standard 2-staff notation confirmed on p.3.
+- **Pages:** 4
+- **Scan quality:** Clean; cover is an eagle/flag/Sherman-portrait illustration, distinct from the Basler edition's plain photographic-portrait cover.
+- **Obscurity:** 0 all-time views. Web search found no recordings of this Bennett edition specifically (search results instead surfaced the unrelated Basler and Parkhurst/Duer pieces -- see #62's caution note).
+- **Why interesting:** A genuinely different musical setting of the same real-world historical event (Sherman's February 1891 death and funeral) from a different publisher than #62 -- an interesting companion-piece pairing if the project ever wants to present both side by side.
+
+---
+
+## 64. Mazurka, Op. 58 (1891, "Poland," No. 4 from "Dances of the Nations")
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790629-mazurka-op-58`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790629-mazurka-op-58
+- **Composer:** Franz Wald
+- **Publisher/Year:** Cincinnati, The John Church Co.; "Copyright, 1891, by The John Church Co." printed directly on the music's own title page (p.3)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo, confirmed throughout (standard 2-staff notation, "Tempo di Mazurka").
+- **Pages:** 13 (cover is "Dances of the Nations," a 10-piece collection of national-dance "characteristic pieces for the Piano" by Franz Wald -- Waltz/Czárdás/Polka/Mazurka/Gavotte/Moresca/Passamezzo-Saltarello/Jig/Contra Dance/Reel; this scan isolates the Mazurka, labeled "Dances of the Nations. No.4")
+- **Scan quality:** Clean, ornate cover engraving.
+- **Obscurity:** 0 all-time views. Web search found no recordings of this specific piece (only unrelated Chopin/Szymanowska/Scharwenka mazurka discography).
+- **Why interesting:** Part of a didactic "national dance" anthology (each piece subtitled with its supposed country of origin) -- an unusual conceptual framing distinct from the single-dance anthologies already logged (Fame Quickstep, Soldier's Life March, etc.).
+
+---
+
+## 65. Alma Schottische Militaire (1891) -- note: cover also lists 5 separate editions
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790659-alma-schottische-militaire`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790659-alma-schottische-militaire
+- **Composer:** Charles A. Ware
+- **Publisher/Year:** Philadelphia, Chas. F. Escher, Jr.; "Copyright 1891 by Chas. F. Escher Jr." printed on the cover
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo -- the cover advertises 5 separate editions for sale (Piano / Violin & Piano / Small Orchestra / Large Orchestra / Violin, Piano & Cornet), but the scanned music page itself (p.3) is plain 2-staff piano notation only, confirming this specific scan is the piano-solo edition. Same "multi-edition cover, verify which copy this actually is" pattern as The Waterloo Polka, #34.
+- **Pages:** 6
+- **Scan quality:** Clean, ornate Art Nouveau title lettering, dedicated "To Miss Helen Dorothy Tighe."
+- **Obscurity:** 0 all-time views. Web search found no recordings or discussion.
+- **Why interesting:** A schottische broadens the genre mix alongside River-side Schottische (#8) and Sparkle Schottische (#37); the multi-edition cover is a useful second teaching example of the solo-vs-combo verification case.
+
+---
+
+## Caution case: Menuet Lyrique, Op. 37 No. 1 (Noskowski, 1891) -- rejected: real modern recording exists
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789874-menuet-lyrique-op-37-no-2`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789874-menuet-lyrique-op-37-no-2
+- **Composer:** Zygmunt (Sigismond) Noskowski, Op. 37 ("Contes, Cinq Morceaux de Genre")
+- **PD status:** Confirmed PD -- "Copyright by G. Schirmer, New York, 1891" printed on the collection's own cover (Breslau: Julius Hainauer / New York: G. Schirmer dual imprint).
+- **Instrumentation:** Piano solo, confirmed.
+- **Why rejected:** Despite clean PD and instrumentation, Presto Music lists a real commercial recording, "Zygmunt Noskowski -- Piano Works 1," including a track titled "Menuet lyrique" (7:50) -- this fails the project's core premise that nobody alive has heard the piece. NOTE: IMSLP's own work list numbers this piece "No. 1," not "No. 2" as archive.org's title field has it -- an archive.org cataloging error worth flagging if this identifier ever resurfaces.
+
+---
+
 ## Candidate considered and rejected
 
 **Arion's carnival march (1888)** — `loc-american-sheet-mus-2025702122-arion-s-carnival-march` (https://archive.org/details/loc-american-sheet-mus-2025702122-arion-s-carnival-march). Despite the perfect-sounding title, this was **dropped** after inspection: page 1 is a "Banjorine: Banjo, Mandolin, Guitar and Piano" publisher's catalog cover (Fairbanks & Cole) that merely *lists* "Arion's Carnival March" among dozens of banjo/guitar/piano-combo arrangements available for purchase — it is not the piece's own title page, and the genre/instrumentation (banjo ensemble, not solo piano) is a mismatch for the project. Page 2 of the scan is also a near-blank sheet showing only ink bleed-through from the facing page — a real scan-quality problem. Flagging this rather than silently omitting it, since it surfaced repeatedly in searches for "carnival march."
@@ -971,12 +1102,26 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 | 55 | Favorite Mazourka | 1890 | J. N. Miller | loc-historic-sheet-mus-2023789785-favorite-mazurka | 6 | 0 | Piano solo |
 | 56 | Parade March of the 22nd Regiment N.Y.S.M. (flag: orig. 1862, reissued 1890) | 1862 | F. B. Helmsmuller | loc-civil-war-sheet-mu-2023782189-parade-march-of-the-22nd-regiment-n-y-s | 6 | 0 | Piano solo |
 | 57 | Dulcimer Mazurka | 1890 | Theodore Moelling | loc-historic-sheet-mus-2023789816-dulcimer-mazurka | 4 | 0 | Piano solo |
+| 58 | Comrades Waltz | 1891 | Felix McGlennon (arr. L. Raymond) | loc-historic-sheet-mus-2023789690-comrades-waltz | 5 | 0 | Piano solo |
+| 59 | Nestor March | 1891 | T. H. Rollinson | loc-historic-sheet-mus-2023790119-nestor-march | 3 | 0 | Piano solo |
+| 60 | Evening Star Polka (flag: unrelated 1848 same-titled piece exists) | 1891 | J. M. Dungan | loc-historic-sheet-mus-2023788927-evening-star-polka | 3 | 0 | Piano solo |
+| 61 | Prussian Dress Parade March (flag: possible Circus Galop composer tie) | 1891 | arr. Francis Mueller, Sr. | loc-historic-sheet-mus-2023789844-prussian-dress-parade-march | 3 | 0 | Piano solo |
+| 62 | Gen. Sherman's Funeral March (Basler) (flag: 3 same-titled 1891 pieces exist) | 1891 | Horace R. Basler | loc-civil-war-sheet-mu-2023782022-general-sherman-s-funeral-march | 4 | 0 | Piano solo |
+| 63 | Gen. Sherman's Funeral March (Bennett) (flag: weaker on-scan date legibility) | 1891 | H. J. Bennett | loc-civil-war-sheet-mu-2023782023-gen-sherman-s-funeral-march | 4 | 0 | Piano solo |
+| 64 | Mazurka, Op. 58 ("Poland") | 1891 | Franz Wald | loc-historic-sheet-mus-2023790629-mazurka-op-58 | 13 | 0 | Piano solo |
+| 65 | Alma Schottische Militaire (flag: cover lists 5 editions) | 1891 | Charles A. Ware | loc-historic-sheet-mus-2023790659-alma-schottische-militaire | 6 | 0 | Piano solo |
 
-**57 verified candidates** (plus Arion's Carnival March, The Target Galop, and Crown of Roses Waltz rejected/flagged as caution cases, and 30+ further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1852-1888 systematic year-by-year sweep plus the 1889-1890 "year + sheet music" broad-search sweep).
+**65 verified candidates** (plus Arion's Carnival March, The Target Galop, Crown of Roses Waltz, and Menuet Lyrique Op.37 No.1 rejected/flagged as caution cases, and 40+ further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, recording-exists, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1852-1891 systematic sweep).
 
 ### 2027-01-01 addition (#39-57): "year + sheet music" broad-search sweep, 1889-1890 complete
 
 Per Lewis's instruction, items #39-57 come from a NEW search technique: querying archive.org directly for `<year> sheet music` (via `archive.org/advancedsearch.php`) rather than restricting to the `hessel-digital-library` collection alone. This surfaces items across ALL of archive.org's collections that carry a given year, including new collection prefixes not seen in the earlier sweep (`loc-civil-war-sheet-mu-*`, `loc-baseball-sheet-mus-*`, `musihas-*`/`musbaseball-*` internal page-naming). 1889 and 1890 are now fully swept with every instrumental-sounding hit opened and vision-checked (both candidates and rejects logged in `search-log.csv`); 1891 onward (through the ~1923-1928 safely-PD range) remains to be swept in future passes. Two items found via this sweep turned out to be mis-dated by archive.org's own year field once the scan itself was read (Our Governor's March is really 1900, not 1890) -- a reminder that this project's "check the scan, not the metadata" rule applies just as much to the new search technique as to the old collection-based one.
+
+### 2027-01-01 addition (#58-65): 1891 fully swept; 1892-1928 surveyed but not yet opened
+
+Continuing the same `advancedsearch.php?q=<year>+sheet+music` technique into 1891 onward. **1891 is now fully swept**: every `loc-*`-prefixed item whose own `year` field equals 1891 and whose title matched an instrumental-genre keyword (march/galop/polka/schottische/waltz/quickstep/mazurka/gavotte/menuet/caprice/etc., excluding obvious vocal-song titles) was opened and vision-checked on both cover and at least one music page (14 items opened total: 8 promoted as #58-65, 1 rejected for having a real modern commercial recording, 2 rejected for instrumentation/content mismatch, and 2 flagged as caution/not-promoted pending disambiguation from same-titled pieces with confirmed modern recordings -- all 14 logged in `search-log.csv`). This pass also surfaced a THIRD "confirm no existing recording" catch beyond the project's usual PD/instrumentation traps: Noskowski's "Menuet Lyrique" is cleanly PD and piano-solo, but a real Presto Music commercial recording exists, so it was rejected purely on the "nobody alive has heard this" criterion -- the first time this specific rejection reason has been needed in this document.
+
+**1892 through 1928 were surveyed (archive.org queried, candidate lists generated and saved) but NOT yet opened/vision-checked** -- this is the single largest remaining gap for a future pass. A quick broad query per year (`<year> sheet music`, filtered to `loc-*`-prefixed items with a matching `year` field and an instrumental-genre title) found a rapidly thinning supply of LOC-collection hits as the years advance past 1899 (roughly 14-27 raw hits/year through the 1890s, dropping to single digits by the early 1900s and near-zero by the early 1920s) -- the `loc-historic-sheet-mus-*`/`loc-civil-war-sheet-mu-*` collections that have supplied nearly every candidate in this document so far appear to taper off after about 1900-1910, meaning later years will likely need to lean on other archive.org collection prefixes (`hdl-levy-*` Levy Sheet Music Collection, `driscoll_*`, `SM0*`, `b10*`/`b103*` internal catalog IDs, etc.) not yet vetted for this project's proven cover+page-image access pattern. A full run of the 1848 gap-check requested in this task's scope was not reached this pass -- see the final summary for the complete list of what remains.
 
 ### 2027-01-01 addition (#28-38): 1852-1868 sweep, Hessel Digital Library collection
 
