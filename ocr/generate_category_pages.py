@@ -422,6 +422,7 @@ def generate():
   <ul class="cat-index-list">
     {''.join(index_items)}
   </ul>
+  <p><a href="local-connections.html">Warren County / Front Royal local connections</a> — pieces with a verified real-world tie to this project's own home area (coming soon: no pieces transcribed yet).</p>
 """
     with open(os.path.join(OUT_DIR, "index.html"), "w", encoding="utf-8") as f:
         f.write(page_html(
