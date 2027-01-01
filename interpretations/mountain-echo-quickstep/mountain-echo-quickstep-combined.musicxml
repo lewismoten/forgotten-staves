@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE score-partwise  PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
 <score-partwise version="4.0">
-  <work>
-    <work-title>Mountain Echo Quickstep</work-title>
-  </work>
   <movement-title>Mountain Echo Quickstep</movement-title>
   <identification>
     <creator type="composer">J. A. Buxton</creator>
@@ -22,15 +19,15 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P04c122938514c7713692528c17793258">
+    <score-part id="Peadc8689a1755fdb3b50ef3653c04f41">
       <part-name>Piano (treble)</part-name>
     </score-part>
-    <score-part id="Pe4f2c289cf10cd499090e6dab980c5c7">
+    <score-part id="P2e476eef7303439ea1ba660aa4549288">
       <part-name>Piano (bass)</part-name>
     </score-part>
   </part-list>
   <!--=========================== Part 1 ===========================-->
-  <part id="P04c122938514c7713692528c17793258">
+  <part id="Peadc8689a1755fdb3b50ef3653c04f41">
     <!--========================= Measure 1 ==========================-->
     <measure implicit="no" number="1">
       <attributes>
@@ -57,8 +54,22 @@
         <sound tempo="120" />
       </direction>
       <note>
-        <rest measure="yes" />
-        <duration>20160</duration>
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <accidental>flat</accidental>
       </note>
     </measure>
     <!--========================= Measure 2 ==========================-->
@@ -587,15 +598,12 @@
     </measure>
     <!--========================= Measure 10 =========================-->
     <measure implicit="no" number="10" width="205">
-      <print>
-        <staff-layout />
-      </print>
+      <print />
       <attributes>
         <clef>
           <sign>F</sign>
           <line>4</line>
         </clef>
-        <staff-details print-object="yes" />
       </attributes>
       <note print-object="no" print-spacing="yes">
         <rest />
@@ -1328,15 +1336,12 @@
     </measure>
     <!--========================= Measure 17 =========================-->
     <measure implicit="no" number="17" width="200">
-      <print>
-        <staff-layout />
-      </print>
+      <print />
       <attributes>
         <clef>
           <sign>G</sign>
           <line>2</line>
         </clef>
-        <staff-details print-object="yes" />
       </attributes>
       <note default-x="79">
         <pitch>
@@ -1902,12 +1907,7 @@
     </measure>
     <!--========================= Measure 24 =========================-->
     <measure implicit="no" number="24" width="208">
-      <print>
-        <staff-layout />
-      </print>
-      <attributes>
-        <staff-details print-object="yes" />
-      </attributes>
+      <print />
       <note default-x="78">
         <pitch>
           <step>E</step>
@@ -2631,12 +2631,7 @@
     </measure>
     <!--========================= Measure 31 =========================-->
     <measure implicit="no" number="31" width="201">
-      <print>
-        <staff-layout />
-      </print>
-      <attributes>
-        <staff-details print-object="yes" />
-      </attributes>
+      <print />
       <note default-x="78">
         <pitch>
           <step>C</step>
@@ -3513,15 +3508,12 @@
     </measure>
     <!--========================= Measure 38 =========================-->
     <measure implicit="no" number="38" width="203">
-      <print>
-        <staff-layout />
-      </print>
+      <print />
       <attributes>
         <clef>
           <sign>G</sign>
           <line>2</line>
         </clef>
-        <staff-details print-object="yes" />
       </attributes>
       <note default-x="84">
         <pitch>
@@ -4051,12 +4043,7 @@
     </measure>
     <!--========================= Measure 45 =========================-->
     <measure implicit="no" number="45" width="202">
-      <print>
-        <staff-layout />
-      </print>
-      <attributes>
-        <staff-details print-object="yes" />
-      </attributes>
+      <print />
       <note default-x="84">
         <pitch>
           <step>B</step>
@@ -4497,12 +4484,10 @@
     </measure>
     <!--========================= Measure 51 =========================-->
     <measure implicit="no" number="51" width="212">
-      <print>
-        <staff-layout />
-      </print>
-      <attributes>
-        <staff-details print-object="yes" />
-      </attributes>
+      <print />
+      <barline location="left">
+        <repeat direction="forward" />
+      </barline>
       <note default-x="88">
         <pitch>
           <step>F</step>
@@ -4807,7 +4792,7 @@
     <!--========================= Measure 55 =========================-->
     <measure implicit="no" number="55" width="132">
       <barline location="left">
-        <bar-style>regular</bar-style>
+        <ending number="1" type="start" />
       </barline>
       <note default-x="15">
         <pitch>
@@ -5040,11 +5025,15 @@
         </notations>
       </note>
       <barline location="right">
-        <bar-style>light-heavy</bar-style>
+        <ending number="1" type="stop" />
+        <repeat direction="backward" />
       </barline>
     </measure>
     <!--========================= Measure 57 =========================-->
     <measure implicit="no" number="57" width="126">
+      <barline location="left">
+        <ending number="2" type="start" />
+      </barline>
       <note default-x="18">
         <pitch>
           <step>F</step>
@@ -5357,19 +5346,16 @@
         <type>eighth</type>
       </note>
       <barline location="right">
-        <bar-style>light-heavy</bar-style>
+        <ending number="2" type="stop" />
       </barline>
     </measure>
     <!--========================= Measure 59 =========================-->
     <measure implicit="no" number="59" width="258">
-      <print>
-        <staff-layout />
-      </print>
+      <print />
       <attributes>
         <key>
           <fifths>0</fifths>
         </key>
-        <staff-details print-object="yes" />
       </attributes>
       <direction placement="below">
         <direction-type>
@@ -5485,7 +5471,6 @@
         <tie type="stop" />
         <type>quarter</type>
         <stem default-y="-53">down</stem>
-        <beam number="1">end</beam>
         <notations>
           <tied type="stop" />
           <articulations>
@@ -5880,9 +5865,7 @@
     </measure>
     <!--========================= Measure 65 =========================-->
     <measure implicit="no" number="65" width="201">
-      <print>
-        <staff-layout />
-      </print>
+      <print />
       <attributes>
         <key>
           <fifths>4</fifths>
@@ -5891,7 +5874,6 @@
           <sign>F</sign>
           <line>4</line>
         </clef>
-        <staff-details print-object="yes" />
       </attributes>
       <note print-object="no" print-spacing="yes">
         <rest />
@@ -6341,15 +6323,12 @@
     </measure>
     <!--========================= Measure 72 =========================-->
     <measure implicit="no" number="72" width="203">
-      <print>
-        <staff-layout />
-      </print>
+      <print />
       <attributes>
         <clef>
           <sign>G</sign>
           <line>2</line>
         </clef>
-        <staff-details print-object="yes" />
       </attributes>
       <note default-x="65">
         <rest>
@@ -6738,15 +6717,12 @@
     </measure>
     <!--========================= Measure 79 =========================-->
     <measure implicit="no" number="79" width="214">
-      <print>
-        <staff-layout />
-      </print>
+      <print />
       <attributes>
         <clef>
           <sign>G</sign>
           <line>2</line>
         </clef>
-        <staff-details print-object="yes" />
       </attributes>
       <note default-x="88">
         <pitch>
@@ -7251,12 +7227,7 @@
     </measure>
     <!--========================= Measure 86 =========================-->
     <measure implicit="no" number="86" width="212">
-      <print>
-        <staff-layout />
-      </print>
-      <attributes>
-        <staff-details print-object="yes" />
-      </attributes>
+      <print />
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-77" relative-x="-16">
@@ -7544,20 +7515,19 @@
         <duration>315</duration>
         <type>128th</type>
       </note>
-      <note default-x="73">
-        <rest />
-        <duration>5040</duration>
-        <type>eighth</type>
-      </note>
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-74" relative-x="-17">
             <f />
           </dynamics>
         </direction-type>
-        <offset sound="yes">-5040</offset>
         <sound dynamics="88" />
       </direction>
+      <note default-x="73">
+        <rest />
+        <duration>5040</duration>
+        <type>eighth</type>
+      </note>
       <note default-x="92">
         <pitch>
           <step>F</step>
@@ -7704,12 +7674,7 @@
     </measure>
     <!--========================= Measure 93 =========================-->
     <measure implicit="no" number="93" width="203">
-      <print>
-        <staff-layout />
-      </print>
-      <attributes>
-        <staff-details print-object="yes" />
-      </attributes>
+      <print />
       <note default-x="80">
         <pitch>
           <step>B</step>
@@ -8058,14 +8023,11 @@
     </measure>
     <!--======================== Measure 100 =========================-->
     <measure implicit="no" number="100" width="190">
-      <print>
-        <staff-layout />
-      </print>
+      <print />
       <attributes>
         <key>
           <fifths>0</fifths>
         </key>
-        <staff-details print-object="yes" />
       </attributes>
       <note default-x="42">
         <rest>
@@ -8431,12 +8393,7 @@
     </measure>
     <!--======================== Measure 108 =========================-->
     <measure implicit="no" number="108" width="201">
-      <print>
-        <staff-layout />
-      </print>
-      <attributes>
-        <staff-details print-object="yes" />
-      </attributes>
+      <print />
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-80" relative-x="-8">
@@ -9034,12 +8991,7 @@
     </measure>
     <!--======================== Measure 115 =========================-->
     <measure implicit="no" number="115" width="196">
-      <print>
-        <staff-layout />
-      </print>
-      <attributes>
-        <staff-details print-object="yes" />
-      </attributes>
+      <print />
       <note default-x="78">
         <pitch>
           <step>F</step>
@@ -9582,9 +9534,7 @@
     </measure>
     <!--======================== Measure 122 =========================-->
     <measure implicit="no" number="122" width="210">
-      <print>
-        <staff-layout />
-      </print>
+      <print />
       <attributes>
         <key>
           <fifths>-4</fifths>
@@ -9593,7 +9543,6 @@
           <sign>G</sign>
           <line>2</line>
         </clef>
-        <staff-details print-object="yes" />
       </attributes>
       <note default-x="81">
         <pitch>
@@ -9922,9 +9871,6 @@
         </time-modification>
         <stem>down</stem>
         <beam number="1">continue</beam>
-        <notations>
-          <tuplet number="1" type="stop" />
-        </notations>
       </note>
       <note default-x="82">
         <chord />
@@ -10063,12 +10009,7 @@
     </measure>
     <!--======================== Measure 129 =========================-->
     <measure implicit="no" number="129" width="206">
-      <print>
-        <staff-layout />
-      </print>
-      <attributes>
-        <staff-details print-object="yes" />
-      </attributes>
+      <print />
       <note default-x="80">
         <pitch>
           <step>B</step>
@@ -10433,14 +10374,11 @@
     </measure>
     <!--======================== Measure 136 =========================-->
     <measure implicit="no" number="136" width="202">
-      <print>
-        <staff-layout />
-      </print>
+      <print />
       <attributes>
         <key>
           <fifths>-1</fifths>
         </key>
-        <staff-details print-object="yes" />
       </attributes>
       <direction placement="below">
         <direction-type>
@@ -11071,12 +11009,7 @@
     </measure>
     <!--======================== Measure 143 =========================-->
     <measure implicit="no" number="143" width="213">
-      <print>
-        <staff-layout />
-      </print>
-      <attributes>
-        <staff-details print-object="yes" />
-      </attributes>
+      <print />
       <note default-x="82">
         <pitch>
           <step>B</step>
@@ -11446,14 +11379,11 @@
     </measure>
     <!--======================== Measure 149 =========================-->
     <measure implicit="no" number="149" width="212">
-      <print>
-        <staff-layout />
-      </print>
+      <print />
       <attributes>
         <key>
           <fifths>-5</fifths>
         </key>
-        <staff-details print-object="yes" />
       </attributes>
       <note default-x="82">
         <pitch>
@@ -11836,12 +11766,7 @@
     </measure>
     <!--======================== Measure 155 =========================-->
     <measure implicit="no" number="155" width="232">
-      <print>
-        <staff-layout />
-      </print>
-      <attributes>
-        <staff-details print-object="yes" />
-      </attributes>
+      <print />
       <note default-x="103">
         <pitch>
           <step>D</step>
@@ -12214,7 +12139,7 @@
     </measure>
   </part>
   <!--=========================== Part 2 ===========================-->
-  <part id="Pe4f2c289cf10cd499090e6dab980c5c7">
+  <part id="P2e476eef7303439ea1ba660aa4549288">
     <!--========================= Measure 1 ==========================-->
     <measure implicit="no" number="1">
       <attributes>
@@ -17389,6 +17314,9 @@
       <attributes>
         <staff-details print-object="yes" />
       </attributes>
+      <barline location="left">
+        <repeat direction="forward" />
+      </barline>
       <note default-x="88">
         <pitch>
           <step>G</step>
@@ -17785,7 +17713,7 @@
     <!--========================= Measure 55 =========================-->
     <measure implicit="no" number="55" width="132">
       <barline location="left">
-        <bar-style>regular</bar-style>
+        <ending number="1" type="start" />
       </barline>
       <note default-x="15">
         <pitch>
@@ -17913,11 +17841,15 @@
         <type>quarter</type>
       </note>
       <barline location="right">
-        <bar-style>light-heavy</bar-style>
+        <ending number="1" type="stop" />
+        <repeat direction="backward" />
       </barline>
     </measure>
     <!--========================= Measure 57 =========================-->
     <measure implicit="no" number="57" width="126">
+      <barline location="left">
+        <ending number="2" type="start" />
+      </barline>
       <note default-x="17">
         <pitch>
           <step>D</step>
@@ -18073,7 +18005,7 @@
         <type>eighth</type>
       </note>
       <barline location="right">
-        <bar-style>light-heavy</bar-style>
+        <ending number="2" type="stop" />
       </barline>
     </measure>
     <!--========================= Measure 59 =========================-->
@@ -21289,7 +21221,6 @@
         <type>quarter</type>
         <dot />
         <stem default-y="-90">down</stem>
-        <beam number="1">continue</beam>
         <notations>
           <articulations>
             <staccato default-y="23" placement="above" />
@@ -26484,7 +26415,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <stem default-y="-90">down</stem>
-        <beam number="1">continue</beam>
         <notations>
           <articulations>
             <tenuto default-y="22" placement="above" />
