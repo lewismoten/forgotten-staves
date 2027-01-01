@@ -1,0 +1,118 @@
+2027-01-01 06:15:29,689 INFO [002]                 Book.java:562  | 1 sheet in /home/ai/dev/forgotten-staves/interpretations/devils-blast-galop/scans/002.jpg
+2027-01-01 06:15:29,846 INFO []                 Book.java:2531 | Stored /book.xml
+2027-01-01 06:15:29,847 INFO []                 Book.java:2491 | Book stored as omr/002.omr
+2027-01-01 06:15:29,849 INFO []                 Book.java:1933 | Book reaching PAGE on sheets:[#1]
+2027-01-01 06:15:29,850 INFO [002]       StepMonitoring.java:98   | LOAD
+2027-01-01 06:15:29,961 INFO [002]            SheetStub.java:1268 | Loaded image #1 3797x5002 from /home/ai/dev/forgotten-staves/interpretations/devils-blast-galop/scans/002.jpg
+2027-01-01 06:15:29,964 INFO [002]       StepMonitoring.java:98   | BINARY
+2027-01-01 06:15:31,677 INFO [002]       StepMonitoring.java:98   | SCALE
+2027-01-01 06:15:31,718 INFO [002]         ScaleBuilder.java:241  | Beam  guessed height: 12 -- 0.50 of 25 interline
+2027-01-01 06:15:31,723 INFO [002]         ScaleBuilder.java:264  | Beam measured height: 10 -- 0.12 of [8..25] range at 285% of needed quorum
+2027-01-01 06:15:31,724 INFO [002]            ScaleStep.java:65   | Scale{ interline(24,25,26) line(4,6,8) beam(10)}
+2027-01-01 06:15:31,725 INFO [002]       StepMonitoring.java:98   | GRID
+2027-01-01 06:15:35,093 INFO [002]       LinesRetriever.java:1500 | Global slope: 0.00905
+2027-01-01 06:15:35,168 INFO [002]    ClustersRetriever.java:328  | Retrieved raw line clusters: 8 of sizes [5] with interline(24,25,26)
+2027-01-01 06:15:36,240 INFO [002]            PeakGraph.java:310  | Systems: #1[1, 2] #2[3, 4] #3[5, 6] #4[7, 8]
+2027-01-01 06:15:39,002 INFO [002]        SystemManager.java:134  | Indentation detected for system #1
+2027-01-01 06:15:39,002 INFO [002]        SystemManager.java:779  | 1 part along 4 systems
+2027-01-01 06:15:39,003 INFO [002]                 Book.java:545  | Created scores: [{Score 1}]
+2027-01-01 06:15:39,003 INFO [002]       StepMonitoring.java:98   | HEADERS
+2027-01-01 06:15:39,443 INFO [002]      BasicClassifier.java:277  | Classifier loaded XML norms.
+2027-01-01 06:15:39,452 INFO [002]   AbstractClassifier.java:396  | Classifier data loaded from default uri jar:file:/opt/audiveris/lib/app/audiveris.jar!/res/basic-classifier.zip
+2027-01-01 06:15:40,936 INFO [002]       StepMonitoring.java:98   | STEM_SEEDS
+2027-01-01 06:15:41,084 INFO [002]           StemScaler.java:143  | No stem peak found, computing defaults
+2027-01-01 06:15:41,085 INFO [002]        StemSeedsStep.java:86   | stem(6 max:8)
+2027-01-01 06:15:41,336 INFO [002]       StepMonitoring.java:98   | BEAMS
+2027-01-01 06:15:50,852 INFO [002]       StepMonitoring.java:98   | LEDGERS
+2027-01-01 06:15:53,033 INFO [002]       StepMonitoring.java:98   | HEADS
+2027-01-01 06:16:00,426 INFO [002]        HeadSeedTally.java:235  | Scale information: HeadSeeds{NOTEHEAD_BLACK[L:-2.3,R:-1.8]}
+2027-01-01 06:16:00,426 INFO [002]       StepMonitoring.java:98   | STEMS
+2027-01-01 06:16:03,290 INFO [002]       StepMonitoring.java:98   | REDUCTION
+2027-01-01 06:16:03,403 INFO [002]        ReductionStep.java:105  | Stems free length median value: 59 pixels, 2.4 interlines
+2027-01-01 06:16:03,411 INFO [002]       StepMonitoring.java:98   | CUE_BEAMS
+2027-01-01 06:16:03,411 INFO [002]         CueBeamsStep.java:81   | Step CUE_BEAMS is skipped because small heads switch is off
+2027-01-01 06:16:03,412 INFO [002]       StepMonitoring.java:98   | TEXTS
+2027-01-01 06:16:03,659 WARN [002]         TesseractOCR.java:335  | The collection of supported languages is empty
+2027-01-01 06:16:03,659 INFO [002]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2027-01-01 06:16:03,667 INFO [002]       StepMonitoring.java:98   | MEASURES
+2027-01-01 06:16:03,685 INFO [002]                 Page.java:307  | 20 raw measures: [5 in system#1, 5 in system#2, 5 in system#3, 5 in system#4]
+2027-01-01 06:16:03,686 INFO [002]       StepMonitoring.java:98   | CHORDS
+2027-01-01 06:16:03,706 INFO [002]       StepMonitoring.java:98   | CURVES
+2027-01-01 06:16:10,094 INFO [002]         SlursBuilder.java:240  | Slurs: 6
+2027-01-01 06:16:11,558 INFO [002]      SegmentsBuilder.java:155  | Segments: 12
+2027-01-01 06:16:11,624 INFO [002]       StepMonitoring.java:98   | SYMBOLS
+2027-01-01 06:16:19,700 INFO [002]       StepMonitoring.java:98   | LINKS
+2027-01-01 06:16:19,757 INFO [002]       StepMonitoring.java:98   | RHYTHMS
+2027-01-01 06:16:19,777 INFO [002]                Voice.java:257  | Measure{#1} Voice{#1 excess:1/8} too long
+2027-01-01 06:16:19,778 INFO [002]          StackRhythm.java:224  | S1 MeasureStack#1 no correct rhythm
+2027-01-01 06:16:19,779 INFO [002]                Voice.java:257  | Measure{#2} Voice{#2 excess:1/8} too long
+2027-01-01 06:16:19,779 INFO [002]          StackRhythm.java:224  | S1 MeasureStack#2 no correct rhythm
+2027-01-01 06:16:19,781 INFO [002]        MeasureRhythm.java:1045 | Measure{#5} No timeOffset for HeadChordInter#8790{(0.639/0.639) staff:2 slot#2 dur:1/4}
+2027-01-01 06:16:19,781 INFO [002]   AbstractChordInter.java:627  | Measure{#5} No timeOffset for HeadChordInter#8790{(0.639/0.639) staff:2 slot#2 dur:1/4}
+2027-01-01 06:16:19,782 INFO [002]          StackRhythm.java:224  | S1 MeasureStack#5 no correct rhythm
+2027-01-01 06:16:19,786 INFO [002]        MeasureRhythm.java:1045 | Measure{#6} No timeOffset for HeadChordInter#8805{(0.902/0.902) staff:4 slot#4 dur:1/6}
+2027-01-01 06:16:19,786 INFO [002]                Voice.java:257  | Measure{#6} Voice{#1 excess:1/12} too long
+2027-01-01 06:16:19,786 INFO [002]                Voice.java:257  | Measure{#6} Voice{#2 excess:1/6} too long
+2027-01-01 06:16:19,786 INFO [002]          StackRhythm.java:224  | S2 MeasureStack#6 no correct rhythm
+2027-01-01 06:16:19,790 INFO [002]        MeasureRhythm.java:1045 | Measure{#7} No timeOffset for HeadChordInter#8808{(0.881/0.881) staff:4 slot#3 dur:1/4}
+2027-01-01 06:16:19,790 INFO [002]   AbstractChordInter.java:627  | Measure{#7} No timeOffset for HeadChordInter#8808{(0.881/0.881) staff:4 slot#3 dur:1/4}
+2027-01-01 06:16:19,791 INFO [002]        MeasureRhythm.java:1045 | Measure{#7} No timeOffset for HeadChordInter#8797{(0.862/0.862) staff:3 slot#4 dur:1/4}
+2027-01-01 06:16:19,791 INFO [002]        MeasureRhythm.java:1045 | Measure{#7} No timeOffset for HeadChordInter#8796{(0.863/0.863) staff:3 slot#4 dur:1/4}
+2027-01-01 06:16:19,792 INFO [002]          StackRhythm.java:224  | S2 MeasureStack#7 no correct rhythm
+2027-01-01 06:16:19,795 INFO [002]        MeasureRhythm.java:1045 | Measure{#8} No timeOffset for HeadChordInter#8799{(0.819/0.819) staff:3 slot#3 dur:1/4}
+2027-01-01 06:16:19,796 INFO [002]        MeasureRhythm.java:1045 | Measure{#8} No timeOffset for HeadChordInter#8813{(0.795/0.795) staff:4 slot#3 dur:1/4}
+2027-01-01 06:16:19,796 INFO [002]   AbstractChordInter.java:627  | Measure{#8} No timeOffset for HeadChordInter#8799{(0.819/0.819) staff:3 slot#3 dur:1/4}
+2027-01-01 06:16:19,796 INFO [002]   AbstractChordInter.java:627  | Measure{#8} No timeOffset for HeadChordInter#8813{(0.795/0.795) staff:4 slot#3 dur:1/4}
+2027-01-01 06:16:19,796 INFO [002]          StackRhythm.java:224  | S2 MeasureStack#8 no correct rhythm
+2027-01-01 06:16:19,798 INFO [002]        MeasureRhythm.java:1045 | Measure{#10} No timeOffset for HeadChordInter#8801{(0.825/0.825) staff:3 slot#3 dur:1/4}
+2027-01-01 06:16:19,798 INFO [002]        MeasureRhythm.java:1045 | Measure{#10} No timeOffset for HeadChordInter#8817{(0.761/0.761) staff:4 slot#3 dur:1/4}
+2027-01-01 06:16:19,799 INFO [002]   AbstractChordInter.java:627  | Measure{#10} No timeOffset for HeadChordInter#8801{(0.825/0.825) staff:3 slot#3 dur:1/4}
+2027-01-01 06:16:19,799 INFO [002]   AbstractChordInter.java:627  | Measure{#10} No timeOffset for HeadChordInter#8817{(0.761/0.761) staff:4 slot#3 dur:1/4}
+2027-01-01 06:16:19,799 INFO [002]          StackRhythm.java:224  | S2 MeasureStack#10 no correct rhythm
+2027-01-01 06:16:19,801 INFO [002]        MeasureRhythm.java:1045 | Measure{#11} No timeOffset for HeadChordInter#8825{(0.710/0.710) staff:6 slot#2 dur:1/4}
+2027-01-01 06:16:19,801 INFO [002]   AbstractChordInter.java:627  | Measure{#11} No timeOffset for HeadChordInter#8825{(0.710/0.710) staff:6 slot#2 dur:1/4}
+2027-01-01 06:16:19,801 INFO [002]        MeasureRhythm.java:1045 | Measure{#11} No timeOffset for HeadChordInter#8818{(0.811/0.811) staff:5 slot#3 dur:1/4}
+2027-01-01 06:16:19,802 INFO [002]        MeasureRhythm.java:1045 | Measure{#11} No timeOffset for HeadChordInter#8827{(0.907/0.907) staff:6 slot#3 dur:1/4}
+2027-01-01 06:16:19,802 INFO [002]   AbstractChordInter.java:627  | Measure{#11} No timeOffset for HeadChordInter#8826{(0.825/0.825) staff:6 slot#3 dur:1/4}
+2027-01-01 06:16:19,802 INFO [002]   AbstractChordInter.java:627  | Measure{#11} No timeOffset for HeadChordInter#8818{(0.811/0.811) staff:5 slot#3 dur:1/4}
+2027-01-01 06:16:19,802 INFO [002]   AbstractChordInter.java:627  | Measure{#11} No timeOffset for HeadChordInter#8827{(0.907/0.907) staff:6 slot#3 dur:1/4}
+2027-01-01 06:16:19,804 INFO [002]   AbstractChordInter.java:627  | Measure{#11} No timeOffset for HeadChordInter#8828{(0.527/0.527) staff:6 slot#4 dur:1/4}
+2027-01-01 06:16:19,805 INFO [002]   AbstractChordInter.java:627  | Measure{#11} No timeOffset for HeadChordInter#8818{(0.811/0.811) staff:5 slot#3 dur:1/4}
+2027-01-01 06:16:19,806 INFO [002]   AbstractChordInter.java:627  | Measure{#11} No timeOffset for HeadChordInter#8827{(0.907/0.907) staff:6 slot#3 dur:1/4}
+2027-01-01 06:16:19,807 INFO [002]          StackRhythm.java:224  | S3 MeasureStack#11 no correct rhythm
+2027-01-01 06:16:19,810 INFO [002]        MeasureRhythm.java:1045 | Measure{#12} No timeOffset for HeadChordInter#8822{(0.853/0.853) staff:5 slot#3 dur:1/4}
+2027-01-01 06:16:19,810 INFO [002]        MeasureRhythm.java:1045 | Measure{#12} No timeOffset for HeadChordInter#8833{(0.752/0.752) staff:6 slot#3 dur:1/8}
+2027-01-01 06:16:19,810 INFO [002]   AbstractChordInter.java:627  | Measure{#12} No timeOffset for HeadChordInter#8822{(0.853/0.853) staff:5 slot#3 dur:1/4}
+2027-01-01 06:16:19,810 INFO [002]   AbstractChordInter.java:627  | Measure{#12} No timeOffset for HeadChordInter#8833{(0.752/0.752) staff:6 slot#3 dur:1/8}
+2027-01-01 06:16:19,811 INFO [002]          StackRhythm.java:224  | S3 MeasureStack#12 no correct rhythm
+2027-01-01 06:16:19,812 INFO [002]        MeasureRhythm.java:1045 | Measure{#13} No timeOffset for HeadChordInter#8838{(0.752/0.752) staff:6 slot#2 dur:1/4}
+2027-01-01 06:16:19,812 INFO [002]   AbstractChordInter.java:627  | Measure{#13} No timeOffset for HeadChordInter#8838{(0.752/0.752) staff:6 slot#2 dur:1/4}
+2027-01-01 06:16:19,812 INFO [002]   AbstractChordInter.java:627  | Measure{#13} No timeOffset for HeadChordInter#8839{(0.857/0.857) staff:6 slot#3 dur:1/4}
+2027-01-01 06:16:19,813 INFO [002]          StackRhythm.java:224  | S3 MeasureStack#13 no correct rhythm
+2027-01-01 06:16:19,813 INFO [002]        MeasureRhythm.java:1045 | Measure{#14} No timeOffset for HeadChordInter#8842{(0.800/0.800) staff:6 slot#2 dur:1/4}
+2027-01-01 06:16:19,813 INFO [002]          StackRhythm.java:224  | S3 MeasureStack#14 no correct rhythm
+2027-01-01 06:16:19,814 INFO [002]        MeasureRhythm.java:1045 | Measure{#15} No timeOffset for HeadChordInter#8843{(0.917/0.917) staff:6 slot#2 dur:1/4}
+2027-01-01 06:16:19,814 INFO [002]   AbstractChordInter.java:627  | Measure{#15} No timeOffset for HeadChordInter#8843{(0.917/0.917) staff:6 slot#2 dur:1/4}
+2027-01-01 06:16:19,814 INFO [002]          StackRhythm.java:224  | S3 MeasureStack#15 no correct rhythm
+2027-01-01 06:16:19,816 INFO [002]        MeasureRhythm.java:1045 | Measure{#17} No timeOffset for HeadChordInter#8848{(0.839/0.839) staff:7 slot#3 dur:1/4}
+2027-01-01 06:16:19,816 INFO [002]        MeasureRhythm.java:1045 | Measure{#17} No timeOffset for HeadChordInter#8852{(0.710/0.710) staff:8 slot#3 dur:1/2}
+2027-01-01 06:16:19,816 INFO [002]   AbstractChordInter.java:627  | Measure{#17} No timeOffset for HeadChordInter#8848{(0.839/0.839) staff:7 slot#3 dur:1/4}
+2027-01-01 06:16:19,816 INFO [002]   AbstractChordInter.java:627  | Measure{#17} No timeOffset for HeadChordInter#8852{(0.710/0.710) staff:8 slot#3 dur:1/2}
+2027-01-01 06:16:19,817 INFO [002]          StackRhythm.java:224  | S4 MeasureStack#17 no correct rhythm
+2027-01-01 06:16:19,820 INFO [002]       StepMonitoring.java:98   | PAGE
+2027-01-01 06:16:19,823 INFO [002]                Voice.java:257  | Measure{#1} Voice{#1 excess:1/8} too long
+2027-01-01 06:16:19,823 INFO [002]                Voice.java:257  | Measure{#2} Voice{#2 excess:1/8} too long
+2027-01-01 06:16:19,824 INFO [002]                Voice.java:257  | Measure{#6} Voice{#1 excess:1/12} too long
+2027-01-01 06:16:19,824 INFO [002]                Voice.java:257  | Measure{#6} Voice{#2 excess:1/6} too long
+2027-01-01 06:16:19,825 INFO [002]                 Book.java:2550 | Book{002} storing
+2027-01-01 06:16:19,935 INFO [002]                 Book.java:2531 | Stored /book.xml
+2027-01-01 06:16:20,117 INFO [002]           DataHolder.java:348  | Stored /sheet#1/BINARY.png
+2027-01-01 06:16:20,964 INFO [002]                Sheet.java:1562 | Stored /sheet#1/sheet#1.xml
+2027-01-01 06:16:20,965 INFO [002]                 Book.java:2491 | Book stored as omr/002.omr
+2027-01-01 06:16:20,966 INFO [002]            SheetStub.java:1644 | Disposed sheet
+2027-01-01 06:16:21,053 INFO [002]                 Book.java:2018 | End of Stub#1 memory: 30,427,728
+2027-01-01 06:16:21,053 INFO [002]                 Book.java:2025 | Book processed.
+2027-01-01 06:16:23,445 INFO [002]            SheetStub.java:995  | Loaded /sheet#1/sheet#1.xml
+2027-01-01 06:16:23,843 INFO [002]      PartwiseBuilder.java:2661 | Exporting sheet(s): [#1]
+2027-01-01 06:16:23,938 INFO [002]        ScoreExporter.java:164  | Score 002 exported to omr/002.mxl
+2027-01-01 06:16:24,032 INFO [002]                Score.java:181  | Closing {Score 1}

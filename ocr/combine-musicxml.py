@@ -57,11 +57,24 @@ KEY_SHARPS = 1  # G major / one sharp, confirmed by direct visual inspection
 
 def clean_measure(measure, new_number):
     """Deep-copy a measure, renumber it, and strip layout/print clutter
-    that doesn't matter once everything is re-engraved by a new renderer."""
+    that doesn't matter once everything is re-engraved by a new renderer.
+
+    Also strips any mid-piece Clef element. This piece's source scan never
+    changes clef after the opening (treble stays treble, bass stays bass,
+    confirmed by direct vision inspection of every page) -- any Clef object
+    found inside a measure other than measure 1 is a real Audiveris
+    mis-segmentation artifact (confirmed 2027-01-01: the treble part's
+    measure 9 carried a spurious bass Clef, rendering as the top staff
+    flipping to a bass clef mid-system -- not in the original engraving).
+    The correct clef for each part is inserted explicitly, once, at
+    measure 1 by the caller; any other Clef element here would only ever
+    be wrong, so it is dropped rather than trusted."""
     m = copy.deepcopy(measure)
     m.number = new_number
-    for el in list(m.getElementsByClass("PageLayout")) + list(
-        m.getElementsByClass("SystemLayout")
+    for el in (
+        list(m.getElementsByClass("PageLayout"))
+        + list(m.getElementsByClass("SystemLayout"))
+        + list(m.getElementsByClass("Clef"))
     ):
         m.remove(el)
     return m
@@ -104,6 +117,43 @@ def load_introduction_treble_bass():
 
     voice_treble, voice_bass = (voice_a, voice_b) if is_treble(voice_a) else (voice_b, voice_a)
 
+    # Which of P1-Staff1/P1-Staff2 is really the treble line for measures
+    # 7-12 cannot be assumed from the part name/position OR from Audiveris's
+    # own clef label (confirmed 2027-01-01: P1-Staff1 declares a clef CHANGE
+    # from Treble at measure 1 -- the fabricated-rest half -- to Bass at
+    # measure 7, where its real content begins; P1-Staff2 claims BassClef
+    # throughout too, even though its actual note content for measures 7-12
+    # sits in a normal mid-treble register, B3-D4. Both parts' self-reported
+    # clefs say "bass" for this passage, which cannot both be right --
+    # Audiveris's own clef tagging is simply unreliable here. The combined
+    # score previously trusted "Staff1 = treble" by naming convention and
+    # produced nonsense: measures 8-12 of the nominal treble part rendered
+    # as B2-F#2, two octaves below any plausible melody line. Comparing the
+    # two parts' actual average note register for this specific measure
+    # range -- not any label -- correctly separates them: whichever part
+    # sits higher is the real treble line.
+    def avg_midi_pitch(p, lo, hi):
+        pitches = []
+        for m in p.getElementsByClass("Measure"):
+            if not (lo <= m.number <= hi):
+                continue
+            for n in m.flatten().notesAndRests:
+                if n.isChord:
+                    pitches.extend(pp.midi for pp in n.pitches)
+                elif n.isNote:
+                    pitches.append(n.pitch.midi)
+        return sum(pitches) / len(pitches) if pitches else None
+
+    p1s1_avg = avg_midi_pitch(p1_staff1, 7, 12)
+    p1s2_avg = avg_midi_pitch(p1_staff2, 7, 12)
+    assert p1s1_avg is not None and p1s2_avg is not None and p1s1_avg != p1s2_avg, (
+        f"could not separate P1-Staff1/P1-Staff2 by register at measures "
+        f"7-12 (got {p1s1_avg!r}, {p1s2_avg!r}) -- needs a manual scan check"
+    )
+    p1_treble, p1_bass = (
+        (p1_staff1, p1_staff2) if p1s1_avg > p1s2_avg else (p1_staff2, p1_staff1)
+    )
+
     # Sanity-check the fabricated-rest-padding hypothesis before trusting it.
     for p, rng in [
         (voice_treble, range(7, 13)),
@@ -119,8 +169,8 @@ def load_introduction_treble_bass():
                     "but it has real notes -- re-check the split-part hypothesis"
                 )
 
-    treble_measures = take_measures(voice_treble, 1, 6) + take_measures(p1_staff1, 7, 12)
-    bass_measures = take_measures(voice_bass, 1, 6) + take_measures(p1_staff2, 7, 12)
+    treble_measures = take_measures(voice_treble, 1, 6) + take_measures(p1_treble, 7, 12)
+    bass_measures = take_measures(voice_bass, 1, 6) + take_measures(p1_bass, 7, 12)
     assert len(treble_measures) == 12 and len(bass_measures) == 12
     return treble_measures, bass_measures
 
@@ -204,9 +254,22 @@ def main():
     score.write("musicxml", fp=OUT_MUSICXML)
     print(f"Wrote {OUT_MUSICXML}")
 
-    midi_stream = score.flatten()
-    score.write("midi", fp=OUT_MIDI)
-    print(f"Wrote {OUT_MIDI}")
+    # The MIDI audio must actually play the repeated section twice. music21's
+    # plain score.write("midi") does NOT expand <repeat> barlines on its own
+    # -- it only renders the literal once-through sequence of measures, even
+    # though the repeat marks are present in the MusicXML and OSMD renders
+    # them visually. Confirmed 2027-01-01 via direct inspection: measures
+    # 30-37 carry real forward/backward repeat barlines that were silently
+    # not being honored in transcription.mid. Fix: expand repeats into a
+    # separate physically-duplicated-measures copy for the MIDI render only
+    # -- the visual MusicXML keeps the original single-pass-with-repeat-
+    # barline form, since OSMD already draws repeat signs correctly and
+    # doubling the rendered measures would be visually wrong.
+    midi_score = score.expandRepeats()
+    midi_score.write("midi", fp=OUT_MIDI)
+    print(f"Wrote {OUT_MIDI} (repeats expanded: "
+          f"{len(list(score.parts[0].getElementsByClass('Measure')))} -> "
+          f"{len(list(midi_score.parts[0].getElementsByClass('Measure')))} measures)")
 
     # Verify the fix: first note-on should be at or near t=0, not ~6 measures in.
     verify(score)

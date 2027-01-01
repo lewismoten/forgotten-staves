@@ -55,7 +55,7 @@
       "No pitch-level hand-corrections were made in this pass beyond the above. The MIDI file is therefore Audiveris's own pitch/rhythm reading, reviewed at a structural level but not independently re-transcribed note-by-note."
     ],
     "not_done": [
-      "The final page ends 'Galop D.C.' (Da Capo - repeat the Galop section from the beginning). This transcription plays through once, start to finish, in the order the pages appear; it does NOT expand the Da Capo repeat. A musically complete performance would replay the Galop section after reaching this marking.",
+      "The final page ends 'Galop D.C.' (Da Capo - repeat the Galop section from the beginning). This transcription plays through once, start to finish, in the order the pages appear; it does NOT expand the Da Capo repeat -- D.C./D.S. jumps are a different MusicXML construct (a text direction, not a <repeat> barline) and are NOT handled by the simple-repeat fix in clef_and_repeat_fix_2027_01_01 below. A musically complete performance would still replay the Galop section after reaching this marking, which this transcription does not do.",
       "No independent cross-check against a second OMR tool or a human transcription from scratch was performed."
     ],
     "known_defect_confirmed_2027_01_01": {
@@ -169,5 +169,21 @@
     "notes.md": "Prose version of this provenance record plus anything about the piece itself."
   },
 
-  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (Ethelbert Baron, 1874) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, any corrections above) are original work by this project, released MIT."
+  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (Ethelbert Baron, 1874) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, any corrections above) are original work by this project, released MIT.",
+
+  "clef_and_repeat_fix_2027_01_01": {
+    "reported_by": "Lewis, directly observing the live player: 'the clefs at the top and bottom of rows 3 and 4... at the end of the 2nd line, the top staff changed the clef' and 'sheet music is not obeying the double thick bar with a colon before it to repeat from the starting bar.'",
+    "clef_bug": {
+      "root_cause": "NOT a cosmetic duplicate-clef-symbol issue. Audiveris's own per-page export for the Introduction's second half (measures 7-12, sourced from its own 'P1-Staff1'/'P1-Staff2' parts) is internally self-contradictory: P1-Staff1 declares a clef CHANGE from Treble (at measure 1, the fabricated-rest half) to Bass (at measure 7, where its real content starts); P1-Staff2 claims Bass throughout too. Both cannot be bass. ocr/combine-musicxml.py previously trusted the part NAME ('Staff1 = treble') rather than either clef label or actual note content, which rendered measures 8-12 of the nominal treble part at B2-F#2 -- two octaves below any plausible melody -- while the real mid-register content (B3-D4) sat unused in the part labeled 'bass'.",
+      "fix": "Replaced the naming-convention assumption with a register check: compare each part's average MIDI pitch over measures 7-12 directly and assign treble/bass by whichever is actually higher, since Audiveris's own clef labels for this specific pair were shown to be unreliable (both said 'bass'). Also hardened clean_measure() to strip any stray Clef element found past measure 1 of either combined part, since direct vision inspection of every page of the scan confirms the real engraving never changes clef after the opening -- any Clef element elsewhere is an Audiveris artifact, not a real notation feature.",
+      "verification": "Confirmed via music21 pitch dump before/after (measure 9 treble: A2+C3 garbage -> C4/plausible B3-D4 register) and visually in a local browser render compared against interpretations/argus-galop/scans/002.jpg's actual second system -- no more ledger-line stacking, no more mid-system clef glyph.",
+      "still_open": "The SAME category of Audiveris clef-confusion bug is already flagged, unresolved, on page 005 (see human_review.vision_verified_findings, the 'page_005, second system' entry above) -- a real printed clef change mid-system there was confirmed but the exact replacement pitches were not independently re-derived with enough confidence to safely rewrite in that earlier pass. This fix did not touch page 005; that passage may still sound/look wrong."
+    },
+    "repeat_bug": {
+      "root_cause": "The combined MusicXML correctly carries real <repeat direction=\"forward\"/> (measure 30) and <repeat direction=\"backward\"/> (measure 37) barlines -- OSMD renders the repeat signs correctly -- but music21's plain score.write(\"midi\") does not expand repeat barlines on its own, so transcription.mid was silently playing straight through without looping back, even though the notation correctly showed a repeat.",
+      "fix": "ocr/combine-musicxml.py now calls score.expandRepeats() to build a separate, physically-duplicated-measures copy specifically for the MIDI render (110 -> 118 measures); the visual MusicXML keeps the original single-pass-with-repeat-barline form so OSMD's rendering is unaffected.",
+      "still_open": "The player's on-screen cursor highlight is driven by elapsed wall-clock time against a fixed tempo, not the actual (now longer) MIDI timeline, so during the repeated passage the visual cursor will not loop back to re-highlight measures 30-37 -- it will just reach the end of the displayed score slightly before the audio finishes the second pass, then sit there. The AUDIO now correctly repeats; the VISUAL cursor does not yet follow it. Flagged for a follow-up, not silently left broken.",
+      "unrelated_still_open": "The final-page 'Galop D.C.' (Da Capo) marking is a different mechanism (a text direction, not a repeat barline) and is still not expanded -- see human_review.not_done above."
+    }
+  }
 }

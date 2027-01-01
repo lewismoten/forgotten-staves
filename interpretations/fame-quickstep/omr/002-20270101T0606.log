@@ -1,0 +1,63 @@
+2027-01-01 06:06:37,803 INFO [002]                 Book.java:562  | 1 sheet in /home/ai/dev/forgotten-staves/interpretations/fame-quickstep/scans/002.jpg
+2027-01-01 06:06:37,952 INFO []                 Book.java:2531 | Stored /book.xml
+2027-01-01 06:06:37,953 INFO []                 Book.java:2491 | Book stored as omr/002.omr
+2027-01-01 06:06:37,955 INFO []                 Book.java:1933 | Book reaching PAGE on sheets:[#1]
+2027-01-01 06:06:37,956 INFO [002]       StepMonitoring.java:98   | LOAD
+2027-01-01 06:06:38,060 INFO [002]            SheetStub.java:1268 | Loaded image #1 3844x4942 from /home/ai/dev/forgotten-staves/interpretations/fame-quickstep/scans/002.jpg
+2027-01-01 06:06:38,063 INFO [002]       StepMonitoring.java:98   | BINARY
+2027-01-01 06:06:39,159 INFO [002]       StepMonitoring.java:98   | SCALE
+2027-01-01 06:06:39,178 INFO [002]         ScaleBuilder.java:241  | Beam  guessed height: 12 -- 0.50 of 25 interline
+2027-01-01 06:06:39,179 INFO [002]         ScaleBuilder.java:264  | Beam measured height: 24 -- 0.94 of [8..25] range at 294% of needed quorum
+2027-01-01 06:06:39,179 INFO [002]            ScaleStep.java:65   | Scale{ interline(24,25,27) line(4,6,8) beam(24)}
+2027-01-01 06:06:39,179 INFO [002]       StepMonitoring.java:98   | GRID
+2027-01-01 06:06:40,019 INFO [002]       LinesRetriever.java:1500 | Global slope: -0.00313
+2027-01-01 06:06:40,059 INFO [002]    ClustersRetriever.java:328  | Retrieved raw line clusters: 8 of sizes [5] with interline(24,25,27)
+2027-01-01 06:06:40,530 INFO [002]            PeakGraph.java:310  | Systems: #1[1, 2] #2[3, 4] #3[5, 6] #4[7, 8]
+2027-01-01 06:06:41,483 INFO [002]        SystemManager.java:134  | Indentation detected for system #1
+2027-01-01 06:06:41,483 INFO [002]        SystemManager.java:779  | 1 part along 4 systems
+2027-01-01 06:06:41,484 INFO [002]                 Book.java:545  | Created scores: [{Score 1}]
+2027-01-01 06:06:41,484 INFO [002]       StepMonitoring.java:98   | HEADERS
+2027-01-01 06:06:41,754 INFO []      BasicClassifier.java:277  | Classifier loaded XML norms.
+2027-01-01 06:06:41,758 INFO []   AbstractClassifier.java:396  | Classifier data loaded from default uri jar:file:/opt/audiveris/lib/app/audiveris.jar!/res/basic-classifier.zip
+2027-01-01 06:06:42,462 WARN [002]          ClefBuilder.java:658  | Staff#4 no recognized header clef.
+2027-01-01 06:06:42,490 WARN [002]          ClefBuilder.java:658  | Staff#5 no recognized header clef.
+2027-01-01 06:06:42,601 INFO [002]       StepMonitoring.java:98   | STEM_SEEDS
+2027-01-01 06:06:42,780 INFO [002]        StemSeedsStep.java:86   | stem(6 max:7)
+2027-01-01 06:06:42,855 INFO [002]       StepMonitoring.java:98   | BEAMS
+2027-01-01 06:07:12,912 INFO [002]       StepMonitoring.java:98   | LEDGERS
+2027-01-01 06:07:13,382 INFO [002]       StepMonitoring.java:98   | HEADS
+2027-01-01 06:07:21,366 INFO [002]        HeadSeedTally.java:235  | Scale information: HeadSeeds{NOTEHEAD_VOID[L:0.4] NOTEHEAD_BLACK[L:0.1,R:-0.6]}
+2027-01-01 06:07:21,368 INFO [002]       StepMonitoring.java:98   | STEMS
+2027-01-01 06:07:22,594 INFO [002]           BeamLinker.java:1729 | Not linking shorter BeamInter#977{(0.347/0.605) BEAM}
+2027-01-01 06:07:22,994 INFO [002]       StepMonitoring.java:98   | REDUCTION
+2027-01-01 06:07:23,192 INFO [002]        ReductionStep.java:105  | Stems free length median value: 85 pixels, 3.4 interlines
+2027-01-01 06:07:23,202 INFO [002]       StepMonitoring.java:98   | CUE_BEAMS
+2027-01-01 06:07:23,203 INFO [002]         CueBeamsStep.java:81   | Step CUE_BEAMS is skipped because small heads switch is off
+2027-01-01 06:07:23,204 INFO [002]       StepMonitoring.java:98   | TEXTS
+2027-01-01 06:07:23,628 WARN [002]         TesseractOCR.java:335  | The collection of supported languages is empty
+2027-01-01 06:07:23,628 INFO [002]              OcrUtil.java:106  | Missing support for 'eng' language(s)
+2027-01-01 06:07:23,639 INFO [002]       StepMonitoring.java:98   | MEASURES
+2027-01-01 06:07:23,649 INFO [002]                 Page.java:307  | 16 raw measures: [4 in system#1, 4 in system#2, 4 in system#3, 4 in system#4]
+2027-01-01 06:07:23,649 INFO [002]       StepMonitoring.java:98   | CHORDS
+2027-01-01 06:07:23,669 INFO [002]       StepMonitoring.java:98   | CURVES
+2027-01-01 06:07:29,832 INFO [002]         SlursBuilder.java:240  | Slurs: 3
+2027-01-01 06:07:29,870 INFO [002]      SegmentsBuilder.java:155  | Segments: 8
+2027-01-01 06:07:29,874 INFO [002]       StepMonitoring.java:98   | SYMBOLS
+2027-01-01 06:07:35,539 INFO [002]       StepMonitoring.java:98   | LINKS
+2027-01-01 06:07:35,630 INFO [002]       StepMonitoring.java:98   | RHYTHMS
+2027-01-01 06:07:35,718 INFO [002]                Voice.java:257  | Measure{#15} Voice{#7 excess:1/24} too long
+2027-01-01 06:07:35,728 INFO [002]          StackRhythm.java:224  | S4 MeasureStack#15 no correct rhythm
+2027-01-01 06:07:35,731 INFO [002]       StepMonitoring.java:98   | PAGE
+2027-01-01 06:07:35,743 INFO [002]                Voice.java:257  | Measure{#15} Voice{#7 excess:1/24} too long
+2027-01-01 06:07:35,744 INFO [002]                 Book.java:2550 | Book{002} storing
+2027-01-01 06:07:36,136 INFO [002]                 Book.java:2531 | Stored /book.xml
+2027-01-01 06:07:36,713 INFO [002]           DataHolder.java:348  | Stored /sheet#1/BINARY.png
+2027-01-01 06:07:38,394 INFO [002]                Sheet.java:1562 | Stored /sheet#1/sheet#1.xml
+2027-01-01 06:07:38,394 INFO [002]                 Book.java:2491 | Book stored as omr/002.omr
+2027-01-01 06:07:38,398 INFO [002]            SheetStub.java:1644 | Disposed sheet
+2027-01-01 06:07:38,550 INFO [002]                 Book.java:2018 | End of Stub#1 memory: 31,344,984
+2027-01-01 06:07:38,551 INFO [002]                 Book.java:2025 | Book processed.
+2027-01-01 06:07:39,953 INFO [002]            SheetStub.java:995  | Loaded /sheet#1/sheet#1.xml
+2027-01-01 06:07:40,584 INFO [002]      PartwiseBuilder.java:2661 | Exporting sheet(s): [#1]
+2027-01-01 06:07:40,679 INFO [002]        ScoreExporter.java:164  | Score 002 exported to omr/002.mxl
+2027-01-01 06:07:40,758 INFO [002]                Score.java:181  | Closing {Score 1}
