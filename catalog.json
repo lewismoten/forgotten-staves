@@ -88,5 +88,20 @@
     "known_issues": "The scan is visibly aged/faded and needed contrast correction before OMR; the final 6 measures were hand-reconstructed directly from the scan image because Audiveris's own output for that passage merged both hands into one mis-registered staff; a printed 1st/2nd-ending repeat on page 4 was not captured cleanly (forward-repeat barline found, no matching backward repeat) and is not performed; an automated duration-balance check flags 32 of 97 measures as not summing to their time signature, cross-confirmed by a second independent stdlib-only checker (no coverage gaps found); a zero-note-measure scan flagged 7 candidate measures, only 1 of which was individually re-verified against the scan (confirmed a real printed rest, not a dropout). See provenance.json for full detail.",
     "player_url": "player/sounds-from-the-sea-shore-galop.html",
     "cover_thumbnail": "interpretations/sounds-from-the-sea-shore-galop/cover-thumb.jpg"
+  },
+  {
+    "slug": "chilperic-galop",
+    "title": "Chilperic Galop",
+    "composer": "Chas. D. Blake",
+    "year": 1881,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress — Music for the Nation: American Sheet Music, ca. 1870-1885 (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2023839953-chilperic-galop",
+    "duration_seconds": 80.2,
+    "description": "A piano galop arranged from Herve's 1868 opera-bouffe 'Chilperic' — Introduction, Galop (Eb major), Trio 'Con amore' (Bb major), Galop reprise, Fine — published by White, Smith & Co., Boston. Once-ubiquitous parlor arrangement of famous operatic material, now completely forgotten as its own piece; no existing transcription, recording, or modern edition was found anywhere, and archive.org recorded 0 all-time views for this scan before this transcription.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "Page 2 of the scan repeatedly defeated Audiveris's own staff-line detection for 2 of its 5 systems at native resolution (a reproducible engine limitation, not a shortcut -- see provenance.json); a whole-page 68%-scale export was the combination that worked. An automated duration-balance check and an independent stdlib-only timing check agree closely after two rounds of fixes, flagging 10 treble and 6 bass measures as not summing to 2/4 (see duration-check.json); 3 measures whose OMR content was an un-recoverable multi-measure blob were replaced with plain rests rather than guessed at (this also fixed MusicXML export silently corrupting their correctly-balanced neighbors); a zero-note-measure scan found several additional measures with confirmed real notes on the scan that OMR simply missed (vision-spot-checked directly, not just trusted) -- these currently play as rests, a known, undone content gap; a repeat sign at the start of the 'Con amore' Trio is visible on the scan but its matching end wasn't reliably captured, so it is not expanded in the audio.",
+    "player_url": "player/chilperic-galop.html",
+    "cover_thumbnail": "interpretations/chilperic-galop/cover-thumb.jpg"
   }
 ]

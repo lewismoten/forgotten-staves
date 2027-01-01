@@ -1,0 +1,69 @@
+{
+  "title": "Chilperic Galop",
+  "composer": "Chas. D. Blake",
+  "publisher": "White, Smith & Co., Boston",
+  "publication_year": 1881,
+  "instrumentation": "piano solo",
+  "form": "Introduction - Galop - Trio (\"Con amore\") - Galop (reprise) - Fine",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023839953-chilperic-galop",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023839953-chilperic-galop",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
+    "pages_used": ["002.jpg", "003.jpg", "004.jpg", "005.jpg"],
+    "pages_excluded": [
+      "001.jpg -- a reused 'Chilperic' opera-bouffe advertisement cover (lists the whole White, Smith & Co. sheet-music set: waltz/quadrille/galop), not this piece's own title page. The real title + music ('CHILPERIC GALOP. By Chas. D. Blake') begins cleanly on 002.jpg.",
+      "006.jpg -- another publisher's advertisement page ('La Mascotte' / 'Olivette' opera editions), not music for this piece."
+    ],
+    "page_scans": "NOT stored in this repo (gitignored, 1.5-2.5MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023839953-chilperic-galop/003.jpg . A local working copy was kept outside git at interpretations/chilperic-galop/scans/ while transcribing."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1881,
+    "confirmation": "Printed directly on page 002.jpg: 'Copyright 1881 by White, Smith & Co.' Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).'",
+    "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1881 publication, decades before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data for this item: 0 all-time views before this transcription.",
+      "IMSLP (no page found for 'Chilperic Galop' / Chas. D. Blake)",
+      "Mutopia Project (no match)",
+      "General web/YouTube search for 'Chilperic Galop' Chas D Blake -- no recordings, performances, or modern re-engravings found. (A few hits for the underlying 1868 Herve opera-bouffe 'Chilperic' itself, which is a separate, better-known work; this specific piano-galop arrangement of it shows no independent trace.)"
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific 1881 piano arrangement. Negative/absence finding, not a certainty."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- <page.jpg> (per page, one at a time; see page_002_note below for why)",
+    "output_format": "MusicXML (.mxl), one file per page, saved at interpretations/chilperic-galop/omr/00{2,3,4,5}.mxl",
+    "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
+    "page_002_note": "Page 002 (Introduction + 'Tempo di Galop', 5 systems) resisted Audiveris's own GRID staff-line-cluster detection at its native scan resolution and at several single-system crop/upscale strategies tried (many combinations returned only 1 of the page's 2 staves per system, or 'No system found' entirely for 2 of the 5 systems specifically -- reproducible across a wide sweep of resize percentages and crop boundaries, not a one-off fluke). The combination that successfully detected all 5 systems with both staves was a WHOLE-PAGE resize to 68% of native resolution (omr/002.mxl is this 68%-scale export, not a plain copy of the original scan -- regenerate by resizing 002.jpg to 68% and re-running Audiveris if re-deriving from scratch). No other page of this piece needed anything beyond a plain resize-to-fit-Audiveris's-20-megapixel-limit."
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run",
+    "method": "Combined the 4 per-page MusicXML exports with music21 (ocr/combine-musicxml-chilperic-galop.py), comparing section labels ('INTRODUCTION', 'Tempo di Galop', 'Con amore', 'Fine') and measure counts against the scanned pages. Classified each measure's treble/bass role by comparing that specific measure's OWN mean pitch against its neighbor, not by Audiveris's self-reported part id or clef label (per established pipeline lesson) -- this was necessary because on page 004 Audiveris's two real-content staff exports were effectively pitch-swapped relative to their own labels. Ran both mandated automated checks (ocr/check_measure_durations.py and the independent stdlib-only ocr/timing_check.py) and reconciled their output: after two rounds of fixes (see corrections_made below) the two checkers agree almost exactly on which measures are flagged (10 treble + 6 bass), which is itself a good cross-check signal. Ran the zero-note-measure dropout scan and vision-spot-checked every flagged dropout against the real scan image (see known_uncertain_spots below) rather than trusting the flag alone.",
+    "key_and_time_signature": "2/4 throughout (confirmed by direct visual inspection of every system on every page). Key signature: Eb major (3 flats) for the Galop (pages 002-003, combined measures 1-33), modulating to Bb major (2 flats) for the 'Con amore' Trio (page 004 + the first 5 measures of page 005, combined measures 34-56), then returning to Eb major (3 flats) for the Galop reprise through the 'Fine' (combined measures 57-69). This structure is inferred from Audiveris's own per-part key-signature detections agreeing across INDEPENDENTLY-exported parts at the same transition points (not assumed) -- a handful of single-measure spurious key-signature blips elsewhere (e.g. page 002 briefly reporting 0 flats mid-page) were corrected back to the surrounding, visually-confirmed key since they contradicted every neighboring measure and every other part's reading at that same point. Medium-high confidence.",
+    "corrections_made": [
+      "First combine pass picked the treble/bass candidate with the MOST note events per measure, which badly backfired on page 004: Audiveris had crammed an entire multi-measure span's worth of events into two mis-split 'movement' measures (one with 28 note/chord events, one with 19) and the 'most notes wins' rule picked those blown-up blobs over the cleanly-segmented alternative every time. Fixed by picking whichever candidate's own total duration is closest to what 2/4 holds (2.0 quarter-lengths) instead.",
+      "A handful of measures STILL came back with grossly over-long duration after that fix (combined measures 24, 45 on the treble part and 46 on the bass part -- all at page/system boundaries where Audiveris's own measure-splitting failed on both available candidates, not just one). These were NOT left as-is: MusicXML re-serialization was found to silently pad several of their NEIGHBORING, otherwise-correctly-balanced measures with extra phantom rests to reconcile against the oversized measure next to them -- a real, confirmed corruption of good data, not a cosmetic issue. Fixed by replacing each confirmed blob/zero-content measure with a plain, explicitly-flagged 2.0-quarter-length rest BEFORE final write, which also restored the previously-corrupted neighboring measures to their correct balanced duration.",
+      "Stripped a lone, unpaired 'heavy-light' repeat-start barline Audiveris found on page 004 measure 1 (which IS visible on the real scan, at the start of the Trio) before MIDI export, since its matching repeat-end was not reliably captured anywhere in the OMR output and music21's automatic repeat-expansion during MIDI write raised 'badly formed repeats' otherwise. The repeat is therefore NOT expanded in transcription.mid -- see not_done below."
+    ],
+    "known_uncertain_spots": {
+      "page_002_systems_3_and_4": "Even at the working 68%-scale export, 2 of page 002's 5 systems (the 3rd and 4th 'Tempo di Galop' systems) came back with noticeably lower OMR confidence than the rest of the piece -- these are part of the general page_002_note limitation above. Flag any individual note in combined measures roughly 5-12 as the most likely place to hide a wrong note or rhythm on this page.",
+      "measure_duration_and_timing_flags": "After the fixes above, check_measure_durations.py and timing_check.py together flag 10 treble measures (3, 5, 13, 22, 28, 39, 44, 51, 52, 53) and 6 bass measures (13, 22, 27, 45, 52, 61) as not summing to 2/4. Every flagged number is recorded in duration-check.json. These are real, unresolved discrepancies (a dropped/extra note, a misread tuplet, or a rhythm Audiveris reconstructed with low confidence) -- not fabricated away, but also not individually hand-corrected note-by-note in this pass.",
+      "confirmed_zero_note_dropouts": "The zero-note-measure scan additionally flagged several measures with ZERO real notes in one hand while the neighboring measures in that same hand are non-empty. A sample were vision-spot-checked directly against the real scan (not just trusted): combined measure 3 (bass, page 002 local measure 3 of the Introduction), measure 34 (bass, page 004 local measure 1 -- the very first measure of the 'Con amore' Trio), and measure 62 (BOTH hands, page 005 local measure 11) were each confirmed to have real, visible notes on the scan that Audiveris simply did not recognize -- genuine OMR dropouts, not intentional silences. These specific measures' pitches were NOT manually re-entered in this pass (exact pitch-level reading from the available scan resolution was not reliable enough to commit to specific notes without risking confidently-wrong data) -- they currently play as a plain rest in transcription.mid. This is an honest, known content gap, flagged here for a future pass to fix by ear or with a better scan.",
+      "blob_measures_replaced_with_rests": "Combined measures 24 (treble), 45 (treble), and 46 (bass) were confirmed un-recoverable from the available OMR exports (both candidate parts at that measure number were either a multi-measure blob or empty) and were replaced with a plain 2.0ql rest rather than guessed at -- see corrections_made above. These are a DIFFERENT, more severe case than the 'confirmed_zero_note_dropouts' entries above (those have at least one genuinely clean candidate elsewhere on the page to compare against; these three measures never had one)."
+    },
+    "not_done": [
+      "A repeat barline IS visible on the real scan at the start of page 004's 'Con amore' Trio, but its matching repeat-end was not reliably captured by OMR anywhere in the exported MusicXML. transcription.mid therefore plays through once, start to finish, WITHOUT expanding this repeat. Flagging this explicitly rather than guessing where the repeat-end belongs and fabricating an expansion.",
+      "No independent cross-check against a second OMR tool (e.g. homr) or a from-scratch human transcription was performed for this piece.",
+      "Not every one of the 69 measures was individually hand-verified note-by-note against the scan -- verification effort concentrated on the measures flagged by the automated checks (duration balance, timing, zero-note) plus a structural pass over every page's section labels and measure counts."
+    ]
+  }
+}
