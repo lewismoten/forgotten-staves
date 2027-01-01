@@ -1,0 +1,83 @@
+{
+  "title": "Fifth Avenue Galop",
+  "composer": "Musicus (pseudonym; copyright registered to R. T. Musicus)",
+  "publisher": "Wm. A. Pond & Co., 547 Broadway & 39 Union Square, New York",
+  "publication_year": 1873,
+  "instrumentation": "piano solo",
+  "form": "Introduction (Brillante) - Galop, with key changes through E-flat - A-flat - E-flat - B-flat - A-flat - E-flat major",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023819760-fifth-avenue-galop",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023819760-fifth-avenue-galop",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
+    "pages_used": ["001.jpg (cover)", "002.jpg", "003.jpg", "004.jpg", "005.jpg", "006.jpg"],
+    "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023819760-fifth-avenue-galop/003.jpg . A local working copy is kept outside git at interpretations/fifth-avenue-galop/scans/ for anyone re-running/re-reviewing the OMR."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1873,
+    "confirmation": "Cover scan (001.jpg) carries a Library of Congress copyright-office date stamp and the printed line 'Entered according to Act of Congress in the year 1873 by R.T. Musicus, in the Office of the Librarian of Congress at Washington.' Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930).'",
+    "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1873 publication, decades before the 1929 cutoff. Not to be confused with a different, unrelated 'Fifth Avenue Galop' by Myron A. Cooney (1870, J. N. Pattison & Co.) that also circulates in library catalogs -- this entry is specifically the 1873 Pond/'Musicus' piece, confirmed by the cover's exact wording and plate/publisher details."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "IMSLP (no page found for 'Fifth Avenue Galop' by 'Musicus')",
+      "Mutopia Project (no match)",
+      "General web/YouTube search for performances/recordings/re-engravings of this specific piece (no match found)"
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. Archive.org recorded 0 all-time views for this scan before this transcription. This is a negative/absence finding (searched, found nothing), not a certainty that no recording has ever existed anywhere."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- scans/002.jpg scans/003.jpg scans/004.jpg scans/005.jpg scans/006.jpg (page 001.jpg is the title/cover page, no music, excluded)",
+    "output_format": "MusicXML (.mxl), one file per input page",
+    "result": "UNRELIABLE across every single page -- triggered this project's standing triage rule for blanket escalation rather than measure-by-measure patching. Specifically: (1) Audiveris never recognized the printed time signature anywhere -- every one of the 5 per-page exports has NO <time> element on either staff. (2) It logged 'No target duration for measures ... please check time signatures' warnings on EVERY system of EVERY page (5/5 pages, 100%): page 002 (4 systems), page 003 (5 systems), page 004 (5 systems), page 005 (5 systems), page 006 (5 systems). (3) Its own detected key signatures disagreed wildly even within a single page (e.g. page 003's two staves independently guessed -1, -2, -3, and -4 flats at different, non-matching offsets), which direct vision inspection confirmed does NOT match the real printed key changes (the piece genuinely does modulate, but not where or how often Audiveris guessed)."
+  },
+
+  "escalation": {
+    "trigger": "Blanket Audiveris low-confidence/missing-time-signature warnings across every page (5/5), matching this project's documented triage signal (see docs/pipeline-guide.md section 5) -- escalated immediately rather than patched measure-by-measure.",
+    "method": "Local codex exec CLI (model gpt-6.3-astra, 'Astra'), invoked directly with -s workspace-write so it wrote real output files to interpretations/fifth-avenue-galop/out/ rather than an external link. Astra was instructed to read the 5 scan images itself, page by page, system by system, using the Audiveris .mxl exports only as a rough cross-reference -- not as ground truth -- and to confirm every key/time signature point directly against the scan images.",
+    "delivered": "A reproducible kit: run.py (stdlib-only generator script) + score.txt (the entered note/rhythm source data) + requirements.txt (none -- stdlib only) + README.md (documenting every editorial choice: scan-to-measure concordance table, key-signature-change table with the visual evidence for each, clef/voice/slur/pedal/8va handling, performance-tempo choices) + changes.csv (26 explicitly flagged uncertain readings, each tied to an exact measure/scan/system/staff) + SHA256SUMS."
+  },
+
+  "verification": {
+    "rebuild_reproducibility": "Independently rebuilt from scratch: fresh venv (python3 -m venv), installed requirements.txt (none needed -- stdlib only), ran `python3 run.py` in an isolated /tmp directory with only run.py and score.txt copied over. Output sha256 matched Astra's own SHA256SUMS exactly for both files: fifth-avenue-galop-combined.musicxml = 23a831427242a55a2a452d772c738f4b164c607e6aaf5fef3a62b72ac843c96e, transcription.mid = 7d93e601b6ef3a7c02bf34a5465bfdf6e09c0756a091186547e9af8750a6405d. Confirms the kit is genuinely self-contained and reproducible, not a one-off trusted result.",
+    "highest_value_claim_spot_checked": "The key-signature change claimed at measure 47 (README's key-signature table: 'measures 47-60, four flats, A-flat major... 003 system 3 adds D-flat after the double bar, before the rest and rit. in the last bar'). Cropped and vision-inspected scans/003.jpg's third system directly: a real key-signature change IS visible right at the 'rit.' marking partway through that system -- natural/flat signs change and a new signature appears exactly where the README claims, corroborating that the piece genuinely modulates at this point and that Audiveris's inability to track this (wildly inconsistent -1/-2/-3/-4-flat guesses at mismatched offsets between the two staves) was a real OMR failure, not a false alarm.",
+    "project_automated_checks": {
+      "check_measure_durations.py": "0 of 163 measures flagged -- every measure balances against its declared time signature.",
+      "timing_check.py": "All 163 measures report 'full' on both staves (matches check_measure_durations.py's result; the two independent implementations agree).",
+      "score_check.py": "Empty result ({}) -- no key-consistency, tie-continuity, duplicate-chord-pitch, or voice-span-overlap issues found.",
+      "zero_note_scan.py": "4 measures flagged as zero-note candidates: 5, 47, 61, 132. All 4 are explicitly documented in the Astra README as intentional full-bar rests marking section lead-ins (the Galop heading at m.5, and the analogous lead-ins at m.47, m.61, m.132) -- confirmed directly against scans/002.jpg's first system, which visibly shows a multi-measure-rest mark in the bass staff under the 'GALOP.' heading at that exact point. Not dropouts.",
+      "count.py": "Not run -- this piece's pages were not geometrically bar-counted against the OMR output in this pass; the escalation to a full manual re-transcription (which does not rely on Audiveris's segmentation at all) made this cross-check lower priority than for an OMR-patched piece. Flagged here as a gap, not silently skipped."
+    }
+  },
+
+  "confidence": {
+    "structure_and_form": "high -- scan-to-measure concordance table in the Astra README was spot-checked (key-change location) and found accurate; 163 measures across 24 systems, 5 pages, matches direct page-by-page review.",
+    "pitches_simple_passages": "high -- the transcription method reads scans directly rather than relying on unreliable OMR; project's own automated duration/structure checks all pass clean.",
+    "pitches_dense_or_ambiguous_passages": "medium -- 26 specific readings are explicitly flagged as uncertain in external-review/changes.csv, each tied to an exact measure/scan/system/staff with the visual reason for doubt (crowded noteheads, ambiguous accidentals, touching beams). The two most consequential, per the reviewer's own README: conflicting accidentals in measure 45 (one voice reads as natural, the other as flat on what may be an intended parallel octave -- kept as printed rather than guessed) and an unusually wide/dissonant bass chord in measure 86 (F3/C4/Eb4/Bnatural4 -- an A-natural would fit the surrounding harmony better but would require moving a notehead not clearly indicated in the scan).",
+    "overall": "A genuine, independently-reproduced, best-effort transcription with clearly flagged uncertain regions -- not a guess presented as fact. The core escalation decision (bypass unreliable OMR entirely rather than patch it) was justified: Audiveris's blanket failure to detect ANY time signature across 5/5 pages, plus self-contradictory key-signature guesses, made patching not viable. Treat the 26 rows in external-review/changes.csv as the parts most likely to need a correction if something in playback sounds off."
+  },
+
+  "files": {
+    "transcription.mid": "Type-1 Standard MIDI File, 163 measures performed once through (no repeat barlines found in the source -- the piece is fully written out, including its repeated passages with real variations each time), 480 ticks/quarter, 2 piano tracks + conductor track. Editorial tempo choices (no metronome mark printed on the scan) documented in full in external-review/ASTRA_REVIEW.md's 'Performance choices' section.",
+    "fifth-avenue-galop-combined.musicxml": "The single continuous MusicXML 4.0 partwise document for the whole piece (163 measures, 2 staves in one Piano part), produced by external-review/run.py from external-review/score.txt. This is the source transcription.mid is derived from, and what the web player's OSMD-based renderer displays.",
+    "omr/*.mxl": "Audiveris's own raw per-page MusicXML exports (saved for reference/reproducibility, even though this piece's OMR output was found unreliable and was NOT used as ground truth for the final transcription).",
+    "omr/*.out.log": "Audiveris's own run logs, showing the blanket 'No target duration for measures' warnings on every system of every page that triggered the escalation.",
+    "external-review/run.py": "Astra's reproducible generator script (stdlib-only Python 3.11+) -- regenerates fifth-avenue-galop-combined.musicxml and transcription.mid byte-for-byte from score.txt.",
+    "external-review/score.txt": "The compact note-entry source data Astra read directly off the scans, documented in full in ASTRA_REVIEW.md's 'Reading the source' section.",
+    "external-review/ASTRA_REVIEW.md": "Astra's own detailed README: scan concordance table, full key/time signature change log with visual evidence, editorial practice notes, performance-tempo choices.",
+    "external-review/changes.csv": "26 explicitly flagged uncertain readings (measure, scan, system, staff, reading, reason for review).",
+    "external-review/SHA256SUMS": "Astra's own checksums for the two release files, confirmed to match on independent rebuild (see verification.rebuild_reproducibility above).",
+    "external-review/ASTRA_REQUEST_PROMPT.md": "The exact prompt handed to Astra for this escalation.",
+    "diagnostics/": "Output of this project's own check_measure_durations.py, timing_check.py, score_check.py, and zero_note_scan.py against the shipped MusicXML.",
+    "notes.md": "Prose version of this provenance record plus anything about the piece itself."
+  },
+
+  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work ('Musicus', 1873) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, editorial readings documented above) are original work by this project, released MIT."
+}

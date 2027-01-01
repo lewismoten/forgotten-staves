@@ -286,7 +286,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 18. Fifth Avenue Galop (1873)
+## 18. Fifth Avenue Galop (1873) — ✅ TRANSCRIBED 2027-01-01 (see interpretations/fifth-avenue-galop/)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023819760-fifth-avenue-galop`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023819760-fifth-avenue-galop
@@ -1677,7 +1677,7 @@ vetted -- see the "what's left" note at the end of this section.
 | 15 | "Our Watch" Galop | 1871 | Roe Stephens | loc-american-sheet-mus-2023814941-our-watch-galop | 5 | 0 | Piano solo |
 | 16 | Mountain Echo Galop | 1872 | Harry C. Felker | loc-american-sheet-mus-2023816435-mountain-echo-galop | 5 | 0 | Piano solo |
 | 17 | Picadilly Galop | 1872 | John J. Braham | loc-american-sheet-mus-2023816665-picadilly-galop | 5 | 0 | Piano solo -- TRANSCRIBED 2027-01-01 |
-| 18 | Fifth Avenue Galop | 1873 | "Musicus" | loc-american-sheet-mus-2023819760-fifth-avenue-galop | 7 | 0 | Piano solo |
+| 18 | Fifth Avenue Galop | 1873 | "Musicus" | loc-american-sheet-mus-2023819760-fifth-avenue-galop | 7 | 0 | Piano solo — TRANSCRIBED 2027-01-01 |
 | 19 | Winchester Storm March Galop (TRANSCRIBED) | 1875 | Chas. D. Pape | loc-american-sheet-mus-2023822773-winchester-storm-march-galop | 4 | 0 | Piano solo |
 | 20 | Belles of the Kitchen Galop (Brilliant) | 1876 | J. S. Knight | loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop | 5 | 0 | Piano solo |
 | 21 | Friendship Galop | 1877 | R. L. Apgar | loc-american-sheet-mus-2023828949-friendship-galop | 5 | 0 | Piano solo |

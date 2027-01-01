@@ -1,0 +1,6 @@
+=== Piano ===
+=== Piano ===
+  measure 5: ZERO notes (prev=1, next=4)  <<< FLAG (dropout candidate)
+  measure 47: ZERO notes (prev=2, next=4)  <<< FLAG (dropout candidate)
+  measure 61: ZERO notes (prev=3, next=4)  <<< FLAG (dropout candidate)
+  measure 132: ZERO notes (prev=1, next=4)  <<< FLAG (dropout candidate)

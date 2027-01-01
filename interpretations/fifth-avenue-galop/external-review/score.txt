@@ -1,0 +1,188 @@
+# Each numbered line is one bar. Upper | lower. See README for shorthand.
+@002.1
+1  r 4bb 4bb | r 4fa 4=eg
+2  21122 4bb 5b 4b 6b 5b | 4-e-g 4df
+3  4b 4=b 5c 5d / 5b 5b | 3b=g 3af
+4  4bb r | 1bb r
+5  4211 r r 4gb 4gb | r
+6  4gbg 4gf | T
+7  4gbe 4gd 4gbe | T
+@002.2
+8  4gd 4gc | T
+9  611 4gb 4gb 4gb | T
+10 4gbg 4gf | T
+11 4gbe 4gd 4gbe | T
+12 4gf 4gbe | T
+13 611 4ad 4ad 4ad | V
+14 4aa 4gg | V
+@002.3
+15 4af 4ad | V
+16 4gbe 4beg | 3e 3be 2b 3gbe
+17 611 5egb 4gb 4gb | R
+18 4gbg 4gf | T
+19 4gbe 4gd 4gbe | T
+20 4-g=ad 4-g=ac | 3e 3-g=ad 3e 3-g=ad
+21 611 4gb 4gb 4gb | T
+@002.4
+22 4gbg 4gf | T
+23 4gbe 4gd 4gbe | T
+24 4gf 4gbe | T
+25 611 4ad 4ad 4ad | V
+26 4aa 4gg | V
+27 4af 4ab 4abc 4abd | V
+28 4gbe 4adb | 3e 3gbe 2b 3abd
+29 611 5ee 4gg 4gg | 62 3ebg r
+@003.1
+30 4gg 4gg | T
+31 4gg 4gg 4aa | T
+32 224 4=a=a 4bb 5-a-a | 3e 3gbe 3f 3abd
+33 5aa 5ff 5cc 5dd | V
+34 5ee 5gg | 3e 3gbe 3e 3gbe
+35 5bb 5bb | R
+@003.2
+36 242 r 5aa 5gg | 3f 3abd 3f 3abd
+37 5ff 4aa | W
+38 4gg 5ee | T
+39 611 4bb 4gg 4gg | R
+40 4gg 4gg | T
+41 4gg 4gg 4aa | T
+@003.3
+42 224 4=a=a 4bb 5d-abd | 3e 3gbe 3f 3abd
+43 5dabd 5dabd | W
+44 5dabd 5adg 5af | W
+45 4bb 4=b-b 5ca 4ad | W
+46 4ge 5egbe | 3eb 1ee
+47 r 5=d=d 5-d-d | r
+@003.4
+48 5cc 5ee | A
+49 4aa 4=a=a | A
+50 4bb 5dd | B
+51 4ff 4gg | C
+52 4ee 5cc | D
+53 4bb 4aa | 3e 3gd 2a 3cea
+54 4a=b=df 5ce | 3=d 3fa=b 3e 4cea
+@003.5
+55 5cc 5ee | A
+56 4aa 4=a=a | A
+57 4bb 5dd | B
+58 4ff 4gg | C
+59 4de 4g 5c | D
+60 4db 4ca | 224 3e 3gd 2aa
+@004.1
+61 =5
+62 =6
+63 =7
+64 =8
+65 =9
+66 =10
+67 4gbg 4gd 4gbe | T
+@004.2
+68 =12
+69 =13
+70 =14
+71 =15
+72 4gbe 4beg | T
+73 =17
+74 =18
+@004.3
+75 =19
+76 =20
+77 =21
+78 =22
+79 =23
+80 =24
+81 =25
+@004.4
+82 =26
+83 =27
+84 4ge 4gb=e | 3ebe 3cg=e
+85 4fbf 5ff 5ff 5ff 5ff | 3fbd r
+86 5gg 5ff 5gg 5ff | 3fce=b
+87 5dfb 5dfd | J
+@004.5
+88 =87
+89 5dfb 5dd 5cc 4bb | J
+90 4bb 4aa | 3f 3ae 3f 3ae
+91 5e 4aa | K
+92 =91
+93 5e 5dd 5cc | K
+94 4aa 4gg 4fcf | 3f 3ae 2f 3f=ae
+@005.1
+95 =87
+96 =87
+97 5dfb 5dd 5cc 4bb | 2b 3bd 3=e 3g-d
+98 4bb 4aa | 3f 3ae 2f 3ae
+99 5e 4aa | 3-g 3ae 3f 3ae
+100 5e 4aa | 2-g 3ae 2f 3ae
+101 5gg 5ff 4gg 4aa | 3f 3ae 3=eb-d 3fc
+@005.2
+102 4bb 4bb 4bb 4bb 4bb | 3bdf 3gadg 3gadf
+103 5bb 5ee 5dd 5-d-d | 3gbe r
+104 =48
+105 =49
+106 =50
+107 =51
+108 =52
+@005.3
+109 =53
+110 =54
+111 =55
+112 =56
+113 =57
+114 =58
+115 =59
+@005.4
+116 4db 4ca | 224 3e 3ge 2aa
+117 5c 5ce | L
+118 62 5cc 5dd | L
+119 5cc 5ce | L
+120 62 5ca 5cc | L
+121 5dd 5df | M
+122 62 5df 5dg | M
+@005.5
+123 5df 5ce | 3e 4e 3ac 4e
+124 5ce 5ce | L
+125 62 5cc 5dd | L
+126 5ff 4bb | M
+127 62 5dd 5cc | M
+128 62 4bb 4aa | 3e 4e 3ac 4e
+129 62 4ee 4ee | 3e 4c 3a 4c
+@006.1
+130 4ff 4gg 4aa 4bb | 2e 4d 3eb 4d
+131 4aa r | 2aa r
+132 =5
+133 =6
+134 =7
+135 =8
+136 =9
+@006.2
+137 =10
+138 =11
+139 =12
+140 =13
+141 =14
+142 =15
+143 =16
+@006.3
+144 611 5egb 4gb 4gb | T
+145 =18
+146 =19
+147 =20
+148 =21
+149 =22
+@006.4
+150 =23
+151 =24
+152 =25
+153 =26
+154 =27
+155 4gbe 4gb=e | 3e 3gbe 3c 3gb=e
+156 4f=af 4f=ae | 3f 3=ae 2f 3=ae
+@006.5
+157 4dabd 4aa 4gg 4ff | 2b 3abd 2b 3abd
+158 =155
+159 =156
+160 4dabd 5aa 5gg 5ff | 2b 3abd 2b 3abd
+161 5egbe 4fadf | 3egbe 2bdfb
+162 4gbeg 4bdfb | 3egbe 2bdfb
+163 5egbe r | 1ee r

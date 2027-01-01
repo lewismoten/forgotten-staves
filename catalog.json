@@ -358,5 +358,20 @@
     "known_issues": "2027-01-01: Audiveris OMR failed blanket across the whole piece — page 004 never had a single staff detected (failed at the SCALE step), and pages 003/005/006 each logged 'No target duration' warnings on every system. Escalated immediately to a full independent manual re-transcription (local codex exec / 'Astra') rather than patched measure-by-measure. The delivered kit was independently rebuilt from scratch in a fresh venv and confirmed sha256-byte-identical to Astra's original output; the opening 3-flat key signature and the Trio's 4-flat key change (with its measure-72 triplet transition) were both independently spot-checked against the real scan and confirmed correct. This project's own checks ran clean: only 1 of 178 measures flagged (the final, intentionally short closing measure) across check_measure_durations.py, timing_check.py, and score_check.py; zero_note_scan.py found no dropouts. The single largest disclosed uncertainty: measures 76-111 (page 004, ~20% of the piece) sit on a severely blurred scan that defeated Audiveris outright — Astra's own README documents a specific, named editorial hypothesis for every one of those 36 measures, none independently re-verified pitch-by-pitch against the scan. Tempo (88/116 BPM) is editorial; the print has no metronome marking.",
     "player_url": "player/carnival-march-brillante.html",
     "cover_thumbnail": "interpretations/carnival-march-brillante/cover-thumb.jpg"
+  },
+  {
+    "slug": "fifth-avenue-galop",
+    "title": "Fifth Avenue Galop",
+    "composer": "Musicus (pseudonym)",
+    "year": 1873,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress \u2014 Music for the Nation: American Sheet Music, ca. 1870-1885 (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2023819760-fifth-avenue-galop",
+    "duration_seconds": 136.8,
+    "description": "A showy 1873 piano galop \u2014 Introduction (Brillante) and Galop, modulating E-flat major -> A-flat major -> E-flat major -> B-flat major -> A-flat major -> E-flat major across 163 measures, fully written out with no repeat signs \u2014 published by Wm. A. Pond & Co., New York, under the pseudonym 'Musicus'. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "2027-01-01: Audiveris's OMR read was unreliable across every one of the 5 music pages (blanket 'No target duration for measures' warnings on every system of every page, 5/5, plus wildly inconsistent self-contradictory key-signature guesses within single pages) -- escalated immediately to a full independent manual re-transcription (local codex exec / 'Astra') rather than patched measure-by-measure. The replacement kit was independently rebuilt from scratch and confirmed sha256-identical to Astra's delivered output; its highest-value claim (a real key-signature change at measure 47, right at a 'rit.' marking) was independently vision-confirmed against the real scan. This project's own checks all ran clean against the delivered score: 0 of 163 measures flagged by check_measure_durations.py or timing_check.py, no issues from score_check.py; zero_note_scan.py flagged 4 measures (5, 47, 61, 132) but all 4 are documented, confirmed intentional full-bar rests marking section lead-ins, not dropouts. Not independently re-verified: full measure-by-measure note-by-note confirmation beyond the one spot-check -- 26 specific readings remain explicitly flagged as uncertain in the piece's own external-review/changes.csv (most notably conflicting accidentals in measure 45 and an unusually wide bass chord in measure 86), and count.py's geometric bar-count cross-check was not run for this piece.",
+    "player_url": "player/fifth-avenue-galop.html",
+    "cover_thumbnail": "interpretations/fifth-avenue-galop/cover-thumb.jpg"
   }
 ]

@@ -1,0 +1,6 @@
+
+=== out/fifth-avenue-galop-combined.musicxml ===
+  Piano: all measures balance against their time signature. OK.
+  Piano: all measures balance against their time signature. OK.
+
+All checked measures balance against their own time signature.
