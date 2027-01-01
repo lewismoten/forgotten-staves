@@ -1,0 +1,25 @@
+part,staff,voice,position,onset,step,alter,octave,link,neighbour,result
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,3,1,D,0,5,start,4@0,paired
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,4,0,D,0,5,stop,3@1,paired
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,13,1,A,0,3,start,14@0,paired
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,14,0,A,0,3,stop,13@1,paired
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,18,3/2,E,0,5,start,18@5/2,rest intervenes
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,18,3/2,B,0,5,start,18@5/2,rest intervenes
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,19,1/2,E,0,5,stop,19@0,different pitch
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,19,1/2,B,0,5,stop,19@0,missing reciprocal mark
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,27,1,F,1,4,start,28@0,rest intervenes
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,28,1/2,F,1,4,stop,28@0,rest intervenes
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,35,1,D,0,4,start,36@0,paired
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,36,0,D,0,4,stop,35@1,paired
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,37,1,A,0,3,start,38@0,paired
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,38,0,A,0,3,stop,37@1,paired
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,41,1,E,0,3,start,42@0,missing reciprocal mark
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,41,1,D,0,4,start,42@0,different pitch
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,42,1,E,0,3,stop,42@0,missing reciprocal mark
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,42,1,D,0,4,stop,42@0,different pitch
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,54,1,A,0,4,start,55@0,different pitch
+Pb6edd76855ff727e8f44a12ae4eba1a0,1,1,55,1,A,0,4,stop,55@0,different pitch
+Pffc3738ec4a5d1b0494e8b6880da0ebf,1,1,16,1/2,F,1,3,stop,16@0,different pitch
+Pffc3738ec4a5d1b0494e8b6880da0ebf,1,1,16,1/2,C,0,4,stop,16@0,different pitch
+Pffc3738ec4a5d1b0494e8b6880da0ebf,1,7,15,3/2,F,1,3,start,,end of lane
+Pffc3738ec4a5d1b0494e8b6880da0ebf,1,7,15,3/2,C,0,4,start,,end of lane

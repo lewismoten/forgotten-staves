@@ -1,0 +1,39 @@
+old_segment,staff,warning,reviewed_segment,reviewed_fifths,signature_conflict,reviewed_pitches_at_old_onset
+9,1,F4 at 1 changes alteration from 1 to 0 without a printed mark,9,1,no,D5
+22,1,F4 at 1 changes alteration from 1 to 0 without a printed mark,22,2,no,F#5
+26,1,C4 at 1 changes alteration from 1 to 0 without a printed mark,26,2,no,B5
+38,1,C4 at 1/2 changes alteration from 1 to 0 without a printed mark,38,1,yes,C#5
+40,1,F4 at 1/2 changes alteration from 1 to 0 without a printed mark,40,1,no,F#5
+42,1,C4 at 0 changes alteration from 1 to 0 without a printed mark,42,1,yes,C5
+44,1,C4 at 1/2 changes alteration from 1 to 0 without a printed mark,44,1,yes,C#5
+53,1,F4 at 0 changes alteration from 1 to 0 without a printed mark,53,0,yes,B4
+56,1,C4 at 0 changes alteration from 1 to 0 without a printed mark,56,0,yes,A5
+58,1,C3 at 1 changes alteration from 1 to 0 without a printed mark,58,0,yes,A4
+60,1,C5 at 1 changes alteration from 1 to 0 without a printed mark,60,0,yes,C5
+64,1,C5 at 0 changes alteration from 1 to 0 without a printed mark,64,0,yes,C5
+10,2,F3 at 1/2 changes alteration from 1 to 0 without a printed mark,10,1,no,F#3 C4
+22,2,F5 at 0 changes alteration from 1 to 0 without a printed mark,22,2,no,A3
+23,2,F5 at 1/2 changes alteration from 1 to 0 without a printed mark,23,2,no,F#3 A3
+24,2,F5 at 1/2 changes alteration from 1 to 0 without a printed mark,24,2,no,F#3 A3
+25,2,F5 at 1/2 changes alteration from 1 to 0 without a printed mark,25,2,no,G3 A3
+26,2,F5 at 1/2 changes alteration from 1 to 0 without a printed mark,26,2,no,G3 A3
+37,2,F3 at 1/2 changes alteration from 1 to 0 without a printed mark,37,1,no,F#3 C4
+37,2,C4 at 1/2 changes alteration from 1 to 0 without a printed mark,37,1,yes,F#3 C4
+38,2,F3 at 1/2 changes alteration from 1 to 0 without a printed mark,38,1,no,F#3
+45,2,C4 at 3/2 changes alteration from 1 to 0 without a printed mark,45,1,yes,F#3 C4
+46,2,F3 at 1/2 changes alteration from 1 to 0 without a printed mark,46,1,no,F#3 C4
+47,2,F3 at 1/2 changes alteration from 1 to 0 without a printed mark,47,1,no,F#3 C4
+48,2,C4 at 0 changes alteration from 1 to 0 without a printed mark,48,1,yes,G3 B3
+49,2,C3 at 2 changes alteration from 1 to 0 without a printed mark,49,0,yes,no attack
+50,2,F3 at 1/2 changes alteration from 1 to 0 without a printed mark,50,0,yes,F3 G3
+51,2,C3 at 0 changes alteration from 1 to 0 without a printed mark,51,0,yes,C3
+52,2,C3 at 0 changes alteration from 1 to 0 without a printed mark,52,0,yes,C3
+54,2,F4 at 1/2 changes alteration from 1 to 0 without a printed mark,54,0,yes,B3 F4
+55,2,C5 at 1/2 changes alteration from 1 to 0 without a printed mark,55,0,yes,E3 G3
+56,2,C5 at 1/2 changes alteration from 1 to 0 without a printed mark,56,0,yes,E3 G3
+57,2,C5 at 1/2 changes alteration from 1 to 0 without a printed mark,57,0,yes,E3 G3
+59,2,C5 at 1/2 changes alteration from 1 to 0 without a printed mark,59,0,yes,E3 G3
+60,2,C3 at 0 changes alteration from 1 to 0 without a printed mark,60,0,yes,C3
+61,2,F4 at 1/2 changes alteration from 1 to 0 without a printed mark,61,0,yes,B3 F4
+63,2,F4 at 1/2 changes alteration from 1 to 0 without a printed mark,63,0,yes,D4 F4
+64,2,C4 at 0 changes alteration from 1 to 0 without a printed mark,64,0,yes,C4 E4

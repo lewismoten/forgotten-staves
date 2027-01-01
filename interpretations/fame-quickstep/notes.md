@@ -19,11 +19,43 @@ digitization before -- archive.org recorded 0 all-time views for this item.
   10 systems, ending with "D.C." (Da Capo -- return to the start, play
   through to the "Fine." marking).
 
-This transcription plays through once, start to finish (First strain
-through Trio), and does not expand the printed D.C. repeat -- the same
-documented simplification used for the two earlier pieces.
+This transcription originally played through once, start to finish (First
+strain through Trio), and did not expand the printed D.C. repeat -- the
+same documented simplification used for the two earlier pieces. As of the
+2027-01-01 external review (see below) the shipped MIDI now expands the
+D.C. al Fine.
 
-## What's different about this piece's OMR pass
+## 2027-01-01 external review (Astra 6.3) -- resolved
+
+This piece's original OMR pass (below, kept for history) never updated its
+key signature when the printed scan's key actually changes across the
+piece's four 16-measure sections (G -> D -> G -> C) -- the combine script
+had assumed a constant D major for the whole Trio. That single wrong
+assumption was the root cause of most of this project's own score_check.py
+flags (38 `key_check` warnings, the most of any piece reviewed so far); an
+independent AI reviewer ("Astra 6.3") traced it to that one cause, fixed the
+~14 flags that were genuine separate pitch-reading issues by ear against the
+scan, and sent back a rebuildable kit plus two new general-purpose tools
+(`ocr/triage.py`, `ocr/tie_audit.py`, now promoted into this repo's `ocr/`).
+
+Independently verified, not merged on trust: rebuilt the kit from scratch in
+a fresh venv and confirmed every output file byte-identical to the delivered
+package (sha256); re-ran this project's own `score_check.py` and
+`check_measure_durations.py` against the reviewed MusicXML (38 key_check +
+12 duration flags -> zero on both); and spot-checked the measure-38 claim
+(an explicit printed sharp raising the melody's C) directly against
+`scans/003.jpg` with a vision model -- the sharp sign is visible on the scan
+exactly where the reviewer's `changes.csv` says it is. See
+`provenance.json`'s `external_review_replacement_2027_01_01` block and
+`external-review/` for full detail (astra-review-README.md has the
+reviewer's measure-by-measure reasoning).
+
+The shipped `transcription.mid` now expands the printed D.C. al Fine (64
+written measures -> 80 performed measures: first strain, trio, then the
+first strain again up to "Fine."); the non-expanded "written" MIDI is kept
+at `external-review/Fame-Quickstep-written.mid`.
+
+## What's different about this piece's original OMR pass (superseded)
 
 Unlike Argus Galop (which had a genuine split-movement bug) or Circus Galop
 (clean exports, just two key-signature judgment calls), Fame Quickstep's

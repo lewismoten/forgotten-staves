@@ -263,12 +263,12 @@ Audiveris log), is a strong candidate for the same treatment. As of
 | circus-galop | 0/56 (0%) | escalated and fixed 2027-01-01 (was 32/55, 58% -- a genuinely missing measure was found) |
 | climax-galop | 2/122 (1.6%) | escalated and fixed 2027-01-01 |
 | devils-blast-galop | 0/68 (0%) | escalated and fixed 2027-01-01 (was 54/67, 81%, the worst backlog shipped -- a fused/missing measure was found) |
-| fame-quickstep | 12/64 (19%) | packaged for Astra 2027-01-01 -- count.py found NO structural defect; 38 key_check flags in the richer diagnostic are the open question, awaiting review |
-| sounds-from-the-sea-shore-galop | 32/97 (33%) | packaged for Astra 2027-01-01 -- count.py found a real structural defect at page 4 system 3 (scan=5 bars, XML=4); also an open question about whether our own earlier hand-reconstruction of page 5's final system is 6 or 7 measures |
+| fame-quickstep | 0/64 (0%) | escalated and fixed 2027-01-01 (was 12/64, 19%; count.py found NO structural defect -- root cause was 38 key_check flags from a stale constant-D-major key assumption across a scan that actually changes key G->D->G->C, fixed by Astra 6.3 and independently verified, including a byte-for-byte kit rebuild and a scan spot-check of the measure-38 C-sharp claim) |
+| sounds-from-the-sea-shore-galop | 2/99 (2%) | escalated and fixed 2027-01-01 (was 32/97, 33%) -- count.py's page-4 defect confirmed and fixed; its page-5 open question resolved: independently vision-recounted the scan, the final system really is 7 measures, not 6, overturning this project's own prior hand-reconstruction; remaining 2 flagged measures are an intentional complementary pickup pair, not errors |
 
-All 6 shipped pieces have now had this review run at least once; the
-last two are awaiting Astra's response as of 2027-01-01. Keep this table
-updated as responses land and new pieces get published.
+All 6 shipped pieces have now had this review run at least once, and as
+of 2027-01-01 all 6 have had Astra's response independently verified and
+merged. Keep this table updated as new pieces get published.
 
 ### What to package for Astra
 

@@ -103,6 +103,35 @@ write anything, they only report.
   `page_check.py`, so it's mainly useful when you already have one (e.g.
   from an external review's package) rather than something you'd build
   from scratch for a new piece.
+- `triage.py` (argparse + Pillow; promoted from the Fame Quickstep Astra
+  review, 2027-01-01) -- run AFTER `score_check.py` (and `count.py` if you
+  have scan layout data). Groups `score_check.py`'s `key_check` flags by
+  measure/staff/direction/contiguous span to help tell "one stale
+  key-signature assumption is behind most of these" (Fame Quickstep: 38
+  flags, nearly all one cause) apart from "these really are N separate
+  pitch bugs" -- exactly the judgment call this project didn't have a
+  reliable way to make on its own before this tool existed. With
+  `--layout <counts/layout.json> --scans <dir>` it additionally
+  cross-references near-horizontal ink 1-6 staff spaces above the upper
+  staff in each bar (coordinates use `count.py`'s 1900px reference width)
+  as a cue for repeat/volta brackets the OMR may have missed -- beams or
+  text can produce false positives here, and partial brackets can be
+  missed; this is a review cue, not a rewrite. Usage:
+  `python3 ocr/triage.py --report <score_check's --out dir> [--layout
+  counts/layout.json --scans scans] --out <dir>`. Writes
+  `alterations.csv`, `key-changes.csv`, `tie-clusters.csv`, and (with
+  `--layout`/`--scans`) `key-review.csv`/`overhead-lines.csv`. Does not
+  rewrite the input MusicXML.
+- `tie_audit.py <score.musicxml> <out.csv>` (stdlib-only; promoted
+  alongside `triage.py`) -- reads MusicXML playback ties in written order
+  and flags each tied pair's immediate neighbours, to catch a tie that
+  silently drops or restarts rather than sustaining across the barline.
+  Handles standard contiguous chords and stable voices; does NOT interpret
+  slurs as ties, and cross-staff writing, mid-tie voice changes, and ties
+  across first/second endings need manual review on top of this. Run on
+  both the pre- and post-fix MusicXML to compare (`before.csv`/`after.csv`
+  row counts shrinking is a good, cheap signal a tie-continuity fix
+  actually helped).
 
 ## Manual inspection helpers
 
