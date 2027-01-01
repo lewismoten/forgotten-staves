@@ -58,10 +58,6 @@ const GLYPH_IDS = [
   'accidentalNatural',
 ];
 
-// Matches ocr/combine-musicxml.py's TEMPO_BPM -- not printed on the
-// source scan, chosen as a reasonable galop tempo. Needed here only to
-// convert WebAudio elapsed seconds into OSMD cursor position steps.
-//
 // BUG FIX (2027-01-01): OSMD's cursor.iterator.currentTimeStamp.RealValue
 // is NOT in quarter-note units -- it's in WHOLE-NOTE units (a quarter
 // note's RealValue is 0.25), confirmed directly against OSMD's own
@@ -78,11 +74,40 @@ const GLYPH_IDS = [
 // reported symptom ("marker jumping through notes very fast before the
 // first note finishes"). Fixed by converting elapsed seconds into
 // WHOLE-note units instead, matching RealValue's actual unit.
-// (Named distinctly from score-render.js's own SECONDS_PER_QUARTER
-// constant -- both files are loaded as plain, non-module <script> tags
-// sharing one global scope, so identical top-level const names collide.)
-const OSMD_SECONDS_PER_QUARTER = 60 / 120;
-const OSMD_SECONDS_PER_WHOLE_NOTE = OSMD_SECONDS_PER_QUARTER * 4;
+//
+// BUG FIX (2027-01-02): this used to be a single hardcoded
+// `const OSMD_SECONDS_PER_QUARTER = 60 / 120` shared by every piece on the
+// site, matching only whichever piece's own ocr/combine-musicxml-<slug>.py
+// happened to also use 120bpm. But each piece picks its OWN tempo (not
+// printed on most source scans) -- e.g. Comrades Waltz uses 144bpm, Gramercy
+// Park Polka and River-side Schottische use 112bpm -- and that real tempo is
+// already written into both the MIDI (what you hear) and the MusicXML's own
+// `<sound tempo="...">` element (what the cursor walk is based on). Hardcoding
+// 120 everywhere meant the cursor-to-elapsed-time conversion was simply wrong
+// by the ratio of the real tempo to 120 for every piece that wasn't 120bpm --
+// for Comrades Waltz (144/120 = 1.2x) the cursor increasingly lags the audio
+// as playback progresses, reported as "the music doesn't match the notes
+// being highlighted." Fixed by reading the real tempo out of the fetched
+// MusicXML text itself (the same value OSMD renders from and the same value
+// the combine script wrote into the MIDI) instead of assuming a constant.
+let osmdSecondsPerQuarter = 60 / 120; // overwritten per-piece in loadAndRender() below
+let osmdSecondsPerWholeNote = osmdSecondsPerQuarter * 4;
+
+// Extracts the first <sound tempo="NNN"/> value from a raw MusicXML string.
+// Every piece's combine script writes exactly one such element (see e.g.
+// ocr/combine-musicxml-comrades-waltz.py's TEMPO_BPM), so the first match is
+// the piece's real tempo. Falls back to 120 (with a console warning so a
+// silent wrong-tempo bug doesn't hide again) if a piece's MusicXML is ever
+// missing this element.
+function extractTempoBpm(musicXmlText) {
+  const match = musicXmlText.match(/<sound[^>]*\btempo="([0-9.]+)"/);
+  if (!match) {
+    console.warn('No <sound tempo="..."/> found in MusicXML; assuming 120bpm. ' +
+      'Cursor sync will be wrong if the real tempo differs.');
+    return 120;
+  }
+  return parseFloat(match[1]);
+}
 
 let audioCtx = null;
 let parsedSong = null;
@@ -163,6 +188,8 @@ async function loadAndRender() {
   const musicXmlText = await xmlRes.text();
 
   setStatus('Rendering sheet music (OpenSheetMusicDisplay)…');
+  osmdSecondsPerQuarter = 60 / extractTempoBpm(musicXmlText);
+  osmdSecondsPerWholeNote = osmdSecondsPerQuarter * 4;
   osmd = new OSMDVendor.OpenSheetMusicDisplay(document.getElementById('osmd-score'), {
     autoResize: true,
     backend: 'svg',
@@ -330,7 +357,7 @@ function play() {
 // meantime.
 function updateCursorForElapsed(elapsedSeconds) {
   if (!osmd || !cursorTimestamps.length || cursorIndex < 0) return;
-  const elapsedWholeNotes = elapsedSeconds / OSMD_SECONDS_PER_WHOLE_NOTE;
+  const elapsedWholeNotes = elapsedSeconds / osmdSecondsPerWholeNote;
   while (
     cursorIndex + 1 < cursorTimestamps.length &&
     cursorTimestamps[cursorIndex + 1] <= elapsedWholeNotes
