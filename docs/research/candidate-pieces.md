@@ -1481,7 +1481,159 @@ vetted -- see the "what's left" note at the end of this section.
 
 ---
 
-**What's left for a future continuation of this section:** 1895 is now substantially (but not completely) swept: of its 44 `search_archive_by_year_fielded.py`-filtered hits, 36 have been opened and vision-checked (18 promoted above as #136-153, 1 excluded pre-vision as an obvious vocal-song collection [`hdl-levy-097-274`, "The Bromo-Seltzer Collection of 74 Popular Songs"]); the remaining ~7-8 1895 items (4 more `loc-historic-sheet-mus-*` titles -- "The Ohio Napoleon March," "La Cantinera Polka," "The Minstrel King March," "The Evening Leader March" -- plus most of the `hdl-levy-*` Levy Collection hits, e.g. university/bicycle/railway march titles) are fetched (saved at the time of this pass to `/tmp/sweep2/1895.json` + `/tmp/sweep2/1895_meta.json`, a scratch location that may not persist) but not yet opened. 1896-1928 are fetched (`/tmp/sweep2/<year>.json`, same caveat) but entirely UNOPENED. Re-run `python3 ocr/search_archive_by_year_fielded.py <years> --out <dir>` to regenerate cheaply if the scratch files are gone (~1-2s/year). For efficiency, this pass found it much faster to fetch each candidate's metadata directly (`https://archive.org/metadata/<id>`, giving the exact page-image filenames without guessing) and its view count (`https://be-api.us.archive.org/views/v1/short/<id>`) via plain HTTP/terminal, then `vision_analyze` the cover + p.2/p.3 page images directly by URL (`https://archive.org/download/<id>/<filename>`) -- this is faster than driving a browser to archive.org's details page for every candidate, and is the recommended technique for continuing this sweep. Filtered-pool sizes for the remaining years: 1896:50 (the former plateau's dominant year -- now confirmed as a genuinely large, real 1896 pool, not an artifact), 1897:37, 1898:39, 1899:30, 1900:16, 1901:42, 1902:65, 1903:31, 1904:116, 1905:68, 1906:58, 1907:52, 1908:117, 1909:74, 1910:90, 1911:94, 1912:86, 1913:50, 1914:49, 1915:80, 1916:53, 1917:50, 1918:44, 1919:23, 1920:15, 1921:18, 1922:35, 1923:64, 1924:34, 1925:5, 1926:0, 1927:1, 1928:4.
+## 154. The Ohio Napoleon March (Two Step) (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789860-the-ohio-napoleon-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789860-the-ohio-napoleon-march
+- **Composer:** Fred. L. Neddermeyer
+- **Publisher/Year:** "Copyright 1895 by Fred. L. Neddermeyer" printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Web search found no recordings.
+
+---
+
+## 155. The Evening Leader March (and Two-Step) (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788186-the-evening-leader-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788186-the-evening-leader-march
+- **Composer:** Geo. L. Atwater, Jr.
+- **Publisher/Year:** C. M. Loomis' Sons, New Haven, Conn.; "Copyright MDCCCXCV" (=1895) printed on the cover.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.4 (2-staff, Trio).
+- **Scan quality:** Clean, collage cover of "The Evening Leader" newspaper front page.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Dedicated to The Evening Leader, New Haven. Web search turned up only an unrelated modern "Atwater-Donnelly" folk duo (confirmed no connection -- different person, different era); no actual recording of this piece found.
+
+---
+
+## 156. The Ideal Railway Galop (1895)
+
+- **Archive.org ID:** `hdl-levy-057-155`
+- **URL:** https://archive.org/details/hdl-levy-057-155
+- **Composer:** Joseph Knecht
+- **Publisher/Year:** Oliver Ditson Company; "Copyright MDCCCXCV by Oliver Ditson Company" (=1895) printed on the cover.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano, 2-staff throughout. CAUTION: the music page carries orchestral-color performance cues written directly into the piano notation ("Trombone," "Cimbales") -- same "band-reduction-for-piano" style as the project's existing Circus Galop; confirmed still 2-staff piano notation, not a full orchestral score, but flagging since the cues could look like a multi-instrument arrangement at a glance.
+- **Scan quality:** Clean. "As performed at the Boston Music Hall Promenade Concerts."
+- **Obscurity:** Levy Sheet Music Collection item (not `loc-*`); views not separately tracked the same way, but no evidence of any modern recording.
+- **Why interesting:** On-brand for the project's existing "band-music-reduced-for-piano" circus/promenade-concert idiom (same genre class as Circus Galop). Web search found only the Levy Collection's own catalog page and a Sheet Music Plus reprint listing (confirmed a score-sales listing, not an audio recording).
+
+---
+
+## 157. University of Pennsylvania March and Two-Step (1895)
+
+- **Archive.org ID:** `hdl-levy-045-059`
+- **URL:** https://archive.org/details/hdl-levy-045-059
+- **Composer:** Julius Adler
+- **Publisher/Year:** Adler & Geller, Philadelphia; "Copyright 1895 by Adler & Geller" printed on the cover.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.4 (2-staff, Trio).
+- **Scan quality:** Clean, photo cover of the College Hall building, dedicated to Provost Charles C. Harrison.
+- **Obscurity:** Levy Sheet Music Collection item; no recording found.
+- **Why interesting:** Web search found only a modern, differently-composed "University of Pennsylvania Band March" listed in a band-music PDF library -- confirmed a distinct, later work, not this 1895 Adler piece.
+
+---
+
+## 158. The Boston Subway March (Two Step) (1895)
+
+- **Archive.org ID:** `hdl-levy-061-009`
+- **URL:** https://archive.org/details/hdl-levy-061-009
+- **Composer:** J. H. Woods (Op. 90)
+- **Publisher/Year:** The Loveland Music Publishing Co., Boston; "Copyright MDCCCXCV by C.F. Loveland" (=1895) printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean, period illustration of the Boston subway/trolley line with trees.
+- **Obscurity:** Levy Sheet Music Collection item; no recording found.
+- **Why interesting:** CAUTION: a MuseScore user has transcribed/uploaded this exact piece with MuseScore's standard synthesized playback -- confirmed this is a synthesized MIDI-style render from a fan transcription, not a human performance/recording, so it does not fail the project's "nobody has heard this performed" criterion as currently applied, but flagged since a naive search hit could be mistaken for a real recording.
+
+---
+
+## 159. Georgetown University March (Two-Step) (1895)
+
+- **Archive.org ID:** `hdl-levy-044-054`
+- **URL:** https://archive.org/details/hdl-levy-044-054
+- **Composer:** L. A. Callan
+- **Publisher/Year:** John F. Ellis & Co., Washington, D.C.; "Copyright 1895 by John F. Ellis & Co." printed in small text on the cover.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.4 (2-staff).
+- **Scan quality:** Clean calligraphic cover. Dedicated "to the Faculty and Students of Georgetown University."
+- **Obscurity:** Levy Sheet Music Collection item; no recording found (a Sheet Music Plus reprint listing is a score sale, not a recording).
+
+---
+
+## 160. Queen and Crescent Route March (1895)
+
+- **Archive.org ID:** `hdl-levy-058-149`
+- **URL:** https://archive.org/details/hdl-levy-058-149
+- **Composer:** Herman Bellstedt, Jr.
+- **Publisher/Year:** "Copyright, 1895, by Chas. W. Zell" printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean, railroad-car cover illustration.
+- **Obscurity:** Levy Sheet Music Collection item; no recording found.
+- **Why interesting:** Railroad-commission piece (the Queen & Crescent Route, a real 1890s rail line). Web search found only the Levy Collection's own catalog entries.
+
+---
+
+## 161. Weary Walker's March (1895)
+
+- **Archive.org ID:** `hdl-levy-059-136`
+- **URL:** https://archive.org/details/hdl-levy-059-136
+- **Composer:** Chas. L. Johnson
+- **Publisher/Year:** Published by J. R. Bell, Kansas City, Mo.; "Copyright 1895 by J.R. Bell" printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean. Dedicated to Chas. H. Smith, Kansas City, Kas. CAUTION: this item's cover page is shared with a second, differently-titled piece ("Wayside Willie's March") by the same composer/publisher -- this scan's actual music pages are "Weary Walker's March" only (confirmed by title+composer printed directly on p.3); "Wayside Willie's March" is a separate, unexamined piece on the same cover sheet.
+- **Obscurity:** Levy Sheet Music Collection item; no recording found.
+
+---
+
+## 162. The United States Wheel March (1895)
+
+- **Archive.org ID:** `hdl-levy-061-059`
+- **URL:** https://archive.org/details/hdl-levy-061-059
+- **Composer:** Charles Smith Tarbox, Op. 333
+- **Publisher/Year:** The Chicago Stamping Co.; "Copyright, 1895, by The Chicago Stamping Co." printed (faintly) on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, D.C. al Fine).
+- **Scan quality:** Legible but faded/low-contrast scan throughout.
+- **Obscurity:** Levy Sheet Music Collection item; no recording found (only a Sheet Music Plus reprint listing, a score sale not a recording).
+- **Why interesting:** 1890s bicycle-craze theme, same genre class as #142 Bloomer Brigade March and #156-area Keating-branded bicycle marches seen in this sweep.
+
+---
+
+## 163. Red and Blue March (Two Step) (1895)
+
+- **Archive.org ID:** `hdl-levy-045-005`
+- **URL:** https://archive.org/details/hdl-levy-045-005
+- **Composer:** R. H. Smith (Roland H. Smith)
+- **Publisher/Year:** R. H. Smith & Co., Philadelphia; "Copyright 1895 by Roland H. Smith" printed (faintly) on the cover.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.4 (2-staff, Trio).
+- **Scan quality:** Clean, bold red/white/blue striped cover design.
+- **Obscurity:** Levy Sheet Music Collection item; no recording found.
+- **Why interesting:** Respectfully dedicated to the Mask and Wig Club (University of Pennsylvania's student theatrical troupe).
+
+---
+
+## 164. The Giant's Mascot March (1895)
+
+- **Archive.org ID:** `hdl-levy-027-042`
+- **URL:** https://archive.org/details/hdl-levy-027-042
+- **Composer:** Mark F. Richardson
+- **Publisher/Year:** Duryee Brothers & Co., New York; "Copyright, MDCCCXCV, by Duryee Brothers & Co." (=1895) printed in small text on the cover.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano, 2-staff throughout, no lyrics (confirmed p.4).
+- **Scan quality:** Clean, period team photo of the New York Giants baseball club.
+- **Obscurity:** Levy Sheet Music Collection item; no recording found (only a Sheet Music Plus reprint listing, a score sale not a recording).
+- **Why interesting:** A second 1895 baseball-themed march (alongside #136 New York Giants' March), dedicated "To the New York Base-Ball Team." Extends the project's growing baseball-genre cluster (#85, #88, #91, #136, #164).
+
+---
+
+**What's left for a future continuation of this section:** 1895 is now thoroughly swept: of its 44 `search_archive_by_year_fielded.py`-filtered hits, all but a handful have been opened and vision-checked (29 promoted above as #136-164; 1 excluded pre-vision as a vocal-song collection [`hdl-levy-097-274`]; rejections logged in `search-log.csv` for a wrong-instrumentation guitar-arrangement trap [`loc-historic-sheet-mus-2023790132-la-cantinera-polka`], a piece with a real YouTube recording of the original [`loc-historic-sheet-mus-2023789340-the-minstrel-king-march`], and a piece with both a documented 1903 commercial Victor disc AND a modern concert-band sheet-music sale implying active performance [`loc-historic-sheet-mus-2023788224-the-999th-artillery-march` was promoted with caution, not rejected -- see its own entry; the actual rejection was Victor Herbert's `hdl-levy-075-131` "Salute to Atlanta March," rejected for a modern Barnhouse band-arrangement sale plus an existing MIDI render implying it is still actively programmed] and a Chicago-baseball-adjacent George Rosey march with a real 1903 Victor Grand Concert Band recording [`hdl-levy-028-066`, "The Handicap"]). Three 1895 `hdl-levy-*` items remain genuinely UNOPENED from this pass (ran out of turn budget): `hdl-levy-061-048` (Keating Galop), `hdl-levy-041-054` (The Opening March Two Step), `hdl-levy-061-087` (Pingree March) -- all three showed piano solo notation when briefly previewed but lacked a legible on-scan copyright date in the pages checked so far; a future pass should re-check their remaining pages for the printed copyright before deciding. 1896-1928 are fetched (`/tmp/sweep2/<year>.json`, a scratch location that may not persist -- regenerate cheaply via `python3 ocr/search_archive_by_year_fielded.py <years> --out <dir>`, ~1-2s/year) but entirely UNOPENED. For efficiency, this pass found it much faster to fetch each candidate's metadata directly (`https://archive.org/metadata/<id>`, giving the exact page-image filenames without guessing) and its view count (`https://be-api.us.archive.org/views/v1/short/<id>`) via plain HTTP/terminal, then `vision_analyze` the cover + p.2/p.3/p.4 page images directly by URL (`https://archive.org/download/<id>/<filename>`) -- this is faster than driving a browser to archive.org's details page for every candidate, and is the recommended technique for continuing this sweep; for Levy Collection (`hdl-levy-*`) items the page filenames are simply `01.jpg`, `02.jpg`, `03.jpg`... rather than the `loc-*` items' long `musihas-<id>.000N.jpg` pattern -- fetch `https://archive.org/metadata/<id>` first to get exact filenames rather than guessing. Filtered-pool sizes for the remaining years: 1896:50 (the former plateau's dominant year -- now confirmed as a genuinely large, real 1896 pool, not an artifact), 1897:37, 1898:39, 1899:30, 1900:16, 1901:42, 1902:65, 1903:31, 1904:116, 1905:68, 1906:58, 1907:52, 1908:117, 1909:74, 1910:90, 1911:94, 1912:86, 1913:50, 1914:49, 1915:80, 1916:53, 1917:50, 1918:44, 1919:23, 1920:15, 1921:18, 1922:35, 1923:64, 1924:34, 1925:5, 1926:0, 1927:1, 1928:4.
 
 ---
 
