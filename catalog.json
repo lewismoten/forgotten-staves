@@ -103,5 +103,20 @@
     "known_issues": "Page 2 of the scan repeatedly defeated Audiveris's own staff-line detection for 2 of its 5 systems at native resolution (a reproducible engine limitation, not a shortcut -- see provenance.json); a whole-page 68%-scale export was the combination that worked. An automated duration-balance check and an independent stdlib-only timing check agree closely after two rounds of fixes, flagging 10 treble and 6 bass measures as not summing to 2/4 (see duration-check.json); 3 measures whose OMR content was an un-recoverable multi-measure blob were replaced with plain rests rather than guessed at (this also fixed MusicXML export silently corrupting their correctly-balanced neighbors); a zero-note-measure scan found several additional measures with confirmed real notes on the scan that OMR simply missed (vision-spot-checked directly, not just trusted) -- these currently play as rests, a known, undone content gap; a repeat sign at the start of the 'Con amore' Trio is visible on the scan but its matching end wasn't reliably captured, so it is not expanded in the audio.",
     "player_url": "player/chilperic-galop.html",
     "cover_thumbnail": "interpretations/chilperic-galop/cover-thumb.jpg"
+  },
+  {
+    "slug": "comrades-waltz",
+    "title": "Comrades Waltz",
+    "composer": "Felix McGlennon (arr. L. Raymond)",
+    "year": 1891,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress historic sheet music collection (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-historic-sheet-mus-2023789690-comrades-waltz",
+    "duration_seconds": 140.0,
+    "description": "A continuous, through-composed 1891 piano waltz — a short Introduction followed by one unbroken Waltz with a brief internal modulation to 3 flats — published by Wm. A. Pond & Co., New York. No existing recording, modern edition, or transcription was found anywhere beyond one amateur synthesized MuseScore video; archive.org recorded 0 all-time views for this scan before this transcription.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "Audiveris logged blanket 'No target duration for measures' warnings across every system of 3 of the 4 music pages, and the raw OMR-combined file failed an automated duration-balance check on 48 of 112 measures (43%) -- per this project's own triage rule, this was escalated for a full independent review (codex exec, model gpt-6.3-astra, reading the real scans directly) rather than patched measure-by-measure. The reviewed file now passes both duration checkers with zero flags, restored 10 sustain ties and 55 phrase slurs the OMR had dropped entirely, and corrected a genuine printed key-signature change on page 4 (2 flats to 3 flats for ~16 measures, then back) that OMR missed completely -- independently spot-checked against a fresh crop of the real scan before merging, confirmed correct. Several specific passages (the exact key-signature cancellation point at measure 77, a high note at measure 61, a grace note at measure 43, two bass-clef-change passages at measures 66/110, a few slur endpoints) remain the reviewer's own disclosed editorial judgment calls, not independently re-verified by this project beyond the one key-signature spot-check -- see provenance.json's external_review_2027_01_01 block for the complete accounting.",
+    "player_url": "player/comrades-waltz.html",
+    "cover_thumbnail": "interpretations/comrades-waltz/cover-thumb.jpg"
   }
 ]

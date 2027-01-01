@@ -1,0 +1,160 @@
+measure,part,old_value,new_value,reason
+1,treble,F5:q F4:q F5:q!staccato backup(3) hidden-R:h F4:q!staccato+F5:q,[Tempo di Valse.] [f] F5:e(1 F4:e)1 F5:q!staccato F4:q!staccato+F5:q,"Beamed F octave descent takes one beat. Two quarters follow, the last an octave. Bass holds a dotted dyad under the slur."
+1,bass,C4:h+Eb4:h hidden-R:q,C4:h.+Eb4:h.(1,"Beamed F octave descent takes one beat. Two quarters follow, the last an octave. Bass holds a dotted dyad under the slur."
+2,treble,F5:q F4:q F5:q!staccato,F5:e(1 F4:e)1 F5:q!staccato F4:q!staccato+F5:q,"Beamed F octave descent takes one beat. Two quarters follow, the last an octave. Bass holds a dotted dyad under the slur."
+3,treble,F4:q!staccato+F5:q F4:q!staccato F4:q!staccato,F4:q!staccato+F5:q [dim.] F4:e!staccato F4:e!staccato F4:q!staccato,"Octave, two beamed eighths and quarter above a detached dyad and two rests."
+3,bass,F3:q!staccato+C4:q hidden-R:h,F3:q!staccato+C4:q)1 R:q R:q,"Octave, two beamed eighths and quarter above a detached dyad and two rests."
+4,treble,F4:q G4:q+F5:q+F5:q F4:q+F5:q,F4:t G4:t F4:t E4:q!staccato Eb4:q!staccato,"Printed 3 over F-G-F, followed by E natural and E flat quarters. Bass has a full-bar rest."
+5,treble,[sf] D4:h.!accent,[WALTZ.] [mf] D4:h.!accent,Accented dotted half over three bass attacks. Compare the two WALTZ entries.
+9,treble,D4:2/3+D5:2/3 Eb5:2/3 D5:2/3 C5:q,D5:t Eb5:t D5:t C5:q!staccato Bb4:q!staccato,Printed first-beat triplet followed by two detached quarters. Both offbeat chords sound.
+9,bass,Bb2:q hidden-R:h backup(3) hidden-R:h F3:q+Bb3:q+D4:q,Bb2:q F3:q+Bb3:q+D4:q F3:q+Bb3:q+D4:q,Printed first-beat triplet followed by two detached quarters. Both offbeat chords sound.
+10,treble,F4:h G4:q,F4:h(1 G4:q,Half then quarter under the slur across the break. Both bass chords have the same top.
+10,bass,D3:q F3:q+Bb3:q+D4:q F3:q+Bb3:q+Eb4:q,D3:q F3:q+Bb3:q+D4:q F3:q+Bb3:q+D4:q,Half then quarter under the slur across the break. Both bass chords have the same top.
+11,treble,A4:h F4:q+F5:q,A4:h)1 F5:t(1 G5:t F5:t,"Half note or octave then the printed F-G-F eighth triplet. Slur to high F, no sustained G."
+12,treble,F6:q!staccato R:q hidden-R:q,F6:q)1!staccato R:q R:q,High F quarter and two printed quarter rests. No carried triplet fragment.
+13,treble,Eb5:q D5:q C5:q,Eb5:q(1 D5:q C5:q,Long printed phrase from the descending quarters to the dotted half.
+16,treble,F4:h.,F4:h.)1,Long printed phrase from the descending quarters to the dotted half.
+17,treble,G4:q C5:q C5:q!staccato,G4:q(1 C5:q)1 C5:q!staccato,Slurred ascent and repeated detached C. Bass has two equivalent chords with E natural.
+17,bass,C3:q Bb3:q+C4:q+E#4:q Bb3:q~,C3:q Bb3:q+C4:q+E4:q Bb3:q+C4:q+E4:q,Slurred ascent and repeated detached C. Bass has two equivalent chords with E natural.
+18,treble,C5:h!accent D5:q,C5:h!accent Eb5:gr(1 D5:q)1(1,Half then slashed grace into quarter. Bass C and two chords with E natural. No tied extra B flat.
+18,bass,C3:q Bb3:q= Bb3:q+C4:q+E#4:q Bb3:q+C4:q+E#4:q,C3:q Bb3:q+C4:q+E4:q Bb3:q+C4:q+E4:q,Original 4.0 beats. Half then slashed grace into quarter. Bass C and two chords with E natural. No tied extra B flat.
+19,treble,C5:e!staccato R:e C4:q B3:q!staccato,C5:e)1!staccato R:e C4:e(1 B3:e C4:e D4:e,"Eighth attack, eighth rest and four beamed eighths. Bass has an eighth chord, eighth rest and two quarter rests."
+19,bass,[p] F3:e!staccato+A3:e+C4:e+F4:e R:e R:q hidden-R:q,F3:e!staccato+A3:e+C4:e+F4:e R:e R:q R:q,"Eighth attack, eighth rest and four beamed eighths. Bass has an eighth chord, eighth rest and two quarter rests."
+20,treble,Eb4:q!staccato F4:q+F5:q+F5:q G4:q!staccato+G5:q+G5:q,Eb4:e F4:e G4:e A4:e Bb4:e C5:e,One rising beam of six eighths to the next downbeat. Bass holds an accented dotted chord.
+20,bass,[pp] F3:h.!accent+A3:h.+C4:h.,F3:h.!accent+A3:h.+C4:h.,One rising beam of six eighths to the next downbeat. Bass holds an accented dotted chord.
+21,treble,[f] D5:q F5:q F5:q,[f] D5:q)1 F5:q F5:q,"End of rising slur on D, then two repeated Fs."
+22,treble,G5:q Bb4:q!staccato+Bb5:q C5:q+C6:q,G5:q Bb4:q+Bb5:q C5:q+C6:q,Single quarter then two quarter octaves. Restore the last octave where dropped.
+23,treble,D5:h+D6:h hidden-R:q,D5:h.(2!accent+D6:h.(1,Dotted-half octaves step from D to B flat. Paired curves connect different pitches.
+24,treble,Bb4:h.+Bb5:h.,Bb4:h.)2+Bb5:h.)1,Dotted-half octaves step from D to B flat. Paired curves connect different pitches.
+25,treble,Bb4:q+Bb5:q Eb5:q+Eb6:q hidden-R:q backup(3) hidden-R:q Eb5:q+Eb6:q hidden-R:q,Bb4:q+Bb5:q Eb5:q+Eb6:q Eb5:q+Eb6:q,Three simultaneous vertical attacks per staff. Preserve the G flat in the second bar of this pair.
+25,bass,Bb2:q+Bb3:q G3:q+Bb3:q+Eb4:q hidden-R:q,Bb2:q+Bb3:q G3:q+Bb3:q+Eb4:q G3:q+Bb3:q+Eb4:q,Three simultaneous vertical attacks per staff. Preserve the G flat in the second bar of this pair.
+27,treble,D5:h+D6:h F4:2/3+F5:2/3 G5:t~ forward(1/3) F5:2/3,D5:h+D6:h F5:t(1 G5:t F5:t,"Original 3.6667 beats. Half note or octave then the printed F-G-F eighth triplet. Slur to high F, no sustained G."
+28,treble,F6:q!staccato G5:t= hidden-R:h,F6:q)1!staccato R:q R:q,Original 3.3333 beats. High F quarter and two printed quarter rests. No carried triplet fragment.
+29,treble,hidden-R:h. G5:q!staccato A5:q,C6:q G5:q A5:q,Original 5.0 beats. Three melody quarters. Hold low E flat against an upper rest and two dyads.
+29,bass,Eb3:h. G3:q+C4:q G3:q+C4:q,R:q G3:q+C4:q G3:q+C4:q backup(3) Eb3:h.,Original 5.0 beats. Three melody quarters. Hold low E flat against an upper rest and two dyads.
+30,treble,Bb5:2/3 C6:2/3 Bb5:2/3 A5:q G5:q,Bb5:t C6:t Bb5:t A5:q G5:q,Original 4.0 beats. One triplet beat and two quarters. Hold E natural under rest and two chords with D flat.
+30,bass,E3:h. backup(3) hidden-R:h G3:q+Bb3:q G3:q+Bb3:q+D4:q,R:q G3:q+Bb3:q+Db4:q G3:q+Bb3:q+Db4:q backup(3) E3:h.,Original 4.0 beats. One triplet beat and two quarters. Hold E natural under rest and two chords with D flat.
+31,bass,F3:h. backup(3) hidden-R:q Bb3:q+D4:q Bb3:q+D4:q,R:q Bb3:q+D4:q Bb3:q+D4:q backup(3) F3:h.,Three treble quarters. Bass holds F under rest and two B flat-D natural dyads. No spill from triplet.
+32,treble,G5:q Bb5:q!staccato D6:q,G5:q Bb5:q D6:q,Three quarters over octave and two identical G-B flat-D chords.
+33,treble,C6:q C5:q C6:q!staccato F#5:q G5:q,C6:e(1 C5:e)1 C6:q!staccato F#5:e(1 G5:e)1,"Original 5.0 beats. Eighth pair, detached quarter, eighth pair. Bass octave then two chords with E natural. Final pair differs at 105."
+33,bass,C3:q+C4:q hidden-R:h backup(3) hidden-R:h. Bb3:q+C4:q+Eb4:q,C3:q+C4:q Bb3:q+C4:q+E4:q Bb3:q+C4:q+E4:q,"Original 4.0 beats. Eighth pair, detached quarter, eighth pair. Bass octave then two chords with E natural. Final pair differs at 105."
+34,treble,Bb5:q.!accent hidden-R:q. backup(3) hidden-R:h. forward(1) A5:q F5:q F4:q,Bb5:q.!accent A5:e(1 F5:e C6:e,Original 6.0 beats. Dotted quarter plus three beamed eighths. Bass sustains F under rest and two dyads.
+34,bass,F3:h. A3:q backup(4) hidden-R:h. forward(2) A3:q+Eb4:q,R:q A3:q+Eb4:q A3:q+Eb4:q backup(3) F3:h.,Original 4.0 beats. Dotted quarter plus three beamed eighths. Bass sustains F under rest and two dyads.
+35,treble,Bb5:q hidden-R:q F5:q!staccato F5:q!staccato F5:q!staccato,Bb5:q)1 F5:e!staccato F5:e!staccato F5:q!staccato,"Original 5.0 beats. Quarter, eighth pair, quarter. Bass dotted dyad ties forward. Treble repeated notes are lower in 59."
+35,bass,hidden-R:h. hidden-R:h,Bb3:h.~+D4:h.~,"Original 5.0 beats. Quarter, eighth pair, quarter. Bass dotted dyad ties forward. Treble repeated notes are lower in 59."
+36,treble,F5:q!staccato F5:q!staccato F5:q,F5:q!staccato F5:q!staccato F5:q(1,Bass keeps the tied dyad for one beat then rests twice. Treble differs at the two double bars.
+36,bass,Bb3:q!staccato+D4:q hidden-R:h,Bb3:q=+D4:q= R:q R:q,Bass keeps the tied dyad for one beat then rests twice. Treble differs at the two double bars.
+37,treble,C6:q!accent Bb5:q D6:q C6:q,C6:q.)1!accent B5:e(1 D6:e C6:e,Original 4.0 beats. Dotted quarter and three beamed eighths above three bass pulses. Follow printed phrase and accidentals.
+38,treble,Eb6:q. C6:q hidden-R:e backup(3) hidden-R:h A5:q F5:q,Eb6:q.)1 C6:e(1 A5:e F5:e,Original 4.0 beats. Dotted quarter and three beamed eighths above three bass pulses. Follow printed phrase and accidentals.
+39,treble,Eb4:q+D5:q G5:q hidden-R:q backup(3) hidden-R:q F5:q F#5:q,D5:e G5:e F5:q)1 F#5:q(1,"Eighth pair and two quarters, ending on F sharp."
+40,treble,A4:q+G5:q Bb5:q D6:e hidden-R:e backup(3) hidden-R:q D5:q R:e hidden-R:e,G5:e Bb5:e D5:q)1 R:e D6:e,"Eighth pair, quarter, eighth rest and high eighth."
+41,treble,hidden-R:h Bb4:q hidden-R:q Bb4:q,D6:q.!accent C6:e(1 Eb6:e C6:e,Original 5.0 beats. Dotted quarter and three beamed eighths above three bass pulses. Follow printed phrase and accidentals.
+41,bass,F2:q+F3:q F3:q+A3:q+Eb4:q hidden-R:q F3:q+A3:q+Eb4:q,F2:q+F3:q F3:q+A3:q+Eb4:q F3:q+A3:q+Eb4:q,Original 4.0 beats. Dotted quarter and three beamed eighths above three bass pulses. Follow printed phrase and accidentals.
+42,treble,A5:q. F4:q+F5:q G4:e~+G4:e~+Bb5:e~ backup(3) hidden-R:h hidden-R:e A4:e,A5:q.)1 F5:e(1 Bb5:e D6:e,Dotted quarter and three beamed eighths above three bass pulses. Follow printed phrase and accidentals.
+42,bass,F2:q+F3:q hidden-R:h,F2:q+F3:q F3:q+A3:q+Eb4:q F3:q+Bb3:q+D4:q,Dotted quarter and three beamed eighths above three bass pulses. Follow printed phrase and accidentals.
+43,treble,C6:q G4:e=+G4:e=+Bb5:e= B5:q. D6:e~ C6:q backup(9/2) hidden-R:q C5:h,C6:q)1 B5:e(1 C6:e E6:gr D6:e C6:e,Original 4.5 beats. Quarter and four beamed eighths with a small slashed natural grace. Three bass attacks.
+43,bass,C3:q+C4:q hidden-R:h,C3:q+C4:q Bb3:q+C4:q+E4:q Bb3:q+C4:q+E4:q,Quarter and four beamed eighths with a small slashed natural grace. Three bass attacks.
+44,treble,F5:q!staccato D6:e= F4:q hidden-R:q backup(7/2) hidden-R:q G4:q A4:q Bb4:q C5:q!staccato,F5:e)1!staccato F4:e(1 G4:e A4:e Bb4:e C5:e,"Original 5.0 beats. Six beamed eighths with a change of register after the first. Bass chord, eighth rest and two quarter rests."
+44,bass,F3:e+A3:e+C4:e+F4:e R:e R:q hidden-R:q,F3:e!staccato+A3:e+C4:e+F4:e R:e R:q R:q,"Six beamed eighths with a change of register after the first. Bass chord, eighth rest and two quarter rests."
+45,treble,[f] D5:q F5:q F5:q,[f] D5:q)1 F5:q F5:q,"End of rising slur on D, then two repeated Fs."
+47,treble,hidden-R:h.,D5:h.(2!accent+D6:h.(1,Dotted-half octaves step from D to B flat. Paired curves connect different pitches.
+48,treble,A4:h.+Bb4:h.+Bb5:h.,Bb4:h.)2+Bb5:h.)1,Dotted-half octaves step from D to B flat. Paired curves connect different pitches.
+49,treble,Bb4:q+Bb5:q Eb5:q hidden-R:q,Bb4:q+Bb5:q Eb5:q+Eb6:q Eb5:q+Eb6:q,Three simultaneous vertical attacks per staff. Preserve the G flat in the second bar of this pair.
+50,treble,hidden-R:q Bb4:q+Bb5:q C5:q+C6:q,Eb5:q+Eb6:q Bb4:q+Bb5:q C5:q+C6:q,Three simultaneous vertical attacks per staff. Preserve the G flat in the second bar of this pair.
+50,bass,Bb2:q+Bb3:q Gb3:q+Bb3:q+Eb4:q hidden-R:q,Bb2:q+Bb3:q Gb3:q+Bb3:q+Eb4:q Gb3:q+Bb3:q+Eb4:q,Three simultaneous vertical attacks per staff. Preserve the G flat in the second bar of this pair.
+51,treble,hidden-R:h F5:2/3 G5:t~ forward(1/3) F5:2/3,D5:h+D6:h F5:t(1 G5:t F5:t,"Original 3.6667 beats. Half note or octave then the printed F-G-F eighth triplet. Slur to high F, no sustained G."
+52,treble,hidden-R:h. G5:t=,F6:q)1!staccato R:q R:q,Original 3.3333 beats. High F quarter and two printed quarter rests. No carried triplet fragment.
+53,treble,C6:q G5:q!staccato A5:q,C6:q G5:q A5:q,Three melody quarters. Hold low E flat against an upper rest and two dyads.
+53,bass,Eb3:h. backup(3) hidden-R:q G3:q+D4:q G3:q backup(3) R:h.,R:q G3:q+C4:q G3:q+C4:q backup(3) Eb3:h.,Three melody quarters. Hold low E flat against an upper rest and two dyads.
+54,treble,Bb5:2/3 C6:2/3 Bb5:2/3 A5:q backup(3) hidden-R:8/3 G5:t~,Bb5:t C6:t Bb5:t A5:q G5:q,One triplet beat and two quarters. Hold E natural under rest and two chords with D flat.
+54,bass,R:2/3 backup(2/3) E3:h. backup(3) hidden-R:h G3:2/3+Bb3:2/3+Eb4:2/3 G3:t~+Bb3:t~+D4:t~,R:q G3:q+Bb3:q+Db4:q G3:q+Bb3:q+Db4:q backup(3) E3:h.,One triplet beat and two quarters. Hold E natural under rest and two chords with D flat.
+55,treble,F5:q G5:2/3= D5:q F5:q!staccato,F5:q D5:q F5:q,Original 3.6667 beats. Three treble quarters. Bass holds F under rest and two B flat-D natural dyads. No spill from triplet.
+55,bass,R:q Bb3:q+D#4:q Bb3:q+D#4:q backup(3) F3:h. backup(3) R:h. G3:t=+Bb3:t=+D4:t=,R:q Bb3:q+D4:q Bb3:q+D4:q backup(3) F3:h.,Original 3.3333 beats. Three treble quarters. Bass holds F under rest and two B flat-D natural dyads. No spill from triplet.
+56,bass,G2:q+G3:q G3:q+C4:q+Eb4:q A3:q~,G2:q+G3:q G3:q+Bb3:q+D4:q G3:q+Bb3:q+D4:q,Three quarters over octave and two identical G-B flat-D chords.
+57,treble,hidden-R:q C5:q C6:q!staccato F#5:e G5:e,C6:e(1 C5:e)1 C6:q!staccato F#5:e(1 G5:e)1,"Original 4.0 beats. Eighth pair, detached quarter, eighth pair. Bass octave then two chords with E natural. Final pair differs at 105."
+57,bass,C3:q+C4:q A3:q= hidden-R:h backup(4) hidden-R:h Bb3:q+C4:q+E4:q Bb3:q+C4:q+E4:q,C3:q+C4:q Bb3:q+C4:q+E4:q Bb3:q+C4:q+E4:q,"Original 4.0 beats. Eighth pair, detached quarter, eighth pair. Bass octave then two chords with E natural. Final pair differs at 105."
+58,treble,Bb5:q. A5:q Bb4:e~+Bb4:e~+F5:e~ forward(1/2) C6:q,Bb5:q.!accent A5:e(1 F5:e C6:e,Original 4.0 beats. Dotted quarter plus three beamed eighths. Bass sustains F under rest and two dyads.
+59,treble,Bb5:q Bb4:e=+Bb4:e=+F5:e= D4:q!staccato+Bb4:q Bb4:q!staccato Bb4:q!staccato,Bb5:q)1 Bb4:e!staccato Bb4:e!staccato Bb4:q!staccato,"Original 4.5 beats. Quarter, eighth pair, quarter. Bass dotted dyad ties forward. Treble repeated notes are lower in 59."
+59,bass,Bb3:h.+D4:h.,Bb3:h.~+D4:h.~,"Quarter, eighth pair, quarter. Bass dotted dyad ties forward. Treble repeated notes are lower in 59."
+60,treble,Bb4:q!staccato A4:q C4:q+C4:q+Bb4:q D4:q+D4:q+C5:q D5:q,Bb4:q!staccato A4:e(1 Bb4:e C5:e)1 D5:e,Original 5.0 beats. Bass keeps the tied dyad for one beat then rests twice. Treble differs at the two double bars.
+60,bass,Bb3:q+D4:q hidden-R:h,Bb3:q=+D4:q= R:q R:q,Bass keeps the tied dyad for one beat then rests twice. Treble differs at the two double bars.
+61,treble,Eb5:q. C4:q+Bb4:q R:e forward(3/2) D4:q+A5:q Eb5:q!accent,Eb5:q. Bb4:e(1 G5:e Eb5:e,Original 5.0 beats. Dotted quarter and three beamed eighths above three bass pulses. Follow printed phrase and accidentals. See confidence notes.
+61,treble,fifths=-2,fifths=-3,"Scan 004, system 2, double bar after 60. Three flats on both staves."
+61,bass,Eb2:q+Eb3:q Bb3:q+Eb4:q+G4:q hidden-R:q backup(3) hidden-R:h. forward(3/2) Bb3:q+Eb4:q+G4:q,Eb2:q+Eb3:q Bb3:q+Eb4:q+G4:q Bb3:q+Eb4:q+G4:q,Original 4.0 beats. Dotted quarter and three beamed eighths above three bass pulses. Follow printed phrase and accidentals. See confidence notes.
+61,bass,fifths=-2,fifths=-3,"Scan 004, system 2, double bar after 60. Three flats on both staves."
+62,treble,Eb5:2/3!staccato R:q. F5:2/3 Eb5:2/3 D5:2/3~ D5:t=~ D5:e,Eb5:t F5:t Eb5:t D5:q.)1 D5:e,Original 5.0 beats. First-beat triplet then dotted quarter and single eighth. Three separate bass quarters.
+62,bass,F2:q+F3:q hidden-R:h backup(3) hidden-R:h hidden-R:q. Bb3:q+D4:q+A4:q Bb3:q+D4:q+A4:q,F2:q+F3:q Bb3:q+D4:q+Ab4:q Bb3:q+D4:q+Ab4:q,Original 5.5 beats. First-beat triplet then dotted quarter and single eighth. Three separate bass quarters.
+63,treble,D4:q+D5:q D5:e= D4:q+D4:q+F5:q D5:q C5:q Bb4:q,D5:t(1 F5:t D5:t C5:q Bb4:q,Original 5.5 beats. Triplet then two quarters. Two close-position chords follow the bass octave.
+63,bass,Bb2:q+Bb3:q hidden-R:h backup(3) hidden-R:h. A3:q+Bb3:q+D4:q A3:q+Bb3:q+D4:q,Bb2:q+Bb3:q Ab3:q+Bb3:q+D4:q Ab3:q+Bb3:q+D4:q,Original 5.0 beats. Triplet then two quarters. Two close-position chords follow the bass octave.
+64,treble,G4:h Bb4:q G4:q Bb4:q,G4:h)1 Bb4:t(1 G4:t Bb4:t,Original 5.0 beats. Half then B flat-G-B flat triplet under the outgoing phrase. At 68 the half is a chord.
+65,treble,Eb5:q. D4:q+Bb4:q D4:e~+D4:e~+G5:e~ forward(1/2) Eb5:q,Eb5:q.)1 Bb4:e(1 G5:e Eb5:e,Original 4.0 beats. Dotted quarter and three beamed eighths above three bass pulses. Follow printed phrase and accidentals.
+66,treble,Eb5:q D4:e=+D4:e=+G5:e= F5:q Eb5:q backup(7/2) hidden-R:8/3 D5:t~ forward(2/3) Eb5:q backup(14/3) hidden-R:h. forward(1/3) D5:q,Eb5:t F5:t Eb5:t D5:q)1 D5:e(1 Eb5:e,"Original 4.0 beats. Triplet, quarter, eighth pair. Bass changes to G clef after its first quarter and repeats the upper chord. See confidence notes."
+66,bass,F2:2/3+F3:2/3 hidden-R:4/3 hidden-R:q backup(3) hidden-R:h G2:2/3+Bb2:2/3+D3:2/3+F3:2/3 F2:t~+Ab2:t~+D3:t~ forward(1/3) F2:q+Ab2:q+D3:q backup(13/3) hidden-R:h R:q,F2:q+F3:q D4:q+F4:q+Bb4:q D4:q+F4:q+Bb4:q,"Original 4.0 beats. Triplet, quarter, eighth pair. Bass changes to G clef after its first quarter and repeats the upper chord. See confidence notes."
+66,bass,F clef throughout,G clef on beat 2,Lower staff clef change in print.
+67,treble,F5:q. hidden-R:t D5:2/3= D4:q+A4:q D4:e~+D4:e~+D5:e~ C5:q,F5:q.)1!staccato A4:e(1 D5:e C5:e,Original 5.0 beats. Dotted quarter and three beamed eighths above three bass pulses. Follow printed phrase and accidentals.
+67,bass,F2:q+F3:q F2:t=+Ab2:t=+D3:t= F3:q+A3:q+Eb4:q F3:q+A3:q+Eb4:q,F2:q+F3:q F3:q+A3:q+Eb4:q F3:q+A3:q+Eb4:q,Original 3.3333 beats. Dotted quarter and three beamed eighths above three bass pulses. Follow printed phrase and accidentals.
+67,bass,F clef throughout,F clef,Lower staff clef change in print.
+68,treble,D4:h!staccato+Ab4:h D4:e=+D4:e=+D5:e= Bb4:q G4:q Bb4:q,[sf] D4:h+Ab4:h+Bb4:h)1 Bb4:t(1 G4:t Bb4:t,Original 5.5 beats. Half then B flat-G-B flat triplet under the outgoing phrase. At 68 the half is a chord. See confidence notes.
+68,bass,Bb2:q Bb3:q!staccato hidden-R:q,Bb2:q(1 Bb3:q)1!staccato R:q,Half then B flat-G-B flat triplet under the outgoing phrase. At 68 the half is a chord. See confidence notes.
+69,treble,Eb5:q. hidden-R:q D4:e~+Bb4:e~ forward(1/2) G5:q Eb5:q,Eb5:q.)1 Bb4:e(1 G5:e Eb5:e,Original 5.0 beats. Dotted quarter and three beamed eighths above three bass pulses. Follow printed phrase and accidentals.
+69,bass,hidden-R:q. Bb3:q+Eb4:q+G4:q hidden-R:e backup(3) hidden-R:h. forward(1/2) Bb3:q+Eb4:q+G4:q,Eb2:q+Eb3:q Bb3:q+Eb4:q+G4:q Bb3:q+Eb4:q+G4:q,Original 4.0 beats. Dotted quarter and three beamed eighths above three bass pulses. Follow printed phrase and accidentals.
+70,treble,Eb5:2/3 D4:e=+Bb4:e= F5:2/3 Eb5:2/3 D5:2/3~ D5:t=~ D5:e,Eb5:t F5:t Eb5:t D5:q.)1 D5:e,Original 4.0 beats. First-beat triplet then dotted quarter and single eighth. Three separate bass quarters.
+70,bass,F2:q+F3:q hidden-R:h backup(3) hidden-R:h hidden-R:e Bb3:q+D4:q+Ab4:q Bb3:q+D4:q+Ab4:q,F2:q+F3:q Bb3:q+D4:q+Ab4:q Bb3:q+D4:q+Ab4:q,Original 4.5 beats. First-beat triplet then dotted quarter and single eighth. Three separate bass quarters.
+71,treble,D5:q D5:e= F5:q D5:q C5:q Bb4:q,D5:t(1 F5:t D5:t C5:q Bb4:q,Original 5.5 beats. Triplet then two quarters. Two close-position chords follow the bass octave.
+71,bass,Bb2:q+Bb3:q hidden-R:h backup(3) hidden-R:h. Ab3:q+Bb3:q+D4:q Ab3:q+Bb3:q+D4:q,Bb2:q+Bb3:q Ab3:q+Bb3:q+D4:q Ab3:q+Bb3:q+D4:q,Original 5.0 beats. Triplet then two quarters. Two close-position chords follow the bass octave.
+72,treble,G4:h C4:q+Bb4:q C4:e+C4:e+G4:e Bb4:q,G4:h)1 Bb4:t(1 G4:t Bb4:t,Original 4.5 beats. Half then B flat-G-B flat triplet under the outgoing phrase. At 68 the half is a chord. See confidence notes.
+73,treble,Eb5:q. Eb5:q Eb5:e~ backup(3) hidden-R:h F5:q,Eb5:q.)1 Eb5:e G5:gr F5:e Eb5:e,Dotted quarter and three eighths with an unmeasured grace. Printed flat at bass D.
+74,treble,Bb4:q+Bb5:q Eb5:e= Ab4:q+Ab5:q Eb4:q F4:q+Eb5:q,Bb4:q+Bb5:q Ab4:q+Ab5:q Eb4:e(1 F4:e,Original 4.5 beats. Two quarter octaves followed by a beamed low eighth pair.
+75,treble,G4:q. hidden-R:q. backup(3) hidden-R:h. forward(1) Bb3:q F4:q+Eb5:q+Eb5:q Bb3:q+Eb5:q,G4:q. Bb3:e F4:e Bb3:e,Original 6.0 beats. Dotted quarter and three beamed eighths. Hold lower B flat against rest and two dyads.
+75,bass,Bb2:h. Eb3:q+G3:q backup(4) hidden-R:h. forward(2) D3:q+Ab3:q,R:q Eb3:q+G3:q D3:q+Ab3:q backup(3) Bb2:h.,Original 4.0 beats. Dotted quarter and three beamed eighths. Hold lower B flat against rest and two dyads.
+76,treble,Eb4:q R:e F3:q hidden-R:e backup(3) hidden-R:h hidden-R:q Bb3:q,Eb4:q)1 R:e F3:e(1 Bb3:e C4:e)1,"Original 4.0 beats. Quarter, eighth rest, three eighths. Bass dyad, low E flat and rest are three beats."
+76,bass,Eb3:q!staccato+G3:q hidden-R:h Eb2:q!staccato R:q,Eb3:q!staccato+G3:q Eb2:q!staccato R:q,"Original 5.0 beats. Quarter, eighth rest, three eighths. Bass dyad, low E flat and rest are three beats."
+77,treble,[mf] D4:h.,[mf] D4:h.!accent,Accented dotted half over three bass attacks. Compare the two WALTZ entries.
+77,treble,fifths=-2 throughout,cancel A flat and return to fifths=-2,Editorial return at cancellation after 76. Conflicting three-flat header at 77. Scan 005 confirms two flats.
+77,bass,fifths=-2 throughout,cancel A flat and return to fifths=-2,Editorial return at cancellation after 76. Conflicting three-flat header at 77. Scan 005 confirms two flats.
+78,treble,F4:h.,F4:h.!accent,Accented dotted half over three bass attacks. Compare the two WALTZ entries.
+78,bass,Bb2:q hidden-R:h,Bb2:q F3:q+Bb3:q+D4:q F3:q+Bb3:q+D4:q,Accented dotted half over three bass attacks. Compare the two WALTZ entries.
+79,treble,G4:h.,G4:h.!accent,Accented dotted half over three bass attacks. Compare the two WALTZ entries.
+79,bass,Bb2:q G3:q+Bb3:q+F4:q G3:q+Bb3:q+Eb4:q,Bb2:q G3:q+Bb3:q+Eb4:q G3:q+Bb3:q+Eb4:q,Accented dotted half over three bass attacks. Compare the two WALTZ entries.
+80,treble,Bb4:h.,Bb4:h.!accent,Accented dotted half over three bass attacks. Compare the two WALTZ entries.
+81,treble,D4:q+D5:q Eb5:q D5:q C5:q!staccato Bb4:q!staccato,D5:t Eb5:t D5:t C5:q!staccato Bb4:q!staccato,Original 5.0 beats. Printed first-beat triplet followed by two detached quarters. Both offbeat chords sound.
+81,bass,Bb2:q hidden-R:h backup(3) hidden-R:h. F3:q+Bb3:q+D4:q F3:q+Bb3:q+D4:q,Bb2:q F3:q+Bb3:q+D4:q F3:q+Bb3:q+D4:q,Original 5.0 beats. Printed first-beat triplet followed by two detached quarters. Both offbeat chords sound.
+82,treble,F4:h G4:q,F4:h(1 G4:q,Half then quarter under the slur across the break. Both bass chords have the same top.
+83,treble,A4:h F5:2/3 G5:t~ forward(1/3) F5:2/3,A4:h)1 F5:t(1 G5:t F5:t,"Original 3.6667 beats. Half note or octave then the printed F-G-F eighth triplet. Slur to high F, no sustained G."
+84,treble,F6:q!staccato G5:t= hidden-R:h,F6:q)1!staccato R:q R:q,Original 3.3333 beats. High F quarter and two printed quarter rests. No carried triplet fragment.
+85,treble,Eb5:q D5:q C5:q,Eb5:q(1 D5:q C5:q,Long printed phrase from the descending quarters to the dotted half.
+88,treble,F4:h.,F4:h.)1,Long printed phrase from the descending quarters to the dotted half.
+89,treble,G4:q C5:q C5:q!staccato,G4:q(1 C5:q)1 C5:q!staccato,Slurred ascent and repeated detached C. Bass has two equivalent chords with E natural.
+89,bass,C3:q hidden-R:h,C3:q Bb3:q+C4:q+E4:q Bb3:q+C4:q+E4:q,Slurred ascent and repeated detached C. Bass has two equivalent chords with E natural.
+90,treble,C5:h!accent D5:q,C5:h!accent Eb5:gr(1 D5:q)1,Half then slashed grace into quarter. Bass C and two chords with E natural. No tied extra B flat.
+91,treble,C5:e!staccato R:e Bb4:h B3:q C5:q D4:q,C5:e!staccato R:e C4:e(1 B3:e C4:e D4:e,"Original 6.0 beats. Eighth attack, eighth rest and four beamed eighths. Bass has an eighth chord, eighth rest and two quarter rests."
+91,bass,F3:e!staccato+A3:e+C4:e+F4:e R:e hidden-R:h,F3:e!staccato+A3:e+C4:e+F4:e R:e R:q R:q,"Eighth attack, eighth rest and four beamed eighths. Bass has an eighth chord, eighth rest and two quarter rests."
+92,treble,Eb4:q F4:q+F5:q G4:q+G5:q+G5:q A4:q+A5:q+A5:q Bb4:q+A5:q+A5:q C5:q,Eb4:e F4:e G4:e A4:e Bb4:e C5:e,Original 6.0 beats. One rising beam of six eighths to the next downbeat. Bass holds an accented dotted chord.
+93,treble,D5:q F5:q F5:q,D5:q)1 F5:q F5:q,"End of rising slur on D, then two repeated Fs."
+94,treble,G5:q Bb4:q+Bb5:q hidden-R:q,G5:q Bb4:q+Bb5:q C5:q+C6:q,Single quarter then two quarter octaves. Restore the last octave where dropped.
+95,treble,D5:h.!accent+D6:h.,D5:h.(2!accent+D6:h.(1,Dotted-half octaves step from D to B flat. Paired curves connect different pitches.
+96,treble,Bb4:h.+Bb5:h.,Bb4:h.)2+Bb5:h.)1,Dotted-half octaves step from D to B flat. Paired curves connect different pitches.
+97,bass,Bb2:q+Bb3:q hidden-R:h,Bb2:q+Bb3:q G3:q+Bb3:q+Eb4:q G3:q+Bb3:q+Eb4:q,Three simultaneous vertical attacks per staff. Preserve the G flat in the second bar of this pair.
+98,bass,Bb2:q+Bb3:q hidden-R:h,Bb2:q+Bb3:q Gb3:q+Bb3:q+Eb4:q Gb3:q+Bb3:q+Eb4:q,Three simultaneous vertical attacks per staff. Preserve the G flat in the second bar of this pair.
+99,treble,D5:h+D6:h F5:2/3 G5:t~ forward(1/3) F5:2/3,D5:h+D6:h F5:t(1 G5:t F5:t,"Original 3.6667 beats. Half note or octave then the printed F-G-F eighth triplet. Slur to high F, no sustained G."
+100,treble,F6:q!staccato G5:t= hidden-R:h,F6:q)1!staccato R:q R:q,Original 3.3333 beats. High F quarter and two printed quarter rests. No carried triplet fragment.
+101,treble,hidden-R:h. G5:q A5:q,C6:q G5:q A5:q,Original 5.0 beats. Three melody quarters. Hold low E flat against an upper rest and two dyads.
+101,bass,Eb3:h. G3:q G3:q+C4:q,R:q G3:q+C4:q G3:q+C4:q backup(3) Eb3:h.,Original 5.0 beats. Three melody quarters. Hold low E flat against an upper rest and two dyads.
+102,treble,Bb4:q hidden-R:h backup(3) Bb5:q. Bb5:q A5:e~ forward(1/2) G5:q,Bb5:t C6:t Bb5:t A5:q G5:q,Original 4.0 beats. One triplet beat and two quarters. Hold E natural under rest and two chords with D flat.
+102,bass,E3:h. backup(3) hidden-R:h hidden-R:e G3:e~+Bb3:e~ forward(1/2) G3:q+Bb3:q+D4:q backup(9/2) R:h.,R:q G3:q+Bb3:q+Db4:q G3:q+Bb3:q+Db4:q backup(3) E3:h.,Original 4.0 beats. One triplet beat and two quarters. Hold E natural under rest and two chords with D flat.
+103,treble,F5:q A5:e= D5:q F5:q,F5:q D5:q F5:q,Original 3.5 beats. Three treble quarters. Bass holds F under rest and two B flat-D natural dyads. No spill from triplet.
+103,bass,F3:h. backup(3) hidden-R:q G3:e=+Bb3:e= Bb3:q. hidden-R:e backup(7/2) hidden-R:h Bb3:q+D4:q,R:q Bb3:q+D4:q Bb3:q+D4:q backup(3) F3:h.,Original 3.5 beats. Three treble quarters. Bass holds F under rest and two B flat-D natural dyads. No spill from triplet.
+105,treble,hidden-R:q C5:q Bb4:q+Bb5:q C6:q,C6:e(1 C5:e)1 C6:q!staccato B5:e(1 C6:e)1,"Original 4.0 beats. Eighth pair, detached quarter, eighth pair. Bass octave then two chords with E natural. Final pair differs at 105."
+105,bass,C3:q+C4:q hidden-R:h backup(3) hidden-R:h Bb3:q+C4:q+Eb4:q,C3:q+C4:q Bb3:q+C4:q+E4:q Bb3:q+C4:q+E4:q,"Eighth pair, detached quarter, eighth pair. Bass octave then two chords with E natural. Final pair differs at 105."
+107,treble,D5:q+F5:q+Bb5:q D4:q!staccato+Bb4:q+D5:q+F5:q+Bb5:q hidden-R:q backup(3) hidden-R:q C4:h D4:q hidden-R:q D5:q+F5:q+Bb5:q,D5:q+F5:q+Bb5:q [ff] Bb4:e+D5:e+F5:e+Bb5:e Bb4:e+D5:e+F5:e+Bb5:e Bb4:e+D5:e+F5:e+Bb5:e Bb4:e+D5:e+F5:e+Bb5:e,Original 6.0 beats. Opening quarter chord then four beamed eighth chords at ff. Three bass dyads. See confidence notes.
+107,bass,hidden-R:h. forward(1) D3:q+D4:q backup(5) Bb3:q+D4:q F3:q+F4:q hidden-R:q,Bb3:q+D4:q F3:q+F4:q D3:q+D4:q,Original 4.0 beats. Opening quarter chord then four beamed eighth chords at ff. Three bass dyads. See confidence notes.
+108,bass,Bb2:q+A3:q+C4:q hidden-R:q F2:q+F3:q D2:q!staccato+D3:q,Bb2:q+Bb3:q F2:q+F3:q D2:q+D3:q,Original 4.0 beats. Three distinct descending bass octaves under repeated chords.
+109,treble,Bb4:q+D5:q+F5:q+Bb5:q hidden-R:h,Bb4:q+D5:q+F5:q+Bb5:q R:q R:q,"One chord on each staff, then two printed rests. Clef sign precedes the next bar."
+109,bass,Bb1:q+Bb2:q C3:h!breath-mark!staccato,Bb1:q+Bb2:q R:q R:q,"One chord on each staff, then two printed rests. Clef sign precedes the next bar."
+110,bass,D2:h.+A2:h.+D3:h.,Bb3:h.+F4:h.+Bb4:h.,G clef on lower staff raises the dotted chord into the range of the right hand. See confidence notes.
+110,bass,F clef throughout,G clef,Lower staff clef change in print.
+111,treble,Bb3:h.+D4:h.+F4:h.+Bb4:h.,Bb3:h.~+D4:h.~+F4:h.~+Bb4:h.~,Four treble and two bass pitches tied from dotted half into half. Both staves rest on beat three of 112.
+111,bass,Bb1:h.+Bb2:h.,Bb1:h.~+Bb2:h.~,Four treble and two bass pitches tied from dotted half into half. Both staves rest on beat three of 112.
+111,bass,F clef throughout,F clef,Lower staff clef change in print.
+112,treble,Bb3:h+D4:h+F4:h+Bb4:h hidden-R:q,Bb3:h=+D4:h=+F4:h=+Bb4:h= R:q,Four treble and two bass pitches tied from dotted half into half. Both staves rest on beat three of 112.
+112,bass,Bb1:h+Bb2:h hidden-R:q,Bb1:h=+Bb2:h= R:q,Four treble and two bass pitches tied from dotted half into half. Both staves rest on beat three of 112.
