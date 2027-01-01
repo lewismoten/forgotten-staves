@@ -39,8 +39,31 @@ cleanly enough to OMR. Primary source: archive.org (search
 `loc-american-sheet-mus-*`); secondary: IMSLP, Mutopia, Library of Congress
 direct.
 
-For each candidate, verify and record (see `docs/research/candidate-pieces.md`
-for the running list, if present — add to it rather than starting a new file):
+**Before searching, read `docs/research/search-log.csv`** — every title
+anyone has already evaluated (candidate, bypassed, rejected, or
+transcribed) is logged there by archive.org ID so searches don't re-surface
+and re-evaluate the same item. A year-by-year approach works well on
+archive.org (e.g. search a specific year + "sheet music" or browse a
+collection filtered to that year) — log *everything* you look at, not just
+the winners, so the next search session (or year) doesn't redo your work.
+
+For each item you evaluate, append a row to `search-log.csv`: title,
+composer, year, archive_org_id, archive_org_url, views_alltime, decision
+(`candidate` / `bypassed` / `rejected` / `transcribed`), confidence, reason,
+date_logged. Only promote a `candidate` into the curated
+`docs/research/candidate-pieces.md` write-up (full verification detail,
+scan-quality note, why-interesting blurb) if it's a genuinely strong pick —
+the CSV log is the complete record of search effort, the markdown file is
+the curated shortlist.
+
+Checking "is this well-known" / popularity signals beyond archive.org's own
+view-count API: search YouTube and the general web for the exact title +
+composer to see if anyone has recorded, discussed, or re-engraved it — an
+absence finding (searched, found nothing) is a real, loggable result, not
+a skip.
+
+For each candidate, verify and record (in the CSV log at minimum, full
+writeup in candidate-pieces.md for strong picks):
 
 - Exact item identifier + direct URL.
 - Title, composer, publication year — read it off the scan itself (title
