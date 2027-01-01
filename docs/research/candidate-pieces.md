@@ -208,7 +208,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 - **Why interesting:** Literally titled "Carnival" — the most on-the-nose title match for the carnival/fair-music priority in this search, by a composer with no other presence in modern recordings or IMSLP as far as this search found.
 
 ---
-## 13. Light Fantastic Galop (1870)
+## 13. Light Fantastic Galop (1870) — ⭐ TRANSCRIBED (see interpretations/light-fantastic-galop/)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023813620-light-fantastic-galop`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023813620-light-fantastic-galop
@@ -1264,7 +1264,7 @@ vetted -- see the "what's left" note at the end of this section.
 | 10 | Mountain echo quickstep (TRANSCRIBED) | 1880 | J. A. Buxton | loc-american-sheet-mus-2023835681-mountain-echo-quickstep | 5 (4 music pages) | 0 | Piano solo |
 | 11 | Arkansas traveller (Iucho variations) | 1851 | William Iucho | loc-american-sheet-mus-2023803842-arkansas-traveller | 6 | 12 | Piano solo | ⭐ TRANSCRIBED |
 | 12 | Carnival; March brillante | 1884 | Emile De Coen | loc-american-sheet-mus-2023852789-carnival-march-brillante | 7 | 0 | Piano solo |
-| 13 | Light Fantastic Galop | 1870 | Vienna Demorest | loc-american-sheet-mus-2023813620-light-fantastic-galop | 5 | 0 | Piano solo |
+| 13 | Light Fantastic Galop (TRANSCRIBED) | 1870 | Vienna Demorest | loc-american-sheet-mus-2023813620-light-fantastic-galop | 5 | 0 | Piano solo |
 | 14 | Daisy Chain Galop (TRANSCRIBED) | 1870 | J. M. Lander | loc-american-sheet-mus-2023813876-daisy-chain-galop | 6 | 0 | Piano solo |
 | 15 | "Our Watch" Galop | 1871 | Roe Stephens | loc-american-sheet-mus-2023814941-our-watch-galop | 5 | 0 | Piano solo |
 | 16 | Mountain Echo Galop | 1872 | Harry C. Felker | loc-american-sheet-mus-2023816435-mountain-echo-galop | 5 | 0 | Piano solo |

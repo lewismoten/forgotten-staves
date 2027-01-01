@@ -1,0 +1,81 @@
+{
+  "title": "The Light Fantastic Galop",
+  "composer": "Vienna Demorest",
+  "publisher": "New York, William A. Pond & Co., 547 Broadway, plate 7959",
+  "publication_year": 1870,
+  "dedication": "Miss Clara M. Brinckerhoff of New York",
+  "instrumentation": "piano solo",
+  "form": "Introduction (mm.1-4) - Galop (mm.5-38, two repeated strains, 1st/2nd endings at mm.33-38) - Trio (mm.39-91, B-flat major, varied return of the Trio melody marked 'brill:'/'marcato', cancelling back to 1 flat at m.88) - Galop reprise, written out in full (mm.92-135). 2/4 throughout. No D.C./D.S./Fine marking found anywhere in the print -- the Galop reprise after the Trio is written out note-for-note rather than indicated by a repeat/jump marking.",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023813620-light-fantastic-galop",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023813620-light-fantastic-galop",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
+    "pages_used": ["002.jpg", "003.jpg", "004.jpg", "005.jpg"],
+    "pages_excluded": ["001.jpg (cover/title page, dedication to Miss Clara M. Brinckerhoff, no music)"],
+    "page_scans": "NOT stored in this repo (gitignored, ~0.7-2.3MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023813620-light-fantastic-galop/002.jpg . A local working copy was kept outside git at interpretations/light-fantastic-galop/scans/ while transcribing."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1870,
+    "confirmation": "Printed at the foot of page 002.jpg: 'Entered according to Act of Congress in the Year 1870 by Wm. A. Pond & Co. in the Office of the Librarian of Congress at Washington.' candidate-pieces.md independently confirms this same notice. Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain.'",
+    "confidence": "high -- the piece's own printed copyright notice and the hosting institution's rights statement agree on 1870 publication, 59 years before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data for this item: 0 all-time views before this transcription (per docs/research/candidate-pieces.md row 13).",
+      "General web search for 'Light Fantastic Galop' Vienna Demorest -- only LOC/archive.org/University-of-Tennessee-mirror catalog listings found, no recordings, performances, or modern re-engravings.",
+      "IMSLP / Mutopia Project: no page found for this title or composer."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. Negative/absence finding, not a certainty. 'Vienna Demorest' is an unusual composer name for the period and candidate-pieces.md flagged it as worth a footnote if anyone researches attribution further -- no independent trace of the composer was found beyond this item."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- 002.jpg 003.jpg 004.jpg 005.jpg, retried after downscaling each page 25% (002_scaled.jpg etc.) since the crashes below occurred at both original and scaled resolution",
+    "output_format": "MusicXML (.mxl), attempted one file per page",
+    "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
+    "result": "UNUSABLE on 2 of the 4 music pages -- these are hard crashes, not just low-confidence warnings. Page 002 (the piece's opening, 'GALOP.' heading) failed at the GRID step with an internal StepException (no specific exception message surfaced to the console) on both the original and the 25%-downscaled image -- Audiveris could not complete transcription and explicitly logged 'Could not export since transcription did not complete successfully'. Page 004 (mid-Trio) failed at the same stage with 'java.lang.IllegalArgumentException: no such edge in graph: Exclusion', also reproduced at both resolutions. Page 003 (Galop repeat endings + start of Trio) DID export successfully but logged 8 'Time inconsistency'/'No target duration for measures' warnings across its systems. Page 005 (final page) also exported, but logged blanket 'No target duration for measures' WARN on EVERY one of its 6 systems (all 38 of its local measures) -- Audiveris's rhythm reconstruction had zero confidence anywhere on this page."
+  },
+
+  "escalation": {
+    "trigger": "2 of 4 music pages (50%) produced NO usable OMR export at all (internal Audiveris crashes, reproduced at two different image resolutions), and the 2 pages that did export both logged blanket low-confidence rhythm warnings (8 warnings across page 003's 5 systems; blanket 'No target duration' warnings on literally every system of page 005). This is a stronger failure than this project's usual 'roughly a quarter of measures flagged' escalation threshold -- half the piece produced no machine-readable output whatsoever -- so the decision was made to escalate the WHOLE piece immediately rather than attempt to patch a partial Audiveris combine, per the documented 'blanket OMR failure -> re-transcribe, don't patch' triage rule.",
+    "method": "Full independent manual re-transcription via the local codex exec CLI (model gpt-6.3-astra, 'Astra'), invoked with `codex exec --skip-git-repo-check -s workspace-write -` (workspace-write so it could write real local files rather than returning an unreachable chatgpt.com link). Astra was given all 4 real page scan images (002.jpg-005.jpg) directly and asked to read them visually with no OMR at all, count real printed barlines per system, identify key/time signatures and section labels, and deliver a rebuildable kit (run.py + requirements.txt + README.md + changes.csv) producing a combined MusicXML plus two MIDI files (straight-through and repeats-expanded).",
+    "verification_performed": [
+      "Rebuilt the kit from scratch in a fresh venv (python3 -m venv, pip install -r requirements.txt, python3 run.py) and confirmed the regenerated MusicXML and both MIDI files are BYTE-IDENTICAL (sha256) to what Astra originally wrote -- proves the kit is genuinely reproducible, not a one-off result taken on trust.",
+      "Spot-checked Astra's single highest-value, most falsifiable claim (the Trio's key signature: 'Two flats, B-flat and E-flat, in B-flat major' at measure 39) directly against the real scan image with a zoomed crop of the 'TRIO.' system on page 003 -- the crop clearly shows a 2-flat key signature (B-flat and E-flat) on both staves immediately after the 'TRIO.' heading, confirming Astra's claim exactly.",
+      "Attempted the same direct-scan spot-check on page 002's opening key/time signature, but the scan is genuinely very soft at this specific spot even at native/2x-enlarged resolution (Astra's own README independently flags 'Page 2 is very soft even at native resolution' as its single biggest legibility concern) -- this project's own crop attempts could not definitively resolve the flat count by eye either, so this specific claim (1 flat, F major, at mm.1-4) is NOT independently confirmed and is carried forward as an open uncertainty below rather than claimed as verified.",
+      "Ran this project's own automated checks against the delivered combined MusicXML: ocr/timing_check.py reports every one of 135 measures as 'full' (matches its declared 2/4 meter, no 'unknown meter' gaps); ocr/check_measure_durations.py reports all measures balance against their time signature; ocr/score_check.py returned {} (no tie-continuity, key-consistency, duplicate-chord-pitch, or voice-span-overlap issues found). ocr/zero_note_scan.py flagged exactly ONE measure (m.36, bass staff: a half-rest while the treble continues with 4 chords) as a zero-note dropout candidate -- spot-checked directly against the scan (page 003, the '1./2.' ending system) and the bass staff genuinely appears to drop to a rest figure at that exact point in the first ending bracket, consistent with a real, intentional printed rest rather than an OMR/transcription dropout; not a note was restored or removed based on this check, it is reported here as a confirmed-plausible single flag, not a defect.",
+      "ocr/count.py (geometric bar-counter) was attempted on all 4 raw scans but failed to auto-detect staff boundaries ('0 complete staves') on page 002 -- a known limitation of that tool on this particular scan's contrast characteristics, not a usable independent structural cross-check here. Fell back to the project's standard practice of treating this as a documented tool limitation rather than forcing a result."
+    ],
+    "not_independently_verified": [
+      "Full measure-by-measure note-by-note verification was NOT performed beyond the Trio key-signature spot-check, the measure 36 zero-note spot-check, and the automated structural checks above.",
+      "Page 002's opening key signature (claimed 1 flat, F major) could not be independently confirmed against the scan due to genuine image softness at that exact spot -- flagged as an open uncertainty, not resolved either way.",
+      "Astra's own README discloses a long list of additional lower-confidence readings (damaged/streaked ink at measures 56 and 58, several accidental-spelling judgment calls at measures 59-62/125/129, a meter correction at measure 63, register/octave judgment calls at measures 69-71/113/118-124/130-133, grace-note readings at measures 92/94/100/102, and a clef/voicing judgment call at measures 98-99) -- carried forward honestly below rather than independently re-confirmed."
+    ]
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run, relying on one local independent AI review pass (Astra/codex exec) for the actual note-by-note transcription, per the escalation block above",
+    "method": "See 'escalation' above for the full account -- Audiveris's own OMR output was not usable as the basis for this piece (2 of 4 pages crashed entirely, the other 2 logged blanket low-confidence warnings) and was discarded in favor of Astra's from-scratch scan reading, after independent verification of its rebuild-reproducibility, one structurally confirmed high-value claim (Trio key signature), one attempted-but-inconclusive claim (opening key signature), one spot-checked automated-check flag, and this project's own automated QA checks.",
+    "key_and_time_signature": "2/4 throughout (per Astra's reading; not independently vision-confirmed beyond trusting its own disclosed read, since no time-signature digit was clearly legible in this project's own crop attempts either). Key signature: 1 flat (F major) claimed for measures 1-4 and again at measures 88-135 (NOT independently confirmed -- see known_uncertain_spots); 2 flats (B-flat major) for measures 39-87 at the Trio, INDEPENDENTLY CONFIRMED directly against the scan (see escalation.verification_performed above).",
+    "known_uncertain_spots": {
+      "opening_key_signature_mm1_4": "Astra and this project's own review agree the page is genuinely soft at this exact spot -- 1 flat (F major) is Astra's read, not independently confirmed by this project's own zoomed crop attempts (which could not resolve the flat count with confidence either way). Flagged as the single most likely place for a key-signature error in the shipped transcription.",
+      "measure_36_bass_rest": "ocr/zero_note_scan.py flagged this measure (bass staff silent for a full half-note duration while the treble continues) as a dropout candidate. Direct comparison against the scan (page 003, first/second-ending system) shows the bass staff genuinely appears to drop to a rest figure at this point -- treated as a real, intentional printed rest, not corrected.",
+      "page_2_legibility": "Astra's own README states page 002 is 'very soft even at native resolution' -- this is its single largest disclosed legibility concern and affects confidence in the opening signature/early measures more than any other single passage.",
+      "astra_disclosed_readings": "Damaged/streaked ink at measures 56 and 58 (brief, reconstructed from context); several accidental-spelling judgment calls at measures 59-62, 125, and 129; a meter correction applied at measure 63 (literal dotted-quarter reading would overfill the bar, shortened to match the parallel return passages); register/octave judgment calls at measures 69-71, 113, 118-124, and 130-133 (wide ledger-line spacing); grace-note readings at measures 92, 94, 100, and 102; a clef-and-voicing judgment call at measures 98-99 (brief treble-clef excursion in the bass staff, restored to bass before m.100). None of these were independently re-verified against the scan beyond the general legibility note above -- see interpretations/light-fantastic-galop/external-review/changes.csv for the complete, honestly-disclosed per-measure reasoning."
+    },
+    "corrections_made": [
+      "N/A for this piece -- the combine step used Astra's from-scratch transcription directly rather than patching Audiveris's OMR output, since the raw OMR read was not usable as a starting point for half the piece (see escalation above)."
+    ],
+    "not_done": [
+      "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
+      "Full measure-by-measure note-by-note hand verification was not performed beyond the checks described in the escalation block -- see known_uncertain_spots above for the specific list of lower-confidence readings carried forward from the reviewer's own disclosure.",
+      "ocr/count.py's geometric bar-counter could not be used as an independent structural cross-check on page 002 of this scan (it returned 0 detected complete staves, a detection failure on this scan rather than a real finding)."
+    ]
+  }
+}

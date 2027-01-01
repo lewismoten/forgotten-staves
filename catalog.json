@@ -253,5 +253,20 @@
     "known_issues": "Audiveris logged blanket \"No target duration\" rhythm warnings across every system of 4 of the 6 music pages (plus Time-inconsistency conflicts and part-fragmentation on the other two) -- escalated per this project's blanket-OMR-failure rule to an independent manual re-transcription (Astra/local codex exec, run with -s workspace-write) instead of being patched measure-by-measure. The replacement kit was independently rebuilt from scratch (byte-identical sha256 on rebuild) and its single highest-value scan spot-check (a flagged \"silent\" measure in the Coda) was confirmed to be a genuine printed rest, not a dropout. check_measure_durations.py flags only 1 of 107 measures (the opening tied triplet pickup, also scan-confirmed, not an error). The piece's internal repeats and final Da Capo al Coda marking are documented but NOT expanded in the MIDI -- it plays through once. Full note-by-note verification of all 107 measures was not performed; see provenance.json for the complete accounting.",
     "player_url": "player/clicquot-galop.html",
     "cover_thumbnail": "interpretations/clicquot-galop/cover-thumb.jpg"
+  },
+  {
+    "slug": "light-fantastic-galop",
+    "title": "The Light Fantastic Galop",
+    "composer": "Vienna Demorest",
+    "year": 1870,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress \u2014 Music for the Nation: American Sheet Music (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2023813620-light-fantastic-galop",
+    "duration_seconds": 122.7,
+    "description": "An 1870 galop dedicated to Miss Clara M. Brinckerhoff of New York: Introduction - Galop (two repeated strains) - Trio in B-flat major ('brill:'/'marcato') - a fully written-out Galop reprise. Archive.org recorded 0 all-time views for this scan before this transcription; no existing recording, performance, or modern edition was found anywhere.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "2027-01-01: Audiveris's OMR hard-crashed (no usable export at all) on 2 of the piece's 4 music pages, and the other 2 pages logged blanket rhythm-confidence warnings across every system -- escalated immediately to a full independent manual re-transcription (local codex exec / 'Astra') rather than patched measure-by-measure. The replacement kit was independently rebuilt from scratch and confirmed byte-identical (sha256) to Astra's original output. Its single highest-value claim (the Trio's 2-flat key signature at m.39) was independently confirmed directly against the scan. Its opening key-signature claim (1 flat at mm.1-4) could NOT be independently confirmed -- the scan is genuinely soft at that exact spot -- and is flagged as an open uncertainty, not resolved either way. This project's own automated checks (check_measure_durations.py, timing_check.py, zero_note_scan.py, score_check.py) all ran clean: 0 of 135 measures flagged for duration imbalance, no tie/key/voice-overlap issues; one single-measure bass rest (m.36) flagged by the zero-note scanner was checked against the scan and appears to be a real, intentional printed rest. Not independently re-verified: full measure-by-measure note-by-note confirmation beyond these spot-checks -- several lower-confidence ink/accidental/register readings remain exactly as disclosed by the reviewer (see provenance.json known_uncertain_spots).",
+    "player_url": "player/light-fantastic-galop.html",
+    "cover_thumbnail": "interpretations/light-fantastic-galop/cover-thumb.jpg"
   }
 ]
