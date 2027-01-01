@@ -1,0 +1,73 @@
+{
+  "title": "The Winchester Storm March Galop",
+  "composer": "Chas. D. Pape",
+  "publisher": "Oliver Ditson & Co., Boston (also listed: C.H. Ditson & Co. New York, Lyon & Healy Chicago, J.C. Haynes & Co. Boston, J. Church & Co. Cinn., Lee & Walker Philadelphia)",
+  "publication_year": 1875,
+  "plate_number": "28718",
+  "dedication": "To the Ladies of Winchester, Va.",
+  "instrumentation": "piano solo",
+  "form": "Introduction (\"Bugle\") - Galop Con spirito, with internal repeats and a written-out return; ends at a final double bar with no D.C./D.S./Fine marking found",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023822773-winchester-storm-march-galop",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023822773-winchester-storm-march-galop",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
+    "pages_used": ["001.jpg (cover)", "002.jpg (music p.3)", "003.jpg (music p.4)", "004.jpg (music p.5)"],
+    "page_count_correction": "docs/research/candidate-pieces.md originally listed 'Pages: 6' for this item based on stale metadata; the real archive.org item only has 4 scanned page images (001-004.jpg) -- 005.jpg/006.jpg return HTTP 404/Page-Not-Found HTML, not images. Corrected in candidate-pieces.md as part of this transcription.",
+    "page_scans": "NOT stored in this repo (gitignored, too large to commit) -- linked to source instead: https://archive.org/download/loc-american-sheet-mus-2023822773-winchester-storm-march-galop/<filename>"
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1875,
+    "confirmation": "Cover scan (001.jpg) carries 'Entered according to Act of Congress in the year 1875 by O. Ditson & Co. in the Office of the Librarian of Congress at Washington.' Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).'",
+    "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1875 publication, decades before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Web search for the exact title + composer ('Winchester Storm March Galop' Chas. D. Pape) -- only LOC/finding-aid/archive.org catalog records found, no recordings, no modern editions, no discussion",
+      "candidate-pieces.md's original research pass (row 19) logged 0 all-time archive.org views for this item"
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. This is a negative/absence finding (searched and found nothing), not a certainty that no recording has ever existed anywhere."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- scans/002.jpg scans/003.jpg scans/004.jpg (page 001.jpg is the title/cover page, no music, excluded)",
+    "outcome": "REJECTED, not used in the shipped transcription. Audiveris logged blanket 'No target duration for measures, please check time signatures' warnings on EVERY system of ALL THREE music pages (42 raw measures total across the piece -- see omr_run.log and the per-page .log files in omr/), plus multiple explicit 'Time inconsistency' rhythm conflicts on pages 003 and 004, and 'no recognized header clef' warnings on most staves on every page. Per this project's own standing triage rule (docs/pipeline-guide.md section 5: blanket low-confidence/missing-time-signature warnings across EVERY page is a signal the underlying OMR read is unreliable for the whole piece, not a patchable backlog), this piece was escalated to an independent AI review (Astra) immediately, without attempting to hand-patch the raw Audiveris export.",
+    "raw_exports_kept": "omr/002.mxl, omr/003.mxl, omr/004.mxl and their accompanying .log files are kept in this directory (gitignored scans aside) as the historical record of the rejected OMR attempt, for anyone wanting to see exactly what triggered the escalation."
+  },
+
+  "human_review": {
+    "reviewer": "Astra (gpt-6.3-astra via local `codex exec -s workspace-write`)",
+    "method": "Full independent manual transcription, reading the real page scans (scans/002.jpg, 003.jpg, 004.jpg) directly -- NOT derived from Audiveris's OMR output at all. Produced MusicXML (hand-entered note strings, schema-validated), a performed MIDI (repeats taken) and a written MIDI (once through in page order), plus a prose README documenting every editorial choice and flagged uncertainty. Delivered as a rebuildable kit (run.py + requirements.txt, stdlib-only) in interpretations/winchester-storm-march-galop/out/, copied into external-review/ for permanent record.",
+    "verification_performed_by_this_project": [
+      "Rebuilt the kit in a FRESH venv (python3 -m venv --without-pip /tmp/astra_verify_venv) and re-ran run.py from scratch; sha256sum of all three regenerated output files matched the README's own stated hashes exactly (8e3b0543...49 .musicxml, b5770403...29 .mid, dfe408c2...4a .mid-written) -- confirms the kit is genuinely reproducible, not a one-off claim.",
+      "Vision spot-checked the single highest-value, most falsifiable claim against the real scan: the README states the Introduction (and the whole piece) opens in Eb major (3 flats), not C major. Cropped and zoomed scans/002.jpg's opening treble clef directly -- confirmed 3 flats are printed immediately after the clef, before the 2/4 time signature, on the very first system. This directly overturned this project's own initial quick-look assumption (from an earlier, non-zoomed view) that the Introduction looked like it might be in C major -- the zoomed crop settled it in Astra's favor.",
+      "Ran this project's own check_measure_durations.py, ocr/timing_check.py, and ocr/zero_note_scan.py against the shipped MusicXML: only 2 of 122 measures (1.6%) flagged by the duration-balance check (measures 0 and 4), both already explicitly explained in Astra's own README as intentional -- measure 0 is a complementary pickup/anacrusis (3 of 4 beats, balancing against the fermata-shortened measure 4) and measure 4 is a printed fermata bar that the reviewer deliberately left short rather than padding to a full measure. zero_note_scan.py reported no real zero-note dropout candidates (measures 0-4's internal zero-note debug lines are consumed correctly via Voice sub-streams, per this project's known zero-note-scan/Voice-summing caveat). ocr/score_check.py reported only the same 2 short measures plus 4 'early_voice' notes and 1 'implicit_repeat_start' flag, consistent with the 2 intentional short bars and the one editorial pickup-style opening, not new defects."
+    ],
+    "known_uncertain_spots": "Astra's own README ('Readings and uncertainties' section, kept verbatim in external-review/astra-review-readme.md) explicitly flags: the exact register of a few high leaps (m.6/14/38/46/102/110), several fingering/ornament-alignment calls (m.9-19, 25-27, 69-75), one uncertain accidental-scope call in m.81 (A-natural vs A-flat on a repeated low octave), and -- most significantly -- an EDITORIAL restoration of bass clef at measure 121 where the scan shows a clef change to treble just before it with no visible change back; Astra chose to restore bass clef for the final octave rather than literally follow the unclear printed clef. This last item is the single most consequential open judgment call in the piece and was NOT independently re-verified against the scan by this project beyond what's described above -- flagged here, not silently accepted.",
+    "repeat_structure": "The piece contains real internal repeats (backward repeat dots at measures 4, 20, 36, and 68 in Astra's editorial numbering, no printed forward dots). Astra made an explicit editorial call on where each repeat starts (documented in the README's repeat table) and encoded forward-repeat signs into the MusicXML to make that decision explicit and inspectable. transcription.mid plays the piece WITH these repeats taken (175 bar-entries, 346 quarters, ~2:33 at the piece's own tempo); transcription-written.mid (kept as a secondary file, not the primary shipped MIDI) plays straight through in page order without expanding them (122 bar-entries, 242 quarters, ~1:46). The piece's own final page ends at a plain double bar -- no D.C./D.S./Fine marking was found by either this project's initial low-resolution look or Astra's own close read -- so, unlike several other pieces in this catalog, there is no unresolved Da Capo question for this piece."
+  },
+
+  "confidence": {
+    "structure_and_form": "high -- key signature (3 flats, Eb major, confirmed by direct vision spot-check), time signature (2/4 throughout), and the absence of a closing D.C./Fine marking were all independently checked against the scan, not just taken from the reviewer's report.",
+    "pitches_and_rhythm": "medium-high -- an independent, from-scratch manual transcription (not OMR) with only 2 of 122 measures (1.6%) failing this project's own automated duration-balance check, both explained as intentional short bars. Not independently re-verified note-by-note by this project beyond the one spot-check described above and the reviewer's own extensive self-documented uncertainty list.",
+    "repeat_and_editorial_structure": "medium -- the repeat-start points and the final measure 121 clef restoration are explicit, disclosed editorial judgment calls by the reviewer, not printed facts; treat them as the most likely place for a knowledgeable listener to disagree.",
+    "overall": "A genuine, independently-produced, well-documented manual transcription, escalated directly to this treatment because Audiveris's own OMR read was unreliable across the whole piece (not because of isolated patchable errors). Not a claim of note-perfect accuracy -- the reviewer's own extensive uncertainty notes should be read by anyone revisiting this piece."
+  },
+
+  "files": {
+    "transcription.mid": "Primary performed MIDI: plays the piece's internal repeats (editorial repeat-start calls documented above), 175 bar-entries / 346 quarter-note beats, ~2:33.",
+    "transcription-written.mid": "Secondary MIDI: plays straight through once in page order without expanding the internal repeats, 122 bar-entries / 242 quarter-note beats, ~1:46. Kept for anyone wanting to check the written-out material against the scan order directly.",
+    "winchester-storm-march-galop-combined.musicxml": "The single continuous MusicXML document for the whole piece (122 measures including the pickup, 1 piano part with 2 staves), produced entirely by Astra's hand-entry run.py, not derived from Audiveris. This is what the web player's OSMD-based renderer displays and what transcription.mid/transcription-written.mid are derived from.",
+    "omr/*.mxl, omr/*.log": "Audiveris's own raw per-page MusicXML exports and logs, kept as the historical record of the REJECTED OMR attempt that triggered the Astra escalation (see omr.outcome above) -- NOT the source of the shipped transcription.",
+    "external-review/astra-review-readme.md, run.py, requirements.txt": "Astra's full review package: the complete reasoning/editorial-choice document and the rebuildable hand-entry kit, independently re-run and sha256-verified by this project (see human_review.verification_performed_by_this_project above).",
+    "duration-check.json": "Output of ocr/check_measure_durations.py against the shipped MusicXML: 2 of 122 measures flagged (0, 4), both intentional per Astra's own notes."
+  },
+
+  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (Chas. D. Pape, 1875) is in the public domain; this transcription's editorial choices (repeat-start points, tempo, dynamics realization, the measure-121 clef restoration) are original work released MIT."
+}

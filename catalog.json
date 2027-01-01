@@ -328,5 +328,20 @@
     "known_issues": "2027-01-01: Audiveris's OMR read cleanly on 2 of 4 pages but logged blanket 'No target duration for measures' rhythm-confidence warnings on EVERY system of the other 2 pages (roughly half the piece) -- escalated to a full independent manual re-transcription (local codex exec / 'Astra') per this project's triage rule. The replacement kit was independently rebuilt from scratch and confirmed sha256-identical to Astra's delivered output; measure 1's key/time signature was independently cross-checked against the real scan. This project's own checks flag 3 of 108 measures (53, 54, 91) -- all documented intentional short-bar pairs at section boundaries, not errors. Three specific pitch readings (measures 55, 63, 98) are disclosed as genuinely ambiguous in the scan and left literal. The printed D.C. return is not taken/expanded -- the piece plays through in literal page order (Intro-Galop-Trio-Coda-Fine) as an explicit editorial choice. 132 BPM playback tempo and dynamics-to-velocity mapping are editorial, not printed certainties.",
     "player_url": "player/picadilly-galop.html",
     "cover_thumbnail": "interpretations/picadilly-galop/cover-thumb.jpg"
+  },
+  {
+    "slug": "winchester-storm-march-galop",
+    "title": "The Winchester Storm March Galop",
+    "composer": "Chas. D. Pape",
+    "year": 1875,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress — Music for the Nation: American Sheet Music (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2023822773-winchester-storm-march-galop",
+    "duration_seconds": 152.8,
+    "description": "An 1875 piano galop by Chas. D. Pape, dedicated 'To the Ladies of Winchester, Va.', opening with a notated 'Bugle' call introduction before launching into a brisk Eb-major galop. No existing recording, performance, or modern edition was found anywhere.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "2027-01-01: Audiveris's OMR read showed blanket 'No target duration for measures' warnings across every system of all three music pages (42 raw measures, none confidently read) plus several explicit 'Time inconsistency' conflicts -- escalated immediately to a full independent manual re-transcription (local codex exec / 'Astra') rather than patched measure-by-measure; the raw Audiveris export was never used. The replacement kit was independently rebuilt from scratch in a fresh venv and confirmed sha256-identical to Astra's delivered output. Its highest-value claim (the piece opens in Eb major, 3 flats, not a simpler key) was independently vision-confirmed against a zoomed crop of the real scan. This project's own checks (check_measure_durations.py, timing_check.py, score_check.py, zero_note_scan.py) ran against the delivered score: only 2 of 122 measures (1.6%) flagged by the duration-balance check, both confirmed as intentional per Astra's own notes (an opening pickup/anacrusis and a fermata-shortened bar). Not independently re-verified: full measure-by-measure note-by-note confirmation beyond the structural/key spot-check. The internal repeat-start points and an editorial bass-clef restoration at measure 121 (where the scan shows an unresolved treble-clef marking with no visible change back) are disclosed editorial judgment calls, not printed certainties -- see provenance.json for full detail.",
+    "player_url": "player/winchester-storm-march-galop.html",
+    "cover_thumbnail": "interpretations/winchester-storm-march-galop/cover-thumb.jpg"
   }
 ]

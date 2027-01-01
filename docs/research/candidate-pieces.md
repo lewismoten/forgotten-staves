@@ -301,7 +301,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 19. Winchester Storm March Galop (1875)
+## 19. Winchester Storm March Galop (1875) (TRANSCRIBED)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023822773-winchester-storm-march-galop`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023822773-winchester-storm-march-galop
@@ -309,10 +309,11 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 - **Publisher/Year:** Boston, Oliver Ditson & Co., 1875 (confirmed by LOC catalog record)
 - **PD status:** Unambiguous.
 - **Instrumentation:** Piano solo (confirmed on p.2 -- opens with a notated bugle-call introduction played on piano, then a standard galop)
-- **Pages:** 6
+- **Pages:** 4 (corrected 2027-01-01 -- the archive.org item only has 001-004.jpg; 005/006.jpg return HTTP 404 Page-Not-Found HTML, not images. Earlier "6" figure was stale/wrong metadata.)
 - **Scan quality:** Clean, no fading or skew.
 - **Obscurity:** 0 all-time views. Web search found only LOC/finding-aid records.
 - **Why interesting:** Dedicated "To the Ladies of Winchester, Va." -- a localized, occasion-specific piece with a bugle-call hook that could make for a distinctive arrangement.
+- **Transcribed 2027-01-01:** Audiveris OMR showed blanket rhythm-confidence failure on every page; escalated directly to an independent manual re-transcription (local Astra). See `interpretations/winchester-storm-march-galop/`.
 
 ---
 
@@ -1677,7 +1678,7 @@ vetted -- see the "what's left" note at the end of this section.
 | 16 | Mountain Echo Galop | 1872 | Harry C. Felker | loc-american-sheet-mus-2023816435-mountain-echo-galop | 5 | 0 | Piano solo |
 | 17 | Picadilly Galop | 1872 | John J. Braham | loc-american-sheet-mus-2023816665-picadilly-galop | 5 | 0 | Piano solo -- TRANSCRIBED 2027-01-01 |
 | 18 | Fifth Avenue Galop | 1873 | "Musicus" | loc-american-sheet-mus-2023819760-fifth-avenue-galop | 7 | 0 | Piano solo |
-| 19 | Winchester Storm March Galop | 1875 | Chas. D. Pape | loc-american-sheet-mus-2023822773-winchester-storm-march-galop | 6 | 0 | Piano solo |
+| 19 | Winchester Storm March Galop (TRANSCRIBED) | 1875 | Chas. D. Pape | loc-american-sheet-mus-2023822773-winchester-storm-march-galop | 4 | 0 | Piano solo |
 | 20 | Belles of the Kitchen Galop (Brilliant) | 1876 | J. S. Knight | loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop | 5 | 0 | Piano solo |
 | 21 | Friendship Galop | 1877 | R. L. Apgar | loc-american-sheet-mus-2023828949-friendship-galop | 5 | 0 | Piano solo |
 | 22 | Devil's Blast Galop | 1880 | H. B. Hart | loc-american-sheet-mus-2023836585-devil-s-blast-galop | 6 | 0 | Piano solo |
