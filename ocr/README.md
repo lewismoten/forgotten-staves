@@ -1,27 +1,128 @@
-# `ocr/` — OMR pipeline notes
+# `ocr/` — OMR pipeline scripts
 
-This project's first pass (see `docs/progress.md`) ran Audiveris directly
-from the command line rather than through a wrapper script:
+Every script here is committed so another agent (or a human) working on a
+new piece doesn't have to rediscover any of this from scratch. Install
+dependencies first: `pip install -r ../requirements.txt` (music21, numpy,
+Pillow, mido -- see that file's comments for which script needs which).
+Several scripts below are deliberately stdlib-only; they're called out.
+
+See `docs/pipeline-guide.md` for the full step-by-step workflow (OMR →
+combine → check → review → publish) and `docs/research/omr-tool-choice.md`
+for why Audiveris was chosen. This file is just the one-line-each script
+index.
+
+## Running OMR itself
+
+No wrapper script exists yet for this step -- run Audiveris directly:
 
 ```sh
 Audiveris -batch -export -output <dir> -- 002.jpg 003.jpg 004.jpg 005.jpg
 ```
 
-Audiveris 5.7.0 was installed from its own GitHub release
+Audiveris 5.7.0, installed from its own GitHub release
 (`Audiveris-5.7.0-ubuntu24.04-x86_64.deb`,
 https://github.com/Audiveris/audiveris/releases/tag/5.7.0) via
 `apt install ./audiveris.deb`, landing at `/opt/audiveris`.
 
-The resulting per-page MusicXML (`.mxl`) exports were combined into one
-continuous score and exported to MIDI with `music21`
-(`pip install music21`) in a short, single-use Python script (not checked
-in here — it was a few lines combining measures from each page's part into
-one `Score`/`Part`, normalizing key/time signature, and calling
-`Score.write('midi', ...)`).
-
-**Not yet built**: a reusable `fetch → OMR → draft-for-review` script that
+**Still not built**: a reusable `fetch → OMR → draft-for-review` script that
 takes an Internet Archive identifier and page range and produces a draft
-transcription automatically. This pass did every step by hand for one
-piece; see `docs/progress.md` for what's still a gap versus what's real.
-See `docs/research/omr-tool-choice.md` for why Audiveris was chosen over
-other OMR tools.
+transcription automatically. Every piece so far has had this step done by
+hand.
+
+## Per-piece combine scripts
+
+Each piece gets its own combine script (copy the closest existing one as a
+starting template rather than writing from scratch -- they share most of
+their structure: load each page's Audiveris `.mxl` export, normalize
+key/time signatures Audiveris got wrong or inconsistent across pages,
+strip/renumber voices, splice pages into one continuous `Score`/`Part`,
+write combined MusicXML + MIDI with music21).
+
+- `combine-musicxml.py` -- Argus Galop (the original, most heavily-commented
+  version; read this one first if you're writing a new piece's script).
+- `combine-musicxml-circus-galop.py`, `combine-climax-galop.py`,
+  `combine-musicxml-devils-blast-galop.py`,
+  `combine-musicxml-fame-quickstep.py`,
+  `combine-musicxml-sounds-from-the-sea-shore-galop.py` -- one per
+  remaining published piece. (Circus, Climax and Devil's Blast Galop's
+  *current* shipped files actually came from an independent Astra
+  re-transcription, not these scripts -- see each piece's provenance.json
+  `external_review_replacement_2027_01_01` section. The combine scripts are
+  kept as the documented history of the original OMR-derived attempt.)
+- `fix-dropouts-climax-galop.py` -- one-off patch for a specific Audiveris
+  dropout found in Climax Galop; same idea as `zero_note_scan.py` below but
+  hand-targeted at measures already identified.
+
+## Pre-merge and diagnostic checks (run these on every new piece)
+
+All of these are safe to run before or after combining pages; none of them
+write anything, they only report.
+
+- `zero_note_scan.py` (stdlib-only) -- flags a measure where one hand's
+  note count drops to zero while the measures immediately before/after (in
+  that same staff) aren't empty. Cheapest, first check to run; catches
+  Audiveris's worst failure mode (a whole measure silently dropped).
+- `zero_note_detail.py` -- follow-up for a `zero_note_scan.py` hit: is it a
+  real dropout, or a legitimate whole-bar rest Audiveris encoded
+  correctly? Needs music21.
+- `check_measure_durations.py` -- the main duration-balance checksum: every
+  measure's note+rest duration must sum to exactly what its time signature
+  says. Needs music21. This is the number quoted as "N of M measures
+  flagged" throughout `docs/pipeline-guide.md`'s triage table.
+- `timing_check.py` (stdlib-only) -- a second, independent, dependency-free
+  cross-check of the same idea as `check_measure_durations.py`, contributed
+  by the Astra review alongside the Argus Galop fix. Run both; they should
+  agree, and disagreement between them is itself worth investigating.
+- `score_check.py` (stdlib-only) -- a much richer per-issue-type diagnostic
+  (contributed by the Astra review alongside Climax/Circus Galop): key
+  consistency, tie continuity, duplicate chord pitches, voice-span overlap,
+  append drift, and more, each broken out separately rather than one
+  pass/fail number. `--plan <plan.json>` is optional; run without one for a
+  first pass. See `docs/pipeline-guide.md` section 5 for what each issue
+  type means and how to act on it.
+- `count.py` (stdlib argparse + numpy + Pillow) -- geometric, image-only
+  bar-counting: detects staff-pair boundaries and barlines directly from
+  scan pixels (no OCR, no pitch reading at all) and cross-checks the count
+  against Audiveris's own per-system XML. This is the project's first-line,
+  Astra-independent defense against a silently missing or fused measure --
+  found real structural defects this way on Devil's Blast Galop and Sounds
+  from the Sea Shore Galop without any outside review. Usage:
+  `python3 ocr/count.py scans/002.jpg scans/003.jpg ... --omr
+  interpretations/<slug>/omr --out counts`, then open `counts/Count.html`
+  in a browser for a visual editor if you need to hand-correct a detected
+  boundary.
+- `page_check.py` (stdlib-only) -- checks per-system measure counts against
+  a hand-built `--plan <plan.json>` (printed bars-per-system ground truth).
+  Getting that plan right by eye is genuinely fiddly (see Devil's Blast
+  Galop's provenance.json for a documented case of getting it wrong 3 times
+  in a row) -- prefer `count.py` for this unless you already have a
+  trustworthy plan from somewhere else (e.g. a prior review's package).
+- `review.py` (stdlib-only) -- staff-aware checks against a hand-entered
+  `--plan` of the score's actual expected note content. No repairs are
+  inferred, only flagged; needs a much more detailed plan than
+  `page_check.py`, so it's mainly useful when you already have one (e.g.
+  from an external review's package) rather than something you'd build
+  from scratch for a new piece.
+
+## Manual inspection helpers
+
+- `dump_notes.py <musicxml>` -- prints every measure's notes/chords/rests
+  with pitch, duration, tie, and key signature, one line per measure. The
+  basic "just show me what's actually in this file" tool; needs music21.
+- `diff_notes.py <a.musicxml> <b.musicxml>` -- compares two MusicXML files'
+  pitch content measure-by-measure (ignores ordering/voice grouping within
+  a measure) and prints only the measures that differ. Useful for
+  comparing an OMR-derived file against a hand/Astra-reviewed one. Needs
+  music21.
+- `dump_measure.py` -- full note/voice content dump for specific measure
+  numbers in a part, for close manual inspection of whatever
+  `check_measure_durations.py` flagged. Needs music21.
+
+## Site-adjacent tooling
+
+- `make_cover_thumbnails.py` (Pillow) -- generates the small,
+  contrast-corrected cover-page thumbnails used on the homepage and each
+  piece's player page (`interpretations/<slug>/cover-thumb.jpg`), trimming
+  the scanner-bed border and autocontrast-stretching faded old paper. See
+  the script's own docstring for why these are a separate, deliberately
+  small derived asset from the full (gitignored) scans.

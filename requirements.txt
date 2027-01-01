@@ -1,0 +1,23 @@
+# Python dependencies for ocr/ scripts (and player-adjacent tooling that
+# touches MusicXML/MIDI directly on the Python side).
+#
+# Setup:
+#   python3 -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# music21: MusicXML/MIDI parsing and writing (combine-*.py, check_measure_
+#   durations.py, dump_notes.py, diff_notes.py, dump_measure.py,
+#   zero_note_scan.py, zero_note_detail.py, fix-dropouts-climax-galop.py).
+# numpy + pillow: count.py's geometric bar-counting (reads scan pixels
+#   directly, no OCR). pillow also used by make_cover_thumbnails.py.
+# mido: lightweight MIDI inspection/length-checking in ad-hoc verification
+#   (not required by any committed script directly, but used routinely
+#   enough during review work that it's worth pinning here too).
+#
+# score_check.py, page_check.py, review.py, timing_check.py, and count.py's
+# CLI wrapper are deliberately stdlib-only (argparse/xml.etree/csv/json) --
+# no extra dependency needed to run those.
+music21==10.5.3
+numpy==2.5.5
+Pillow==13.0.0
+mido==1.3.3
