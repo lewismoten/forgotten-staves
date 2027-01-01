@@ -904,7 +904,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 58. Comrades Waltz (1891)
+## 58. Comrades Waltz (1891) -- TRANSCRIBED 2027-01-01, see interpretations/comrades-waltz/
 
 - **Archive.org ID:** `loc-historic-sheet-mus-2023789690-comrades-waltz`
 - **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789690-comrades-waltz
@@ -1150,8 +1150,16 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 | 103 | Maraquita Waltz, Op. 30 | 1892 | Edward J. Finck | loc-historic-sheet-mus-2023789008-maraquita-waltz-op-30 | ? | 0 | Piano solo |
 | 104 | World's Fair March (flag: 2 same-theme 1892/93 marches by other composers exist, one recorded) | 1892 | Miska Horvath | loc-historic-sheet-mus-2023789236-world-s-fair-march | ? | 0 | Piano solo |
 | 105 | Silver Wedding March (flag: unrelated same-titled 1871 Mack piece exists) | 1892 | G. Katzenberger | loc-historic-sheet-mus-2023789298-silver-wedding-march | ? | 0 | Piano solo |
+| 106 | English Blonde Polka (flag: 2nd of a 6-piece "World's Fair" teaching set) | 1892 | Henry Lamb | loc-historic-sheet-mus-2023789383-english-blonde-polka | ? | 0 | Piano solo |
+| 107 | Columbus Galop, Op. 251 (flag: on-scan copyright text too blurred to transcribe) | 1892 | S. Markstein | loc-historic-sheet-mus-2023789621-columbus-galop-op-251 | ? | 0 | Piano solo |
+| 108 | Columbus Grand March (flag: World's-Fair themed, confirmed NOT in the 2018 commercial album) | 1892 | A. Mirault | loc-historic-sheet-mus-2023789811-columbus-grand-march | ? | 0 | Piano solo |
+| 109 | Mazurka Characteristic ("A Kirmess in Tyrol"), No. 31 (flag: composer surname only, possible A. Muller tie) | 1892 | Müller | loc-historic-sheet-mus-2023789846-mazurka-characteristic | ? | 0 | Piano solo |
+| 110 | Feu-Follet Gavotte, Op. 6 | 1892 | Fendall S. Pegram | loc-historic-sheet-mus-2023789957-feu-follt-gavotte-op-6 | ? | 0 | Piano solo |
+| 111 | The Columbus Historical March (flag: cover says 1892, music page says 1893 -- logged under 1893) | 1893 | Homer Tourjée (arr. S. L. Swett) | loc-historic-sheet-mus-2023790536-the-columbus-historical-march | ? | 0 | Piano solo |
+| 112 | The "I Will" March | 1892 | Franz Wald | loc-historic-sheet-mus-2023790628-the-i-will-march | ? | 0 | Piano solo |
+| 113 | Tiddlewinks (Waltz) (flag: 1 of 4 pieces in a no-octaves teaching set) | 1892 | C. A. White | loc-historic-sheet-mus-2023790800-tiddlewinks-waltz | ? | 0 | Piano solo |
 
-**105 verified candidates** (plus Arion's Carnival March, The Target Galop, Crown of Roses Waltz, Menuet Lyrique Op.37 No.1, Jadassohn's Fandango und Menuett, Bryan's Democratic Success March, and Columbus/World's Fair Grand March (Drayton, recorded 2018) rejected/flagged as caution cases, plus 45+ further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, recording-exists, sensitive-content, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1852-1905 systematic sweep).
+**113 verified candidates** (plus Arion's Carnival March, The Target Galop, Crown of Roses Waltz, Menuet Lyrique Op.37 No.1, Jadassohn's Fandango und Menuett, Bryan's Democratic Success March, and Columbus/World's Fair Grand March (Drayton, recorded 2018) rejected/flagged as caution cases, plus 45+ further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, recording-exists, sensitive-content, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1852-1905 systematic sweep).
 
 ### 2027-01-01 addition (#66-100): 1892-1905 sweep, "year + sheet music" broad search continued
 
