@@ -754,6 +754,156 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
+## 48. West End Grand Military March (1890)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790827-west-end-grand-military-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790827-west-end-grand-military-march
+- **Composer:** John Wiegand
+- **Publisher/Year:** White-Smith Music Publishing Co, copyright 1890 (printed on the music page)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo, confirmed on p.3, standard 2-staff notation.
+- **Pages:** 8
+- **Scan quality:** Clean; cover is a lithograph of the "West End Grand Military Orchestra, New Orleans LA," the dedicatee ensemble ("As played by..."), not a bundled multi-piece collection.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** A New Orleans bandstand/orchestra dedication piece, a different regional flavor than the mostly Boston/New York/Philadelphia publishers already represented.
+
+---
+
+## 49. General Banks' March (1890)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790117-general-banks-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790117-general-banks-march
+- **Composer:** T. H. Rollinson
+- **Publisher/Year:** Boston, Oliver Ditson Company, copyright 1890 (printed on the music page)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo, confirmed on p.3 ("PIANO." label, 2-staff notation).
+- **Pages:** 7 (cover is "Popular Compositions by T.H. Rollinson" listing 9 separately-priced titles; this scan isolates "Gen. Banks' March").
+- **Scan quality:** Clean, legible.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Dedicated to Gen. Nathaniel P. Banks, a genuine Civil War general and U.S. politician -- a "known historical name, unknown piece" case in the same spirit as several earlier entries.
+
+---
+
+## 50. Floating Zephyr Waltz (1878, reissued 1890 -- No. 21 from "Les Sylphes")
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789417-floating-zephyr-waltz`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789417-floating-zephyr-waltz
+- **Composer:** Pierre Latour
+- **Publisher/Year:** Archive.org catalogs this under 1890, but the music page's own printed notice reads "Copyright 1878, by F.A. North & Co." -- this is piece No.21 from Latour's 24-title "Les Sylphes" anthology, reissued by Oliver Ditson Company under a new 1890 cover, but the piece itself dates to 1878.
+- **PD status:** Unambiguous either way.
+- **Instrumentation:** Piano solo, confirmed (2-staff notation, "Public Performance Permitted" printed).
+- **Pages:** 5 (cover is the full "Les Sylphes" 24-title anthology listing)
+- **Scan quality:** Clean; the cover has an attractive period illustration of dancing figures.
+- **Obscurity:** 0 all-time views.
+- **Why interesting / caution:** Same "isolate one piece from a large numbered anthology, verify the piece's OWN date, not the reissue cover's" teaching case as Gavotte Op.29/Menuett/Sonatina above -- logged medium confidence for the date correction.
+
+---
+
+## 51. Barn-Yard Waltz (1890, from "Golden Grains" collection)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790857-barnyard-waltz`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790857-barnyard-waltz
+- **Composer:** Sep. Winner
+- **Publisher/Year:** Boston, Oliver Ditson Company (printed on cover, partial copyright visible crediting Sep. Winner)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo, confirmed on p.3 ("Piano" label, 2-staff notation).
+- **Pages:** 6 (cover is "Golden Grains for the Piano or Organ, by Sep. Winner," a ~16-title teaching collection; this scan isolates "Barn-Yard Waltz").
+- **Scan quality:** Clean, ornate wheat-sheaf title-page illustration.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Composer Sep. Winner is already logged (#7, Key West March [and] Madge's Polka) -- another entry in the same family of "well-known songwriter name, unknown instrumental piece" cases.
+
+---
+
+## 52. Inspiration Waltz, Op. 2 (1890)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790879-inspiration-waltz-op-2`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790879-inspiration-waltz-op-2
+- **Composer:** Flora Woog
+- **Publisher/Year:** New York, F. A. Rockar, copyright 1890 (printed on both cover and music page)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo, confirmed on p.2.
+- **Pages:** 7
+- **Scan quality:** Clean, ornate title-page engraving, dedicated "To Mr. and Mrs. Levison."
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Another female composer credit (following the pattern of Phebe A. Little, Carrie Uhlmann, and Louisa Morrison above) -- a standalone, non-bundled single-piece publication.
+
+---
+
+## 53. "Somnia" Caprice (1890) -- note: opus-number discrepancy between cover and music page
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790080-somnia-caprice`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790080-somnia-caprice
+- **Composer:** M. B. Richards
+- **Publisher/Year:** Brooklyn, NY, Spaulding & Kornder, copyright 1890 (printed on the music page)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo, confirmed on p.2 ("PIANO." label, 2-staff notation).
+- **Pages:** 7
+- **Scan quality:** Clean, ornate Art Nouveau title-page lettering, dedicated "To Miss Mamie O'Brien, New York."
+- **Obscurity:** 0 all-time views.
+- **Why interesting / caution:** The cover reads "Op.24" while the music page itself reads "Op.21" -- an internal opus-number discrepancy, noted for accurate future citation even though it doesn't affect PD status or instrumentation.
+
+---
+
+## 54. Our Governor's March (1900) -- note: archive.org mis-years this as 1890, scan itself says 1900
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790361-our-governor-s-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790361-our-governor-s-march
+- **Composer:** George Stahl
+- **Publisher/Year:** Chicago/New York, National Music Co.; printed notice reads "Copyright, MDCCCC, by National Music Co." -- roman numeral 1900, NOT 1890 as archive.org's own year field claims.
+- **PD status:** Unambiguous (1900, comfortably pre-1929).
+- **Instrumentation:** Piano solo ("FOR PIANO FORTE" on cover, 2-staff notation p.2).
+- **Pages:** 6
+- **Scan quality:** Clean; photographic-halftone cover portrait of Richard Yates, Governor of Illinois (inaugurated January 1901 -- so this is likely a governor-elect dedication piece from late 1900).
+- **Obscurity:** 0 all-time views.
+- **Why interesting / caution:** Found via the 1890 broad-search query, but the scan's own printed date is a full decade later -- a clean example of why this project checks the scan itself rather than trusting archive.org's year metadata.
+
+---
+
+## 55. Favorite Mazourka (1890)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789785-favorite-mazurka`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789785-favorite-mazurka
+- **Composer:** J. N. Miller
+- **Publisher/Year:** Cincinnati, The John Church Co., copyright 1890 (printed on the music page)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo, confirmed on p.3 ("for the PIANO" on cover, 2-staff notation).
+- **Pages:** 6
+- **Scan quality:** Clean, ornate floral title-page engraving.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** A standalone single-piece publication, no compilation/arrangement caveats.
+
+---
+
+## 56. Parade March of the 22nd Regiment N.Y.S.M. "Union-Greys" (1862, reissued 1890)
+
+- **Archive.org ID:** `loc-civil-war-sheet-mu-2023782189-parade-march-of-the-22nd-regiment-n-y-s`
+- **URL:** https://archive.org/details/loc-civil-war-sheet-mu-2023782189-parade-march-of-the-22nd-regiment-n-y-s
+- **Composer:** F. B. Helmsmuller
+- **Publisher/Year:** The music page carries TWO printed copyright notices side by side: "Copyright, 1862, by Firth Pond & Co." and "Copyright, 1890, by Heirs of F.B. Helmsmuller" -- an 1862 Civil War-era original, formally re-copyrighted by the composer's heirs in 1890.
+- **PD status:** Unambiguous either way; logging the original composition year (1862).
+- **Instrumentation:** Piano solo, confirmed (2-staff notation with pedal markings).
+- **Pages:** 6
+- **Scan quality:** Clean; illustrated cover showing three 22nd Regiment N.Y.S.M. "Union Greys" soldiers. Printed page number "13" suggests original issuance within a larger bound serial/anthology, though the archive.org item itself isolates just this one march.
+- **Obscurity:** 0 all-time views.
+- **Why interesting / caution:** Same "multi-edition piece, log the original composition date" teaching case as General Grant's Grand March (#42) above -- a genuine Civil War militia commission piece, formally reissued by the composer's heirs a generation later.
+
+---
+
+## 57. Dulcimer Mazurka (1890, No. 9 from "Happy Moments: Twelve Very Interesting Pieces for Piano")
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789816-dulcimer-mazurka`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789816-dulcimer-mazurka
+- **Composer:** Theodore Moelling
+- **Publisher/Year:** Washington, D.C., John F. Ellis & Co., copyright 1890 (printed on the music page)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo, confirmed on p.3, standard 2-staff notation.
+- **Pages:** 4 (cover is "Happy Moments: Twelve Very Interesting Pieces for Piano by Theodore Moelling," a 12-piece teaching collection; this scan isolates No.9, "Dulcimer Mazurka").
+- **Scan quality:** Legible, ornate chromolithograph title-page (somewhat blurred/low-res reproduction of the cover specifically, but the music pages themselves are sharp).
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Same "isolate one numbered piece from its own teaching collection" pattern as several entries above (Fame Quickstep, Soldier's Life March, Gavotte Op.29, Menuett, Sonatina).
+
+---
+
 ## Candidate considered and rejected
 
 **Arion's carnival march (1888)** — `loc-american-sheet-mus-2025702122-arion-s-carnival-march` (https://archive.org/details/loc-american-sheet-mus-2025702122-arion-s-carnival-march). Despite the perfect-sounding title, this was **dropped** after inspection: page 1 is a "Banjorine: Banjo, Mandolin, Guitar and Piano" publisher's catalog cover (Fairbanks & Cole) that merely *lists* "Arion's Carnival March" among dozens of banjo/guitar/piano-combo arrangements available for purchase — it is not the piece's own title page, and the genre/instrumentation (banjo ensemble, not solo piano) is a mismatch for the project. Page 2 of the scan is also a near-blank sheet showing only ink bleed-through from the facing page — a real scan-quality problem. Flagging this rather than silently omitting it, since it surfaced repeatedly in searches for "carnival march."
@@ -811,12 +961,22 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 | 45 | Sonatina | 1889 | Geo. Philipp | loc-historic-sheet-mus-2023789977-sonatina | 5 | 0 | Piano solo |
 | 46 | "Many a Time" Waltz (flag: arrangement) | 1889 | arr. Jas. J. Freeman | loc-historic-sheet-mus-2023788317-many-a-time-waltz | 4 | 0 | Piano solo |
 | 47 | The Brigands March (flag: opera arrangement) | 1889 | arr. Jas. J. Freeman | loc-historic-sheet-mus-2023789900-the-brigands-march | 6 | 0 | Piano solo |
+| 48 | West End Grand Military March | 1890 | John Wiegand | loc-historic-sheet-mus-2023790827-west-end-grand-military-march | 8 | 0 | Piano solo |
+| 49 | General Banks' March | 1890 | T. H. Rollinson | loc-historic-sheet-mus-2023790117-general-banks-march | 7 | 0 | Piano solo |
+| 50 | Floating Zephyr Waltz (flag: orig. 1878, reissued 1890) | 1878 | Pierre Latour | loc-historic-sheet-mus-2023789417-floating-zephyr-waltz | 5 | 0 | Piano solo |
+| 51 | Barn-Yard Waltz | 1890 | Sep. Winner | loc-historic-sheet-mus-2023790857-barnyard-waltz | 6 | 0 | Piano solo |
+| 52 | Inspiration Waltz, Op. 2 | 1890 | Flora Woog | loc-historic-sheet-mus-2023790879-inspiration-waltz-op-2 | 7 | 0 | Piano solo |
+| 53 | "Somnia" Caprice (flag: opus# discrepancy) | 1890 | M. B. Richards | loc-historic-sheet-mus-2023790080-somnia-caprice | 7 | 0 | Piano solo |
+| 54 | Our Governor's March (flag: archive.org mis-years as 1890, scan says 1900) | 1900 | George Stahl | loc-historic-sheet-mus-2023790361-our-governor-s-march | 6 | 0 | Piano solo |
+| 55 | Favorite Mazourka | 1890 | J. N. Miller | loc-historic-sheet-mus-2023789785-favorite-mazurka | 6 | 0 | Piano solo |
+| 56 | Parade March of the 22nd Regiment N.Y.S.M. (flag: orig. 1862, reissued 1890) | 1862 | F. B. Helmsmuller | loc-civil-war-sheet-mu-2023782189-parade-march-of-the-22nd-regiment-n-y-s | 6 | 0 | Piano solo |
+| 57 | Dulcimer Mazurka | 1890 | Theodore Moelling | loc-historic-sheet-mus-2023789816-dulcimer-mazurka | 4 | 0 | Piano solo |
 
-**47 verified candidates** (plus Arion's Carnival March, The Target Galop, and Crown of Roses Waltz rejected/flagged as caution cases, and 27+ further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1852-1888 systematic year-by-year sweep plus the 1889+ "year + sheet music" broad-search sweep).
+**57 verified candidates** (plus Arion's Carnival March, The Target Galop, and Crown of Roses Waltz rejected/flagged as caution cases, and 30+ further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1852-1888 systematic year-by-year sweep plus the 1889-1890 "year + sheet music" broad-search sweep).
 
-### 2027-01-01 addition (#39-47): "year + sheet music" broad-search sweep begins (1889+)
+### 2027-01-01 addition (#39-57): "year + sheet music" broad-search sweep, 1889-1890 complete
 
-Per Lewis's instruction, items #39-47 come from a NEW search technique: querying archive.org directly for `<year> sheet music` (via `archive.org/advancedsearch.php`) rather than restricting to the `hessel-digital-library` collection alone. This surfaces items across ALL of archive.org's collections that carry a given year, including new collection prefixes not seen in the earlier sweep (`loc-civil-war-sheet-mu-*`, `loc-baseball-sheet-mus-*`, `musihas-*`/`musbaseball-*` internal page-naming). 1889 was swept as a proof-of-concept for the new technique; 1890 onward (through the ~1923-1928 safely-PD range) remains to be swept in future passes -- see `search-log.csv` for every 1889 item opened, including the rejects.
+Per Lewis's instruction, items #39-57 come from a NEW search technique: querying archive.org directly for `<year> sheet music` (via `archive.org/advancedsearch.php`) rather than restricting to the `hessel-digital-library` collection alone. This surfaces items across ALL of archive.org's collections that carry a given year, including new collection prefixes not seen in the earlier sweep (`loc-civil-war-sheet-mu-*`, `loc-baseball-sheet-mus-*`, `musihas-*`/`musbaseball-*` internal page-naming). 1889 and 1890 are now fully swept with every instrumental-sounding hit opened and vision-checked (both candidates and rejects logged in `search-log.csv`); 1891 onward (through the ~1923-1928 safely-PD range) remains to be swept in future passes. Two items found via this sweep turned out to be mis-dated by archive.org's own year field once the scan itself was read (Our Governor's March is really 1900, not 1890) -- a reminder that this project's "check the scan, not the metadata" rule applies just as much to the new search technique as to the old collection-based one.
 
 ### 2027-01-01 addition (#28-38): 1852-1868 sweep, Hessel Digital Library collection
 
