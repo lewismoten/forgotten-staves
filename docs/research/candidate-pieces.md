@@ -3212,3 +3212,369 @@ stretched into this document on that basis. If a future pass turns up a
 genuinely obscure regimental history, newspaper archive, or a smaller
 period-newspaper-advertisement database not yet checked here, the Warren
 Rifles and Belle Boyd angles remain the most promising ones to revisit.
+
+### Warren County, VA / Front Royal round 2: Warren Heritage Society + broadened-category search, still no qualifying piece (no new number assigned)
+
+Owner correction to round 1: that pass searched only archive.org/LOC
+catalogs for people *born in* Warren County -- too narrow on both the
+source and the population searched. This round (1) went to the real local
+historical society that holds Belle Boyd's actual house, and (2) widened
+"connected to Warren County" to anyone who lived in or passed through
+Front Royal/Warren County in the 1800s-early 1900s, specifically music
+teachers, educators, church organists, and newspaper editors/owners.
+Reporting in full per this project's "log everything evaluated, including
+absence findings" rule.
+
+**1. Warren Heritage Society -- what their own site actually says:**
+Their real site, `warrenheritagesociety.org`, operates the Belle Boyd
+Cottage and the **Laura Virginia Hale (LVH) Archives** behind it (101
+Chester St, Front Royal, VA). Read directly:
+- `warrenheritagesociety.org/archives/` -- describes the LVH Archives'
+  holdings in detail: "family genealogies, reference books on cemeteries,
+  marriages, court records," "copies of the Warren Sentinel, a photography
+  collection," early store/doctor/bank ledgers, church burial records, the
+  Eugene Scheel historical map, WPA research on historic houses, and
+  organizational donations (garden clubs, DAR, Eldridge Research
+  Collection, Riverton Lime and Stone Co. ledgers, AVTEX records, Army
+  Remount Station/CCC/Shenandoah National Park history). **No mention
+  anywhere on this page of sheet music, composers, music teachers, or
+  organists** -- the collection as the Society itself describes it is
+  genealogical/documentary/institutional, not musical.
+- `warrenheritagesociety.org/ivy-lodge` -- a genuine historical essay (not
+  a finding aid) naming real period educators at the Front Royal Academy:
+  "Misses Tensia and Annette Tyler" (ran a girls' day school at Ivy
+  Lodge), "Miss N. Fellows, a splendid teacher at the Front Royal Academy"
+  who gave "private art lessons," and "Major Victor Moreau Brown, a
+  lawyer and teacher" who reopened the Front Royal Academy after
+  Confederate service. These are the most specific named individuals the
+  Society's own site surfaces -- followed up below (category 2); none is
+  credited with composing music anywhere else found.
+- `warrenheritagesociety.org`'s current event listings (Third Thursday,
+  Corks and Chords, Historical Melody at the Ivy Lodge, Liberty Day
+  Festival) are all **present-day live-music programming**, not
+  historical/archival music content, and were correctly not mistaken for
+  a lead.
+- The Society's digitization effort (per a 2024 Archives Committee
+  volunteer account, `lewismoten.com/2024/08/01/...`) is actively
+  digitizing **newspapers** (Warren Sentinel volumes/microfilm not yet on
+  Virginia Chronicle) in partnership with the Library of Virginia -- a
+  real, ongoing process, but nothing music-specific has surfaced from it
+  yet, and no online catalog/digitized-item portal with sheet music exists
+  on their site today. Appointment-based physical research ($20-25/hr) is
+  required for anything beyond what's on the public pages -- outside this
+  search's scope, but flagged as the one channel that could someday turn
+  up something the web cannot.
+
+**2. Broadened categories -- named individuals identified and checked for compositions:**
+
+- **Educators / music teachers, Front Royal Academy (per Warren Heritage
+  Society's own Ivy Lodge page and period sources):** Misses Tensia and
+  Annette Tyler (day-school teachers, antebellum), Miss N. Fellows (art
+  teacher), Major Victor Moreau Brown (Front Royal Academy principal,
+  postbellum; Centre College AB 1865 per `sc.centre.edu` trustee minutes),
+  B. W. Bond (Front Royal Academy principal, per an 1892 Methodist
+  conference minutes book), Hubert Sydenstricker (Front Royal Academy
+  professor, same source). Web search on each name individually (+
+  "composer"/"music"/"march"/"song") found **no composition credited to
+  any of them** -- no archive.org or LOC hit, no biographical mention of
+  musical authorship.
+- **Joseph Salyards (1808-1885) -- the strongest single educator lead,
+  genuinely born in Front Royal/Warren County:** per a 2025 local-history
+  talk on him (`thechimneyrockchronicle.com`) and the Salyards family
+  genealogy (`freepages.rootsweb.com/~salyardsfamily`), he was a
+  self-taught scholar who became a career educator, running New Market
+  Academy/Polytechnic Institute for decades, and wrote the 1874 epic poem
+  *Idothea; or, The Divine Image* -- confirmed on archive.org
+  (`idotheaordivinei00saly`), but it is **text-only poetry, no music**.
+  He was "good friends with pioneer music teacher, composer and
+  publisher Joseph Funk of Singers Glen" (the real shape-note/Harmonia
+  Sacra figure), but that is Salyards' *association with* a composer, not
+  Salyards composing -- a 1902 Rockingham County history's own biographical
+  note on him (`antietaminstitute.org` PDF) describes him only as
+  "Scholar, teacher, philosopher, poet" with no musical-composition
+  credit anywhere found. **Identified the person, confirmed the Front
+  Royal birth, found no surviving/findable composition by him** -- honest
+  negative, not stretched.
+- **Church organists:** period Front Royal congregations confirmed real
+  and mid-1800s-founded -- Presbyterian (organized 1794, Williams Chapel
+  built c. 1845, per `wmschapelfrva.org`'s own church history and the
+  2002 Front Royal Historic District National Register nomination),
+  Episcopal (Calvary Episcopal Church, established 1854 per
+  `calvaryepiscopalchurch.org`, burned 1892, rebuilt 1898), Baptist
+  (Front Royal Baptist Church, 1800s), Catholic (St. John the Baptist,
+  cornerstone 1883). No period (pre-1900) organist was named in any
+  source checked -- the only *named* period organist found anywhere in
+  this research was Janie Menefee at the rural Bennett's Chapel
+  Methodist Episcopal church (organ purchased 1888, she "served as the
+  organist for nearly all her life" per a Warren Heritage Society-credited
+  church history at `bcumcfr.org`) -- a real, named, period (1888+)
+  organist, but **no composition is attributed to her anywhere**; the
+  source credits her only with playing, not writing, music. All other
+  organist names found for Front Royal churches (Dr. Heather Ankerbrand,
+  Barbara Berwin, Wilson Troxell, Jeffrey Alban, etc.) are 20th/21st-century
+  figures, well outside the project's pre-1930 window, and were correctly
+  excluded rather than stretched.
+- **Newspaper owners/editors:** Front Royal had multiple real 19th-century
+  papers with identifiable editors per Library of Congress/Library of
+  Virginia newspaper-bibliography records: the **Warren Sentinel**
+  (founded 1869, "Democratic," editors James S. Trout <1869> and John T.
+  Lovell <1876>, per `loc.gov/item/sn85025193`); the **Virginia Valley
+  Gazette** and **Zion's Advocate** (both owned/edited by Edward Moore,
+  1850s-1923, per the Library of Virginia's newspaper bibliography); and
+  **The Virginia Readjuster** (1881-1883). Individually searched each
+  editor's name + composer/music/march/song terms -- **no composition
+  credited to any of them** was found. (By contrast, a genuine period
+  precedent for this exact pattern exists and was checked as a control:
+  James A. Cowardin, a real antebellum Richmond newspaper editor, had the
+  *Blue Ridge Quick Step* dedicated to him, per the Library of Virginia's
+  own sheet-music essay -- but that is a piece dedicated *to* an editor by
+  someone else, not composed *by* him, and it has no Front Royal
+  connection; cited here only to show the editor-composer pattern was
+  taken seriously and tested against a known real example, not assumed.)
+
+**Searches run this round:** `warrenheritagesociety.org` site content
+(Archives, Ivy Lodge, About, Belle Boyd Cottage pages) read directly;
+targeted web searches combining each named individual above with
+composer/music/march/waltz/song/hymn terms; `archive.org/advancedsearch.php`
+full-text queries for `"Front Royal, Va"` (215 results, all 20th/21st-century
+institutional/media items -- school yearbooks, radio archives, government
+reports -- zero period sheet music) and for `Salyards` (49 results, only
+his poem and unrelated modern namesakes); Chronicling America and
+loc.gov full-text queries (blocked by a Cloudflare challenge on this
+pass, so Library of Congress newspaper-bibliography catalog pages and
+Library of Virginia's newspaper database were used instead to confirm
+editor names -- a genuine access limitation, not a skipped step: flagged
+for a future pass with a different access path or user help).
+
+**Conclusion:** the Warren Heritage Society's own public-facing resources
+are genealogical, documentary, and present-day-musical-event-focused, not
+a sheet-music or composer finding aid -- confirmed by reading their actual
+pages rather than assuming. The broadened "anyone who lived in or passed
+through" search surfaced several real, named, period-appropriate
+individuals across all four requested categories (educators at the Front
+Royal Academy, Joseph Salyards, organist Janie Menefee at Bennett's
+Chapel, and three named 19th-century newspaper editors) -- but in every
+case, checking their name against archive.org, LOC, and general web
+search for an actual composition came up empty. **Zero pieces promoted
+from this round.** This is consistent with, not contradictory to, round
+1's finding: Warren County/Front Royal's surviving period record, even
+once broadened past "born there" and past archive.org/LOC-only searching,
+does not currently yield a findable, transcribable piece of period sheet
+music with a genuine tie to the place. The one unexplored channel is the
+Warren Heritage Society's appointment-only physical archive (Warren
+Sentinel originals/microfilm, ledgers, the Eldridge Research Collection,
+etc.) -- a future pass that can get an in-person or by-request search of
+that physical collection, rather than its public web pages, remains the
+most promising next step if this is revisited again.
+
+**3. Three additional owner leads, verified and checked (still no qualifying piece, no new number assigned):**
+
+All three facts below were independently verified against real sources
+before searching for music, per the owner's own instruction not to trust
+an informal paraphrase at face value.
+
+- **"Hewton"/"Helltown"/founder name -- verified as LeHewtown, founder
+  Peter LeHew.** Confirmed via multiple real, independent local-history
+  sources: a two-part Northern Virginia Daily local-history column by
+  Patrick Farris (`nvdaily.com`, "Trying to find the origin of 'Front
+  Royal'" and "John Lederer..."), `virginiaplaces.org/vacount/warren.html`,
+  and the Town of Front Royal's own "Nine Fun Facts" page
+  (`discoverfrontroyal.com`). Peter LeHew, a French Huguenot-descended
+  surveyor/land agent, bought 200 acres at Happy Creek in 1754 and the
+  small settlement (~65 people) became known as **LeHewtown**; it
+  acquired the nickname **"Helltown"** later, from rowdy boatmen and
+  livestock drovers (per the 1940 WPA-era book *Legends of the Skyline
+  Drive*, `gutenberg.org/files/33018`), and was chartered as Front Royal
+  in 1788. The owner's "Hewton" was a garbled partial echo of
+  "LeHewtown"/"Helltown" -- confirmed as one real history, not two
+  separate leads.
+  - Searched archive.org title + full-text for `LeHewtown` (0 results),
+    `Lehew` (50 results -- all modern court cases, a modern pastor, a
+    bluegrass musician "Larry LeHew," and one relevant item: *Peter Lehew
+    Of Front Royal, Virginia & Some Of His Descendants*, a genealogy
+    booklet with no music content or composer names in its title/metadata),
+    and `Helltown` (44 results -- all either an unrelated modern book, a
+    Pennsylvania brewery/music-venue chain, or unrelated place names
+    (Helltown, Ohio). **Zero period sheet music under either name.**
+    Peter LeHew's documented descendants (per the genealogy booklet and
+    the Farris column) mostly left the area after his 1780 death for
+    western Virginia/West Virginia; no later LeHew descendant connected
+    to period music was found.
+- **Chester Gap / Chester's Ferry / Chester Road -- verified real.**
+  Confirmed via the Warren County government's own 2013 Comprehensive
+  Plan history chapter (`warrencountyva.gov`), the *Fauquier Now*
+  long-form history of Chester Gap, the 1991 Virginia DHR *Rural Historic
+  Resources Survey of Warren County*, and Wikipedia/HMDB's Chester Gap
+  historical marker text. Thomas Chester, "considered a founding father
+  of Front Royal," ran a ferry (Chester's Ferry) across the Shenandoah
+  near Riverton from the 1730s; a road ran from the ferry to what became
+  known as "Chester's Gap" in the Blue Ridge (now Chester Gap, on the
+  Warren/Rappahannock/Fauquier line, traversed by US-522 and the
+  Appalachian Trail). All three names (ferry, road, gap) are real and
+  period-appropriate, exactly the kind of generic-geographic namesake
+  this project has found marches for elsewhere. **No piece found despite
+  this being a strong-sounding lead type:** archive.org title search for
+  `Chester Gap` returned 1 irrelevant modern result (a church), `Chester
+  Road` returned 62 results all for the unrelated English town of
+  Chester (UK) or Chester, Pennsylvania/Chester County, and `Chester's
+  Ferry`/`Chesters Ferry` returned zero. Full-text search restricted to
+  the sheet-music collections (`hdl-levy`, `loc-civil-war-sheet-mu`,
+  `hessel-digital-library`) for `"Chester Gap"` and `"Chester's Ferry"`
+  also returned **zero** hits. General web search for "Chester Gap" +
+  march/waltz/galop/sheet music found only the Civil War troop-movement
+  history (Gen. Banks' 1862 march through it, Lee's Gettysburg campaign
+  retreat route) and a modern music student who happens to live in
+  Chester Gap -- no period composition.
+- **Front Royal Remount Depot -- identification verified correct.**
+  Confirmed via the Smithsonian's own institutional history pages
+  (`nationalzoo.si.edu/conservation/history-scbi-complex` and
+  `siarchives.si.edu/history/smithsonian-conservation-biology-institute-scbi`)
+  and the U.S. Army Quartermaster Museum's own history pages
+  (`qmmuseum.army.mil`): the U.S. Army's Remount Service (authorized by
+  Congress in 1908) opened the **Front Royal (originally "Ayleshire")
+  Quartermaster Remount Depot** in 1911, breeding/conditioning/training
+  horses and mules for Army cavalry and artillery use through both World
+  Wars; it added a horse-breeding program in 1920 (18,000 mares/year by
+  1928); the Smithsonian occupied the site in 1974 and it is today the
+  **Smithsonian Conservation Biology Institute (SCBI)** -- the owner's
+  identification is exactly right, fact for fact. This is a genuinely
+  good period-subject candidate (military band marches for
+  horse/cavalry/remount themes are a real period genre, and the project
+  already handles comparable military-dedication marches). **No piece
+  found:** archive.org title search for `Remount Depot` (0 results) and
+  `Ayleshire` (0 results); full-text search for `Remount` restricted to
+  the same three sheet-music collections (0 results); general web search
+  for "Remount Depot" + march/song/sheet-music surfaced only an unrelated
+  British WWI choral-piece reference (Philip Napier Miles' 1917 songs for
+  the *Shirehampton*, England remount depot -- confirmed as a different,
+  unrelated remount depot on a different continent, correctly excluded)
+  and the Quartermaster Museum's own prose histories, which name no
+  dedicated march and no composer. No commanding officer of the depot
+  (the one named in a 1930 *Quartermaster Review* article on
+  `qmmuseum.army.mil` is Lt. Col. S. C. Reynolds, the article's *author*,
+  not necessarily the commander) was found dedicated in any sheet music
+  either.
+
+**Updated conclusion:** all three new leads check out as real, verified
+local history -- LeHewtown/Helltown and founder Peter LeHew, Chester Gap/
+Chester's Ferry/Chester Road and founder Thomas Chester, and the Front
+Royal Quartermaster Remount Depot (now SCBI) -- but none yields a findable
+period piece of sheet music on archive.org, in the LOC sheet-music
+collections, or via general web search. **Zero additional pieces
+promoted.** Combined with the round 2 Warren Heritage Society and
+broadened-category search above, this round's honest result remains the
+same: no genuine, transcribable, pre-1930 piano-solo sheet music tied to
+Warren County, VA / Front Royal has yet been located, across every
+reasonable avenue tried in three rounds now (round 1: direct place/name
+search; round 2: Warren Heritage Society + occupational categories;
+round 2 addendum: the town's pre-charter names, its founding
+ferry/gap/road, and its Army remount depot). The Warren Heritage
+Society's appointment-only physical archive remains the one channel not
+yet searchable from the web.
+
+**4. "Breadbasket of the Confederacy" / Manassas Gap Railroad / units garrisoned at Front Royal (still no qualifying piece, no new number assigned):**
+
+- **"Breadbasket of the Confederacy" -- verified as a real, well-documented
+  nickname, but for the Shenandoah Valley as a whole, not Front Royal
+  specifically.** Confirmed via the National Park Service's own pages
+  (`nps.gov/articles/a-new-economy-of-war.htm`, `nps.gov/articles/000/age-of-grain.htm`),
+  the 1995 Town of Front Royal Historic Resources Survey (Virginia DHR),
+  and `virginiaplaces.org/rail/civilwarrail.html`. Front Royal's specific
+  strategic importance within that breadbasket was as a transportation
+  chokepoint: the Manassas Gap Railroad's terminus in the area, the
+  confluence of the North and South Forks of the Shenandoah a mile and a
+  half north of town, and multiple roads/gaps converging there (per
+  HistoryNet's "Front Royal Was the Key to the Shenandoah Valley" and the
+  Warren County government's own 2013 Comprehensive Plan history
+  chapter). No period or retrospective source found ties specific sheet
+  music directly to the "breadbasket" framing itself -- it is a strategic
+  and agricultural descriptor, not a subject anyone wrote a dedicated
+  piece about.
+- **Manassas Gap Railroad -- re-examined with the "everything converged
+  here" framing, still no piece found.** Its significance is real and
+  substantial (Encyclopedia Virginia's own entry: first recorded use of a
+  railroad to move troops to a battlefield, July 1861, via this line;
+  it ran through Front Royal itself, crossing the South Fork on a
+  450-foot wooden trestle per HistoryNet). This strengthens, but does not
+  change, round 1's existing finding: archive.org full-text and title
+  search for "Manassas Gap Railroad" (repeated this round) and for the
+  variant terms "Manassas Gap R.R." and "Manassas Gap Rail Road" still
+  returned **zero** dedicated period march, galop, or quickstep -- only
+  the same historical-reference material (Wikipedia, Encyclopedia
+  Virginia, NPS, the Official Records) already found in round 1. Railroad
+  opening/dedication marches are a real period genre (the project has
+  precedent for this kind of subject elsewhere), but this specific
+  line's 1854 opening and 1861 wartime use did not surface a dedicated
+  piece in any source checked.
+- **Units garrisoned at or that fought at the Battle of Front Royal (May
+  23, 1862) -- identified by name, individually checked for dedicated
+  music.** Per the NPS Civil War battle summary, the Official Records
+  (`ehistory.osu.edu`), and multiple secondary accounts
+  (`thesouthsdefender.blogspot.com`, `aoh61.com/history/royal.html`), the
+  Union garrison under Col. John R. Kenly consisted of companies of the
+  **1st Maryland Infantry (US)**, **2nd Massachusetts Infantry**, **29th
+  Pennsylvania Infantry**, **3rd Wisconsin Infantry**, and **27th Indiana
+  Infantry**, plus two artillery pieces and cavalry; the Confederate
+  attack was led by the **1st Maryland Infantry (CS)** under Col. Bradley
+  T. Johnson and **Maj. Chatham Roberdeau Wheat's Louisiana "Tiger"
+  Battalion** (supported by the 6th and 8th Louisiana), under Brig. Gen.
+  Richard Taylor's Louisiana Brigade, all under Stonewall Jackson. This
+  is the famous brother-against-brother fight (Maryland CS vs. Maryland
+  US) and the equally famous Louisiana Tigers bridge-charge -- both
+  genuinely colorful, well-documented period subjects. Checked each named
+  unit individually against the project's usual sheet-music collections
+  (`hdl-levy`, `loc-civil-war-sheet-mu`, `hessel-digital-library`) by
+  title: **1st Maryland** (71 results, all photographs, zero sheet
+  music), **2nd Massachusetts** (74, all photographs), **29th
+  Pennsylvania** (8, all photographs/proclamations), **3rd Wisconsin**
+  (1, a painting), **27th Indiana** (2, photographs/monument), **Louisiana
+  Tigers** (0), **Wheat's Battalion** (0), **Wheat's Tigers** (0). General
+  web search for Bradley T. Johnson, Roberdeau Wheat, and "1st Maryland
+  Regiment" + march/quickstep terms found two adjacent but not-quite-fitting
+  results, checked in detail and correctly not promoted:
+  - ***Maryland Guard Galop*** (Charles Denstedt, 1861, Baltimore: Miller
+    & Beacham; on LOC as `loc.gov/item/2023782545`, also on Sheet Music
+    Plus) is dedicated to the antebellum Baltimore militia unit "the
+    Maryland Guard" (formed December 1859) -- confirmed via the American
+    Civil War Museum's own catalog entry and the Maryland State Archives'
+    militia guide that the Maryland Guard supplied many of the men who
+    became Companies A and C of the **1st Maryland Infantry Regiment
+    (CSA)** -- the same regiment that fought (and won) the Battle of
+    Front Royal under Bradley T. Johnson. This is a real, traceable
+    lineage, but the piece itself is dated **1861, before the regiment
+    existed in that form and a full year before the Battle of Front
+    Royal** -- it is dedicated to the Baltimore militia organization as
+    it stood in 1861, not to the regiment's subsequent war record or to
+    Front Royal specifically. Following this project's own established
+    standard (the "Warren guards quick step" false lead, ruled out above
+    for exactly this kind of indirect/mistaken-identity regiment link),
+    this is correctly **not promoted** -- a real but too-indirect
+    connection, not a genuine Front-Royal tie.
+  - ***Weston's Quick Step*** (Albert Holland, composed/published 1854,
+    Baltimore: Miller & Beachman) is sold today by a sutler (Union
+    Drummer Boy) with a caption linking it to "Major J.A. Weston" of the
+    1st Maryland Battalion, CSA -- but the piece's own 1854 publication
+    date is seven years before that battalion existed (formed May 1861)
+    and eight years before Front Royal (May 1862); the modern seller's
+    own caption is speculative retroactive marketing copy, not a period
+    dedication. Investigated and **correctly excluded**: no verifiable
+    period connection to any Front-Royal-connected unit exists for this
+    piece.
+  No dedicated piece tied to the 2nd Massachusetts, 29th Pennsylvania,
+  3rd Wisconsin, 27th Indiana, or the 6th/8th Louisiana regiments'
+  Front Royal service was found either.
+
+**Updated conclusion (final):** the "breadbasket of the Confederacy"
+transportation-hub framing is real, well-corroborated, and a genuinely
+stronger argument for *why* a piece tied to Front Royal would plausibly
+exist than most towns this size -- but after checking the Manassas Gap
+Railroad angle a second time and individually checking every named unit
+documented at the Battle of Front Royal, including the two closest
+candidate pieces found (*Maryland Guard Galop* and *Weston's Quick
+Step*), **no genuinely Front-Royal-specific, pre-1930 piano-solo sheet
+music has been found this round either.** Zero additional pieces
+promoted. This closes out round 2 of the Warren County/Front Royal
+search (Warren Heritage Society, broadened occupational categories,
+LeHewtown/Helltown/Chester Gap/Remount Depot, and now the
+breadbasket/railroad/garrison-unit angle) with the same honest negative
+result as round 1, reported in full rather than stretched.
