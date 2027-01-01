@@ -7,10 +7,10 @@
     "instrumentation": "piano solo",
     "source_name": "Library of Congress \u2014 Music for the Nation: American Sheet Music, ca. 1870-1885 (via Internet Archive)",
     "source_url": "https://archive.org/details/loc-american-sheet-mus-2023820085-argus-galop",
-    "duration_seconds": 93.2,
+    "duration_seconds": 156.0,
     "description": "A showy 1874 piano galop \u2014 Introduction, Galop, Trio, Scherzo, Galop D.C. \u2014 published by Geo. von Kameke, Brooklyn NY. No existing transcription, recording, or modern edition was found anywhere; as far as this project could determine, nobody alive has heard it played.",
     "transcription_status": "reviewed, known issues",
-    "known_issues": "A confirmed ~6 second silent lead-in bug not present in the source (see provenance.json); pitch/rhythm in the busiest chordal passages not independently re-verified note-by-note.",
+    "known_issues": "2027-01-01: replaced the Audiveris/OMR-derived transcription with an independently produced manual transcription (ChatGPT/Astra 6.3 \u2014 note-by-note visual reading against the scan, validated programmatically rather than recognized by OMR; see provenance.json and interpretations/argus-galop/external-review/). Spot-verified 2 of its corrections directly against the scan before merging (a missing key-signature sharp in measure 2, and a measure our old pipeline had dropped around measures 62-64) \u2014 both confirmed real. The duration-balance check now flags only 5 of 111 measures (down from 43), and the reviewer's own notes already explain those 5 as intentional short bars, not errors. The D.C. al Coda repeat is now expanded in the audio. Not every one of the 111 measures has been independently re-verified against the scan by this project beyond the 2 spot-checks \u2014 the reviewer's own notes flag several passages (measure 63's exact content, the mark in measure 75, some ledger-line chords) as editorial judgment calls, not certainties.",
     "player_url": "player/index.html?piece=argus-galop"
   },
   {
