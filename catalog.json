@@ -165,6 +165,21 @@
     "cover_thumbnail": "interpretations/mountain-echo-quickstep/cover-thumb.jpg"
   },
   {
+    "slug": "mountain-echo-galop",
+    "title": "Mountain Echo Galop",
+    "composer": "Harry C. Felker",
+    "year": 1872,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress — Music for the Nation: American Sheet Music (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2023816435-mountain-echo-galop",
+    "duration_seconds": 178.8,
+    "description": "An 1872 piano galop built around a genuinely demonstrative feature: 11 printed 'ECHO.' cues where a loud phrase is immediately answered at a softer dynamic, usually an octave higher. Introduction then a continuous Galop of alternating G major/C major strains with five internal repeats, ending Fine with no Trio or D.C. A different, unrelated piece from the already-published 'Mountain Echo Quickstep' (1880, J. A. Buxton) despite the shared title theme. Archive.org recorded 0 all-time views for this scan before this transcription; no recording, performance, or modern edition was found anywhere.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "2027-01-01: Audiveris's own log shows blanket 'No target duration for measures' rhythm-confidence warnings on every system of 2 of the 3 music pages (the 3rd page OMR'd relatively cleanly). Escalated immediately to a full manual re-transcription by local Astra (codex exec); the delivered kit was independently rebuilt twice and confirmed byte-identical (sha256), and its single highest-value claim (a genuine repeat barline before a 1st/2nd ending on page 3) was spot-checked and confirmed directly against the scan. This project's own duration/timing/zero-note checks flag 9 of 124 measures, all independently re-derived as the same documented split-pickup pattern (a short closing phrase paired with a genuine short pickup measure completing a repeat) rather than real errors -- zero unexplained duration discrepancies remain. Three repeat-start measures (5, 56, 90) have no explicit printed forward-repeat dot and were read editorially (documented, not hidden); a handful of slur-span and faint-attack readings in measures 17-19, 102-104, and 109-110 are the reviewer's own disclosed lower-confidence calls, not independently re-verified. See provenance.json for the full accounting.",
+    "player_url": "player/mountain-echo-galop.html",
+    "cover_thumbnail": "interpretations/mountain-echo-galop/cover-thumb.jpg"
+  },
+  {
     "slug": "arkansas-traveller-iucho-variations",
     "title": "Arkansas Traveller: Introduction and Easy Variations",
     "composer": "William Iucho",

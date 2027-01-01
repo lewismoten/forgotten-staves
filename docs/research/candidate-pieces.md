@@ -255,18 +255,18 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 16. Mountain Echo Galop (1872)
+## 16. Mountain Echo Galop (1872) -- TRANSCRIBED 2027-01-01
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023816435-mountain-echo-galop`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023816435-mountain-echo-galop
 - **Composer:** Harry C. Felker
-- **Publisher/Year:** Philadelphia, J. E. Winner, copyright 1872 (confirmed on p.2 and by LOC catalog record)
+- **Publisher/Year:** Philadelphia, J. E. Winner, copyright 1872 (confirmed on p.3 and by LOC catalog record)
 - **PD status:** Unambiguous.
-- **Instrumentation:** Piano solo, explicitly labeled "PIANO." on the system (confirmed p.2)
-- **Pages:** 5
+- **Instrumentation:** Piano solo, explicitly labeled "PIANO." on the system (confirmed p.3)
+- **Pages:** 4 total (1 cover + 3 music pages, pp.3-5) -- CORRECTED 2027-01-01 at transcription time; the archive.org item itself only hosts 4 numbered page images (001-004), not 5 as originally estimated here.
 - **Scan quality:** Clean, sharp engraving with call-and-response "ECHO." performance markings built into the score.
 - **Obscurity:** 0 all-time views. Web search confirmed only LOC/HathiTrust catalog records (HathiTrust also separately catalogs an 1875 printing) -- no recordings or discussion.
-- **Why interesting:** Built-in echo effects (dynamic p/f antiphony labeled directly in the score) would make an unusually demonstrative OMR/transcription test case; a different title-genre "echo" piece from the galops already logged.
+- **Why interesting:** Built-in echo effects (dynamic p/f antiphony labeled directly in the score) would make an unusually demonstrative OMR/transcription test case; a different title-genre "echo" piece from the galops already logged. Shipped as `mountain-echo-galop` -- a clearly distinct piece/slug from the already-published `mountain-echo-quickstep` (1880, J. A. Buxton). Audiveris OMR was unreliable (blanket rhythm-confidence failures) on 2 of the 3 music pages; escalated immediately to a full local Astra (codex exec) re-transcription, independently rebuilt byte-identical and spot-checked against the scan. See `interpretations/mountain-echo-galop/provenance.json`.
 
 ---
 

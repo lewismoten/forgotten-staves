@@ -1,0 +1,79 @@
+{
+  "title": "Mountain Echo Galop",
+  "composer": "Harry C. Felker",
+  "publisher": "Philadelphia, J. E. Winner, 543 & 545 N. 8th St., plate J.E.W.187.4.",
+  "publication_year": 1872,
+  "instrumentation": "piano solo (labeled \"PIANO.\" on the first system)",
+  "form": "Introduction (4 measures) then a continuous Galop built from several ~16-measure strains, each closing with a backward repeat sign and 1st/2nd alternate endings, ending Fine. No Trio, D.C., D.S., or Coda heading appears anywhere on the 3 music pages -- confirmed by direct visual scan of every system, not assumed. Key 1 sharp (G major) throughout the Introduction and most of the Galop, with internal strains moving to C major (no sharps) and back. Time signature 2/4 throughout, confirmed on both staves of measure 1. Built-in 'ECHO.' performance markings (a loud phrase immediately echoed at reduced dynamic) appear 11 times in the printed score -- an unusually demonstrative feature for this genre, the reason this candidate was picked.",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023816435-mountain-echo-galop",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023816435-mountain-echo-galop",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
+    "pages_used": ["002.jpg", "003.jpg", "004.jpg"],
+    "pages_excluded": ["001.jpg (cover/title page, no music)"],
+    "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023816435-mountain-echo-galop/002.jpg . A local working copy was kept outside git at interpretations/mountain-echo-galop/scans/ while transcribing. Note: candidate-pieces.md row 16 states 5 pages, but the archive.org item itself only hosts 4 numbered page images (001-004); 001 is the cover/title page and 002-004 are the 3 printed music pages (pp.3-5 of the sheet) -- candidate-pieces.md's page count has been corrected to 4 below."
+  },
+
+  "not_to_be_confused_with": "This is a DIFFERENT piece from the already-published 'Mountain Echo Quickstep' (interpretations/mountain-echo-quickstep/, 1880, J. A. Buxton, John Church & Co., Cincinnati) -- same generic title theme, unrelated composer/publisher/year/music. Shipped here under a clearly distinct slug (mountain-echo-galop) with its own directory, catalog entry, and player page; no files of either piece were touched by the other's pipeline run.",
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1872,
+    "confirmation": "Printed directly below the music on page 002.jpg (p.3 of the sheet): \"Entered according to Act of Congress, A.D. 1872, by J.E.Winner, in the Office of the Librarian of Congress, at Washington.\" Archive.org/LOC hosts this collection under its own \"no known copyright restrictions\" rights statement.",
+    "confidence": "high -- printed copyright notice and the hosting institution's rights statement agree, 57 years before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data for this item: 0 all-time views before this transcription (per docs/research/candidate-pieces.md row 16 and search-log.csv).",
+      "General web search for 'Mountain Echo Galop' + 'Harry C. Felker' -- only LOC/HathiTrust catalog records found (HathiTrust separately catalogs an alternate 1875 printing); no recordings, performances, IMSLP listing, or modern re-engraving found anywhere."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Negative/absence finding, not a certainty."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- 002.jpg 003.jpg 004.jpg",
+    "output_format": "MusicXML, one file per page, saved at interpretations/mountain-echo-galop/omr/00{2,3,4}.musicxml (plus the raw .mxl containers Audiveris also wrote)",
+    "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
+    "result": "UNRELIABLE on 2 of the 3 music pages -- see escalation below. Audiveris's own log reported: page 002 relatively clean (2 'no recognized header clef' staff warnings, only 2 isolated 'Time inconsistency' warnings at measures 18 and 37, no blanket failure); page 003 logged 'No target duration for measures' WARN on EVERY one of its 5 systems (42 measures total); page 004 logged the same blanket 'No target duration for measures' WARN on every one of its 5 systems (45 measures total)."
+  },
+
+  "escalation": {
+    "trigger": "Blanket Audiveris low-confidence/duration warnings on every system of 2 of the 3 music pages (003, 004) -- matches this project's documented triage signal for 'escalate, don't patch measure by measure' (docs/pipeline-guide.md section 5).",
+    "method": "Full independent manual re-transcription via the local codex exec CLI (model gpt-6.3-astra, 'Astra'), run with -s workspace-write so it wrote real local files directly into interpretations/mountain-echo-galop/out/ (promoted here to external-review/) rather than returning an unreachable chatgpt.com link. Astra was given all 3 real page scan images (002.jpg-004.jpg) plus Audiveris's raw per-page .mxl exports for cross-check reference only, and asked to read the scans directly (no OMR) and deliver a rebuildable kit (run.py + requirements.txt + README.md) producing a combined MusicXML + expanded-repeat MIDI.",
+    "verification_performed": [
+      "Rebuilt the kit TWICE from scratch -- once in a throwaway /tmp venv and once in a fresh venv inside the piece's own out/ directory (python3 -m venv, pip install -r requirements.txt [music21==10.5.3, mido==1.3.3], python3 run.py) -- and confirmed the regenerated mountain-echo-galop-combined.musicxml, transcription.mid, and changes.csv are BYTE-IDENTICAL (sha256) to the files Astra originally wrote: musicxml 9c7d378f...14d1b7, mid 9d674ef5...102645, changes.csv 81aa5ecc...4d11ce0. Proves the kit is genuinely reproducible, not a one-off trusted blind.",
+      "Spot-checked the single highest-value, most falsifiable claim (a genuine backward-repeat barline with dots, immediately before a 1st/2nd-ending bracket, at the end of the third system on page 004/p.5) directly against the real scan image at high zoom -- CONFIRMED: the crop clearly shows a thin-thick double barline with two dots (a real repeat sign), exactly matching Astra's documented repeat structure for measures 20, 38, 72, 105, and 123.",
+      "Independently vision-confirmed measure 1's key signature (1 sharp) and time signature (2/4) against the real scan, on both staves, matching what the delivered MusicXML encodes.",
+      "Ran this project's own automated checks against the delivered combined MusicXML: ocr/check_measure_durations.py (9 of 124 measures flagged: 21, 22, 38, 55, 56, 72, 106, 107, 123), ocr/timing_check.py (115 full, 9 implicit short, 0 unknown meter, 0 unexplained over/short), ocr/zero_note_scan.py (flags measures 22, 56, 107 as zero-attack in one staff). All 9 flagged/zero-attack measures were independently re-parsed directly from the shipped MusicXML (not just read from Astra's README prose) and confirmed to be exactly the documented split-pickup pattern: each closing segment (21, 38, 55, 72, 106, 123) is a real 1.75ql passage immediately followed by a genuine 0.25ql pickup measure (22, 56, 107) carrying a single F#4 sixteenth note in the treble with a matching sixteenth rest in the bass -- the pair always sums to a full 2/4 measure (confirmed by direct music21 inspection of measure 22's note/rest content), not a dropped note or a checker bug. Zero remaining unexplained duration discrepancies."
+    ],
+    "not_independently_verified": [
+      "Full measure-by-measure note-by-note verification was NOT performed beyond the structural checks above, the repeat-barline and key/time-signature spot-checks, and the zero-attack-measure re-derivation. Astra's own README (external-review/ASTRA_REVIEW.md) discloses a substantial list of its own editorial judgment calls (exact slur spans in mm. 17-19/102-104, faint left-hand attacks at mm. 109-110, three editorially-supplied repeat starts at mm. 5, 56, and 90 where no explicit forward-repeat dots are printed) -- these are carried forward honestly below as known_uncertain_spots rather than independently re-confirmed.",
+      "The archive.org item hosts only 4 page images (1 cover + 3 music pages); candidate-pieces.md's original 5-page estimate for this candidate was not independently re-verified against a second source (e.g. HathiTrust's separately-catalogued 1875 printing) -- it is treated here as simply wrong about the page count for the scanned item actually used, not investigated further."
+    ]
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run, relying on one local independent AI review pass (Astra/codex exec) for the actual note-by-note transcription of all 3 music pages, per the escalation block above",
+    "method": "See 'escalation' above for the full account -- Audiveris's own OMR output was usable only as a rough cross-check for page 002 and was not usable at all as the basis for pages 003-004 (unlike most pieces in this project) and was discarded in favor of Astra's from-scratch scan reading after independent verification of its rebuild-reproducibility, its single highest-value disclosed claim (the repeat barline), and this project's own automated QA checks.",
+    "key_and_time_signature": "G major (1 sharp) for the Introduction and most Galop strains, modulating internally to C major (no sharps) for alternating strains -- read directly from the scan by Astra and independently vision-confirmed at measure 1. Time signature 2/4 throughout, vision-confirmed directly on page 002's first system.",
+    "repeat_structure": "Five backward repeat signs with 1st/2nd alternate endings, at measures 20, 38, 72, 105, and 123 (see Astra's README table for the exact passage-by-passage breakdown). Three repeat STARTS (measures 5, 56, and 90) are editorial -- no explicit forward-repeat dots are printed at those points, but each is a clear, unambiguous strain boundary (fresh heading/double bar/key change) and making the start explicit in the MusicXML is the only way to expand the backward signs unambiguously. The visual MusicXML keeps the printed repeat signs un-expanded (renders once, normally); transcription.mid expands all five repeats via music21 expandRepeats() on a separate copy, giving 196 complete bars / 2:59 total playback.",
+    "known_uncertain_spots": {
+      "editorial_repeat_starts": "The three repeat-start measures (5, 56, 90) have no explicit forward-repeat dots printed in the scan -- Astra's reading treats each as the natural start of its own 16-bar strain (matching the heaviest nearby barline/key-change/heading), documented explicitly in external-review/ASTRA_REVIEW.md rather than silently assumed. Not independently overturned, but also not independently re-derived from a different method.",
+      "slur_spans_and_faint_attacks": "Slur endpoints in measures 17-19 and 102-104, and faint left-hand attacks in measures 109-110 (read by parallel comparison against measures 24-25 rather than directly legible), are disclosed by Astra as lower-confidence readings and were not independently re-verified against the scan beyond the checks listed in 'escalation' above.",
+      "echo_dynamic_interpretation": "The printed score gives no explicit numeric dynamic level for each of the 11 'ECHO.' cues, only the word itself above the staff. The shipped MIDI's echo response (RH velocity -25, LH velocity -16 at the indicated windows) is an editorial performance interpretation of that marking, not a literal transcription of a printed dynamic."
+    },
+    "corrections_made": [
+      "N/A for this piece -- the combine step used Astra's from-scratch transcription directly rather than patching Audiveris's OMR output, since the raw OMR read was not usable as a starting point for 2 of 3 pages (see escalation above)."
+    ],
+    "not_done": [
+      "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
+      "Full measure-by-measure note-by-note hand verification was not performed beyond the checks described in the escalation block -- see known_uncertain_spots above for the specific list of lower-confidence readings carried forward from the reviewer's own disclosure.",
+      "ocr/count.py's geometric bar-counter was not run on this piece's scans -- the repeat-barline spot-check and Audiveris's own (for page 002) / Astra's own (for 003-004) system/measure segmentation were relied on instead."
+    ]
+  }
+}
