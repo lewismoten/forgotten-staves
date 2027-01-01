@@ -24,19 +24,19 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 1. Circus galop (1878) — ⭐ top recommendation
+## 1. Circus galop (1878) — ⭐ TRANSCRIBED (see interpretations/circus-galop/)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023830879-circus-galop`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023830879-circus-galop
 - **Composer:** Francis Mueller
 - **Publisher/Year:** Boston, Oliver Ditson & Co., copyright 1878
 - **PD status:** Unambiguous. 1878 publication, explicit "Copyright 1878, by Oliver Ditson & Co." on the title page; LOC "Public Domain Mark 1.0" / no known restrictions.
-- **Instrumentation:** Piano solo (one of "Five Easy Pieces for Piano" by Mueller — this scan is the full set: Lily Polka, Circus Galop, Midnight Polka, Twilight Schottische, Naiad Queen Waltz — "Circus Galop" is one movement within it)
-- **Pages:** 6 images total (title page + the 5-piece collection; Circus Galop itself is a few pages in)
-- **Scan quality:** Clean, sharp, well-lit title page; ornate but legible period typography; no skew or staining observed. High confidence OMR candidate.
+- **Instrumentation:** Piano solo (the 2nd of "Five Easy Pieces for Piano" by Mueller, titled "The Phonograph": Lily Polka, Circus Galop, Midnight Polka, Twilight Schottische, Naiad Queen Waltz)
+- **Pages:** **Correction (post-transcription):** the archive.org item actually has only 4 images, not 6, and it already isolates just the Circus Galop movement (002.jpg, 003.jpg) from the rest of the 5-piece collection — 001.jpg is the shared collection cover (context only, all 5 titles listed, no standalone music), and 004.jpg is an unrelated Oliver Ditson advertisement page bound at the back of this particular pamphlet. Confirmed by opening all 4 pages directly before OMR; see `interpretations/circus-galop/notes.md` for detail. The original "6 images... isolate the movement's page range" assumption below was wrong.
+- **Scan quality:** Clean, sharp, well-lit title page; ornate but legible period typography; no skew or staining observed. High confidence OMR candidate — confirmed in practice (Audiveris needed only a pixel-count downscale, no other preprocessing).
 - **Obscurity:** 0 all-time views recorded via archive.org stats API; mirrored to archive.org 2026-11-16.
 - **Why interesting:** Literally titled "Circus Galop" — directly on-genre with Argus Galop and carnival/circus organ repertoire, by a different, even more obscure composer (not to be confused with the famous Julius Fučík "Entry of the Gladiators" or the player-piano "Circus Galop" by Marc-André Hamelin, which are unrelated modern/other pieces — this is a distinct, little-known 1878 Ditson parlor piece).
-- **Note:** This is a multi-piece collection scan; the transcription would need to isolate the "Circus Galop" movement's pages from the other four pieces in the same print run (all are short and could also be separate candidates later).
+- **Status:** Transcribed and published as Forgotten Staves' 2nd piece. See `interpretations/circus-galop/provenance.json` for full review detail, including two key-signature normalization judgment calls and Audiveris's own rhythm-confidence warnings.
 
 ---
 
@@ -439,7 +439,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 | # | Title | Year | Composer | Archive.org ID | Pages | Views (all-time) | Instrumentation |
 |---|---|---|---|---|---|---|---|
-| 1 | Circus galop | 1878 | Francis Mueller | loc-american-sheet-mus-2023830879-circus-galop | 6 | 0 | Piano solo |
+| 1 | Circus galop (TRANSCRIBED) | 1878 | Francis Mueller | loc-american-sheet-mus-2023830879-circus-galop | 4 (2 music pages) | 0 | Piano solo |
 | 2 | Sounds from the sea shore galop | 1878 | Chas. N. Weisenborn | loc-american-sheet-mus-2023831634-sounds-from-the-sea-shore-galop | 6 | 0 | Piano solo |
 | 3 | Climax galop | 1881 | Gaylord B. White | loc-american-sheet-mus-2023839238-climax-galop | 6 | 0 | Piano solo |
 | 4 | Clicquot galop (arr. Maylath) | 1874 | B. Herman | loc-american-sheet-mus-2023821007-clicquot-galop | 9 | 3 | Piano, 4 hands |
