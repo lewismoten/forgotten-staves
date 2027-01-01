@@ -1145,8 +1145,13 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 | 98 | Admiral Sampson's Victory March | 1898 | Geo. Maywood | loc-historic-sheet-mus-2023789676-admiral-sampson-s-victory-march | ? | 0 | Piano solo |
 | 99 | Manila Quickstep (flag: Bromo-Seltzer advertising giveaway publication) | 1899 | Carl Stauffer | loc-historic-sheet-mus-2023790365-the-manila-quickstep | ? | 0 | Piano solo |
 | 100 | Lewis and Clark Exposition March (flag: likely bundles more than one piece, needs isolation) | 1905 | F. A. Young | loc-historic-sheet-mus-2023790910-lewis-and-clark-exposition-march | ? | 0 | Piano solo |
+| 101 | Idalia March, Op. 193 | 1892 | C. M. Arthur | loc-historic-sheet-mus-2023788176-idalia-march-op-193 | ? | 0 | Piano solo |
+| 102 | Mogador Waltz (flag: cover also lists orchestra/septett/band editions) | 1892 | W. A. Elkin | loc-historic-sheet-mus-2023788950-mogador-waltz | ? | 0 | Piano solo |
+| 103 | Maraquita Waltz, Op. 30 | 1892 | Edward J. Finck | loc-historic-sheet-mus-2023789008-maraquita-waltz-op-30 | ? | 0 | Piano solo |
+| 104 | World's Fair March (flag: 2 same-theme 1892/93 marches by other composers exist, one recorded) | 1892 | Miska Horvath | loc-historic-sheet-mus-2023789236-world-s-fair-march | ? | 0 | Piano solo |
+| 105 | Silver Wedding March (flag: unrelated same-titled 1871 Mack piece exists) | 1892 | G. Katzenberger | loc-historic-sheet-mus-2023789298-silver-wedding-march | ? | 0 | Piano solo |
 
-**100 verified candidates** (plus Arion's Carnival March, The Target Galop, Crown of Roses Waltz, Menuet Lyrique Op.37 No.1, Jadassohn's Fandango und Menuett, and Bryan's Democratic Success March rejected/flagged as caution cases, plus 45+ further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, recording-exists, sensitive-content, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1852-1905 systematic sweep).
+**105 verified candidates** (plus Arion's Carnival March, The Target Galop, Crown of Roses Waltz, Menuet Lyrique Op.37 No.1, Jadassohn's Fandango und Menuett, Bryan's Democratic Success March, and Columbus/World's Fair Grand March (Drayton, recorded 2018) rejected/flagged as caution cases, plus 45+ further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, recording-exists, sensitive-content, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1852-1905 systematic sweep).
 
 ### 2027-01-01 addition (#66-100): 1892-1905 sweep, "year + sheet music" broad search continued
 
