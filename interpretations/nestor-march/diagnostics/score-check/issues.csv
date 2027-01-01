@@ -1,0 +1,5 @@
+severity,code,number,part,detail
+review,unmatched_stop,41,P1,"(('1', '1'), ('D', Fraction(0, 1), '4'))"
+review,unmatched_stop,41,P1,"(('1', '1'), ('F', Fraction(1, 1), '4'))"
+review,unmatched_start,40,P1,"(('1', '2'), ('D', Fraction(0, 1), '4'))"
+review,unmatched_start,40,P1,"(('1', '2'), ('F', Fraction(1, 1), '4'))"

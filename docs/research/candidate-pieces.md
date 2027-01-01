@@ -927,7 +927,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 59. Nestor March (1891)
+## 59. Nestor March (1891) — ✅ TRANSCRIBED 2027-01-01 (see interpretations/nestor-march/)
 
 - **Archive.org ID:** `loc-historic-sheet-mus-2023790119-nestor-march`
 - **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790119-nestor-march
@@ -2802,7 +2802,7 @@ Continuing the sweep into 1898 (39 raw filtered hits from the fielded query, 37 
 | 56 | Parade March of the 22nd Regiment N.Y.S.M. (flag: orig. 1862, reissued 1890) | 1862 | F. B. Helmsmuller | loc-civil-war-sheet-mu-2023782189-parade-march-of-the-22nd-regiment-n-y-s | 6 | 0 | Piano solo |
 | 57 | Dulcimer Mazurka | 1890 | Theodore Moelling | loc-historic-sheet-mus-2023789816-dulcimer-mazurka | 4 | 0 | Piano solo |
 | 58 | Comrades Waltz | 1891 | Felix McGlennon (arr. L. Raymond) | loc-historic-sheet-mus-2023789690-comrades-waltz | 5 | 0 | Piano solo |
-| 59 | Nestor March | 1891 | T. H. Rollinson | loc-historic-sheet-mus-2023790119-nestor-march | 3 | 0 | Piano solo |
+| 59 | Nestor March (TRANSCRIBED) | 1891 | T. H. Rollinson | loc-historic-sheet-mus-2023790119-nestor-march | 3 | 0 | Piano solo |
 | 60 | Evening Star Polka (flag: unrelated 1848 same-titled piece exists) | 1891 | J. M. Dungan | loc-historic-sheet-mus-2023788927-evening-star-polka | 3 | 0 | Piano solo |
 | 61 | Prussian Dress Parade March (flag: possible Circus Galop composer tie) | 1891 | arr. Francis Mueller, Sr. | loc-historic-sheet-mus-2023789844-prussian-dress-parade-march | 3 | 0 | Piano solo |
 | 62 | Gen. Sherman's Funeral March (Basler) (flag: 3 same-titled 1891 pieces exist) | 1891 | Horace R. Basler | loc-civil-war-sheet-mu-2023782022-general-sherman-s-funeral-march | 4 | 0 | Piano solo |

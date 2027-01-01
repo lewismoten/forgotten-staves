@@ -568,5 +568,20 @@
     "known_issues": "2027-01-01: Audiveris logged blanket low-rhythm-confidence warnings (\"No target duration for measures\") across every system of 8 of the piece's 9 scanned music pages — only the opening page came back clean — so no OMR-based combine was attempted; the piece was escalated immediately to a full independent manual re-transcription by local Astra (codex exec). Verified before merging: rebuilt from Astra's own kit and matched its output; vision-spot-checked the opening key signature directly against the scan (this project's own first look initially misread it as 3 sharps rather than the correct 2 — a tighter crop resolved it in Astra's favor, see provenance.json). Post-merge: check_measure_durations.py 5/178 measures flagged (2.8%), timing_check.py 177/178 'full' (1 'implicit short'), score_check.py {'silent_staff': 4, 'short': 1, 'early_voice': 2}. The flagged measures 1-4 (an intentional bass-only opening with the treble resting), measure 6 (a documented short/pickup-style measure) and measure 8 (a fermata-marked full rest) were individually vision-confirmed against the real scan as genuine, not dropouts; measures 55, 147 and 151 (also flagged by zero_note_scan.py) were not individually re-vision-checked beyond Astra's own documented review. 26 of 178 measures carry Astra's own per-measure confidence notes on dense/ambiguous passages — see provenance.json and external-review/astra-2027-01-01/measures.csv.",
     "player_url": "player/mazurka-op-58.html",
     "cover_thumbnail": "interpretations/mazurka-op-58/cover-thumb.jpg"
+  },
+  {
+    "slug": "nestor-march",
+    "title": "Nestor March",
+    "composer": "T. H. Rollinson",
+    "year": 1891,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress Music Division (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-historic-sheet-mus-2023790119-nestor-march",
+    "duration_seconds": 228.3,
+    "description": "An obscure 1891 piano march by T. H. Rollinson, published by Oliver Ditson Company -- a prolific, still largely-unrecorded period bandmaster and arranger (this project's second Rollinson piece, after General Banks' March). A march strain in D major, repeated with 1st/2nd endings, followed by a Trio in G major, also repeated. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "2027-01-01: Audiveris logged blanket low-rhythm-confidence warnings ('No target duration for measures') across every system of 1 of the piece's 3 pages, split that page into two spurious 'movements' at the Trio break, and misread the key signature on every page (1 sharp where the scan shows 2, never detecting the Trio's real 1-sharp signature). An independent AI review (local Astra via codex exec) was requested; its FIRST attempt's key/time-signature claim (G major cut time -> C major common time) was checked directly against the scan and found wrong, so it was rejected outright (same failure class as 'Our Watch' Galop). A corrected second attempt (D major mm.1-39 -> G major mm.40-78, common time throughout) was independently reproduced byte-for-byte in a fresh venv and spot-checked against the scan a second time before being accepted. Post-merge: check_measure_durations.py 0/78 flagged, timing_check.py 78/78 'full', score_check.py flags 2 tie-continuity items at the Trio's voice-renumbering boundary (documented, not an error). zero_note_scan.py flags measure 61 (both hands silent at a 2nd-ending bar) -- plausibly an intentional short rest but NOT independently re-verified against the scan; a few minor articulation/rhythm judgment calls (measures 20, 50, 73, 76) are also disclosed but not fully resolved -- see provenance.json.",
+    "player_url": "player/nestor-march.html",
+    "cover_thumbnail": "interpretations/nestor-march/cover-thumb.jpg"
   }
 ]

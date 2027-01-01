@@ -1,0 +1,77 @@
+{
+  "title": "Nestor March",
+  "composer": "T. H. Rollinson",
+  "publisher": "Oliver Ditson Company",
+  "publication_year": 1891,
+  "instrumentation": "piano solo",
+  "form": "March strain (measures 1-39, D major, common time, internally repeated with 1st/2nd endings) then Trio (measures 40-78, G major, common time, also internally repeated with 1st/2nd endings). No D.C./D.S./Fine direction anywhere on the scans -- the piece plays each strain's own repeat once and does not return to the opening strain.",
+
+  "source": {
+    "archive_org_identifier": "loc-historic-sheet-mus-2023790119-nestor-march",
+    "archive_org_url": "https://archive.org/details/loc-historic-sheet-mus-2023790119-nestor-march",
+    "collection": "Library of Congress Music Division (digitized sheet music, mirrored to Internet Archive)",
+    "pages_used": ["0002.jpg (printed page 3, start of piece)", "0003.jpg (printed page 4, continues strain A and begins the Trio)", "0004.jpg (printed page 5, continues and ends the Trio)"],
+    "pages_excluded": [
+      "0001.jpg -- \"T.H. Rollinson's Popular Concert Programme,\" a catalog/cover page listing 6 separately-sold titles (Col. Frost's March, Riding through the Glen Schottisch, Golden Trumpets Military Schottisch, Nestor March, King of The Road Galop, Diabolus Galop). This archive.org item isolates just Nestor March -- confirmed by direct visual inspection that pages 0002-0004 are the complete, self-contained music for Nestor March alone.",
+      "0005.jpg -- NOT part of this piece: a full-page advertisement (\"CHOICE PIANO MUSIC\") for six unrelated Oliver Ditson titles, printed on the back of this scanned copy. Confirmed by direct visual inspection."
+    ],
+    "page_scans": "NOT stored in this repo (gitignored, 1.5-2MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-historic-sheet-mus-2023790119-nestor-march/musihas-100003035.0002.jpg . A local working copy is kept outside git at interpretations/nestor-march/scans/ for anyone re-running/re-reviewing the OMR."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1891,
+    "confirmation": "Printed directly on the music page itself (scans/0002.jpg, bottom margin): 'Copyright MDCCCXCI by Oliver Ditson Company' (1891 in Roman numerals). Archive.org/LOC's own metadata for this item: rights field 'No known copyright restrictions ... ', possible-copyright-status 'Public domain. Published before 1930 (copyright expired or not renewed) or LOC statement of free use.', and a CC0-style licenseurl (creativecommons.org/publicdomain/mark/1.0/).",
+    "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1891 publication, decades before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data: 0 all-time views recorded for this scan before this transcription (per docs/research/candidate-pieces.md entry #59).",
+      "General web search for 'Nestor March' T. H. Rollinson -- found only LOC catalog/finding-aid records, no recordings.",
+      "IMSLP / Mutopia Project -- no match for this specific title."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. T. H. Rollinson was a prolific, still largely-unrecorded period bandmaster/arranger -- this project has already transcribed one other Rollinson piece (General Banks' March, #49). Negative/absence finding, not a certainty."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- scans/0002.jpg scans/0003.jpg scans/0004.jpg",
+    "output_format": "MusicXML (.mxl/.mvt*.mxl), one file per page, 2 parts each (P1-Staff1=treble, P1-Staff2=bass)",
+    "blanket_low_confidence": "Audiveris logged 'MeasureFixer | SystemN No target duration for measures local IDs [...], please check time signatures' across EVERY system of page 0003 (4 of 4 systems) and on 2 of page 0004's 6 systems, plus numerous 'No timeOffset'/'Voice excess' warnings on pages 0003 and 0004. Audiveris also split page 0003 into two separate 'movements' at the internal Trio section break (a known Audiveris failure mode for this project), and misread the key signature on every page it touched: it reported 1 sharp (G major) for the opening strain, where direct pixel-level zoom on the real scan clearly shows 2 sharps (D major); it never correctly detected the Trio's 1-sharp (G major) key signature either. This blanket-failure pattern (every system of at least one page) matches the documented 'blanket failure -> re-transcribe the whole piece' triage signal (docs/pipeline-guide.md section 5) and triggered immediate escalation rather than measure-by-measure patching."
+  },
+
+  "external_review_2027_01_01": {
+    "requested": "Full independent manual re-transcription from the real scans via local Astra (codex exec, model gpt-6.3-astra, -s workspace-write), per the project's standing escalation policy. Prompt written to a private file inside this piece's own worktree (interpretations/nestor-march/.astra-work/), not the shared scratch dir.",
+    "first_attempt_rejected": "Astra's FIRST transcription attempt (out-attempt1, not shipped) confidently claimed the opening strain was G major in CUT time, modulating to C major in COMMON time at measure 40. This was checked against the real scan BEFORE being trusted (per this project's standing 'spot-check the highest-value claim' rule) and found to be wrong on every point: direct pixel-level zoom crops of the scan's opening system and of the 'Trio.' system both show a plain, unbarred 'C' (common time, not cut time) in every system, and the opening key signature is unambiguously 2 sharps (D major, not G major) while the Trio's is 1 sharp (G major, not C major, no naturals present). This is the same failure pattern documented for 'Our Watch' Galop (a reproducible Astra kit built on a wrong key-signature premise) -- the first attempt was discarded entirely and NOT merged or referenced in any shipped file.",
+    "second_attempt_delivered": "Re-prompted Astra with the exact, already-vision-confirmed key/time signatures (D major mm.1-39, G major mm.40-78, common time throughout) and asked it to redo the full manual transcription using those facts rather than re-deriving them. It delivered a complete, well-documented, rebuildable kit (run.py + requirements.txt + README.md + score.txt + SHA256SUMS) claiming all 78 written measures re-entered from the scans by hand (137 measures after repeat-expansion for MIDI), the corrected key scheme, and a short list of its own disclosed editorial judgment calls.",
+    "verification": {
+      "reproducibility": "Rebuilt from scratch in a brand-new venv (python3 -m venv, pip install -r requirements.txt, python3 run.py) and confirmed sha256-IDENTICAL output for both nestor-march-combined.musicxml and transcription.mid versus the delivered files.",
+      "scan_spot_check": "Vision-checked the single highest-value claim -- the key-signature scheme -- directly against the real scan: confirmed 2 sharps (D major) at the very start of scans/0002.jpg's first system (clearly legible zoomed crop) and exactly 1 sharp (G major) at the start of the 'Trio.' system on scans/0003.jpg (clearly legible zoomed crop), both with a plain (non-cut) 'C' time signature. This matches the second Astra attempt exactly and directly contradicts both the raw Audiveris output and Astra's own first attempt.",
+      "diagnostics": "check_measure_durations.py: 0/78 measures flagged. timing_check.py: 78/78 measures 'full' (0 'short'/'over'/'unknown meter'). score_check.py: 2 'unmatched_stop' + 2 'unmatched_start' (review severity, not error) at measures 40/41 -- both are ties crossing the voice-renumbering boundary at the Trio's entrance (documented in Astra's README: 'the treble D and F-sharp continue under a newly struck G' and 'both bass notes also tie from m.40'), not a content error. zero_note_scan.py: 1 flagged measure (61, combined Piano part silent with non-silent neighbors on both sides) -- this falls at the second-ending bar of a repeated phrase in the Trio; partial vision inspection of that system is consistent with a short/rest-like second ending (a common convention at a brief 2nd ending immediately before new material), but the exact note content of that single measure was not independently re-verified against a fresh, unused crop of the scan (this project's 3-views-per-image vision budget was exhausted on this page before a dedicated close-up of measure 61 specifically could be taken) -- flagged here honestly as NOT fully confirmed, rather than rounded up to 'checked.'"
+    },
+    "outcome": "Second attempt ACCEPTED and merged as the shipped transcription. This is the piece's current, shipped nestor-march-combined.musicxml and transcription.mid.",
+    "kept_for_reference": "interpretations/nestor-march/external-review/astra-accepted-2027-01-01/ (README.md, run.py, score.txt, requirements.txt, SHA256SUMS)."
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run",
+    "method": "Ran Audiveris OMR on all 3 music pages; its blanket 'No target duration' warnings across every system of page 0003 plus a wrong key-signature detection on every page triggered this project's immediate-escalation policy rather than a patch-by-patch attempt. Requested an independent manual re-transcription from local Astra. Rejected Astra's first attempt after its central key/time-signature claim failed a direct scan spot-check. Re-prompted Astra with the vision-confirmed correct signatures and accepted its second attempt only after independently reproducing it byte-for-byte in a fresh venv and re-confirming the corrected key scheme against the scan a second, independent time.",
+    "key_and_time_signature": "Common time (4/4) throughout. D major (2 sharps) for measures 1-39, modulating to G major (1 sharp) at measure 40 (the Trio) through the end (measure 78) -- vision-confirmed directly against the scan at both the opening system and the Trio's own opening system.",
+    "corrections_made": [
+      "Rejected a first Astra re-transcription attempt whose entire key/time-signature premise (G major cut time -> C major common time) was confirmed wrong against the real scan before being trusted; requested and obtained a corrected second attempt (D major -> G major, common time throughout) which was independently spot-checked and reproduced before shipping."
+    ],
+    "known_uncertain_spots": {
+      "measure_20_left_hand_rhythm": "Astra's README flags one remaining editorial judgment call: measure 20's printed left-hand rest appears to overfill the bar by an eighth note if its four printed note values are taken literally. Astra shortened the rest to preserve the 4/4 meter and documented this as a footnote in the MusicXML. Not independently re-verified against the scan by this pipeline run -- flagged here per this project's disclosure policy.",
+      "measures_50_73_76_markings": "Astra's README documents three minor, low-confidence markings it could not resolve with full certainty (a staccato dot in m.50, an unclear stroke after a bass note in m.73 that it chose to omit, and an accent placement in m.76) -- these affect articulation/dynamics only, not pitch or rhythm, and are disclosed in full in the Astra kit's own README rather than re-derived here.",
+      "measure_61_zero_note_flag": "zero_note_scan.py flags measure 61 (in the Trio, at a 2nd-ending bar) as silent in both hands while its neighbors are not. This is consistent with a short printed rest at a brief 2nd ending (a known, legitimate pattern elsewhere in this project's pieces), but was NOT independently vision-confirmed against a fresh crop of the scan for this specific measure due to this session's per-image vision-call budget being exhausted on scans/0004.jpg first -- genuinely open, not rounded up to 'confirmed.'"
+    },
+    "not_done": [
+      "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
+      "A full measure-by-measure vision comparison of every one of the 78 measures against the scan was not performed directly by this pipeline run -- verification relied on Astra's own documented measure-by-measure method plus this run's own spot-checks of the highest-value structural claim (the key-signature scheme, checked twice, once to reject the first attempt and once to confirm the second) and the automated duration/timing/score/zero-note checks.",
+      "Measure 61's silent-both-hands flag (see known_uncertain_spots above) was not independently vision-confirmed against a dedicated fresh crop of the scan."
+    ]
+  }
+}
