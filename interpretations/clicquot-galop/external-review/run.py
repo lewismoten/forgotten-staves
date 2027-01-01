@@ -319,13 +319,26 @@ def write_midi():
     root = ET.parse(XML).getroot()
     tempo = int(root.find("part/measure/sound").get("tempo"))
     unit = PPQ // Q
+    # All events below feed ONE merged SMF Format 0 track, not one MTrk
+    # chunk per part. Root cause found on the sibling Evening Star March
+    # piece (same author/pattern) applies here too: this piece is one of
+    # only two in the catalog (the other being evening-star-march) with
+    # MORE than the standard 2-track upper/lower-piano structure (here,
+    # 4 real parts -- Secondo RH/LH, Primo RH/LH -- plus a conductor
+    # track, 5 MTrk chunks total). A real standalone MIDI player that only
+    # renders the LAST track in a Format 1 file would play only "Primo LH"
+    # throughout -- audible the whole time, so plausibly never reported as
+    # broken (sounds like a thin one-handed reading, not obvious silence),
+    # but the same real defect class. Format 0 (one track, all channel
+    # events merged chronologically) removes the dependency on any player
+    # correctly layering multiple simultaneous MTrk chunks.
     conductor = [(0, 0, meta(3, b"Clicquot Galop")),
                  (0, 1, meta(81, round(60000000/tempo).to_bytes(3, "big"))),
                  (0, 2, meta(88, bytes([2, 2, 24, 8])))]
-    tracks = []
+    all_events = list(conductor)
     velocities = {"sf": 97, "p": 60, "f": 88, "ff": 103}
     for ch, part in enumerate(root.findall("part")):
-        events = [(0, 0, meta(3, PARTS[ch].encode())), (0, 1, bytes([192+ch, 0]))]
+        events = [(0, 1, bytes([192+ch, 0]))]
         start = 0
         held = {}
         attacks = 0
@@ -386,11 +399,10 @@ def write_midi():
             assert cursor == expected and set(totals.values()) == {expected}, (ch, m, totals)
             start += expected
         assert not held and start == 2550
-        tracks.append(track(events, start*unit))
+        all_events.extend(events)
         print(f"{PARTS[ch]}: {attacks} attacks, {start*unit} ticks")
-    assert len(tracks) == 4
-    MID.write_bytes(b"MThd" + pack(">IHHH", 6, 1, 5, PPQ) + track(conductor, start*unit)
-                    + b"".join(tracks))
+    assert len(root.findall("part")) == 4
+    MID.write_bytes(b"MThd" + pack(">IHHH", 6, 0, 1, PPQ) + track(all_events, start*unit))
 
 
 if __name__ == "__main__":
