@@ -1,0 +1,75 @@
+{
+  "title": "El Dorado Polka",
+  "composer": "John H. Hewitt",
+  "publisher": "Baltimore, G. Willig Jr. (also listed: W.C. Peters & Sons, Cincinnati; H.B. Hewitt, New Orleans), plate 2465",
+  "publication_year": 1852,
+  "instrumentation": "piano solo",
+  "form": "Through-composed: 68 measures, 2/4 throughout, Moderato. No repeat signs, numbered endings, D.C., D.S., Fine, or Trio markings found on any of the 3 music pages -- the piece is written out in full with no navigation/repeat structure. Modulates Bb major (2 flats, mm. 1-32) -> Eb major (3 flats, mm. 33-48, marked 'Dolce Legato.') -> Bb major (2 flats, mm. 49-68).",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023805448-el-dorado-polka",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023805448-el-dorado-polka",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
+    "pages_used": ["002.jpg", "003.jpg", "004.jpg"],
+    "pages_excluded": ["001.jpg (cover/title page, no music)"],
+    "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023805448-el-dorado-polka/002.jpg . A local working copy was kept outside git at interpretations/el-dorado-polka/scans/ while transcribing. All 3 scans were downscaled (to ~19 megapixels) from their archive.org native resolution before OMR, to fit Audiveris's image-size limit."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1852,
+    "confirmation": "Printed directly below the music on page 002.jpg (p.2 of the sheet): 'Entered according to Act of Congress in the year 1852 by G. Willig in the Clerk's Office of the District Court of Maryland.' A handwritten period note is also visible on the cover page (001.jpg): 'Copyright secured April 1st 1852 / Publication deposited same day.' Archive.org/LOC hosts this collection under its own 'no known copyright restrictions' rights statement.",
+    "confidence": "high -- printed copyright notice, handwritten contemporaneous deposit date, and the hosting institution's rights statement all agree, 77 years before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data for this item: 6 all-time views before this transcription (per docs/research/candidate-pieces.md row 29).",
+      "General web search for 'El Dorado Polka' + 'John H. Hewitt' (no modern recording, performance, or re-engraving found; Hewitt himself has some modern catalog presence as a prolific 19th-century American composer, but this specific polka was not found referenced anywhere)."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Negative/absence finding, not a certainty."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- 002.jpg 003.jpg 004.jpg (all 3 pages downscaled to ~19 megapixels first, to fit Audiveris's 20-megapixel limit)",
+    "output_format": "MusicXML, one file per page, saved at interpretations/el-dorado-polka/omr/00{2,3,4}.musicxml (plus the raw .mxl containers Audiveris also wrote)",
+    "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
+    "result": "UNRELIABLE on 2 of the 3 music pages -- see escalation below. Audiveris's own log reported: page 002 clean (no blanket warnings, one 'no recognized header clef' staff warning); page 003 logged 'No target duration for measures' WARN on EVERY system (6 of 6) plus several 'Time inconsistency' warnings, AND its own raw export split the page into 4 confusingly overlapping parts (a real treble/bass staff pair active only for local measures 17-21, plus two separate dummy 'Voice' parts active for local measures 1-16 and 22-31, one of which itself alternates between carrying treble-register content for some measures and bass-register content for others -- i.e. Audiveris appears to have misdetected the staff-system boundary partway down the page and merged both hands into a single exported stream for part of it); page 004 logged the same blanket 'No target duration for measures' WARN on every one of its 5 systems."
+  },
+
+  "escalation": {
+    "trigger": "Blanket Audiveris low-confidence/duration warnings on every system of 2 of the 3 music pages (003, 004), plus a structurally garbled raw part/voice split on page 003 -- matches this project's documented triage signal for 'escalate, don't patch measure by measure' (docs/pipeline-guide.md section 5).",
+    "method": "Full independent manual re-transcription via the local codex exec CLI (model gpt-6.3-astra, 'Astra'), run with -s workspace-write so it wrote real local files directly into interpretations/el-dorado-polka/astra-review/ rather than returning an unreachable chatgpt.com link. Astra was given the 3 real page scan images (002.jpg-004.jpg) plus Audiveris's raw per-page exports for reference only, and asked to read the scans directly (no OMR) and deliver a rebuildable kit (run.py + requirements.txt + README.md) producing a combined MusicXML + MIDI.",
+    "verification_performed": [
+      "Rebuilt the kit from scratch in a fresh venv (python3 -m venv, pip install -r requirements.txt [stdlib-only, no deps], python3 run.py) and confirmed the regenerated el-dorado-polka.musicxml and el-dorado-polka.mid are BYTE-IDENTICAL (sha256) to the files Astra originally wrote -- proves the kit is genuinely reproducible, not a one-off trusted blind.",
+      "Spot-checked Astra's own single highest-value disclosed uncertainty (measure 28, an ambiguous mark in the treble staff that Astra read as a surplus/reversed rest sign vs. a sustained F4) directly against the real scan image (cropped and vision-inspected at high zoom, interpretations/el-dorado-polka/diagnostics/counts and ad-hoc crops). The mark is genuinely ambiguous in the scan itself -- it does not cleanly resolve to an unambiguous rest or note shape even under magnification -- which corroborates that Astra's own disclosed uncertainty here is honest rather than a glossed-over error; Astra's reading (retaining the sustained F4, matching the parallel measures 4, 12, 52) was not independently overturned, but the ambiguity itself was independently confirmed, not resolved with certainty.",
+      "Ran this project's own automated checks against the delivered combined MusicXML: ocr/check_measure_durations.py (0 of 68 measures flagged, all balance against 2/4), ocr/timing_check.py (every measure+staff reports 'full', i.e. matches its declared meter -- no 'unknown meter' gaps), ocr/zero_note_scan.py (no zero-note-measure dropout candidates found), ocr/score_check.py (returned {} -- no tie-continuity, key-consistency, duplicate-chord-pitch, or voice-span-overlap issues found). All checks ran clean; a meaningfully better result than Audiveris's own raw (unusable) page 003/004 reads.",
+      "Cross-checked Astra's own page-by-page system/measure breakdown against Audiveris's raw per-page declared system bar-counts via ocr/count.py (geometric bar-counter) -- its own pixel-based geometric bar detector failed to find real barlines on these scans (returned 1 bar per system for every system, a known limitation of that tool on this particular scan's contrast/border characteristics, not a usable cross-check here), but Audiveris's own raw per-system measure counts for page 003 (5,5,6,5,5 = 26 measures) matched Astra's independent system-by-system breakdown for that page EXACTLY, despite Audiveris's note/pitch content on that same page being unreliable -- a useful partial corroboration of the measure/system segmentation even though the note content had to be re-read independently."
+    ],
+    "not_independently_verified": [
+      "Full measure-by-measure note-by-note verification was NOT performed beyond the structural checks above, the measure 28 spot-check, and a first-system/first-page structural read (matching the project's documented minimum bar, not a complete audit). Astra's README (diagnostics/ASTRA_REVIEW.md) itself discloses a substantial list of its own lower-confidence readings (short grace-note slur endpoints, a handful of accidental/enharmonic judgment calls, exact crescendo hairpin endpoints, exact MIDI grace-note timing/velocity choices) -- these are carried forward honestly below as known_uncertain_spots rather than independently re-confirmed.",
+      "The key-signature modulation (2 flats -> 3 flats at m.33 -> 2 flats at m.49) was read by Astra directly from the scan and is internally consistent with Audiveris's own disagreement between pages (002/003 read fifths=-2, page 004 read fifths=-3) flagged in this project's own earlier investigation -- but the exact modulation boundary measures were not independently re-cropped/vision-confirmed beyond trusting Astra's system-by-system table in its README."
+    ]
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run, relying on one local independent AI review pass (Astra/codex exec) for the actual note-by-note transcription, per the escalation block above",
+    "method": "See 'escalation' above for the full account -- Audiveris's own OMR output was not usable as the basis for this piece's combine step (unlike most pieces in this project) and was discarded in favor of Astra's from-scratch scan reading after independent verification of its rebuild-reproducibility, its own highest-value disclosed uncertainty, and this project's own automated QA checks.",
+    "key_and_time_signature": "Bb major (2 flats) for measures 1-32 and 49-68, Eb major (3 flats) for measures 33-48 (the 'Dolce Legato.' section) -- read directly from the scan by Astra, not assumed; the modulation is corroborated by this project's own earlier direct vision check of page 002 (2 flats, matches) and Audiveris's own conflicting per-page key readings (002/003 read -2, 004 read -3) which is now understood to reflect the REAL modulation crossing a page boundary, not an OMR glitch. Time signature 2/4 throughout (vision-confirmed directly on page 002's first system, 'Moderato.' tempo marking printed above it).",
+    "known_uncertain_spots": {
+      "measure_28_rest_vs_sustained_note": "The single highest-priority disclosed uncertainty (see diagnostics/ASTRA_REVIEW.md). The treble staff at measure 28 (page 003, system 3, local measure 2) contains a mark that could be read as a sustained F4 quarter note or as a rest sign with a stray/reversed-looking mark -- independently vision-confirmed as genuinely ambiguous at this project's own high-zoom crop (see escalation.verification_performed above). Astra's transcription retains a sustained F4, matching the parallel passages at measures 4, 12, and 52 -- this reading was NOT independently overturned but also not independently proven; flagged honestly as the single most likely spot for a note-level error in the shipped transcription.",
+      "grace_note_slur_endpoints_and_accidentals": "Astra's own README discloses several additional lower-confidence readings: short grace-note slur endpoints at measures 2, 6, 10, 14, 26, 30, 50, 54 (pitches confident, exact slur span less so); a crowded left-hand chord voicing at measures 3/11/27/51 and 4/12/28/52; an isolated mark at measure 11 treated as scan noise rather than a notated accent; grace-note pitch/accidental readings at measures 17, 19, 21-23; beam-hook/dot readings in the dotted-sixteenth-plus-thirty-second passages at measures 33-48; and the exact 8va octave-displacement span at measures 57-62. None of these were independently re-verified against the scan beyond the measure 28 spot-check above -- see diagnostics/ASTRA_REVIEW.md's 'Editorial readings and spot checks' table for the complete, honestly-disclosed list."
+    },
+    "corrections_made": [
+      "N/A for this piece -- the combine step used Astra's from-scratch transcription directly rather than patching Audiveris's OMR output, since the raw OMR read was not usable as a starting point (see escalation above)."
+    ],
+    "not_done": [
+      "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
+      "Full measure-by-measure note-by-note hand verification was not performed beyond the checks described in the escalation block -- see known_uncertain_spots above for the specific list of lower-confidence readings carried forward from the reviewer's own disclosure.",
+      "ocr/count.py's geometric bar-counter could not be used as an independent structural cross-check on this particular scan (it returned 1 bar per system for every system, a detection failure on this scan rather than a real finding) -- Audiveris's own raw per-system measure counts for page 003 were used as a partial substitute corroboration instead (see escalation.verification_performed)."
+    ]
+  }
+}

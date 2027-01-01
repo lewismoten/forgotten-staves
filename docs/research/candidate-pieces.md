@@ -448,7 +448,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 29. El Dorado Polka (1852)
+## 29. El Dorado Polka (1852) (TRANSCRIBED)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023805448-el-dorado-polka`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023805448-el-dorado-polka
@@ -1280,7 +1280,7 @@ vetted -- see the "what's left" note at the end of this section.
 | 26 | Un de Plus Galop | 1887 | Carrie Uhlmann | loc-american-sheet-mus-2024749157-un-de-plus-galop | 6 | 0 | Piano solo |
 | 27 | Artistic Galop Brillante (flag: cover-only verified) | 1884 | Frank Blackett | loc-american-sheet-mus-2023851773-artistic-galop | ? | 0 | Believed piano solo |
 | 28 | Gramercy Park Polka (TRANSCRIBED) | 1852 | Giovanni A. Sconcia | loc-american-sheet-mus-2023805224-gramercy-park-polka | 2 | 1 | Piano solo |
-| 29 | El Dorado Polka | 1852 | John H. Hewitt | loc-american-sheet-mus-2023805448-el-dorado-polka | 4 | 6 | Piano solo |
+| 29 | El Dorado Polka (TRANSCRIBED) | 1852 | John H. Hewitt | loc-american-sheet-mus-2023805448-el-dorado-polka | 4 | 6 | Piano solo |
 | 30 | Magic Polka | 1852 | Henry G. Thunder | loc-american-sheet-mus-2023805450-magic-polka | 4 | 3 | Piano solo |
 | 31 | The Night Spirit Polka | 1852 | Mast. Jos. E. Winner | loc-american-sheet-mus-2023805325-the-night-spirit-polka | 2 | 3 | Piano solo |
 | 32 | The Young Pupil's Second Galop | 1853 | Francis H. Brown | loc-american-sheet-mus-2023806504-the-young-pupil-s-second-galop | 2 | 3 | Piano solo |
