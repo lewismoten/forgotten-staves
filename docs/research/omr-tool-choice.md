@@ -101,3 +101,48 @@ flagging disagreements into `provenance.json` for human review, rather than
 swapping the whole pipeline. See the repo's OMR cross-check runs for
 results as they land.
 
+## Update, 2027-01-01: Maple Leaf Rag calibration — a bigger, partly-verified gap
+
+A follow-up calibration (standalone, not committed to this repo — see the
+orchestrating session's notes) ran Audiveris and homr against **Maple Leaf
+Rag** (Joplin, 1899), which has an independently-produced, edition-faithful
+modern MusicXML ground truth (the Mutopia Project engraving) to score
+against directly, not just a handful of manually spot-checked measures.
+
+Headline result: homr scored far higher than Audiveris on every sub-metric
+(positional pitch accuracy 99.4% vs 50.4%; order-insensitive "bag" pitch
+overlap 97.1% vs 63.8%; rest accuracy 98.1% vs 81.6%; accidental accuracy
+100% vs 92.3%). **The exact 50.4%/99.4% positional-pitch figures should be
+treated as provisional, not final** — an independent re-check (by the
+orchestrating session, not the calibration task itself) found the
+calibration's own narrative example (claiming Audiveris dropped 100% of
+treble content in two specific measures) does NOT match a fresh parse of
+the same Audiveris export file, which has substantial treble content in
+both measures. This means the scoring script's per-measure GT-to-candidate
+mapping has at least one real bug for that page, of unknown extent —
+possibly inflating Audiveris's apparent miss rate. The **bag-overlap
+metric is less likely to be affected** by this specific kind of
+positional-mapping bug and still shows a large, real gap (63.8% vs 97.1%),
+so the *direction* of the finding (homr meaningfully more accurate on this
+piece) stands even though the *exact magnitude* doesn't yet, pending a
+fix to the scorer and a re-run.
+
+**Acted on now, regardless of the exact magnitude** (both are clearly
+correct practices on their own merits, independent of this specific
+number):
+- Audiveris's per-page export must be merged by each exported part's own
+  clef, never by its declared part ID — Audiveris is confirmed (again, on
+  a second, unrelated piece) to sometimes split one page into extra
+  "garbage" dummy parts (all-rests) alongside the real staff parts.
+- Any measure where one hand's note count drops to zero while the
+  measures immediately before and after it are non-empty is a near-certain
+  OMR dropout for either tool and should be flagged for mandatory human
+  review automatically, not found by chance during a spot-check.
+
+**Not yet acted on** (needs the scorer bug fixed and a re-run first): making
+homr the default/primary OMR pass for dense syncopated pieces. The
+recommendation is plausible and leans toward "yes" given the bag-overlap
+number alone, but a pipeline-wide policy change deserves a number that's
+actually been verified end to end, not provisionally trusted.
+
+

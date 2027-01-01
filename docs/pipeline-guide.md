@@ -157,6 +157,19 @@ This is the step most tempting to skip or fake. Don't.
   `docs/research/measure-duration-check-findings.md` for what it found on
   the pieces shipped so far (a real backlog bigger than what targeted
   spot-checks alone had caught — don't round that number down).
+- **Zero-note-measure check (free, run this too):** flag any measure
+  where one hand's note count drops to zero while the measures immediately
+  before and after it are non-empty. A Maple Leaf Rag calibration run
+  (2027-01-01, see `docs/research/omr-tool-choice.md`) confirmed this
+  catches Audiveris's worst failure mode -- it silently drops an entire
+  measure's content in one hand on perfectly legible scans, not just
+  occasional wrong notes -- at near-zero cost (one pass counting
+  notes-per-measure-per-staff). Real silent measures in period piano
+  writing are rare and usually have an explicit printed rest, which both
+  Audiveris and homr handle correctly most of the time (see the
+  calibration's rest-accuracy numbers) -- a hand that goes fully silent
+  between two non-silent neighbors with no rest marking is almost always
+  a dropout, not real music.
 - Record all of this in `provenance.json`'s `human_review` and `confidence`
   blocks, following the Argus Galop structure (`known_uncertain_spots`,
   `corrections_made`, `not_done`, per-aspect `confidence` ratings). Set
