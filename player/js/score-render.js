@@ -152,7 +152,15 @@ class ScoreRenderer {
     this.cursorX = this.leftMargin + 260;
     body += `<line id="playback-cursor" x1="${this.cursorX}" y1="-100" x2="${this.cursorX}" y2="${height - 100}" stroke="#c0392b" stroke-width="6" opacity="0"/>`;
 
-    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -300 ${width} ${height}" width="${width / 4}" height="${height / 4}">${body}</svg>`;
+    // Played/playing note highlight: the glyph markup's own <path> has no
+    // inline fill attribute (only its stripped-off wrapper <svg> did -- see
+    // loadGlyphs()), so it inherits `fill` from this ancestor <g>. That lets
+    // a plain CSS class toggle the notehead color without touching the
+    // glyph markup itself.
+    const style =
+      '<style>.note{fill:#111;}.note.playing{fill:#c0392b;}.note.played{fill:#8a8a8a;}</style>';
+
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -300 ${width} ${height}" width="${width / 4}" height="${height / 4}">${style}${body}</svg>`;
     // innerHTML here is built entirely from this project's own bundled
     // glyph SVGs (player/assets/music-symbols/, fetched same-origin) plus
     // numbers this code computed itself (note times/pitches from our own
@@ -162,18 +170,34 @@ class ScoreRenderer {
     this.container.innerHTML = svg;
     this.svgEl = this.container.querySelector('svg');
     this.cursorEl = this.container.querySelector('#playback-cursor');
+    this.noteEls = [...this.svgEl.querySelectorAll('.note')].map((el) => ({
+      el,
+      start: parseFloat(el.dataset.start),
+      end: parseFloat(el.dataset.end),
+    }));
   }
 
-  // Moves the red cursor line to the given playback time (seconds) and
-  // scrolls it into view. Call this from a requestAnimationFrame loop while
-  // audio is playing.
+  // Moves the red cursor line to the given playback time (seconds),
+  // highlights every note currently sounding (data-start <= t < data-end,
+  // with a small tolerance either side so fast/short notes still read as
+  // visibly lit), dims notes already played, and scrolls the cursor into
+  // view. Call this from a requestAnimationFrame loop while audio is
+  // playing.
   updateCursor(timeSeconds) {
     if (!this.cursorEl) return;
     const x = this.leftMargin + 260 + timeSeconds * this.pxPerSecond;
     this.cursorEl.setAttribute('x1', x.toFixed(1));
     this.cursorEl.setAttribute('x2', x.toFixed(1));
     this.cursorEl.setAttribute('opacity', '1');
-    const scrollX = (x / 4) * (this.svgEl.clientWidth ? 1 : 1); // viewBox/4 scale matches width/height above
+
+    const tolerance = 0.03;
+    for (const note of this.noteEls) {
+      const isPlaying = timeSeconds >= note.start - tolerance && timeSeconds < note.end + tolerance;
+      const isPlayed = !isPlaying && timeSeconds >= note.end + tolerance;
+      note.el.classList.toggle('playing', isPlaying);
+      note.el.classList.toggle('played', isPlayed);
+    }
+
     if (this.container.scrollWidth > this.container.clientWidth) {
       const target = Math.max(0, (x - this.leftMargin) / 4 - 100);
       this.container.scrollLeft = target;
@@ -182,6 +206,9 @@ class ScoreRenderer {
 
   hideCursor() {
     if (this.cursorEl) this.cursorEl.setAttribute('opacity', '0');
+    for (const note of this.noteEls || []) {
+      note.el.classList.remove('playing', 'played');
+    }
   }
 }
 
