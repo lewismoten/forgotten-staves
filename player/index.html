@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Forgotten Staves — Argus Galop (1874)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font-family: Georgia, 'Times New Roman', serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; background: #fbfaf7; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.1rem; }
+  .subtitle { color: #555; margin-top: 0; }
+  .controls { margin: 1.2rem 0; }
+  button { font-size: 1rem; padding: 0.5rem 1.1rem; margin-right: 0.6rem; cursor: pointer; }
+  button:disabled { opacity: 0.5; cursor: default; }
+  #status, #meta { font-size: 0.85rem; color: #555; }
+  #score { overflow-x: auto; background: #fff; border: 1px solid #ddd; padding: 1rem 0; margin-top: 1rem; }
+  #score svg { display: block; }
+  .provenance { margin-top: 2rem; font-size: 0.85rem; color: #444; border-top: 1px solid #ddd; padding-top: 1rem; }
+  a { color: #7a3b2e; }
+</style>
+</head>
+<body>
+  <script>
+    // Lightweight error collector for automated verification (headless
+    // browser checks read window.__errors); harmless in normal browsing.
+    window.__errors = [];
+    window.addEventListener('error', (e) => window.__errors.push(String(e.message || e.error)));
+    window.addEventListener('unhandledrejection', (e) => window.__errors.push('unhandledrejection: ' + String(e.reason)));
+  </script>
+  <h1>Argus Galop</h1>
+  <p class="subtitle">Ethelbert Baron, 1874 — piano solo, published Geo. von Kameke, Brooklyn NY.
+  Transcribed via OMR (Audiveris) from a public-domain Internet Archive scan and reviewed by hand;
+  played here by an in-browser WebAudio synthesizer, no MIDI plugin or server-rendered audio involved.</p>
+
+  <div class="controls">
+    <button id="play">▶ Play</button>
+    <button id="stop">■ Stop</button>
+  </div>
+  <div id="status">Loading…</div>
+  <div id="meta"></div>
+
+  <div id="score" aria-label="Staff notation of the transcription, treble clef on top, bass clef below"></div>
+
+  <div class="provenance">
+    <p>Source scan: <a href="https://archive.org/details/loc-american-sheet-mus-2023820085-argus-galop">archive.org/details/loc-american-sheet-mus-2023820085-argus-galop</a>
+    (Library of Congress, public domain, pre-1929 publication).
+    Full provenance, OMR tool/version, and what was hand-reviewed vs. not:
+    <a href="../interpretations/argus-galop/provenance.json">provenance.json</a> ·
+    <a href="../interpretations/argus-galop/notes.md">notes.md</a>.</p>
+    <p>Notation glyphs: Bravura (SIL OFL 1.1) via
+    <code>player/assets/music-symbols/</code> — see that folder's own README for attribution.
+    Synthesis technique citations are in <code>player/js/synth.js</code>.</p>
+  </div>
+
+  <script src="js/midi-parser.js"></script>
+  <script src="js/synth.js"></script>
+  <script src="js/score-render.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,3895 @@
+{
+  "unitsPerStaffSpace": 250,
+  "padding": 50,
+  "items": [
+    {
+      "id": "gClef",
+      "category": "Clefs",
+      "name": "Treble · G clef",
+      "bounds": [
+        -1,
+        -1099,
+        674,
+        1759
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E050",
+      "file": "svg/clefs/gClef.svg"
+    },
+    {
+      "id": "fClef",
+      "category": "Clefs",
+      "name": "Bass · F clef",
+      "bounds": [
+        -6,
+        -263,
+        692,
+        900
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E062",
+      "file": "svg/clefs/fClef.svg"
+    },
+    {
+      "id": "cClef",
+      "category": "Clefs",
+      "name": "C clef · alto or tenor",
+      "bounds": [
+        -1,
+        -507,
+        702,
+        1015
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E05C",
+      "file": "svg/clefs/cClef.svg"
+    },
+    {
+      "id": "gClef8va",
+      "category": "Clefs",
+      "name": "Treble octave above",
+      "bounds": [
+        -1,
+        -1321,
+        674,
+        1981
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E053",
+      "file": "svg/clefs/gClef8va.svg"
+    },
+    {
+      "id": "gClef8vb",
+      "category": "Clefs",
+      "name": "Treble octave below",
+      "bounds": [
+        -1,
+        -1099,
+        674,
+        1979
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E052",
+      "file": "svg/clefs/gClef8vb.svg"
+    },
+    {
+      "id": "fClef8vb",
+      "category": "Clefs",
+      "name": "Bass octave below",
+      "bounds": [
+        -6,
+        -263,
+        692,
+        1009
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E064",
+      "file": "svg/clefs/fClef8vb.svg"
+    },
+    {
+      "id": "unpitchedPercussionClef1",
+      "category": "Clefs",
+      "name": "Percussion clef",
+      "bounds": [
+        -1,
+        -251,
+        385,
+        503
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E069",
+      "file": "svg/clefs/unpitchedPercussionClef1.svg"
+    },
+    {
+      "id": "unpitchedPercussionClef2",
+      "category": "Clefs",
+      "name": "Percussion clef II",
+      "bounds": [
+        -1,
+        -462,
+        315,
+        929
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E06A",
+      "file": "svg/clefs/unpitchedPercussionClef2.svg"
+    },
+    {
+      "id": "noteDoubleWhole",
+      "category": "Notes",
+      "name": "Double whole · breve",
+      "bounds": [
+        -1,
+        -171,
+        658,
+        341
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1D0",
+      "file": "svg/notes/noteDoubleWhole.svg"
+    },
+    {
+      "id": "noteWhole",
+      "category": "Notes",
+      "name": "Whole · semibreve",
+      "bounds": [
+        -1,
+        -137,
+        462,
+        276
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1D2",
+      "file": "svg/notes/noteWhole.svg"
+    },
+    {
+      "id": "noteHalfUp",
+      "category": "Notes",
+      "name": "Half · stem up",
+      "bounds": [
+        -1,
+        -876,
+        344,
+        1023
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1D3",
+      "file": "svg/notes/noteHalfUp.svg"
+    },
+    {
+      "id": "noteHalfDown",
+      "category": "Notes",
+      "name": "Half · stem down",
+      "bounds": [
+        -1,
+        -146,
+        344,
+        1023
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1D4",
+      "file": "svg/notes/noteHalfDown.svg"
+    },
+    {
+      "id": "noteQuarterUp",
+      "category": "Notes",
+      "name": "Quarter · stem up",
+      "bounds": [
+        -1,
+        -876,
+        335,
+        1019
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1D5",
+      "file": "svg/notes/noteQuarterUp.svg"
+    },
+    {
+      "id": "noteQuarterDown",
+      "category": "Notes",
+      "name": "Quarter · stem down",
+      "bounds": [
+        -1,
+        -142,
+        335,
+        1019
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1D6",
+      "file": "svg/notes/noteQuarterDown.svg"
+    },
+    {
+      "id": "note8thUp",
+      "category": "Notes",
+      "name": "Eighth · stem up",
+      "bounds": [
+        -1,
+        -874,
+        569,
+        1014
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1D7",
+      "file": "svg/notes/note8thUp.svg"
+    },
+    {
+      "id": "note8thDown",
+      "category": "Notes",
+      "name": "Eighth · stem down",
+      "bounds": [
+        -1,
+        -142,
+        335,
+        1026
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1D8",
+      "file": "svg/notes/note8thDown.svg"
+    },
+    {
+      "id": "note16thUp",
+      "category": "Notes",
+      "name": "Sixteenth · stem up",
+      "bounds": [
+        -1,
+        -874,
+        584,
+        1014
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1D9",
+      "file": "svg/notes/note16thUp.svg"
+    },
+    {
+      "id": "note16thDown",
+      "category": "Notes",
+      "name": "Sixteenth · stem down",
+      "bounds": [
+        -1,
+        -142,
+        335,
+        1027
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1DA",
+      "file": "svg/notes/note16thDown.svg"
+    },
+    {
+      "id": "note32ndUp",
+      "category": "Notes",
+      "name": "Thirty-second · stem up",
+      "bounds": [
+        -1,
+        -1024,
+        566,
+        1164
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1DB",
+      "file": "svg/notes/note32ndUp.svg"
+    },
+    {
+      "id": "note32ndDown",
+      "category": "Notes",
+      "name": "Thirty-second · stem down",
+      "bounds": [
+        -1,
+        -142,
+        335,
+        1192
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1DC",
+      "file": "svg/notes/note32ndDown.svg"
+    },
+    {
+      "id": "note64thUp",
+      "category": "Notes",
+      "name": "Sixty-fourth · stem up",
+      "bounds": [
+        -1,
+        -1223,
+        566,
+        1363
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1DD",
+      "file": "svg/notes/note64thUp.svg"
+    },
+    {
+      "id": "note64thDown",
+      "category": "Notes",
+      "name": "Sixty-fourth · stem down",
+      "bounds": [
+        -1,
+        -142,
+        335,
+        1384
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1DE",
+      "file": "svg/notes/note64thDown.svg"
+    },
+    {
+      "id": "note128thUp",
+      "category": "Notes",
+      "name": "128th · stem up",
+      "bounds": [
+        -1,
+        -1409,
+        566,
+        1549
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1DF",
+      "file": "svg/notes/note128thUp.svg"
+    },
+    {
+      "id": "note128thDown",
+      "category": "Notes",
+      "name": "128th · stem down",
+      "bounds": [
+        -1,
+        -142,
+        335,
+        1591
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1E0",
+      "file": "svg/notes/note128thDown.svg"
+    },
+    {
+      "id": "restDoubleWhole",
+      "category": "Rests",
+      "name": "Breve rest",
+      "bounds": [
+        -1,
+        -251,
+        128,
+        253
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4E2",
+      "file": "svg/rests/restDoubleWhole.svg"
+    },
+    {
+      "id": "restWhole",
+      "category": "Rests",
+      "name": "Whole rest",
+      "bounds": [
+        -1,
+        -10,
+        285,
+        147
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4E3",
+      "file": "svg/rests/restWhole.svg"
+    },
+    {
+      "id": "restHalf",
+      "category": "Rests",
+      "name": "Half rest",
+      "bounds": [
+        -1,
+        -143,
+        285,
+        147
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4E4",
+      "file": "svg/rests/restHalf.svg"
+    },
+    {
+      "id": "restQuarter",
+      "category": "Rests",
+      "name": "Quarter rest",
+      "bounds": [
+        0,
+        -374,
+        272,
+        751
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4E5",
+      "file": "svg/rests/restQuarter.svg"
+    },
+    {
+      "id": "rest8th",
+      "category": "Rests",
+      "name": "Eighth rest",
+      "bounds": [
+        -1,
+        -175,
+        250,
+        428
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4E6",
+      "file": "svg/rests/rest8th.svg"
+    },
+    {
+      "id": "rest16th",
+      "category": "Rests",
+      "name": "Sixteenth rest",
+      "bounds": [
+        -1,
+        -180,
+        323,
+        682
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4E7",
+      "file": "svg/rests/rest16th.svg"
+    },
+    {
+      "id": "rest32nd",
+      "category": "Rests",
+      "name": "Thirty-second rest",
+      "bounds": [
+        -1,
+        -427,
+        366,
+        929
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4E8",
+      "file": "svg/rests/rest32nd.svg"
+    },
+    {
+      "id": "rest64th",
+      "category": "Rests",
+      "name": "Sixty-fourth rest",
+      "bounds": [
+        -1,
+        -431,
+        426,
+        1186
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4E9",
+      "file": "svg/rests/rest64th.svg"
+    },
+    {
+      "id": "rest128th",
+      "category": "Rests",
+      "name": "128th rest",
+      "bounds": [
+        -1,
+        -690,
+        488,
+        1442
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4EA",
+      "file": "svg/rests/rest128th.svg"
+    },
+    {
+      "id": "restQuarterOld",
+      "category": "Rests",
+      "name": "Historical quarter rest",
+      "bounds": [
+        -1,
+        -175,
+        250,
+        428
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4F2",
+      "file": "svg/rests/restQuarterOld.svg"
+    },
+    {
+      "id": "restWholeLegerLine",
+      "category": "Rests",
+      "name": "Whole on ledger",
+      "bounds": [
+        -118,
+        -21,
+        519,
+        158
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4F4",
+      "file": "svg/rests/restWholeLegerLine.svg"
+    },
+    {
+      "id": "restHalfLegerLine",
+      "category": "Rests",
+      "name": "Half on ledger",
+      "bounds": [
+        -118,
+        -143,
+        519,
+        158
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4F5",
+      "file": "svg/rests/restHalfLegerLine.svg"
+    },
+    {
+      "id": "restHBar",
+      "category": "Rests",
+      "name": "Multimeasure rest",
+      "bounds": [
+        -1,
+        -262,
+        785,
+        535
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4EE",
+      "file": "svg/rests/restHBar.svg"
+    },
+    {
+      "id": "accidentalSharp",
+      "category": "Accidentals",
+      "name": "Sharp",
+      "bounds": [
+        -1,
+        -351,
+        252,
+        701
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E262",
+      "file": "svg/accidentals/accidentalSharp.svg"
+    },
+    {
+      "id": "accidentalFlat",
+      "category": "Accidentals",
+      "name": "Flat",
+      "bounds": [
+        -1,
+        -440,
+        229,
+        617
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E260",
+      "file": "svg/accidentals/accidentalFlat.svg"
+    },
+    {
+      "id": "accidentalNatural",
+      "category": "Accidentals",
+      "name": "Natural",
+      "bounds": [
+        -1,
+        -342,
+        171,
+        679
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E261",
+      "file": "svg/accidentals/accidentalNatural.svg"
+    },
+    {
+      "id": "accidentalDoubleSharp",
+      "category": "Accidentals",
+      "name": "Double sharp",
+      "bounds": [
+        -1,
+        -128,
+        250,
+        255
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E263",
+      "file": "svg/accidentals/accidentalDoubleSharp.svg"
+    },
+    {
+      "id": "accidentalDoubleFlat",
+      "category": "Accidentals",
+      "name": "Double flat",
+      "bounds": [
+        -1,
+        -438,
+        414,
+        615
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E264",
+      "file": "svg/accidentals/accidentalDoubleFlat.svg"
+    },
+    {
+      "id": "accidentalNaturalSharp",
+      "category": "Accidentals",
+      "name": "Natural sharp",
+      "bounds": [
+        -1,
+        -351,
+        484,
+        701
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E268",
+      "file": "svg/accidentals/accidentalNaturalSharp.svg"
+    },
+    {
+      "id": "accidentalNaturalFlat",
+      "category": "Accidentals",
+      "name": "Natural flat",
+      "bounds": [
+        -1,
+        -440,
+        462,
+        777
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E267",
+      "file": "svg/accidentals/accidentalNaturalFlat.svg"
+    },
+    {
+      "id": "accidentalParensLeft",
+      "category": "Accidentals",
+      "name": "Left parenthesis",
+      "bounds": [
+        -1,
+        -248,
+        144,
+        498
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E26A",
+      "file": "svg/accidentals/accidentalParensLeft.svg"
+    },
+    {
+      "id": "accidentalParensRight",
+      "category": "Accidentals",
+      "name": "Right parenthesis",
+      "bounds": [
+        -1,
+        -248,
+        144,
+        498
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E26B",
+      "file": "svg/accidentals/accidentalParensRight.svg"
+    },
+    {
+      "id": "timeSigCommon",
+      "category": "Meter",
+      "name": "Common time",
+      "bounds": [
+        4,
+        -252,
+        422,
+        503
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E08A",
+      "file": "svg/meter/timeSigCommon.svg"
+    },
+    {
+      "id": "timeSigCutCommon",
+      "category": "Meter",
+      "name": "Cut time",
+      "bounds": [
+        -1,
+        -362,
+        421,
+        723
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E08B",
+      "file": "svg/meter/timeSigCutCommon.svg"
+    },
+    {
+      "id": "timeSigPlus",
+      "category": "Meter",
+      "name": "Additive plus",
+      "bounds": [
+        -2,
+        -251,
+        503,
+        503
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E08C",
+      "file": "svg/meter/timeSigPlus.svg"
+    },
+    {
+      "id": "timeSig0",
+      "category": "Meter",
+      "name": "Meter digit 0",
+      "bounds": [
+        19,
+        -252,
+        433,
+        504
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E080",
+      "file": "svg/meter/timeSig0.svg"
+    },
+    {
+      "id": "timeSig1",
+      "category": "Meter",
+      "name": "Meter digit 1",
+      "bounds": [
+        19,
+        -252,
+        297,
+        504
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E081",
+      "file": "svg/meter/timeSig1.svg"
+    },
+    {
+      "id": "timeSig2",
+      "category": "Meter",
+      "name": "Meter digit 2",
+      "bounds": [
+        19,
+        -255,
+        409,
+        514
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E082",
+      "file": "svg/meter/timeSig2.svg"
+    },
+    {
+      "id": "timeSig3",
+      "category": "Meter",
+      "name": "Meter digit 3",
+      "bounds": [
+        19,
+        -250,
+        384,
+        503
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E083",
+      "file": "svg/meter/timeSig3.svg"
+    },
+    {
+      "id": "timeSig4",
+      "category": "Meter",
+      "name": "Meter digit 4",
+      "bounds": [
+        19,
+        -252,
+        433,
+        504
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E084",
+      "file": "svg/meter/timeSig4.svg"
+    },
+    {
+      "id": "timeSig5",
+      "category": "Meter",
+      "name": "Meter digit 5",
+      "bounds": [
+        19,
+        -247,
+        366,
+        500
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E085",
+      "file": "svg/meter/timeSig5.svg"
+    },
+    {
+      "id": "timeSig6",
+      "category": "Meter",
+      "name": "Meter digit 6",
+      "bounds": [
+        19,
+        -252,
+        397,
+        503
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E086",
+      "file": "svg/meter/timeSig6.svg"
+    },
+    {
+      "id": "timeSig7",
+      "category": "Meter",
+      "name": "Meter digit 7",
+      "bounds": [
+        19,
+        -250,
+        404,
+        502
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E087",
+      "file": "svg/meter/timeSig7.svg"
+    },
+    {
+      "id": "timeSig8",
+      "category": "Meter",
+      "name": "Meter digit 8",
+      "bounds": [
+        19,
+        -260,
+        399,
+        521
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E088",
+      "file": "svg/meter/timeSig8.svg"
+    },
+    {
+      "id": "timeSig9",
+      "category": "Meter",
+      "name": "Meter digit 9",
+      "bounds": [
+        19,
+        -252,
+        397,
+        503
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E089",
+      "file": "svg/meter/timeSig9.svg"
+    },
+    {
+      "id": "barlineSingle",
+      "category": "Staff",
+      "name": "Single bar",
+      "bounds": [
+        -1,
+        -1001,
+        43,
+        1003
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E030",
+      "file": "svg/staff/barlineSingle.svg"
+    },
+    {
+      "id": "barlineDouble",
+      "category": "Staff",
+      "name": "Double bar",
+      "bounds": [
+        -1,
+        -1001,
+        183,
+        1003
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E031",
+      "file": "svg/staff/barlineDouble.svg"
+    },
+    {
+      "id": "barlineFinal",
+      "category": "Staff",
+      "name": "Final bar",
+      "bounds": [
+        -1,
+        -1001,
+        268,
+        1003
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E032",
+      "file": "svg/staff/barlineFinal.svg"
+    },
+    {
+      "id": "barlineDashed",
+      "category": "Staff",
+      "name": "Dashed bar",
+      "bounds": [
+        -1,
+        -926,
+        43,
+        878
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E036",
+      "file": "svg/staff/barlineDashed.svg"
+    },
+    {
+      "id": "barlineDotted",
+      "category": "Staff",
+      "name": "Dotted bar",
+      "bounds": [
+        -1,
+        -998,
+        52,
+        1000
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E037",
+      "file": "svg/staff/barlineDotted.svg"
+    },
+    {
+      "id": "repeatLeft",
+      "category": "Staff",
+      "name": "Start repeat",
+      "bounds": [
+        -1,
+        -1001,
+        369,
+        1003
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E040",
+      "file": "svg/staff/repeatLeft.svg"
+    },
+    {
+      "id": "repeatRight",
+      "category": "Staff",
+      "name": "End repeat",
+      "bounds": [
+        0,
+        -1001,
+        369,
+        1003
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E041",
+      "file": "svg/staff/repeatRight.svg"
+    },
+    {
+      "id": "repeatRightLeft",
+      "category": "Staff",
+      "name": "Double repeat",
+      "bounds": [
+        0,
+        -1001,
+        610,
+        1003
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E042",
+      "file": "svg/staff/repeatRightLeft.svg"
+    },
+    {
+      "id": "brace",
+      "category": "Staff",
+      "name": "Grand staff brace",
+      "bounds": [
+        -1,
+        -1001,
+        72,
+        1004
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E000",
+      "file": "svg/staff/brace.svg"
+    },
+    {
+      "id": "bracket",
+      "category": "Staff",
+      "name": "Staff bracket",
+      "bounds": [
+        -1,
+        -1322,
+        472,
+        1642
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E002",
+      "file": "svg/staff/bracket.svg"
+    },
+    {
+      "id": "legerLine",
+      "category": "Staff",
+      "name": "Ledger line",
+      "bounds": [
+        -81,
+        -21,
+        495,
+        43
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E022",
+      "file": "svg/staff/legerLine.svg"
+    },
+    {
+      "id": "segno",
+      "category": "Directions",
+      "name": "Segno",
+      "bounds": [
+        3,
+        -760,
+        549,
+        789
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E047",
+      "file": "svg/directions/segno.svg"
+    },
+    {
+      "id": "coda",
+      "category": "Directions",
+      "name": "Coda",
+      "bounds": [
+        -5,
+        -899,
+        962,
+        1059
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E048",
+      "file": "svg/directions/coda.svg"
+    },
+    {
+      "id": "daCapo",
+      "category": "Directions",
+      "name": "Da capo",
+      "bounds": [
+        10,
+        -443,
+        1074,
+        454
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E046",
+      "file": "svg/directions/daCapo.svg"
+    },
+    {
+      "id": "dalSegno",
+      "category": "Directions",
+      "name": "Dal segno",
+      "bounds": [
+        10,
+        -443,
+        1074,
+        454
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E045",
+      "file": "svg/directions/dalSegno.svg"
+    },
+    {
+      "id": "repeat1Bar",
+      "category": "Directions",
+      "name": "One-bar repeat",
+      "bounds": [
+        -1,
+        -280,
+        535,
+        532
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E500",
+      "file": "svg/directions/repeat1Bar.svg"
+    },
+    {
+      "id": "repeat2Bars",
+      "category": "Directions",
+      "name": "Two-bar repeat",
+      "bounds": [
+        -1,
+        -280,
+        765,
+        532
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E501",
+      "file": "svg/directions/repeat2Bars.svg"
+    },
+    {
+      "id": "ottavaAlta",
+      "category": "Directions",
+      "name": "Octave above",
+      "bounds": [
+        -1,
+        -464,
+        888,
+        476
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E511",
+      "file": "svg/directions/ottavaAlta.svg"
+    },
+    {
+      "id": "ottavaBassa",
+      "category": "Directions",
+      "name": "Octave below",
+      "bounds": [
+        -1,
+        -464,
+        842,
+        476
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E512",
+      "file": "svg/directions/ottavaBassa.svg"
+    },
+    {
+      "id": "quindicesimaAlta",
+      "category": "Directions",
+      "name": "Two octaves above",
+      "bounds": [
+        -1,
+        -462,
+        1318,
+        474
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E515",
+      "file": "svg/directions/quindicesimaAlta.svg"
+    },
+    {
+      "id": "quindicesimaBassa",
+      "category": "Directions",
+      "name": "Two octaves below",
+      "bounds": [
+        -1,
+        -462,
+        1288,
+        474
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E516",
+      "file": "svg/directions/quindicesimaBassa.svg"
+    },
+    {
+      "id": "keyboardPedalPed",
+      "category": "Directions",
+      "name": "Pedal down",
+      "bounds": [
+        -1,
+        -556,
+        1022,
+        566
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E650",
+      "file": "svg/directions/keyboardPedalPed.svg"
+    },
+    {
+      "id": "keyboardPedalUp",
+      "category": "Directions",
+      "name": "Release pedal",
+      "bounds": [
+        -1,
+        -451,
+        453,
+        453
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E655",
+      "file": "svg/directions/keyboardPedalUp.svg"
+    },
+    {
+      "id": "dynamicPPP",
+      "category": "Dynamics",
+      "name": "ppp · pianississimo",
+      "bounds": [
+        -93,
+        -275,
+        1168,
+        419
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E52A",
+      "file": "svg/dynamics/dynamicPPP.svg"
+    },
+    {
+      "id": "dynamicPP",
+      "category": "Dynamics",
+      "name": "pp · pianissimo",
+      "bounds": [
+        -83,
+        -275,
+        813,
+        419
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E52B",
+      "file": "svg/dynamics/dynamicPP.svg"
+    },
+    {
+      "id": "dynamicPiano",
+      "category": "Dynamics",
+      "name": "p · piano",
+      "bounds": [
+        -90,
+        -275,
+        458,
+        419
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E520",
+      "file": "svg/dynamics/dynamicPiano.svg"
+    },
+    {
+      "id": "dynamicMP",
+      "category": "Dynamics",
+      "name": "mp · mezzo piano",
+      "bounds": [
+        -21,
+        -275,
+        848,
+        419
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E52C",
+      "file": "svg/dynamics/dynamicMP.svg"
+    },
+    {
+      "id": "dynamicMF",
+      "category": "Dynamics",
+      "name": "mf · mezzo forte",
+      "bounds": [
+        -21,
+        -432,
+        841,
+        599
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E52D",
+      "file": "svg/dynamics/dynamicMF.svg"
+    },
+    {
+      "id": "dynamicForte",
+      "category": "Dynamics",
+      "name": "f · forte",
+      "bounds": [
+        -142,
+        -445,
+        508,
+        599
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E522",
+      "file": "svg/dynamics/dynamicForte.svg"
+    },
+    {
+      "id": "dynamicFF",
+      "category": "Dynamics",
+      "name": "ff · fortissimo",
+      "bounds": [
+        -136,
+        -445,
+        748,
+        599
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E52F",
+      "file": "svg/dynamics/dynamicFF.svg"
+    },
+    {
+      "id": "dynamicFFF",
+      "category": "Dynamics",
+      "name": "fff · fortississimo",
+      "bounds": [
+        -156,
+        -445,
+        988,
+        599
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E530",
+      "file": "svg/dynamics/dynamicFFF.svg"
+    },
+    {
+      "id": "dynamicFortePiano",
+      "category": "Dynamics",
+      "name": "fp · forte piano",
+      "bounds": [
+        -142,
+        -445,
+        763,
+        599
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E534",
+      "file": "svg/dynamics/dynamicFortePiano.svg"
+    },
+    {
+      "id": "dynamicSforzato",
+      "category": "Dynamics",
+      "name": "sfz · sforzato",
+      "bounds": [
+        -1,
+        -445,
+        736,
+        599
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E539",
+      "file": "svg/dynamics/dynamicSforzato.svg"
+    },
+    {
+      "id": "dynamicCrescendoHairpin",
+      "category": "Dynamics",
+      "name": "Crescendo",
+      "bounds": [
+        3,
+        -357,
+        735,
+        266
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E53E",
+      "file": "svg/dynamics/dynamicCrescendoHairpin.svg"
+    },
+    {
+      "id": "dynamicDiminuendoHairpin",
+      "category": "Dynamics",
+      "name": "Diminuendo",
+      "bounds": [
+        3,
+        -357,
+        735,
+        266
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E53F",
+      "file": "svg/dynamics/dynamicDiminuendoHairpin.svg"
+    },
+    {
+      "id": "articAccentAbove",
+      "category": "Articulation",
+      "name": "Accent · above",
+      "bounds": [
+        -1,
+        -246,
+        342,
+        247
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4A0",
+      "file": "svg/articulation/articAccentAbove.svg"
+    },
+    {
+      "id": "articAccentBelow",
+      "category": "Articulation",
+      "name": "Accent · below",
+      "bounds": [
+        -1,
+        -1,
+        342,
+        247
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4A1",
+      "file": "svg/articulation/articAccentBelow.svg"
+    },
+    {
+      "id": "articMarcatoAbove",
+      "category": "Articulation",
+      "name": "Marcato · above",
+      "bounds": [
+        -2,
+        -254,
+        239,
+        257
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4AC",
+      "file": "svg/articulation/articMarcatoAbove.svg"
+    },
+    {
+      "id": "articMarcatoBelow",
+      "category": "Articulation",
+      "name": "Marcato · below",
+      "bounds": [
+        -2,
+        -1,
+        239,
+        257
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4AD",
+      "file": "svg/articulation/articMarcatoBelow.svg"
+    },
+    {
+      "id": "articStaccatoAbove",
+      "category": "Articulation",
+      "name": "Staccato · above",
+      "bounds": [
+        -1,
+        -85,
+        87,
+        87
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4A2",
+      "file": "svg/articulation/articStaccatoAbove.svg"
+    },
+    {
+      "id": "articStaccatoBelow",
+      "category": "Articulation",
+      "name": "Staccato · below",
+      "bounds": [
+        -1,
+        -1,
+        87,
+        87
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4A3",
+      "file": "svg/articulation/articStaccatoBelow.svg"
+    },
+    {
+      "id": "articStaccatissimoAbove",
+      "category": "Articulation",
+      "name": "Staccatissimo · above",
+      "bounds": [
+        0,
+        -294,
+        102,
+        298
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4A6",
+      "file": "svg/articulation/articStaccatissimoAbove.svg"
+    },
+    {
+      "id": "articStaccatissimoBelow",
+      "category": "Articulation",
+      "name": "Staccatissimo · below",
+      "bounds": [
+        0,
+        -1,
+        102,
+        298
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4A7",
+      "file": "svg/articulation/articStaccatissimoBelow.svg"
+    },
+    {
+      "id": "articTenutoAbove",
+      "category": "Articulation",
+      "name": "Tenuto · above",
+      "bounds": [
+        -2,
+        -49,
+        342,
+        51
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4A4",
+      "file": "svg/articulation/articTenutoAbove.svg"
+    },
+    {
+      "id": "articTenutoBelow",
+      "category": "Articulation",
+      "name": "Tenuto · below",
+      "bounds": [
+        -2,
+        -1,
+        342,
+        51
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4A5",
+      "file": "svg/articulation/articTenutoBelow.svg"
+    },
+    {
+      "id": "articTenutoStaccatoAbove",
+      "category": "Articulation",
+      "name": "Portato · above",
+      "bounds": [
+        -2,
+        -241,
+        342,
+        243
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4B2",
+      "file": "svg/articulation/articTenutoStaccatoAbove.svg"
+    },
+    {
+      "id": "articTenutoStaccatoBelow",
+      "category": "Articulation",
+      "name": "Portato · below",
+      "bounds": [
+        -2,
+        -1,
+        342,
+        245
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4B3",
+      "file": "svg/articulation/articTenutoStaccatoBelow.svg"
+    },
+    {
+      "id": "fermataAbove",
+      "category": "Articulation",
+      "name": "Fermata · above",
+      "bounds": [
+        2,
+        -330,
+        605,
+        335
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4C0",
+      "file": "svg/articulation/fermataAbove.svg"
+    },
+    {
+      "id": "fermataBelow",
+      "category": "Articulation",
+      "name": "Fermata · below",
+      "bounds": [
+        2,
+        -1,
+        605,
+        335
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4C1",
+      "file": "svg/articulation/fermataBelow.svg"
+    },
+    {
+      "id": "fermataLongAbove",
+      "category": "Articulation",
+      "name": "Long fermata · above",
+      "bounds": [
+        -1,
+        -334,
+        606,
+        337
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4C6",
+      "file": "svg/articulation/fermataLongAbove.svg"
+    },
+    {
+      "id": "fermataLongBelow",
+      "category": "Articulation",
+      "name": "Long fermata · below",
+      "bounds": [
+        -1,
+        -2,
+        606,
+        337
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4C7",
+      "file": "svg/articulation/fermataLongBelow.svg"
+    },
+    {
+      "id": "fermataShortAbove",
+      "category": "Articulation",
+      "name": "Short fermata · above",
+      "bounds": [
+        -1,
+        -342,
+        607,
+        344
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4C4",
+      "file": "svg/articulation/fermataShortAbove.svg"
+    },
+    {
+      "id": "fermataShortBelow",
+      "category": "Articulation",
+      "name": "Short fermata · below",
+      "bounds": [
+        -1,
+        -1,
+        607,
+        344
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4C5",
+      "file": "svg/articulation/fermataShortBelow.svg"
+    },
+    {
+      "id": "breathMarkComma",
+      "category": "Articulation",
+      "name": "Breath mark",
+      "bounds": [
+        0,
+        -252,
+        154,
+        252
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4CE",
+      "file": "svg/articulation/breathMarkComma.svg"
+    },
+    {
+      "id": "caesura",
+      "category": "Articulation",
+      "name": "Caesura",
+      "bounds": [
+        -1,
+        -533,
+        387,
+        536
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E4D1",
+      "file": "svg/articulation/caesura.svg"
+    },
+    {
+      "id": "ornamentTrill",
+      "category": "Ornaments",
+      "name": "Trill",
+      "bounds": [
+        -1,
+        -391,
+        524,
+        403
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E566",
+      "file": "svg/ornaments/ornamentTrill.svg"
+    },
+    {
+      "id": "ornamentTurn",
+      "category": "Ornaments",
+      "name": "Turn",
+      "bounds": [
+        -1,
+        -219,
+        463,
+        221
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E567",
+      "file": "svg/ornaments/ornamentTurn.svg"
+    },
+    {
+      "id": "ornamentTurnInverted",
+      "category": "Ornaments",
+      "name": "Inverted turn",
+      "bounds": [
+        -4,
+        -219,
+        463,
+        221
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E568",
+      "file": "svg/ornaments/ornamentTurnInverted.svg"
+    },
+    {
+      "id": "ornamentMordent",
+      "category": "Ornaments",
+      "name": "Mordent",
+      "bounds": [
+        0,
+        -320,
+        731,
+        395
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E56D",
+      "file": "svg/ornaments/ornamentMordent.svg"
+    },
+    {
+      "id": "ornamentShortTrill",
+      "category": "Ornaments",
+      "name": "Short trill",
+      "bounds": [
+        -1,
+        -246,
+        728,
+        248
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E56C",
+      "file": "svg/ornaments/ornamentShortTrill.svg"
+    },
+    {
+      "id": "graceNoteAcciaccaturaStemUp",
+      "category": "Ornaments",
+      "name": "Acciaccatura",
+      "bounds": [
+        -1,
+        -525,
+        360,
+        610
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E560",
+      "file": "svg/ornaments/graceNoteAcciaccaturaStemUp.svg"
+    },
+    {
+      "id": "graceNoteAppoggiaturaStemUp",
+      "category": "Ornaments",
+      "name": "Appoggiatura",
+      "bounds": [
+        -1,
+        -527,
+        326,
+        610
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E562",
+      "file": "svg/ornaments/graceNoteAppoggiaturaStemUp.svg"
+    },
+    {
+      "id": "arpeggiatoUp",
+      "category": "Ornaments",
+      "name": "Arpeggio up",
+      "bounds": [
+        0,
+        -1512,
+        231,
+        1507
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E634",
+      "file": "svg/ornaments/arpeggiatoUp.svg"
+    },
+    {
+      "id": "arpeggiatoDown",
+      "category": "Ornaments",
+      "name": "Arpeggio down",
+      "bounds": [
+        0,
+        -1501,
+        231,
+        1507
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E635",
+      "file": "svg/ornaments/arpeggiatoDown.svg"
+    },
+    {
+      "id": "noteheadBlack",
+      "category": "Parts",
+      "name": "Filled head",
+      "bounds": [
+        -1,
+        -126,
+        298,
+        253
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E0A4",
+      "file": "svg/parts/noteheadBlack.svg"
+    },
+    {
+      "id": "noteheadHalf",
+      "category": "Parts",
+      "name": "Half head",
+      "bounds": [
+        -1,
+        -126,
+        298,
+        253
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E0A3",
+      "file": "svg/parts/noteheadHalf.svg"
+    },
+    {
+      "id": "noteheadWhole",
+      "category": "Parts",
+      "name": "Whole head",
+      "bounds": [
+        -1,
+        -126,
+        425,
+        253
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E0A2",
+      "file": "svg/parts/noteheadWhole.svg"
+    },
+    {
+      "id": "noteheadXBlack",
+      "category": "Parts",
+      "name": "Cross head",
+      "bounds": [
+        -1,
+        -126,
+        293,
+        253
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E0A9",
+      "file": "svg/parts/noteheadXBlack.svg"
+    },
+    {
+      "id": "noteheadDiamondBlack",
+      "category": "Parts",
+      "name": "Diamond head",
+      "bounds": [
+        -1,
+        -142,
+        248,
+        285
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E0DB",
+      "file": "svg/parts/noteheadDiamondBlack.svg"
+    },
+    {
+      "id": "augmentationDot",
+      "category": "Parts",
+      "name": "Augmentation dot",
+      "bounds": [
+        -1,
+        -51,
+        103,
+        103
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E1E7",
+      "file": "svg/parts/augmentationDot.svg"
+    },
+    {
+      "id": "stem",
+      "category": "Parts",
+      "name": "Stem",
+      "bounds": [
+        -16,
+        -876,
+        33,
+        878
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E210",
+      "file": "svg/parts/stem.svg"
+    },
+    {
+      "id": "flag8thUp",
+      "category": "Parts",
+      "name": "8th flag · up",
+      "bounds": [
+        -1,
+        -10,
+        267,
+        822
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E240",
+      "file": "svg/parts/flag8thUp.svg"
+    },
+    {
+      "id": "flag8thDown",
+      "category": "Parts",
+      "name": "8th flag · down",
+      "bounds": [
+        -1,
+        -809,
+        309,
+        825
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E241",
+      "file": "svg/parts/flag8thDown.svg"
+    },
+    {
+      "id": "flag16thUp",
+      "category": "Parts",
+      "name": "16th flag · up",
+      "bounds": [
+        -1,
+        -3,
+        282,
+        818
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E242",
+      "file": "svg/parts/flag16thUp.svg"
+    },
+    {
+      "id": "flag16thDown",
+      "category": "Parts",
+      "name": "16th flag · down",
+      "bounds": [
+        -1,
+        -813,
+        294,
+        824
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E243",
+      "file": "svg/parts/flag16thDown.svg"
+    },
+    {
+      "id": "flag32ndUp",
+      "category": "Parts",
+      "name": "32nd flag · up",
+      "bounds": [
+        -1,
+        -150,
+        264,
+        964
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E244",
+      "file": "svg/parts/flag32ndUp.svg"
+    },
+    {
+      "id": "flag32ndDown",
+      "category": "Parts",
+      "name": "32nd flag · down",
+      "bounds": [
+        -1,
+        -813,
+        276,
+        987
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E245",
+      "file": "svg/parts/flag32ndDown.svg"
+    },
+    {
+      "id": "flag64thUp",
+      "category": "Parts",
+      "name": "64th flag · up",
+      "bounds": [
+        -1,
+        -348,
+        264,
+        1162
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E246",
+      "file": "svg/parts/flag64thUp.svg"
+    },
+    {
+      "id": "flag64thDown",
+      "category": "Parts",
+      "name": "64th flag · down",
+      "bounds": [
+        -1,
+        -813,
+        276,
+        1191
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E247",
+      "file": "svg/parts/flag64thDown.svg"
+    },
+    {
+      "id": "tremolo1",
+      "category": "Parts",
+      "name": "Tremolo · 1",
+      "bounds": [
+        -151,
+        -95,
+        303,
+        190
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E220",
+      "file": "svg/parts/tremolo1.svg"
+    },
+    {
+      "id": "tremolo2",
+      "category": "Parts",
+      "name": "Tremolo · 2",
+      "bounds": [
+        -152,
+        -188,
+        303,
+        377
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E221",
+      "file": "svg/parts/tremolo2.svg"
+    },
+    {
+      "id": "tremolo3",
+      "category": "Parts",
+      "name": "Tremolo · 3",
+      "bounds": [
+        -151,
+        -279,
+        303,
+        561
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E222",
+      "file": "svg/parts/tremolo3.svg"
+    },
+    {
+      "id": "tremolo4",
+      "category": "Parts",
+      "name": "Tremolo · 4",
+      "bounds": [
+        -151,
+        -375,
+        303,
+        747
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E223",
+      "file": "svg/parts/tremolo4.svg"
+    },
+    {
+      "id": "tuplet2",
+      "category": "Parts",
+      "name": "Tuplet 2",
+      "bounds": [
+        9,
+        -376,
+        322,
+        384
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E882",
+      "file": "svg/parts/tuplet2.svg"
+    },
+    {
+      "id": "tuplet3",
+      "category": "Parts",
+      "name": "Tuplet 3",
+      "bounds": [
+        9,
+        -376,
+        299,
+        386
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E883",
+      "file": "svg/parts/tuplet3.svg"
+    },
+    {
+      "id": "tuplet4",
+      "category": "Parts",
+      "name": "Tuplet 4",
+      "bounds": [
+        9,
+        -373,
+        306,
+        375
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E884",
+      "file": "svg/parts/tuplet4.svg"
+    },
+    {
+      "id": "tuplet5",
+      "category": "Parts",
+      "name": "Tuplet 5",
+      "bounds": [
+        9,
+        -374,
+        320,
+        384
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E885",
+      "file": "svg/parts/tuplet5.svg"
+    },
+    {
+      "id": "tuplet6",
+      "category": "Parts",
+      "name": "Tuplet 6",
+      "bounds": [
+        9,
+        -376,
+        307,
+        386
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E886",
+      "file": "svg/parts/tuplet6.svg"
+    },
+    {
+      "id": "tuplet7",
+      "category": "Parts",
+      "name": "Tuplet 7",
+      "bounds": [
+        29,
+        -373,
+        306,
+        379
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E887",
+      "file": "svg/parts/tuplet7.svg"
+    },
+    {
+      "id": "tuplet8",
+      "category": "Parts",
+      "name": "Tuplet 8",
+      "bounds": [
+        9,
+        -376,
+        316,
+        386
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E888",
+      "file": "svg/parts/tuplet8.svg"
+    },
+    {
+      "id": "tuplet9",
+      "category": "Parts",
+      "name": "Tuplet 9",
+      "bounds": [
+        9,
+        -376,
+        307,
+        386
+      ],
+      "origin": [
+        0,
+        0
+      ],
+      "smufl": "U+E889",
+      "file": "svg/parts/tuplet9.svg"
+    },
+    {
+      "id": "time-2-2",
+      "category": "Meter",
+      "name": "2/2 time",
+      "bounds": [
+        0,
+        -10,
+        409,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-2-2.svg"
+    },
+    {
+      "id": "time-3-2",
+      "category": "Meter",
+      "name": "3/2 time",
+      "bounds": [
+        0,
+        -10,
+        409,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-3-2.svg"
+    },
+    {
+      "id": "time-4-2",
+      "category": "Meter",
+      "name": "4/2 time",
+      "bounds": [
+        0,
+        -10,
+        433,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-4-2.svg"
+    },
+    {
+      "id": "time-2-4",
+      "category": "Meter",
+      "name": "2/4 time",
+      "bounds": [
+        0,
+        -10,
+        433,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-2-4.svg"
+    },
+    {
+      "id": "time-3-4",
+      "category": "Meter",
+      "name": "3/4 time",
+      "bounds": [
+        0,
+        -10,
+        433,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-3-4.svg"
+    },
+    {
+      "id": "time-4-4",
+      "category": "Meter",
+      "name": "4/4 time",
+      "bounds": [
+        0,
+        -10,
+        433,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-4-4.svg"
+    },
+    {
+      "id": "time-5-4",
+      "category": "Meter",
+      "name": "5/4 time",
+      "bounds": [
+        0,
+        -10,
+        433,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-5-4.svg"
+    },
+    {
+      "id": "time-6-4",
+      "category": "Meter",
+      "name": "6/4 time",
+      "bounds": [
+        0,
+        -10,
+        433,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-6-4.svg"
+    },
+    {
+      "id": "time-7-4",
+      "category": "Meter",
+      "name": "7/4 time",
+      "bounds": [
+        0,
+        -10,
+        433,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-7-4.svg"
+    },
+    {
+      "id": "time-2-8",
+      "category": "Meter",
+      "name": "2/8 time",
+      "bounds": [
+        0,
+        -10,
+        409,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-2-8.svg"
+    },
+    {
+      "id": "time-3-8",
+      "category": "Meter",
+      "name": "3/8 time",
+      "bounds": [
+        0,
+        -10,
+        399,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-3-8.svg"
+    },
+    {
+      "id": "time-5-8",
+      "category": "Meter",
+      "name": "5/8 time",
+      "bounds": [
+        0,
+        -10,
+        399,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-5-8.svg"
+    },
+    {
+      "id": "time-6-8",
+      "category": "Meter",
+      "name": "6/8 time",
+      "bounds": [
+        0,
+        -10,
+        399,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-6-8.svg"
+    },
+    {
+      "id": "time-7-8",
+      "category": "Meter",
+      "name": "7/8 time",
+      "bounds": [
+        0,
+        -10,
+        404,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-7-8.svg"
+    },
+    {
+      "id": "time-9-8",
+      "category": "Meter",
+      "name": "9/8 time",
+      "bounds": [
+        0,
+        -10,
+        399,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-9-8.svg"
+    },
+    {
+      "id": "time-12-8",
+      "category": "Meter",
+      "name": "12/8 time",
+      "bounds": [
+        0,
+        -10,
+        730,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-12-8.svg"
+    },
+    {
+      "id": "time-3-16",
+      "category": "Meter",
+      "name": "3/16 time",
+      "bounds": [
+        0,
+        -10,
+        718,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-3-16.svg"
+    },
+    {
+      "id": "time-6-16",
+      "category": "Meter",
+      "name": "6/16 time",
+      "bounds": [
+        0,
+        -10,
+        718,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-6-16.svg"
+    },
+    {
+      "id": "time-12-16",
+      "category": "Meter",
+      "name": "12/16 time",
+      "bounds": [
+        0,
+        -10,
+        730,
+        1020
+      ],
+      "origin": null,
+      "file": "svg/meter/time-12-16.svg"
+    },
+    {
+      "id": "staff-treble",
+      "category": "Staves",
+      "name": "Treble clef on staff",
+      "bounds": [
+        0,
+        -465,
+        2700,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/staves/staff-treble.svg"
+    },
+    {
+      "id": "staff-bass",
+      "category": "Staves",
+      "name": "Bass clef on staff",
+      "bounds": [
+        0,
+        -465,
+        2700,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/staves/staff-bass.svg"
+    },
+    {
+      "id": "staff-alto",
+      "category": "Staves",
+      "name": "Alto clef on staff",
+      "bounds": [
+        0,
+        -465,
+        2700,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/staves/staff-alto.svg"
+    },
+    {
+      "id": "staff-tenor",
+      "category": "Staves",
+      "name": "Tenor clef on staff",
+      "bounds": [
+        0,
+        -465,
+        2700,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/staves/staff-tenor.svg"
+    },
+    {
+      "id": "staff-percussion",
+      "category": "Staves",
+      "name": "Percussion clef on staff",
+      "bounds": [
+        0,
+        -465,
+        2700,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/staves/staff-percussion.svg"
+    },
+    {
+      "id": "blank-1",
+      "category": "Staves",
+      "name": "1 blank measure",
+      "bounds": [
+        0,
+        -20,
+        1850,
+        1040
+      ],
+      "origin": null,
+      "file": "svg/staves/blank-1.svg"
+    },
+    {
+      "id": "blank-2",
+      "category": "Staves",
+      "name": "2 blank measures",
+      "bounds": [
+        0,
+        -20,
+        3700,
+        1040
+      ],
+      "origin": null,
+      "file": "svg/staves/blank-2.svg"
+    },
+    {
+      "id": "blank-4",
+      "category": "Staves",
+      "name": "4 blank measures",
+      "bounds": [
+        0,
+        -20,
+        7400,
+        1040
+      ],
+      "origin": null,
+      "file": "svg/staves/blank-4.svg"
+    },
+    {
+      "id": "blank-8",
+      "category": "Staves",
+      "name": "8 blank measures",
+      "bounds": [
+        0,
+        -20,
+        14800,
+        1040
+      ],
+      "origin": null,
+      "file": "svg/staves/blank-8.svg"
+    },
+    {
+      "id": "staff-line",
+      "category": "Staves",
+      "name": "Five-line staff",
+      "bounds": [
+        0,
+        -16,
+        6200,
+        1032
+      ],
+      "origin": null,
+      "file": "svg/staves/staff-line.svg"
+    },
+    {
+      "id": "grand-staff",
+      "category": "Staves",
+      "name": "Grand staff",
+      "bounds": [
+        0,
+        -440,
+        6800,
+        4030
+      ],
+      "origin": null,
+      "file": "svg/staves/grand-staff.svg"
+    },
+    {
+      "id": "key-treble-C-flat",
+      "category": "Key signatures",
+      "name": "C flat major · treble",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-treble-C-flat.svg"
+    },
+    {
+      "id": "key-bass-C-flat",
+      "category": "Key signatures",
+      "name": "C flat major · bass",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-bass-C-flat.svg"
+    },
+    {
+      "id": "key-treble-G-flat",
+      "category": "Key signatures",
+      "name": "G flat major · treble",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-treble-G-flat.svg"
+    },
+    {
+      "id": "key-bass-G-flat",
+      "category": "Key signatures",
+      "name": "G flat major · bass",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-bass-G-flat.svg"
+    },
+    {
+      "id": "key-treble-D-flat",
+      "category": "Key signatures",
+      "name": "D flat major · treble",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-treble-D-flat.svg"
+    },
+    {
+      "id": "key-bass-D-flat",
+      "category": "Key signatures",
+      "name": "D flat major · bass",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-bass-D-flat.svg"
+    },
+    {
+      "id": "key-treble-A-flat",
+      "category": "Key signatures",
+      "name": "A flat major · treble",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-treble-A-flat.svg"
+    },
+    {
+      "id": "key-bass-A-flat",
+      "category": "Key signatures",
+      "name": "A flat major · bass",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-bass-A-flat.svg"
+    },
+    {
+      "id": "key-treble-E-flat",
+      "category": "Key signatures",
+      "name": "E flat major · treble",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-treble-E-flat.svg"
+    },
+    {
+      "id": "key-bass-E-flat",
+      "category": "Key signatures",
+      "name": "E flat major · bass",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-bass-E-flat.svg"
+    },
+    {
+      "id": "key-treble-B-flat",
+      "category": "Key signatures",
+      "name": "B flat major · treble",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-treble-B-flat.svg"
+    },
+    {
+      "id": "key-bass-B-flat",
+      "category": "Key signatures",
+      "name": "B flat major · bass",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-bass-B-flat.svg"
+    },
+    {
+      "id": "key-treble-F",
+      "category": "Key signatures",
+      "name": "F major · treble",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-treble-F.svg"
+    },
+    {
+      "id": "key-bass-F",
+      "category": "Key signatures",
+      "name": "F major · bass",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-bass-F.svg"
+    },
+    {
+      "id": "key-treble-C",
+      "category": "Key signatures",
+      "name": "C major · treble",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-treble-C.svg"
+    },
+    {
+      "id": "key-bass-C",
+      "category": "Key signatures",
+      "name": "C major · bass",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-bass-C.svg"
+    },
+    {
+      "id": "key-treble-G",
+      "category": "Key signatures",
+      "name": "G major · treble",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-treble-G.svg"
+    },
+    {
+      "id": "key-bass-G",
+      "category": "Key signatures",
+      "name": "G major · bass",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-bass-G.svg"
+    },
+    {
+      "id": "key-treble-D",
+      "category": "Key signatures",
+      "name": "D major · treble",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-treble-D.svg"
+    },
+    {
+      "id": "key-bass-D",
+      "category": "Key signatures",
+      "name": "D major · bass",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-bass-D.svg"
+    },
+    {
+      "id": "key-treble-A",
+      "category": "Key signatures",
+      "name": "A major · treble",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-treble-A.svg"
+    },
+    {
+      "id": "key-bass-A",
+      "category": "Key signatures",
+      "name": "A major · bass",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-bass-A.svg"
+    },
+    {
+      "id": "key-treble-E",
+      "category": "Key signatures",
+      "name": "E major · treble",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-treble-E.svg"
+    },
+    {
+      "id": "key-bass-E",
+      "category": "Key signatures",
+      "name": "E major · bass",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-bass-E.svg"
+    },
+    {
+      "id": "key-treble-B",
+      "category": "Key signatures",
+      "name": "B major · treble",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-treble-B.svg"
+    },
+    {
+      "id": "key-bass-B",
+      "category": "Key signatures",
+      "name": "B major · bass",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-bass-B.svg"
+    },
+    {
+      "id": "key-treble-F-sharp",
+      "category": "Key signatures",
+      "name": "F sharp major · treble",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-treble-F-sharp.svg"
+    },
+    {
+      "id": "key-bass-F-sharp",
+      "category": "Key signatures",
+      "name": "F sharp major · bass",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-bass-F-sharp.svg"
+    },
+    {
+      "id": "key-treble-C-sharp",
+      "category": "Key signatures",
+      "name": "C sharp major · treble",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-treble-C-sharp.svg"
+    },
+    {
+      "id": "key-bass-C-sharp",
+      "category": "Key signatures",
+      "name": "C sharp major · bass",
+      "bounds": [
+        0,
+        -465,
+        4100,
+        1980
+      ],
+      "origin": null,
+      "file": "svg/key-signatures/key-bass-C-sharp.svg"
+    },
+    {
+      "id": "placed-noteDoubleWhole",
+      "category": "On staff",
+      "name": "Double whole · breve",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-noteDoubleWhole.svg"
+    },
+    {
+      "id": "placed-noteWhole",
+      "category": "On staff",
+      "name": "Whole · semibreve",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-noteWhole.svg"
+    },
+    {
+      "id": "dotted-noteWhole",
+      "category": "Notes",
+      "name": "Whole · dotted",
+      "bounds": [
+        -1,
+        -137,
+        657,
+        276
+      ],
+      "origin": null,
+      "file": "svg/notes/dotted-noteWhole.svg"
+    },
+    {
+      "id": "placed-noteHalfUp",
+      "category": "On staff",
+      "name": "Half · stem up",
+      "bounds": [
+        0,
+        -326,
+        2050,
+        1596
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-noteHalfUp.svg"
+    },
+    {
+      "id": "dotted-noteHalfUp",
+      "category": "Notes",
+      "name": "Half · dotted",
+      "bounds": [
+        -1,
+        -876,
+        539,
+        1023
+      ],
+      "origin": null,
+      "file": "svg/notes/dotted-noteHalfUp.svg"
+    },
+    {
+      "id": "placed-noteHalfDown",
+      "category": "On staff",
+      "name": "Half · stem down",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1597
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-noteHalfDown.svg"
+    },
+    {
+      "id": "placed-noteQuarterUp",
+      "category": "On staff",
+      "name": "Quarter · stem up",
+      "bounds": [
+        0,
+        -326,
+        2050,
+        1596
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-noteQuarterUp.svg"
+    },
+    {
+      "id": "dotted-noteQuarterUp",
+      "category": "Notes",
+      "name": "Quarter · dotted",
+      "bounds": [
+        -1,
+        -876,
+        530,
+        1019
+      ],
+      "origin": null,
+      "file": "svg/notes/dotted-noteQuarterUp.svg"
+    },
+    {
+      "id": "placed-noteQuarterDown",
+      "category": "On staff",
+      "name": "Quarter · stem down",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1597
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-noteQuarterDown.svg"
+    },
+    {
+      "id": "placed-note8thUp",
+      "category": "On staff",
+      "name": "Eighth · stem up",
+      "bounds": [
+        0,
+        -324,
+        2050,
+        1594
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-note8thUp.svg"
+    },
+    {
+      "id": "dotted-note8thUp",
+      "category": "Notes",
+      "name": "Eighth · dotted",
+      "bounds": [
+        -1,
+        -874,
+        764,
+        1014
+      ],
+      "origin": null,
+      "file": "svg/notes/dotted-note8thUp.svg"
+    },
+    {
+      "id": "placed-note8thDown",
+      "category": "On staff",
+      "name": "Eighth · stem down",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1604
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-note8thDown.svg"
+    },
+    {
+      "id": "placed-note16thUp",
+      "category": "On staff",
+      "name": "Sixteenth · stem up",
+      "bounds": [
+        0,
+        -324,
+        2050,
+        1594
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-note16thUp.svg"
+    },
+    {
+      "id": "dotted-note16thUp",
+      "category": "Notes",
+      "name": "Sixteenth · dotted",
+      "bounds": [
+        -1,
+        -874,
+        779,
+        1014
+      ],
+      "origin": null,
+      "file": "svg/notes/dotted-note16thUp.svg"
+    },
+    {
+      "id": "placed-note16thDown",
+      "category": "On staff",
+      "name": "Sixteenth · stem down",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1605
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-note16thDown.svg"
+    },
+    {
+      "id": "placed-note32ndUp",
+      "category": "On staff",
+      "name": "Thirty-second · stem up",
+      "bounds": [
+        0,
+        -474,
+        2050,
+        1744
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-note32ndUp.svg"
+    },
+    {
+      "id": "dotted-note32ndUp",
+      "category": "Notes",
+      "name": "Thirty-second · dotted",
+      "bounds": [
+        -1,
+        -1024,
+        761,
+        1164
+      ],
+      "origin": null,
+      "file": "svg/notes/dotted-note32ndUp.svg"
+    },
+    {
+      "id": "placed-note32ndDown",
+      "category": "On staff",
+      "name": "Thirty-second · stem down",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1770
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-note32ndDown.svg"
+    },
+    {
+      "id": "placed-note64thUp",
+      "category": "On staff",
+      "name": "Sixty-fourth · stem up",
+      "bounds": [
+        0,
+        -673,
+        2050,
+        1943
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-note64thUp.svg"
+    },
+    {
+      "id": "dotted-note64thUp",
+      "category": "Notes",
+      "name": "Sixty-fourth · dotted",
+      "bounds": [
+        -1,
+        -1223,
+        761,
+        1363
+      ],
+      "origin": null,
+      "file": "svg/notes/dotted-note64thUp.svg"
+    },
+    {
+      "id": "placed-note64thDown",
+      "category": "On staff",
+      "name": "Sixty-fourth · stem down",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1962
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-note64thDown.svg"
+    },
+    {
+      "id": "placed-note128thUp",
+      "category": "On staff",
+      "name": "128th · stem up",
+      "bounds": [
+        0,
+        -859,
+        2050,
+        2129
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-note128thUp.svg"
+    },
+    {
+      "id": "dotted-note128thUp",
+      "category": "Notes",
+      "name": "128th · dotted",
+      "bounds": [
+        -1,
+        -1409,
+        761,
+        1549
+      ],
+      "origin": null,
+      "file": "svg/notes/dotted-note128thUp.svg"
+    },
+    {
+      "id": "placed-note128thDown",
+      "category": "On staff",
+      "name": "128th · stem down",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        2169
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-note128thDown.svg"
+    },
+    {
+      "id": "placed-restDoubleWhole",
+      "category": "On staff",
+      "name": "Breve rest",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-restDoubleWhole.svg"
+    },
+    {
+      "id": "placed-restWhole",
+      "category": "On staff",
+      "name": "Whole rest",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-restWhole.svg"
+    },
+    {
+      "id": "placed-restHalf",
+      "category": "On staff",
+      "name": "Half rest",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-restHalf.svg"
+    },
+    {
+      "id": "placed-restQuarter",
+      "category": "On staff",
+      "name": "Quarter rest",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-restQuarter.svg"
+    },
+    {
+      "id": "placed-rest8th",
+      "category": "On staff",
+      "name": "Eighth rest",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-rest8th.svg"
+    },
+    {
+      "id": "placed-rest16th",
+      "category": "On staff",
+      "name": "Sixteenth rest",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-rest16th.svg"
+    },
+    {
+      "id": "placed-rest32nd",
+      "category": "On staff",
+      "name": "Thirty-second rest",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-rest32nd.svg"
+    },
+    {
+      "id": "placed-rest64th",
+      "category": "On staff",
+      "name": "Sixty-fourth rest",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1600
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-rest64th.svg"
+    },
+    {
+      "id": "placed-rest128th",
+      "category": "On staff",
+      "name": "128th rest",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1597
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-rest128th.svg"
+    },
+    {
+      "id": "placed-restQuarterOld",
+      "category": "On staff",
+      "name": "Historical quarter rest",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-restQuarterOld.svg"
+    },
+    {
+      "id": "placed-accidentalSharp",
+      "category": "On staff",
+      "name": "Sharp",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-accidentalSharp.svg"
+    },
+    {
+      "id": "placed-accidentalFlat",
+      "category": "On staff",
+      "name": "Flat",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-accidentalFlat.svg"
+    },
+    {
+      "id": "placed-accidentalNatural",
+      "category": "On staff",
+      "name": "Natural",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-accidentalNatural.svg"
+    },
+    {
+      "id": "placed-accidentalDoubleSharp",
+      "category": "On staff",
+      "name": "Double sharp",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-accidentalDoubleSharp.svg"
+    },
+    {
+      "id": "placed-accidentalDoubleFlat",
+      "category": "On staff",
+      "name": "Double flat",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-accidentalDoubleFlat.svg"
+    },
+    {
+      "id": "placed-accidentalNaturalSharp",
+      "category": "On staff",
+      "name": "Natural sharp",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-accidentalNaturalSharp.svg"
+    },
+    {
+      "id": "placed-accidentalNaturalFlat",
+      "category": "On staff",
+      "name": "Natural flat",
+      "bounds": [
+        0,
+        -270,
+        2050,
+        1540
+      ],
+      "origin": null,
+      "file": "svg/on-staff/placed-accidentalNaturalFlat.svg"
+    },
+    {
+      "id": "tie",
+      "category": "Parts",
+      "name": "Tie",
+      "bounds": [
+        0,
+        0,
+        1050,
+        210
+      ],
+      "origin": null,
+      "file": "svg/parts/tie.svg"
+    },
+    {
+      "id": "slur",
+      "category": "Parts",
+      "name": "Slur",
+      "bounds": [
+        0,
+        0,
+        1700,
+        365
+      ],
+      "origin": null,
+      "file": "svg/parts/slur.svg"
+    }
+  ]
+}
