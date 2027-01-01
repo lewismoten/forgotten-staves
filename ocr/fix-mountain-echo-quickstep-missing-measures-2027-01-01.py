@@ -64,7 +64,11 @@ def override_system1_block(treble_block):
     # 1900px scale) found one real notehead at E5, flanked by rests.
     treble_block[3] = [
         m21.note.Rest(quarterLength=0.5),
-        m21.note.Note("E5", quarterLength=1.0),
+        # Plain notehead at the E line/space, no accidental symbol visible
+        # near it on the scan -- under the passage's Eb-major (3-flat) key
+        # signature this sounds as Eb5, not E-natural (confirmed: no
+        # natural sign was found on a close re-check of the same crop).
+        m21.note.Note("E-5", quarterLength=1.0),
         m21.note.Rest(quarterLength=0.5),
     ]
     # index 5: real content confirmed present (matching the 'p' dynamic and
