@@ -70,14 +70,34 @@ recognition (OMR) engine used for this project's first real pipeline pass.
   directly on a score image would not recognize noteheads, stems, or
   rhythm at all.
 
-## Honesty note on recognition quality
+## Update, 2027-01-01: homr beat Audiveris on a real head-to-head test
 
-Audiveris's own step log for this project's piece (`argus-galop`, see
-`interpretations/argus-galop/provenance.json`) recorded real rhythm
-uncertainty ("Time inconsistency" warnings, "No target duration" on
-several measures per page) on a densely chorded, syncopated 1870s piano
-galop. That is not a tuning failure on this project's part — it's
-Audiveris being honest about a genuinely hard recognition case, which is
-exactly the failure mode this project's OMR step is supposed to surface
-rather than hide. See the provenance record for exactly which measures
-are flagged and what was/was not hand-corrected.
+A direct comparison (same page, `argus-galop` 002.jpg, measures 1-3 — the
+exact passage where a real user caught transcription errors) tested
+**homr** (`github.com/liebharc/homr`, AGPL-3.0, a fully deep-learning
+UNet-segmentation + transformer OMR tool) against Audiveris 5.7.0 on the
+same input:
+
+| Issue | Audiveris | homr |
+|---|---|---|
+| Missing sharp on a bass octave chord | Wrong — dropped on one note of the chord | Right |
+| Spurious slur the user saw in rendering | Wrong — Audiveris actually invented a slur across 2 measures that isn't on the scan | Right — emits none |
+| Measure-2 treble pitches (key-signature sharp) | Wrong — exported as natural, dropping the implied G-major sharp | Right — correctly carries alter=1 |
+
+Audiveris also mis-segmented this page structurally (split one system into
+3 garbage parts: an all-rests part, a treble-only part, a bass-only part) —
+worse than any of the 3 specific complaints. homr produced a single
+coherent note stream and ran in 26s/page with no crashes once its
+(undeclared) `onnxruntime` dependency was installed manually and its ~150MB
+of ONNX/PyTorch models were downloaded via `homr --init`.
+
+**This does not replace Audiveris outright** — one page/passage isn't
+enough to generalize, and homr's flattened single-voice output (it
+interleaves both staves sequentially rather than a clean per-staff/part
+split) is a real integration cost against the existing combine/MIDI-export
+scripts, which assume Audiveris's part structure. The practical next step:
+run homr as a **second-opinion cross-check** on already-transcribed pages,
+flagging disagreements into `provenance.json` for human review, rather than
+swapping the whole pipeline. See the repo's OMR cross-check runs for
+results as they land.
+
