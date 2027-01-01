@@ -3128,3 +3128,87 @@ rather than re-promoted:
   Oliver Ditson Co., dedicated to Gen. Nathaniel P. Banks). **Already
   logged as candidate #49** above and in `search-log.csv` -- not missing
   from this document, contrary to the premise of the question.
+
+### Warren County, VA / Front Royal targeted search: no qualifying piece found (no new number assigned)
+
+Owner motivation: a "Warren County sim" project set in real Front
+Royal/Warren County, Virginia; a piece with a genuine, checkable tie to
+that specific place would be a meaningful addition. This was a dedicated,
+honest search effort, not a quick pass -- reporting the negative result in
+full per this project's "log everything evaluated, including absence
+findings" rule, rather than stretching a weak regional match to manufacture
+a result.
+
+**Searches run** (archive.org full-text and title search via
+`advancedsearch.php`, Library of Congress Performing Arts Encyclopedia via
+loc.gov, and general web search):
+- `title:"Front Royal"` on archive.org -- 40 results, **zero** sheet music
+  (court cases, USGS quadrangles, a 2026 royal-visit C-SPAN clip, Civil War
+  maps/photos, none notated music).
+- Full-text search for `"Front Royal"` restricted to `subject:"sheet
+  music"`, and separately restricted to the `loc-civil-war-sheet-mu`,
+  `hessel-digital-library`, and `hdl-levy-*` collections specifically --
+  **zero** hits in every case.
+- `title:"Belle Boyd"` on archive.org -- 22 results, all biographies,
+  portraits/photos, or modern fiction; **zero** sheet music. Full-text
+  search for `"Belle Boyd"` restricted to sheet-music collections --
+  **zero** hits. General web search for "Belle Boyd" + march/waltz/song +
+  dedication likewise found only her own memoir and biographical sources,
+  no period sheet music titled after or dedicated to her -- despite her
+  being a strong, nationally-famous candidate for exactly this kind of
+  dedication piece, none was found.
+- `title:"Warren County"` on archive.org -- 944 results, none relevant
+  (other states' Warren Counties: Ohio, Missouri, Pennsylvania, Kentucky,
+  Tennessee, Mississippi, New York, Indiana courts/records). Full-text
+  search for `"Warren County"` in sheet-music collections found one
+  **false lead**, investigated and ruled out below.
+- `"Manassas Gap Railroad"` (the real rail line that reached Front Royal
+  in the 1850s) -- web search found only historical-reference material
+  (Wikipedia, Encyclopedia Virginia, NARA) about the line's wartime role;
+  no dedicated period march or quickstep for it.
+- `"Massanutten"` and `"Royal Oak"` (possible landmark/namesake angles) --
+  no period pieces; all hits were either modern concert-band works
+  (unrelated "Royal Oak March" pieces about the English Civil War oak tree,
+  not Front Royal) or a 20th-century military-academy vocal recording.
+- `"Warren Rifles"` (the real Front Royal militia company, organized April
+  1861 by Capt. Robert H. Simpson, per the Virginia DHR's 1991 *Rural
+  Historic Resources Survey of Warren County* -- the single strongest
+  non-Belle-Boyd lead found) -- no dedicated sheet music found despite a
+  targeted title and web search; the name is heavily reused by unrelated
+  units elsewhere (a 95th New York Infantry "Warren Rifles," a Mississippi
+  "Warren Rifles" from Warren Co., MS, and North Carolina's "Warren
+  Rifles"/"Warren Guards" from Warren Co., NC), which is itself why the
+  false lead below needed checking carefully rather than taken at face
+  value.
+- `"Turner Ashby"` and `"Battle of Front Royal"` -- found only the
+  well-known generic Stonewall Jackson's Valley Campaign marches (none
+  Front-Royal-specific) and a broken modern blog page with no actual sheet
+  music.
+
+**False lead investigated and ruled out:** *Warren guards quick step*
+(`loc-civil-war-sheet-mu-2023782568-warren-guards-quick-step`, Charles H.
+Kehr, Baltimore: Henry McCaffrey, 1860) surfaced from the "Warren County"
+full-text search. Checked directly against its LOC catalog record
+(`loc.gov/item/2023782568`): its own subject headings explicitly tie it to
+"Warren County (N.C.)" and the "Confederate States of America. Army. North
+Carolina Infantry Regiment, 12th" -- i.e. Warren County, **North
+Carolina**'s militia company (Capt. Benjamin O. Wade's "Warren Guards,"
+confirmed via carolana.com's roster of NC Civil War units from Warren
+County), not Warren County, Virginia. Correctly excluded rather than
+stretched.
+
+**Conclusion:** despite Warren County/Front Royal having several real,
+well-documented period connections (Belle Boyd and fellow spy Minerva
+Cannon as Warren County citizens per the VA DHR survey; the Warren Rifles
+militia company; the First Battle of Front Royal; the Manassas Gap
+Railroad reaching the town in the 1850s), no genuine piano-solo sheet music
+item tied specifically to Warren County, VA / Front Royal -- by composer
+origin, dedication, or place-name in the title -- was found on archive.org,
+in the LOC Performing Arts Encyclopedia, or via general web search. **Zero
+pieces promoted from this search.** The generic Shenandoah Valley/Virginia
+pieces surfaced along the way (e.g. "Virginia Waltz" 1847, "Virginia's
+Waltz" 1848) are not Warren-County-specific and are correctly not being
+stretched into this document on that basis. If a future pass turns up a
+genuinely obscure regimental history, newspaper archive, or a smaller
+period-newspaper-advertisement database not yet checked here, the Warren
+Rifles and Belle Boyd angles remain the most promising ones to revisit.
