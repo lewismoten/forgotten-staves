@@ -21,6 +21,35 @@ Like the rest of this project's catalog, no recording, modern edition, or
 existing transcription of this specific piece could be found anywhere — it
 had 0 recorded views on archive.org before this transcription.
 
+## ✅ Rhythm/duration transcription: fully resolved (2027-01-01)
+
+`check_measure_durations.py` now flags **0 of 168 measures** — the
+remaining 33 measures disclosed by the prior pass (concentrated in page 2
+and parts of the Trio/closing sections) have all been individually
+re-investigated against the real archive.org scan and fixed. First,
+every system containing a flagged measure was re-checked with
+`ocr/count.py` against freshly re-downloaded scans: none were a
+tie/slur-crossing-a-barline mis-count (that class of defect, found
+elsewhere in this piece by the prior pass, does not recur here). All 33
+were genuine OMR content/duration-read errors — mostly spurious
+duplicate voices, duplicated chords, or a single misread note/chord/rest
+duration — plus one mechanical-rebar leftover artifact (the final
+measure, 168, carried a spurious 2-beat padding rest from an earlier
+pass's measure-recovery step). 31 of the 33 fixes are high confidence
+(an exact, vision-corroborated removal, or a duration correction
+restoring an already-established rhythmic pattern); 2 (measures 28 and
+32's bass chord) are disclosed as medium confidence, matching this
+piece's established standard for genuinely hard passages. See
+`provenance.json`'s `remaining_33_resolution_pass_2027_01_01` for the
+full per-measure breakdown. `ocr/midi_integrity_check.py` stays clean.
+
+This does **not** mean the piece is note-perfect — `ocr/score_check.py`
+still reports a large, unchanged set of other issue categories (mostly
+key-signature metadata noise and tie/slur-endpoint flags) that are a
+separate, broader accuracy question from rhythm/duration balance and
+were out of scope for this pass. See that tool's own report for the
+fuller picture.
+
 ## ⚠️ Known limitations — read before trusting every note
 
 This is an automated, OMR-derived transcription with real, documented gaps.
