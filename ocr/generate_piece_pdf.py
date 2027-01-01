@@ -54,10 +54,11 @@ Third-party tools/assets used by this script, and their license:
   - music21 (BSD-3-Clause) -- used only to read the piece's MusicXML for
     metadata; not used for the final engraving (see REBUILD NOTES below
     for why the lily/midi path through music21 was abandoned for this).
-  - 'Argus Galop' typeface (Lewis Moten / Type Workshop, 2027, MIT license,
-    github.com/lewismoten/type-workshop, families/argus-galop) -- this
-    project's own house display face for every piece's cover title, not
-    just Argus Galop's. It is a genuine engraved-lettering REVIVAL, reverse-
+  - Title-page display typeface: resolved per piece via ocr/piece_fonts.json
+    (see docs/research/title-fonts-policy.md for the full policy writeup).
+    Today every piece maps to the house face, 'Argus Galop' (Lewis Moten /
+    Type Workshop, 2027, MIT license, github.com/lewismoten/type-workshop,
+    families/argus-galop) -- a genuine engraved-lettering REVIVAL, reverse-
     engineered (via OCR/vectorization of the printed letterforms, not hand-
     drawn from scratch) from the real hand-engraved cover lettering on
     Argus Galop's own 1874 scan (the same archive.org source this project
@@ -71,7 +72,11 @@ Third-party tools/assets used by this script, and their license:
     embedded as a SUBSET (only the glyphs actually used) via reportlab's
     TTFont embedding, not the full font file. Replaces an earlier
     placeholder use of Google Fonts' 'Rye' (Sorkin Type Co, SIL OFL 1.1),
-    which this project no longer uses anywhere.
+    which this project no longer uses anywhere. argus-galop's own entry in
+    piece_fonts.json happens to point at this same file (it IS the piece
+    this font was derived from) -- every other piece falls back to it as
+    the house style until/unless it gets its own matching type-workshop
+    font, at which point only ocr/piece_fonts.json needs a new line.
   - Four corner-ornament SVGs, "Corner Ornament Black {Up,Down}_{Left,Right}"
     -- Wikimedia Commons, CC0 1.0 Universal (public domain dedication),
     author unknown / "dingbat fonts", uploaded 2011-10-24. See e.g.
@@ -243,12 +248,46 @@ def verify_qr(png_path, expected_url):
 
 ORNAMENTS_DIR = os.path.join(REPO_ROOT, "ocr", "assets", "ornaments")
 FONTS_DIR = os.path.join(REPO_ROOT, "ocr", "assets", "fonts")
+PIECE_FONTS_PATH = os.path.join(REPO_ROOT, "ocr", "piece_fonts.json")
 
 
 def rasterize_svg(svg_path, out_path, width_px):
     import cairosvg
     cairosvg.svg2png(url=svg_path, write_to=out_path, output_width=width_px)
     return out_path
+
+
+# --------------------------------------------------------------------------
+# Per-piece title font mapping (see ocr/piece_fonts.json +
+# docs/research/title-fonts-policy.md for the standing policy this
+# implements). A piece only gets its OWN font here when a type-workshop
+# family was literally derived from THAT piece's own cover lettering --
+# every other piece falls back to house_font (today: ArgusGalopTitle,
+# used as the universal house style since the PDF rollout in cb162bd).
+# --------------------------------------------------------------------------
+
+def load_piece_fonts():
+    with open(PIECE_FONTS_PATH) as f:
+        return json.load(f)
+
+
+def resolve_title_font(slug, piece_fonts=None):
+    """Return (font_entry, is_piece_specific) for slug's title page.
+
+    font_entry always has font_id/family/file/source/derived_from.
+    is_piece_specific is True only when `slug` has its own explicit entry
+    in piece_fonts.json's "fonts" map (even if, as with argus-galop today,
+    that entry happens to point at the same .ttf as house_font) -- it is
+    False for every piece that falls back to house_font by omission, e.g.
+    circus-galop, which must NOT be mapped to the unrelated 'Phonograph'
+    family (that font is derived from 'The Phonograph', a different,
+    not-yet-catalogued piece from the same collection)."""
+    data = piece_fonts or load_piece_fonts()
+    house = data["house_font"]
+    entry = data["fonts"].get(slug)
+    if entry is not None:
+        return entry, True
+    return house, False
 
 
 # --------------------------------------------------------------------------
@@ -264,8 +303,9 @@ def build_title_page(slug, provenance, workdir, dpi_for_raster=140):
 
     page_w, page_h = letter  # 612 x 792 pt
 
-    argus_path = os.path.join(FONTS_DIR, "ArgusGalopTitle.ttf")
-    pdfmetrics.registerFont(TTFont("ArgusGalopTitle", argus_path))
+    font_entry, is_piece_specific_font = resolve_title_font(slug)
+    title_font_path = os.path.join(FONTS_DIR, font_entry["file"])
+    pdfmetrics.registerFont(TTFont(font_entry["font_id"], title_font_path))
 
     out_pdf = os.path.join(workdir, "title_page.pdf")
     c = canvas.Canvas(out_pdf, pagesize=letter)
@@ -313,9 +353,10 @@ def build_title_page(slug, provenance, workdir, dpi_for_raster=140):
     pub_year = provenance.get("publication_year", "")
     dedication = provenance.get("dedication", "")
 
-    # Title, in Argus Galop (house display face, engraved-lettering revival)
+    # Title, in this piece's resolved title font (piece-specific if one
+    # exists, else the house display face) -- see resolve_title_font()
     c.setFillColorRGB(0.12, 0.08, 0.05)
-    c.setFont("ArgusGalopTitle", 46)
+    c.setFont(font_entry["font_id"], 46)
     c.drawCentredString(page_w / 2, 700, title.upper())
 
     # A small fleuron divider directly under the title, ABOVE the subtitle
@@ -407,14 +448,26 @@ def build_title_page(slug, provenance, workdir, dpi_for_raster=140):
         c.drawCentredString(page_w / 2, yy, line)
         yy -= 12
 
-    # Ornament/font credit footer (small print, exact source + license)
+    # Ornament/font credit footer (small print, exact source + license).
+    # Font credit line is generated from the SAME font_entry/is_piece_
+    # specific_font used above, so it always names whichever font was
+    # actually set on the title -- never hardcodes 'Argus Galop'.
     c.setFont("Times-Italic", 6.3)
+    if is_piece_specific_font:
+        font_credit_line = (
+            f"Title lettering: \u2018{font_entry['family']}\u2019 by Lewis Moten / Type Workshop, MIT license "
+            f"(github.com/lewismoten/type-workshop) \u2014 derived from {font_entry['derived_from']} (subset-embedded)."
+        )
+    else:
+        font_credit_line = (
+            f"Title lettering: this project's house display face, \u2018{font_entry['family']}\u2019 by Lewis Moten / "
+            "Type Workshop, MIT license (github.com/lewismoten/type-workshop) \u2014 used here because this piece "
+            f"has no matching type-workshop font of its own yet; derived from {font_entry['derived_from']} (subset-embedded)."
+        )
     credit_lines = [
         "Corner flourishes & center fleuron: Wikimedia Commons, CC0 1.0 Universal (public domain) \u2014 "
         "\u201cCorner Ornament Black *.svg\u201d and \u201cFleuron2-mirroredFlowers.svg\u201d.",
-        "Title lettering: \u2018Argus Galop\u2019 by Lewis Moten / Type Workshop, MIT license "
-        "(github.com/lewismoten/type-workshop) \u2014 an engraved-lettering revival of the "
-        "real hand-engraved cover lettering on this piece's own 1874 scan (subset-embedded).",
+        font_credit_line,
         f"This PDF: Forgotten Staves project, MIT license. See {SITE_BASE}/player/{slug}.html and provenance.json.",
     ]
     yy = 48

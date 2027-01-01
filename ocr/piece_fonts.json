@@ -1,0 +1,38 @@
+{
+  "_readme": [
+    "Per-piece title-page font mapping for ocr/generate_piece_pdf.py.",
+    "",
+    "Standing policy (see docs/research/title-fonts-policy.md for the full writeup):",
+    "any time a type-workshop (github.com/lewismoten/type-workshop) font family",
+    "exists that was literally derived from a specific Forgotten Staves piece's",
+    "own cover lettering, that piece's slug gets an entry here pointing at its",
+    "vendored .ttf, and generate_piece_pdf.py uses it for that piece's title page.",
+    "Any piece with NO entry below falls back to 'house_font' (ArgusGalopTitle) --",
+    "that is the current universal house style and remains the default for every",
+    "piece that doesn't yet have its own matching font.",
+    "",
+    "A font must only be mapped to the exact piece it was derived from -- never to",
+    "a thematically- or collection-adjacent piece. E.g. the 'Phonograph' family is",
+    "derived from the 1878 sheet-music cover of 'The Phonograph' (Francis Mueller),",
+    "which is NOT currently a catalog.json piece -- its sibling from the same",
+    "5-piece collection, 'circus-galop', is a different cover/piece and must stay",
+    "on house_font until (if ever) a font derived from circus-galop's OWN cover",
+    "ships in type-workshop."
+  ],
+  "house_font": {
+    "font_id": "ArgusGalopTitle",
+    "family": "Argus Galop",
+    "file": "ArgusGalopTitle.ttf",
+    "source": "github.com/lewismoten/type-workshop, families/argus-galop (MIT license, Lewis Moten)",
+    "derived_from": "the real hand-engraved cover lettering on argus-galop's own 1874 scan (loc-american-sheet-mus-2023820085-argus-galop/001.jpg)"
+  },
+  "fonts": {
+    "argus-galop": {
+      "font_id": "ArgusGalopTitle",
+      "family": "Argus Galop",
+      "file": "ArgusGalopTitle.ttf",
+      "source": "github.com/lewismoten/type-workshop, families/argus-galop (MIT license, Lewis Moten)",
+      "derived_from": "this piece's own hand-engraved cover lettering (its 1874 scan, loc-american-sheet-mus-2023820085-argus-galop/001.jpg)"
+    }
+  }
+}

@@ -566,3 +566,22 @@ inside each relevant `<note>` in the combined MusicXML (music21 can attach
 lyrics to a `note.Note` via `note.lyric = "..."` before `.write("musicxml")`,
 or hand-edit the XML directly) — no change needed to `player/js/main.js`,
 `osmd-entry.js`, or the OSMD constructor options. Nothing else to build.
+
+## 9. Per-piece PDF title fonts — `ocr/piece_fonts.json` is the one place to update
+
+`ocr/generate_piece_pdf.py`'s title page uses a per-piece font mapping,
+not a hardcoded font name. Full policy + "how to add a new piece-specific
+font" checklist: `docs/research/title-fonts-policy.md`. Short version: a
+sibling repo, type-workshop (`github.com/lewismoten/type-workshop`), ships
+display-font families each literally derived from one specific piece's own
+cover lettering. Whenever such a family exists for a piece already in (or
+later added to) `catalog.json`, add one line to `ocr/piece_fonts.json`'s
+`"fonts"` map pointing that slug at its vendored `.ttf`; every piece
+without an entry keeps using `house_font` (today: `ArgusGalopTitle.ttf`,
+the universal house style from the PDF rollout in `cb162bd`).
+`generate_piece_pdf.py` reads this mapping via `resolve_title_font(slug)`
+for BOTH the title's rendered font and the footer credit line's wording —
+never map a font to a piece it wasn't literally derived from (e.g. the
+`Phonograph` family, from *The Phonograph*'s 1878 cover, stays unmapped;
+it must NOT be applied to `circus-galop`, a different cover from the same
+collection that isn't even the piece the font came from).
