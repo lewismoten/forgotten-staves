@@ -1,0 +1,13 @@
+{
+  "piece": "clicquot-galop",
+  "checked_with": [
+    "ocr/check_measure_durations.py",
+    "ocr/timing_check.py"
+  ],
+  "total_measures": 107,
+  "flagged_measures": [
+    0
+  ],
+  "flagged_count": 1,
+  "note": "4 part-streams (Secondo RH/LH, Primo RH/LH) all flag only measure 0, the opening triplet pickup that ties across the first barline (see provenance.json) -- spot-checked directly against scans/003.jpg and confirmed this is the printed anacrusis figure, not a dropped note. 0 other measures flagged across all 4 parts x 107 measures."
+}

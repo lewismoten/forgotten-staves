@@ -71,7 +71,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 4. Clicquot galop (1874) — flag: this edition is a 4-hand arrangement, not solo
+## 4. Clicquot galop (1874) — flag: this edition is a 4-hand arrangement, not solo — ✅ TRANSCRIBED 2027-01-01 (documented exception, see interpretations/clicquot-galop/)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023821007-clicquot-galop`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023821007-clicquot-galop
@@ -1255,7 +1255,7 @@ vetted -- see the "what's left" note at the end of this section.
 | 1 | Circus galop (TRANSCRIBED) | 1878 | Francis Mueller | loc-american-sheet-mus-2023830879-circus-galop | 4 (2 music pages) | 0 | Piano solo |
 | 2 | Sounds from the sea shore galop (TRANSCRIBED) | 1878 | Chas. N. Weisenborn | loc-american-sheet-mus-2023831634-sounds-from-the-sea-shore-galop | 5 (4 music pages) | 0 | Piano solo |
 | 3 | Climax galop | 1881 | Gaylord B. White | loc-american-sheet-mus-2023839238-climax-galop | 6 | 0 | Piano solo |
-| 4 | Clicquot galop (arr. Maylath) | 1874 | B. Herman | loc-american-sheet-mus-2023821007-clicquot-galop | 9 | 3 | Piano, 4 hands |
+| 4 | Clicquot galop (arr. Maylath) (TRANSCRIBED) | 1874 | B. Herman | loc-american-sheet-mus-2023821007-clicquot-galop | 9 | 3 | Piano, 4 hands |
 | 5 | Chilperic galop | 1881 | Chas. D. Blake | loc-american-sheet-mus-2023839953-chilperic-galop | 7 | 0 | Piano solo |
 | 6 | Gen. Zachary Taylor's grand march polka (TRANSCRIBED) | 1848 | Samuel Ackerman | loc-american-sheet-mus-2023800815-gen-zachary-taylor-s-grand-march-polka | 2 | 10 | Piano solo |
 | 7 | Key West march [and] Madge's polka | 1883 | Sep. Winner | loc-american-sheet-mus-2023850520-key-west-march-and-madge-s-polka | 5 | 0 | Piano (orchestra accompaniment reduction) |

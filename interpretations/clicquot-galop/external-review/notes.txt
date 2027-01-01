@@ -1,0 +1,117 @@
+; Clicquot Galop, plate 5903. Staff positions before ottava. All alterations explicit.
+; m | Secondo right | Secondo left | Primo right | Primo left
+; 002 + 003
+0  | r | r | (tC6 tD6 tC6 | (C5
+1  | r E3G#3D4 E3G#3D4 r | r E2 E2 r | B5)! E5G#5E6! E5G#5E6! (tB5 tC6 tB5 | B4)! E4B4D5! E4B4D5! (B4
+2  | r E3A3C4 E3A3C4 r | r E2 E2 r | A5)! E5A5E6! E5A5E6! (tA5 tB5 tA5 | A4)! E4A4C5! E4A4C5! (A4
+3  | r E4! B3! G#3! | r E3! B2! G#2! | G#5)! G#5B5E6! G#5B5E6! G#5B5E6! | G#4)! G#4B4E5! G#4B4E5! G#4B4E5!
+4  | qE3^ qr | qE2^ qr | qG#5B5E6^ r (tE5 tF5 tE5 | qG#4B4E5^ r (E5
+5  | r A3D4F4 r A3D4F4 | qF2F3 qF2F3 | r A4F5A5! A4F5A5! A4F5A5! / hD5)( | r A4F5! A4F5! A4F5! / hD5)(
+6  | r A3D4F4 A3D4F4 A3D4F4 | qF2F3 qr | qA4D5F5A5) r (tD5 tE5 tD5 | qA4D5F5) r (D5
+7  | r G3C4E4 r G3C4E4 | qG2 qG2 | r G4E5G5! G4E5G5! G4E5G5! / hC5)( | r G4E5! G4E5! G4E5! / hC5)(
+8  | r G3C4E4 G3C4E4 G3C4E4 | qG2 qr | qG4C5E5G5) r (tC5 tD5 tC5 | qG4C5E5) r (C5
+9  | r F3G3B3 r F3G3B3 | qG1G2 qG1G2 | B4) B4G5! B4G5! G4B4! | B4) B4G5! B4G5! G4B4!
+10 | r F3G3B3 r F3G3B3 | qG1G2 qG1G2 | F4A4! A4F5! A4F5! F4A4! | F4A4! A4F5! A4F5! F4A4!
+11 | r E3G3C4 r E3G3C4 | qC2C3 qC2C3 | E4G4! G4E5! G4E5! E4C5! | E4G4! G4E5! G4E5! E4C5!
+12 | E3G3C4! E4! C4! G3! | C2C3! E3! C3! G2! | qE4G4 r (tE5 tF5 tE5 | qE4G4 r (E5
+13 | r A3C4D4 r A3C4D4 | qF#2F#3 qF#2F#3 | D5)! A4D5A5! A4D5A5! A4D5A5! | D5)! A4F5! A4F5! A4F5!
+14 | r G3B3D4 G3B3D4 G3B3D4 | hF2F3 | qA4D5A5 r (tD5 tE5 tD5 | qA4F5 r (D5
+15 | r G3C4E4 r G3C4E4 | qE2E3 qE2E3 | C5)! G4C5G5! G4C5G5! G4C5G5! | C5)! G4E5! G4E5! G4E5!
+16 | r G3C4E4 G3C4E4 G3C4E4 | hC2C3 | qG4C5G5! r (tC5 tD5 tC5 | qG4E5 r (C5
+17 | r G3B3F4 r G3B3F4 | qD2D3 qD2D3 | B4) B4G5! B4G5! G4B4! | B4) B4G5! B4G5! G4B4!
+18 | r G3B3F4 r G3D4F4 | qG1G2 qG1G2 | G4B4! F5A5! F5A5! G4B4! | G4B4! F5A5! F5A5! G4B4!
+19 | qG3C4E4 qG3C4E4 | qC2C3 qC2C3 | qG4C5 qC5E5G5C6 | qG4C5 qC5E5G5
+20 | qG3C4E4 qr | qC2C3 qr | qC5E5G5C6 dE5E6 sE5E6 | qC5E5G5 dE5 sE5
+; one sharp
+21 | r A3C4D4 r A3C4D4 | qF#2F#3 qD2D3 | qE5E6 qD5D6 | qE5 qD5
+22 | r A3C4D4 r A3C4D4 | qF#2F#3 qD2D3 | qE5E6 qD5D6 | qE5 qD5
+23 | r G3B3D4 r G3B3D4 | qG2 qD2D3 | C6! B5! G5! D5! | C6! B5! G5! D5!
+24 | r G3B3D4 r G3B3D4 | qG2 qD2D3 | qB4 dB4B5 sB4B5 | qB4 dB4 sB4
+25 | r G3A3E4 r G3A3E4 | qC#2C#3 qC#2C#3 | qB4B5 qA4A5 | qB4 qA4
+26 | r F#3A3D4 r F#3A3D4 | qC2C3 qC2C3 | qB4B5 qA4A5 | qB4 qA4
+27 | r G3B3D4 r G3B3D4 | qB1B2 qB1B2 | E5E6! D5D6! B5! G5! | E5! D5! B5! G5!
+28 | r G3B3D4 r G3B3D4 | qG1G2 qG2 | qD5 dE5E6 sE5E6 | qD5 dE5 sE5
+29 | r A3C4D4 r A3C4D4 | qF#2F#3 qD2D3 | qE5E6 qD5D6 | qE5 qD5
+30 | r A3C4D4 r A3C4D4 | qF#2F#3 qD2D3 | qE5E6 qD5D6 | qE5 qD5
+31 | r B3E4G4 r B3E4G4 | qE2E3 qE2E3 | C6! B5! G5! E5! | C6! B5! G5! E5!
+32 | r B3E4G4 r B3E4G4 | qE2E3 qE2E3 | qB4 dB4B5 sB4B5 | qB4 dB4 sB4
+33 | r A3E4G4 r A3E4G4 | qC2C3 qC2C3 | qB4B5 qA4A5 | qB4 qA4
+34 | r B3D4G4 r B3D4G4 | qD2D3 qD2D3 | qE5E6 qD5D6 | qE5 qD5
+35 | r C4D4F#4 r F#3C4D4 | qD2D3 qD2D3 | E5E6! D5D6! C5C6! A4A5! | E5! D5! C5! A4!
+36 | qG3B3D4 qr | qG2 qr | qG4G5 dE5E6 sE5E6 | qG4 dE5 sE5
+37 | G3B3D4 G3B3D4 G3B3D4 r | G2 G2 G2 r | G4G5! sG5! sG5! G5! (tE5 tF5 tE5 | G4 G5! G5! (E5
+; 004 + 005. The return is written out. Cross-page slurs continue from 37.
+38 | =5 | =5 | =5 | =5
+39 | =6 | =6 | =6 | =6
+40 | =7 | =7 | =7 | =7
+41 | =8 | =8 | =8 | =8
+42 | =9 | =9 | =9 | =9
+43 | =10 | =10 | =10 | =10
+44 | =11 | =11 | =11 | =11
+45 | =12 | =12 | =12 | =12
+46 | =13 | =13 | =13 | =13
+47 | =14 | =14 | =14 | =14
+48 | =15 | =15 | =15 | =15
+49 | =16 | =16 | =16 | =16
+50 | =17 | =17 | =17 | =17
+51 | =18 | =18 | =18 | =18
+52 | =19 | =19 | =19 | =19
+53 | qG3C4E4 (sC3 sB2 sC3 sD3 | qC2C3 (sC2 sB1 sC2 sD2 | qC5E5G5C6 (sC5 sB4 sC5 sD5 | qC5E5G5 (sC5 sB4 sC5 sD5
+; one flat, beginning on the second beat of 53
+54 | E3)! r (sE3 sD3 sE3 sF3 | E2)! r (sE2 sD2 sE2 sF2 | E5)! r (sE5 sD5 sE5 sF5 | E5)! r (sE5 sD5 sE5 sF5
+55 | G3)! r (sG3 sF#3 sG3 sA3 | G2)! r (sG2 sF#2 sG2 sA2 | G5)! r (sG5 sF#5 sG5 sA5 | G5)! r (sG5 sF#5 sG5 sA5
+56 | sBb3 sA3 sG3 sF#3 sG3 sF3 sE3 sD3 | sBb2 sA2 sG2 sF#2 sG2 sF2 sE2 sD2 | sBb5 sA5 sG5 sF#5 sG5 sF5 sE5 sD5 | sBb5 sA5 sG5 sF#5 sG5 sF5 sE5 sD5
+57 | qC3) qr | qC2) qr | C5)! r (sA4 sBb4 sB4 sC5 | C5)! r qr
+58 | r A3C4F4 r A3C4F4 | qF2F3 qC2C3 | A5)! r (sA4 sBb4 sB4 sC5 | (A4C5 F5 A4C5 F5)
+59 | =58 | =58 | =58 | =58
+60 | =58 | =58 | A5)! A4C5A5! A4C5G5! A4C5F5 | =58
+61 | r Bb3C4E4 r Bb3C4E4 | qE2E3 qC2C3 | Bb4E5Bb5! r (sBb4 sC5 sC#5 sD5 | (G4Bb4 E5 G4Bb4 E5)
+62 | =61 | =61 | Bb5)! r (sBb4 sC5 sC#5 sD5 | =61
+63 | =61 | =61 | =62 | =61
+64 | =61 | =61 | Bb5)! Bb4E5Bb5! Bb4E5A5! Bb4E5G5! | =61
+65 | =58 | =58 | C5F5A5! r (sA4 sBb4 sB4 sC5 | =58
+66 | =58 | =58 | =58 | =58
+67 | =58 | =58 | =58 | =58
+68 | =58 | =58 | A5)! A4C5A5! A4C5G5! A4C5F5! | =58
+; first ending
+69 | r A3C4E4 r A3C4E4 | qE2E3 qE2E3 | C5E5C6! r (sC5 sD5 sD#5 sE5 | (A4C5 E5 A4C5 E5)
+70 | =69 | =69 | C6)! r (sC5 sD5 sD#5 sE5 | =69
+71 | =69 | qC2C3 qBb1Bb2 | =70 | =69
+72 | r D4E4G#4 r D4E4G#4 | qE1E2 qE2E3 | C6)! D5E5C6! D5E5B5! D5E5G#5! | A4C5! E5G#5! E5G#5! E5B5!
+73 | qC4E4A4 qr | qA2A3 qr | qC5E5A5 (sA4 sBb4 sB4 sC5) | qE5A5 qr
+; 006 + 007. Second ending
+74 | =7 | =7 | C5E5C6! r (sE5 sF5 sF#5 sG5 | (G4C5 E5 G4C5 E5)
+75 | =74 | =74 | E6)! r (sE5 sF5 sF#5 sG5 | =74
+76 | =74 | qE2E3 qC2C3 | =75 | =74
+77 | G3B3F4 G3B3F4 G3B3F4 G3B3F4 | G1G2 G1G2 G1G2 G1G2 | E6)! F5G5E6! F5G5D6! F5G5B5! | G4B4! D5F5G5! D5F5G5! D5F5G5!
+78 | G3C4E4 r qr | C2C3 r qr | E5G5C6! sC5C6! sC5C6! C5C6! C5C6! | C5E5G5! sC5! sC5! C5! C5!
+; new repeat
+79 | r F3C4 r F3C4 | qA1A2 qA1A2 | qC5C6 qB4B5 | qC5 qB4
+80 | =79 | =79 | qBb4Bb5 qA4A5 | qBb4 qA4
+81 | r F3G3D4 F3G3D4 F3G3D4 | qBb1Bb2 qr | F#4F#5! G4G5! qD5D6 | F#4! G4! qD5
+82 | =81 | =81 | =81 | =81
+83 | =61 | qC2C3 qC2C3 | qD5D6 qC5C6 | qD5 qC5
+84 | =83 | =83 | qB4B5 qBb4Bb5 | qB4 qBb4
+85 | r A3C4F4 A3C4F4 A3C4F4 | qF2F3 qr | G#4G#5! A4A5! qF5F6 | G#4! A4! qF5
+86 | =85 | =85 | =85 | =85
+87 | =79 | =79 | =79 | =79
+88 | =79 | =79 | =80 | =80
+89 | =81 | =81 | =81 | =81
+90 | =81 | =81 | F#4F#5! G4G5! (dD5D6 sBb5) | F#4! G4! (dD5 sBb5)
+91 | qBb3D4G4 qC4D4F#4 | qG1G2 qA1A2 | (dBb5 sA5) (dA5 sG5) | (dBb5 sA5) (dA5 sG5)
+92 | qBb3D4G4 qD4F4Ab4 | qBb1Bb2 qB1B2 | (dG5 sF5) dF5 sF5 | (dG5 sF5) dF5 sF5
+93 | r C4E4Bb4 r C4E4Bb4 | qC2C3 qC2C3 | F5! E5! A5! G5! | F5! E5! A5! G5!
+94 | C4F4A4 r qr | F2F3 r qr | F5! sC5C6! sC5C6! C5C6! C5C6! | F5! sC5! sC5! C5! C5!
+95 | =94 | F2F3 r F1F2 r | qF5 r (tE5 tF5 tE5) | qF5 r E5
+; Coda
+96 | G3C4E4! F#4A4! F#4A4! G4! | C2C3 r qr | G4C5! C5D#5! C5D#5! C5E5! | G4C5! C5D#5! C5D#5! C5E5!
+97 | G4! D4F4! D4F4! C4E4! | hr | C5E5! Ab5B5! Ab5B5! G5C6! | C5E5! Ab4B4! Ab4B4! G4C5!
+98 | C4E4! A3C4! A3C4! G3C4! | r A2! A2! G2! | G5C6! D#5F#5! D#5F#5! E5G5! | G4C5! D#4F#4! D#4F#4! E4G4!
+99 | G3C4! r qr | G2! r qr | E5G5! r qr | E4G4! r qr
+100 | hG3B3F4~ | hG1G2~ | (sG4 sF#4 sG4 sA4) (sB4 sC5 sD5 sE5 | hG4B4D5F5~
+101 | G3B3F4 G3B3F4 G3B3F4 G3B3F4 | G1G2 G1G2 G1G2 G1G2 | sF5 sE5 sD5 sE5 sF5 sG5 sA5 sB5 | G4B4D5F5 G4B4D5F5 G4B4D5F5 G4B4D5F5
+102 | G3C4E4 r qE3G3C4 | C2C3 r qC2C3 | C6)! r qG5C6E6 | G4C5E5 r qG4C5E5
+103 | qE3G3C4 qE3G3C4 | qC2C3 qC2C3 | qE5G5C6 qG5C6E6 | qE4G4C5 qG4C5E5
+104 | qE3G3C4 qr | qC2C3 qr | qE5G5C6 qr | qE4G4C5 qr
+105 | jC3 sC3 | jC2 sC2 | jC5 sC5 | jC4 sC4
+106 | hC3^ | hC2^ | hC5^ | hC4^
