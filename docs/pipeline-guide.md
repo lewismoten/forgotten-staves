@@ -142,6 +142,21 @@ This is the step most tempting to skip or fake. Don't.
   when its own rhythm/duration reconstruction isn't confident. Carry these
   into `known_uncertain_spots` in `provenance.json` — they're a free,
   honest signal of exactly where a wrong note is most likely hiding.
+- **Measure-duration balance check (run this on every combined MusicXML,
+  always):** `python3 ocr/check_measure_durations.py <combined.musicxml>`
+  re-derives the same signal as Audiveris's "Time inconsistency" warnings
+  directly from the shipped score, independent of which OMR tool produced
+  it or whether its log survived: every measure's notes+rests must sum to
+  exactly what its own time signature says it holds. It's free, automatic,
+  needs no ground truth, and catches a real, common OMR failure mode (one
+  dropped/extra note, or a misread duration). It is NOT proof of an
+  error by itself (a dropped note plus an equal-duration phantom note
+  would cancel out and pass; a measure using a triplet/tuplet the check's
+  simple sum doesn't fully model can false-positive) — treat every flagged
+  measure as a priority vision spot-check, not a confirmed defect. See
+  `docs/research/measure-duration-check-findings.md` for what it found on
+  the pieces shipped so far (a real backlog bigger than what targeted
+  spot-checks alone had caught — don't round that number down).
 - Record all of this in `provenance.json`'s `human_review` and `confidence`
   blocks, following the Argus Galop structure (`known_uncertain_spots`,
   `corrections_made`, `not_done`, per-aspect `confidence` ratings). Set
