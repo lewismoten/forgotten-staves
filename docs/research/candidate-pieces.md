@@ -1229,7 +1229,259 @@ vetted -- see the "what's left" note at the end of this section.
 
 ---
 
-**What's left for a future continuation of this section:** `ocr/search_archive_by_year_fielded.py` has been run and its filtered output saved for ALL of 1893-1928 (genre-word title pre-filter applied, same as the older script) -- only 1893 (29 filtered hits) and 1894 (33 filtered hits, one rejected as a vocal song above) have actually been manually opened/vetted so far. 1895 (44 filtered hits) through 1928 are fetched but UNOPENED; re-run `python3 ocr/search_archive_by_year_fielded.py <years> --out <dir>` to regenerate their JSON (cheap, ~1-2s/year) and continue the same manual-verification loop (open cover + first music page, check piano solo + pre-1930 copyright on the music page itself, check archive.org view-count API, web-search for existing recordings) for each filtered item. Rough filtered-pool sizes seen this session, to help size future passes: 1895:44, 1896:50 (the former plateau's dominant year -- now confirmed as a genuinely large, real 1896 pool, not an artifact), 1897:37, 1898:39, 1899:30, 1900:16, 1901:42, 1902:65, 1903:31, 1904:116, 1905:68, 1906:58, 1907:52, 1908:117, 1909:74, 1910:90, 1911:94, 1912:86, 1913:50, 1914:49, 1915:80, 1916:53, 1917:50, 1918:44, 1919:23, 1920:15, 1921:18, 1922:35, 1923:64, 1924:34, 1925:5, 1926:0, 1927:1, 1928:4.
+## 136. New York Giants' March (1895)
+
+- **Archive.org ID:** `loc-baseball-sheet-mus-2016571682-new-york-giants-march`
+- **URL:** https://archive.org/details/loc-baseball-sheet-mus-2016571682-new-york-giants-march
+- **Composer:** W. A. Gardner
+- **Publisher/Year:** Published by W. A. Gardner, New York; "Copyrighted 1895 by W.A. Gardner" printed on the cover.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, includes a Trio section).
+- **Scan quality:** Clean. From LOC's "Baseball Americana" collection (same sub-collection as #85/#88/#91). Cover is a striking period New York Giants team portrait (individual player photos arranged in an oval).
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Baseball-themed march, same on-brand genre as the project's three earlier baseball picks. Web search found only LOC/HOF archival listings, no recordings.
+
+---
+
+## 137. American Navy March (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790807-american-navy-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790807-american-navy-march
+- **Composer:** W. A. White
+- **Publisher/Year:** T. B. Harms & Co., New York; "Copyright 1895 by Gotham Music Co." printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean. Cover photo of the U.S. cruiser Columbia.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Naval/patriotic theme. Web search found no recordings.
+
+---
+
+## 138. Heart of Maryland March (Two Step) (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788691-heart-of-maryland-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788691-heart-of-maryland-march
+- **Composer:** Isidore Burns
+- **Publisher/Year:** Petrie Music Company, New York/Chicago; "Copyright 1895 by H.W. Petrie" printed on the cover.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, Fine/D.C. form).
+- **Scan quality:** Clean, striking bell-tower/belfry cover illustration.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** CAUTION note for future transcription: a same-titled vocal song "There's a girl in the heart of Maryland" has real historical recordings (1913 jukebox disc) -- confirmed unrelated to this instrumental march (different title, different genre), but worth keeping the two straight if this piece is revisited.
+
+---
+
+## 139. El Encanto Mazurka (The Charm) (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788225-el-encanto-mazurka`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788225-el-encanto-mazurka
+- **Composer:** George Barker
+- **Publisher/Year:** Published by George Barker, Boston; "Copyright 1895 by George Barker" printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.2 (2-staff).
+- **Scan quality:** Clean. CAUTION: the item's cover page is a generic series title page ("Amateur Series: Easy and Progressive Compositions for Pianoforte... by George Barker") listing ~18 different short pieces -- this specific archive.org scan isolates only the 2-page "El Encanto Mazurka" movement itself (confirmed by title+composer+copyright printed directly on p.2), not the whole collection. IMSLP separately lists "El Encanto" as its own catalogued work.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Web search found only LOC/IMSLP catalog listings, no recordings.
+
+---
+
+## 140. Tuxedo Polka (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789088-tuxedo-polka`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789088-tuxedo-polka
+- **Composer:** Annie E. Hampton
+- **Publisher/Year:** E. Jonassohn, New York; "Copyright 1895 by E. Jonassohn" printed on the cover.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, ends "Fine"). Note: cover also advertises a "Full Orchestra 60¢" edition, but this scan's own music pages are plain 2-staff piano notation.
+- **Scan quality:** Worn/creased cover (torn corners) but legible; music pages clean.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Woman composer, dedicated to "my friends, and members of the Tuxedo Circle, Brooklyn, E.D." Web search found no recordings.
+
+---
+
+## 141. The Coming Woman (New Military Schottische and Caprice) (1895)
+
+- **Archive.org ID:** `hdl-levy-007-021`
+- **URL:** https://archive.org/details/hdl-levy-007-021
+- **Composer:** Monroe H. Rosenfeld
+- **Publisher/Year:** "Copyright 1895. All rights reserved" printed on the cover (small print beside the cover photo).
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, Trio section, Fine).
+- **Scan quality:** Clean. Levy Sheet Music Collection item (not an `loc-*` id). Cover is a political-novelty illustration of President Grover Cleveland holding an infant, captioned with a short verse.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** CAUTION for future transcription: Sheet Music Plus sells a modern reprint/digital edition of this same piece -- confirmed this is a printed-score sales listing (engraving reprint), not an audio/video recording of a performance, so it does not fail the project's "nobody has heard this" criterion, but flagged here so it isn't mistaken for a recording at a glance.
+
+---
+
+## 142. Bloomer Brigade March (or Two Step) (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790299-bloomer-brigade-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790299-bloomer-brigade-march
+- **Composer:** F. A. Sedgwick
+- **Publisher/Year:** Published by F. A. Sedgwick, Hartford, Conn.; "Copyright 1895 by F.A. Sedgwick, 27 Pratt St. Hartford, Conn." printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo ("for Pianoforte" on cover), confirmed p.4 (2-staff).
+- **Scan quality:** Clean. Cover illustration of a "Bloomer Girl" cyclist in period dress.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** 1890s bicycling/"New Woman" fashion theme. Web search found no recordings.
+
+---
+
+## 143. The 999th Artillery March (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788224-the-999th-artillery-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788224-the-999th-artillery-march
+- **Composer:** George Barker
+- **Publisher/Year:** Published by George Barker, Boston; "Copyright 1895 by George Barker" printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, explicitly labeled "PIANO." on the music page (2-staff).
+- **Scan quality:** Clean. Dedicated "To the Battery at Charlestown, Mass."; cover notes it was "Played for the March of the Amazons in 'The Beggar Student' at the Castle Square Theatre, Boston."
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** CAUTION: this title is also catalogued on IMSLP and on musopen.org's George-Barker-of-Boston composer page; musopen's site was Cloudflare-blocked from direct inspection this session, so it could not be confirmed whether that specific page hosts only a sheet-music PDF (the norm for obscure public-domain titles on musopen) or an actual performed/MP3 recording. No recording turned up in general web search or on any other site. Flagging for a quick musopen-specific recheck (via a different network path or a human) before/at transcription time, rather than either promoting or rejecting on incomplete evidence.
+
+---
+
+## 144. America's Beautiful Women Waltz (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789297-america-s-beautiful-women-waltz`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789297-america-s-beautiful-women-waltz
+- **Composer:** Alfred Karger
+- **Publisher/Year:** National Music Co., Chicago; "Copyright 1895 by National Music Co." printed on the cover.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, ends "Fine").
+- **Scan quality:** Clean, ornate Art Nouveau cover lettering with a period studio portrait.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Dedicated "To the Ladies of America." Web search found no recordings.
+
+---
+
+## 145. Enterprise Cadets March (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789593-enterprise-cadets-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789593-enterprise-cadets-march
+- **Composer:** J. C. Macy
+- **Publisher/Year:** Oliver Ditson Company; "Copyright MDCCCXCV by Oliver Ditson Company" (=1895) printed in small italic text on the cover.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.4 (2-staff).
+- **Scan quality:** Clean, engraved-instrument-motif cover (sword, bugle, drum).
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Web search found no recordings.
+
+---
+
+## 146. Arethusa (Two-Step) March (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789603-arethusa-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789603-arethusa-march
+- **Composer:** Frank N. Mandeville
+- **Publisher/Year:** Mandeville Music Publishing Co., Rochester, N.Y.; "Copyright 1895 by Mandeville Music Pub. Co." printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff). Cover separately prices Piano Solo/Orchestra/Military Band editions; this scan's music pages are plain 2-staff piano.
+- **Scan quality:** Clean. "As Played by the Famous Chicago Marine Band." Dedicated "to the Arethusa Society."
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Web search found no recordings (unrelated Irish/English folk tunes called "Arethusa"/"Princess Royal" surfaced but are a different, centuries-older tune family, not this piece).
+
+---
+
+## 147. Boston Press Club March (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789014-boston-press-club-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789014-boston-press-club-march
+- **Composer:** Dave Fitzgibbon
+- **Publisher/Year:** White-Smith Music Pub. Co.; "Copyright 1895 by White-Smith Music Pub. Co." printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, explicitly labeled "PIANO." (2-staff).
+- **Scan quality:** Clean, collage cover made of period Boston newspaper mastheads (Globe, Herald, Journal, Post, etc.).
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** On-brand "print media" novelty cover theme, distinct from the project's usual dance/military themes. Web search found no recordings.
+
+---
+
+## 148. The Meadow Brook Hunt Two Step, Op. 12 (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789498-the-meadow-brook-hunt-two-step-op-12`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789498-the-meadow-brook-hunt-two-step-op-12
+- **Composer:** Helen Frances Lowe
+- **Publisher/Year:** Oliver Ditson Company; "Copyright MDCCCXCV by Oliver Ditson Company" (=1895) printed in small italic text on the cover.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean calligraphic cover.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Woman composer. Web search found no recordings.
+
+---
+
+## 149. The Roof Garden Two-Step (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790021-the-roof-garden-two-step`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790021-the-roof-garden-two-step
+- **Composer:** Charles Quinn
+- **Publisher/Year:** Lyon & Healy, Chicago; "Copyright, MDCCCXCV, by Lyon & Healy" (=1895) printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff).
+- **Scan quality:** Clean. Dedicated "To Geo. A. Fair."
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** CAUTION: an unrelated 20th-century piece called "The Roof Garden" by Deems Taylor (a movement of his "City of Joy" Op. 9) has a real YouTube recording -- confirmed unrelated (different composer, different work, decades later); not a conflict for this 1895 Charles Quinn two-step.
+
+---
+
+## 150. Boston Templar March (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788999-boston-templar-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788999-boston-templar-march
+- **Composer:** Richard Ferber
+- **Publisher/Year:** White-Smith Music Pub. Co.; "Copyright 1895, by White-Smith Music Pub. Co." printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, explicitly labeled "PIANO." (2-staff).
+- **Scan quality:** Clean, elaborate color-printed Knights Templar/Boston Commandery cover.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Masonic/Knights Templar fraternal-order theme (same genre class as #125 The Shriners' March). Web search found no recordings.
+
+---
+
+## 151. The College March (Two Step) (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788921-college-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788921-college-march
+- **Composer:** E. Park Dudley
+- **Publisher/Year:** Published by Thompson Park, New York; "Copyright 1895 by Thompson Park" printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo ("For Piano" on cover), confirmed p.3 (2-staff).
+- **Scan quality:** Clean. Dedicated to Alexander Lambert, Director of the New York College of Music.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Web search found no recordings (an unrelated, differently-titled "College life march" exists in LOC's jukebox collection -- confirmed distinct).
+
+---
+
+## 152. Geneviève Gavotte (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788914-genevie-ve-gavotte`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788914-genevie-ve-gavotte
+- **Composer:** Wm. Dressler
+- **Publisher/Year:** Oliver Ditson Company; "Copyright MDCCCXCV by Oliver Ditson Company" (=1895) printed on the music page.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.2 (2-staff).
+- **Scan quality:** Clean. Affectionately dedicated "to my daughter-in-law, Mrs. Louis R. Dressler."
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Web search found no recordings.
+
+---
+
+## 153. The Ashland Club Two-Step (1895)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788262-the-ashland-club-two-step`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788262-the-ashland-club-two-step
+- **Composer:** Wm. S. Baxter
+- **Publisher/Year:** Raphael Fassett, Madison, Wis.; "Copyright 1895 by Raphael Fassett" printed on the cover.
+- **PD status:** Unambiguous pre-1930.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff, Trio section).
+- **Scan quality:** Clean. Cover photo of the Ashland Club building, Chicago.
+- **Obscurity:** 0 all-time views.
+- **Why interesting:** Web search found no recordings.
+
+---
+
+**What's left for a future continuation of this section:** 1895 is now substantially (but not completely) swept: of its 44 `search_archive_by_year_fielded.py`-filtered hits, 36 have been opened and vision-checked (18 promoted above as #136-153, 1 excluded pre-vision as an obvious vocal-song collection [`hdl-levy-097-274`, "The Bromo-Seltzer Collection of 74 Popular Songs"]); the remaining ~7-8 1895 items (4 more `loc-historic-sheet-mus-*` titles -- "The Ohio Napoleon March," "La Cantinera Polka," "The Minstrel King March," "The Evening Leader March" -- plus most of the `hdl-levy-*` Levy Collection hits, e.g. university/bicycle/railway march titles) are fetched (saved at the time of this pass to `/tmp/sweep2/1895.json` + `/tmp/sweep2/1895_meta.json`, a scratch location that may not persist) but not yet opened. 1896-1928 are fetched (`/tmp/sweep2/<year>.json`, same caveat) but entirely UNOPENED. Re-run `python3 ocr/search_archive_by_year_fielded.py <years> --out <dir>` to regenerate cheaply if the scratch files are gone (~1-2s/year). For efficiency, this pass found it much faster to fetch each candidate's metadata directly (`https://archive.org/metadata/<id>`, giving the exact page-image filenames without guessing) and its view count (`https://be-api.us.archive.org/views/v1/short/<id>`) via plain HTTP/terminal, then `vision_analyze` the cover + p.2/p.3 page images directly by URL (`https://archive.org/download/<id>/<filename>`) -- this is faster than driving a browser to archive.org's details page for every candidate, and is the recommended technique for continuing this sweep. Filtered-pool sizes for the remaining years: 1896:50 (the former plateau's dominant year -- now confirmed as a genuinely large, real 1896 pool, not an artifact), 1897:37, 1898:39, 1899:30, 1900:16, 1901:42, 1902:65, 1903:31, 1904:116, 1905:68, 1906:58, 1907:52, 1908:117, 1909:74, 1910:90, 1911:94, 1912:86, 1913:50, 1914:49, 1915:80, 1916:53, 1917:50, 1918:44, 1919:23, 1920:15, 1921:18, 1922:35, 1923:64, 1924:34, 1925:5, 1926:0, 1927:1, 1928:4.
 
 ---
 
