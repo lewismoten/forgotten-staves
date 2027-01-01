@@ -600,5 +600,20 @@
     "known_issues": "2027-01-01: Audiveris OMR ran cleanly (no blanket per-system warnings) but check_measure_durations.py flags 27 of 93 measures (29%, concentrated in the bass staff) as duration-imbalanced. An Astra (local AI) re-transcription was attempted and rebuilt byte-for-byte identical, but its central claim (a 5-section key-signature modulation) failed a direct scan spot-check -- the scan shows a constant 2-flat (B-flat major) key signature on every system of all 3 pages -- so it was rejected, not merged. Ships as the plain OMR transcription with a correctly scan-verified constant key signature but its 29% duration-imbalance backlog undiagnosed. The printed 1st/2nd-ending repeat is not expanded in the shipped MIDI (plays straight through once).",
     "player_url": "player/over-the-fence-is-out-waltz.html",
     "cover_thumbnail": "interpretations/over-the-fence-is-out-waltz/cover-thumb.jpg"
+  },
+  {
+    "slug": "temple-cup-march",
+    "title": "Temple Cup March",
+    "composer": "M. Johnson",
+    "year": 1896,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress \u2014 Baseball Americana (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-baseball-sheet-mus-2016571610-temple-cup-march",
+    "duration_seconds": 264.0,
+    "description": "A march commemorating the Temple Cup, an 1894-1897 post-season baseball championship series, from LOC's Baseball Americana collection. No existing transcription, recording, or modern edition was found.",
+    "transcription_status": "reviewed",
+    "known_issues": "2027-01-01: Audiveris OMR logged blanket 'no target duration' warnings on 2 of 3 music pages -- escalated immediately to a local AI reviewer (Astra, via codex exec) per this project's standing triage rule. Astra's kit rebuilt byte-for-byte identical in a fresh venv; its central claim (a key-signature change from E-flat to A-flat major at measure 54) was independently confirmed against the real scan (and independently corroborated by Audiveris's own raw per-page output separately flagging the same drift). check_measure_durations.py flags only 3 of 91 measures (3.3%), all documented intentional short/pickup measures before a repeat sign. midi_integrity_check.py: OK.",
+    "player_url": "player/temple-cup-march.html",
+    "cover_thumbnail": "interpretations/temple-cup-march/cover-thumb.jpg"
   }
 ]

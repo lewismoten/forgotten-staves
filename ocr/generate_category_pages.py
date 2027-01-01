@@ -228,6 +228,7 @@ CATEGORIES = {
 # that it did).
 PIECE_CATEGORY = {
     "over-the-fence-is-out-waltz": ("waltz", None),
+    "temple-cup-march": ("march", None),
     "argus-galop": ("galop", None),
     "circus-galop": ("galop", None),
     "climax-galop": ("galop", None),
