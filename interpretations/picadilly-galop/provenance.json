@@ -6,24 +6,28 @@
   "dedication": "To Fred Foster",
   "instrumentation": "piano solo (cover reads 'Arr. by John Braham', p.2 reads 'Arr.: by JOHN BRAHAM')",
   "form": "Introduction (A major, 2/4) - Galop with 1st/2nd-ending repeat - Trio (D major, 2/4) - D.C. (not taken in this transcription, see below) - written-out Coda - Fine. 108 written measures.",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023816665-picadilly-galop",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023816665-picadilly-galop",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
-    "pages_used": ["002.jpg (Introduction + Galop opening)", "003.jpg (Galop continuation + 1st/2nd-ending repeat)", "004.jpg (Trio + D.C. mark + start of written-out Coda)", "005.jpg (Coda continuation + Fine)"],
-    "pages_excluded": ["001.jpg (cover/title page, no music)"],
+    "pages_used": [
+      "002.jpg (Introduction + Galop opening)",
+      "003.jpg (Galop continuation + 1st/2nd-ending repeat)",
+      "004.jpg (Trio + D.C. mark + start of written-out Coda)",
+      "005.jpg (Coda continuation + Fine)"
+    ],
+    "pages_excluded": [
+      "001.jpg (cover/title page, no music)"
+    ],
     "page_scans": "NOT stored in this repo (gitignored per interpretations/*/scans/) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023816665-picadilly-galop/002.jpg",
     "note_on_candidate_pieces_md": "docs/research/candidate-pieces.md row 17 stated 6 pages; the real archive.org item has only 5 files (001-005.jpg, confirmed via the item's /metadata/ listing) -- corrected in that file as part of this pass."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1872,
     "confirmation": "Printed directly below the title-page imprint on 001.jpg: 'Entered according to act of Congress in the year 1872 by White & Goullaud in the office of the Librarian of Congress at Washington.' Archive.org/LOC hosts this collection under its own 'no known copyright restrictions' rights statement.",
     "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1872 publication, 57 years before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data for this item: 0 all-time views (per docs/research/candidate-pieces.md row 17 / search-log.csv).",
@@ -31,7 +35,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -40,7 +43,6 @@
     "output_format": "MusicXML, per-page exports saved at interpretations/picadilly-galop/omr/00{2,3,4,5}.mxl (002 was further split by Audiveris into mvt1/mvt2 at the Introduction/Galop internal break)",
     "result": "UNRELIABLE on 2 of the 4 music pages. Page 002: clean (only a minor 'Staff#3 no recognized header clef' notice). Page 003: Audiveris logged BLANKET 'No target duration for measures, please check time signatures' WARN on EVERY one of its 6 systems (35 measures total). Page 004: clean apart from the same minor clef notice and a non-fatal fermata-export NullPointerException (cosmetic export bug, fermata glyph not attached to a note in the .mxl). Page 005: Audiveris logged the same BLANKET 'No target duration' WARN on EVERY one of its 5 systems (27 measures total) plus explicit 'Time inconsistency' conflicts in measures 18-20."
   },
-
   "escalation": {
     "trigger": "Blanket Audiveris 'No target duration for measures' warnings on every system of 2 of the 4 music pages (003 and 005 -- roughly half the piece by measure count) -- matches this project's documented triage signal for 'escalate, don't patch measure by measure' (docs/pipeline-guide.md section 5).",
     "reviewer": "Local codex exec CLI (model gpt-6.3-astra, 'Astra'), invoked directly with -s workspace-write (per this project's standing practice) so it wrote real local files to interpretations/picadilly-galop/out/ rather than an external chatgpt.com link.",
@@ -55,7 +57,6 @@
       "The zero-note measure 58 flag (Trio system 1, at the printed segno figure) -- Astra's own README treats it as a reading-cue rest, consistent with the surrounding passage, but this was not independently re-cropped and vision-confirmed against the scan."
     ]
   },
-
   "human_review": {
     "reviewer": "This pipeline run, 2027-01-01, relying on one local independent AI review pass (Astra/codex exec) for the actual note-by-note transcription of all 4 pages, per the escalation block above.",
     "key_and_time_signature": "A major (3 sharps) for the Introduction/Galop (mm. 1-20), 4 sharps for the repeated Galop strain (mm. 21-37, momentarily touching E major/B major colour per Astra's chromatic reading), back to 3 sharps for the A-major reprise (mm. 38-53), D major (2 sharps) for the Trio and Coda (mm. 54-108). Time signature 2/4 throughout. Independently vision-confirmed: measure 1's 3-sharp key signature and 2/4 time signature on scans/002.jpg.",
@@ -73,6 +74,19 @@
       "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
       "The D.C. al Coda jump itself was not implemented/expanded -- documented above as an explicit editorial choice, not an oversight.",
       "Full measure-by-measure note-by-note hand verification was not performed beyond the checks described in the escalation block -- see known_uncertain_spots for the specific list of lower-confidence readings carried forward from Astra's own disclosure."
+    ]
+  },
+  "story": {
+    "paragraphs": [
+      "John Joseph Braham (c.1847/48-1919) had a genuinely notable career in 19th-century American musical theater, though his fame came from conducting far more than from his own original compositions. Born in England, he emigrated to America as a child and was already earning his living as a teenage violinist in New York vaudeville and music-hall houses by 1862 (his father was music director for Tony Pastor's Opera House). Braham worked his way up through theater orchestra-pit jobs in New York and Boston, and is historically significant as the conductor who introduced Gilbert & Sullivan to America: he led the first American production of H.M.S. Pinafore (Boston Museum, November 1879, an unauthorized production not sanctioned by Gilbert and Sullivan themselves) and went on to conduct numerous D'Oyly Carte touring companies (Iolanthe, The Mikado, Ruddigore) over the following decade. Later in his career he moved into some of the earliest original film scoring in American history, composing the score for the 1913 film 'Hiawatha: The Indian Passion Play' and, in 1914, for Edward Curtis's landmark ethnographic film 'In the Land of the Head Hunters.'",
+      "'Picadilly Galop' (1872), published in Boston by White & Goullaud with co-listings in New York and Philadelphia, predates all of that Gilbert & Sullivan fame by seven years -- Braham was still in his mid-20s, working as a theater musical director, and apparently also writing light commercial piano pieces for publishers (his earliest known song copyright dates to 1871). No recording, performance, or modern re-engraving of this specific galop was found; it's a minor early commercial piece by a composer whose real historical footnote would be made later, on the podium rather than at the piano."
+    ],
+    "sources": [
+      "Wikipedia: John Joseph Braham Sr. -- full biography, 1879 first American H.M.S. Pinafore production, 1913-14 film scoring, earliest known song copyright (1871)",
+      "Rutgers Curtis film project biography (curtisfilm.rutgers.edu) -- corroborating career summary, In the Land of the Head Hunters commission",
+      "Gilbert & Sullivan Archive 'Who Was Who' entry (gsarchive.net) -- detail on Braham's D'Oyly Carte touring-company conducting engagements (Iolanthe 1882-83, Mikado/Ruddigore tours 1885-87)",
+      "Internet Broadway Database (IBDB) credits for John J. Braham -- later Broadway musical-director credits (1899-1910)",
+      "This piece's own provenance.json obscurity_check for the absence-of-reception finding on this specific 1872 galop"
     ]
   }
 }

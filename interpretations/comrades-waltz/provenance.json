@@ -5,35 +5,37 @@
   "publication_year": 1891,
   "instrumentation": "piano solo",
   "form": "Introduction - Waltz, continuous through-composed waltz (a brief internal key change to 3 flats for mm. 61-76, then back to 2 flats), no internal repeats or D.C.",
-
   "source": {
     "archive_org_identifier": "loc-historic-sheet-mus-2023789690-comrades-waltz",
     "archive_org_url": "https://archive.org/details/loc-historic-sheet-mus-2023789690-comrades-waltz",
     "collection": "Library of Congress historic sheet music collection (mirrored to Internet Archive)",
-    "pages_used": ["musihas-100002434.0002.jpg", "musihas-100002434.0003.jpg", "musihas-100002434.0004.jpg", "musihas-100002434.0005.jpg"],
+    "pages_used": [
+      "musihas-100002434.0002.jpg",
+      "musihas-100002434.0003.jpg",
+      "musihas-100002434.0004.jpg",
+      "musihas-100002434.0005.jpg"
+    ],
     "pages_excluded": [
       "musihas-100002434.0001.jpg -- the 'Instrumental Gems' anthology title/index page (Wm. A. Pond & Co., lists ~40 titles including 'Comrades Waltz...Mc Glennon 4'), not this piece's own music. The real music begins cleanly on page 002 ('COMRADES. WALTZ.')."
     ],
     "page_scans": "NOT stored in this repo (gitignored, ~2MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-historic-sheet-mus-2023789690-comrades-waltz/musihas-100002434.0003.jpg . A local working copy was kept outside git at interpretations/comrades-waltz/scans/ while transcribing."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1891,
     "confirmation": "Printed directly on page 002.jpg: 'Copyright 1891 by Wm. A. Pond & Co.' Also independently confirmed in the 1891 Catalog of Copyright Entries (per candidate-pieces.md row #58). Archive.org/LOC's own rights statement for this collection series: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).'",
     "confidence": "high -- the piece's own printed copyright notice, an independent period catalog entry, and the hosting institution's rights statement all agree on 1891 publication, decades before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data for this item: 0 all-time views before this transcription.",
-      "IMSLP (no page found for 'Comrades Waltz' / Felix McGlennon)",
+      "IMSLP (no page found for the 1891 piano-solo arrangement 'Comrades Waltz' / Felix McGlennon -- but IMSLP DOES have a page for the underlying 1887 vocal song 'Comrades (McGlennon, Felix)')",
       "Mutopia Project (no match)",
-      "General web/YouTube search -- found only catalog/finding-aid records and one MuseScore user-submitted 'piano tutorial' video of the title (a synthesized amateur rendering, not a real performance/recording) -- logged honestly per the same precedent as Fly Away Galop (#38)."
+      "General web/YouTube search -- found only catalog/finding-aid records and one MuseScore user-submitted 'piano tutorial' video of the title (a synthesized amateur rendering, not a real performance/recording) -- logged honestly per the same precedent as Fly Away Galop (#38).",
+      "FOLLOW-UP (2027-01-01, per docs/pipeline-guide.md section 1's flagged open question): searched specifically for the fame of the underlying 1887 vocal song 'Comrades,' separate from this 1891 piano arrangement -- see the full writeup and citations in this file's own `story` field above."
     ],
-    "conclusion": "No evidence of any existing professional recording, modern engraving, or performance of this specific 1891 piano arrangement beyond one amateur synthesized MuseScore video. Negative/absence finding, not a certainty."
+    "conclusion": "RESOLVED: the underlying 1887 vocal song 'Comrades' (Felix McGlennon / George Horncastle) was a genuinely well-known Victorian music-hall hit -- popularized on stage by star singer Tom Costello from 1890 into the 1930s, published in official and pirated editions on both sides of the Atlantic, and collected from traditional singers in England and Canada as late as the 1970s (Roud Folk Song Index RN1494). This specific 1891 Wm. A. Pond & Co. piano-SOLO INSTRUMENTAL arrangement of that song's tune is what is actually obscure here -- no evidence was found that this particular instrumental arrangement was itself ever performed, recorded, or re-engraved. This is the 'well-known song, this arrangement obscure' case the project owner flagged; see `fame_label` on this piece's catalog.json entry and the full story/sources above, not a silent 'undiscovered find' framing."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -44,14 +46,12 @@
     "part_structure": "Each page exported as a single part split into 2 staves (P1-Staff1 = treble, P1-Staff2 = bass), confirmed by clef identity, not assumed from staff ordering. No extra dummy parts.",
     "blanket_low_confidence_warning": "Audiveris logged 'No target duration for measures, please check time signatures' across EVERY system of pages 003, 004, and 005 (the 3 of 4 music pages) in its own per-page log -- only page 002 had no such warnings. Per the project's own triage rule (blanket Audiveris rhythm-confidence failure across nearly every page of a piece is a signal the underlying OMR read is unreliable for the whole piece, not just a backlog of individually patchable measures), this piece was escalated for a full independent review rather than patched measure-by-measure -- see external_review_2027_01_01 below."
   },
-
   "human_review": {
     "reviewer": "this pipeline run",
     "method": "Combined the 4 per-page MusicXML exports with music21 (ocr/combine-musicxml-comrades-waltz.py). Confirmed by direct visual inspection of every page: 3/4 time throughout (no meter change anywhere), and a constant 2-flat (Bb major) key signature on pages 002/003/005, with a genuine printed change to 3 flats (Eb major / Ab added) partway through page 004 (confirmed below). Fixed Audiveris's classic non-recurring multi-voice-id export bug (several measures split into Voice ids like '5','6','7' that don't recur on neighboring measures) with the established 3-step repair: renumber voices sequentially per measure, strip ties (documented, deliberate playback simplification), pad any measure missing a voice id present in an immediate neighbor with an empty placeholder voice.",
     "initial_duration_check": "ocr/check_measure_durations.py on the raw OMR-combined file flagged 48 of 112 measures (43%) as not summing to 3/4 -- a very high fraction, consistent with the blanket Audiveris warnings above. This triggered escalation rather than individual patching (see docs/pipeline-guide.md section 5's triage threshold, 'roughly a quarter or more').",
     "escalation": "Ran a genuine independent second-opinion review using the local codex exec CLI (model gpt-6.3-astra, invoked directly -- not an external paid service; see docs/pipeline-guide.md section 5 and the forgotten-staves-astra-review-merge skill). Gave it the real scan images and the flagged-measure list and asked it to re-read the scans directly, check key signatures, bar counts per system, and tie/slur continuity, and produce a corrected MusicXML + MIDI if possible."
   },
-
   "external_review_2027_01_01": {
     "what_happened": "codex exec (gpt-6.3-astra) independently read all 4 scan pages directly (not via OMR) and cross-checked comrades-waltz-combined.musicxml measure-by-measure against them, focused on the 48 duration-flagged measures but also auditing every measure's ties/slurs and every page's key signature. It delivered its findings as README.md (prose methodology + confidence notes) and changes.csv (one row per changed event group: measure, part, old_value, new_value, reason) plus a corrected comrades-waltz-fixed.musicxml and comrades-waltz-fixed.mid, packaged as a base64-encoded zip with a self-verifying sha256 digest embedded in its own output (the CLI's sandboxed workspace could not write files directly, so it returned the archive inline instead).",
     "verification_before_merge": [
@@ -66,20 +66,17 @@
     "explicitly_not_independently_reverified": "Only the one key-signature claim above (page 004, 3-flat passage) was independently vision-confirmed against the real scan before merging. The reviewer's own README flags several additional specific passages as lower-confidence editorial judgment calls rather than certainties -- notably: the exact key-signature CANCELLATION point back to 2 flats at measure 77 (the reviewer found the printed page itself internally inconsistent there -- system 4 end shows 2 flats + a natural, but system 5's own header re-prints 3 flats -- and made an editorial call to return to 2 flats at m.77, matching the reprise and page 005); the high G5 at measure 61 (compared by the reviewer to analogous measures 65/69, not independently re-derived here); a small grace note at measure 43; lower-chord voicing/spacing at measures 66 and 110 (bass clef changes mid-measure, confirmed present in principle but not independently pixel-verified here); several slur endpoints (34-35, 39-40, 58-60, 74-76); and one faint curve at 90-91 the reviewer deliberately did NOT force to match an analogous passage at 18-19. These are disclosed as the reviewer's own stated uncertainties, not independently re-checked by this project beyond the single spot-check above.",
     "ties_and_slurs": "The reviewer's corrected file carries 10 real sustain ties (the bass Bb3-D4 dyad across mm.35-36 and 59-60; 4 treble + 2 bass voices tying from the dotted half at m.111 into the half at m.112) and 55 slurs (phrase marks spanning the long descending/ascending runs and octave-to-octave leaps the original OMR had completely dropped, plus the two D-to-Bb octave-step slurs at 23-24/47-48/95-96 which the reviewer specifically confirmed join DIFFERENT pitches, i.e. are phrase slurs, not sustain ties)."
   },
-
   "confidence": {
     "structure_and_form": "high -- 112 measures across 19 printed systems, 3/4 time throughout, and the single internal key-signature excursion (2 flats -> 3 flats for mm.61-76 -> back to 2 flats) were all confirmed directly against the scans, including an independent vision spot-check of the exact 3-flat passage by this project (not just taken from the reviewer's claim).",
     "duration_and_rhythm": "high -- 0 of 112 measures flagged by two independently-implemented duration checkers (check_measure_durations.py and timing_check.py) after the review, versus 48/112 (43%) before. The reviewer's own README explains, measure-by-measure, exactly what printed rhythm resolves each of the 48 original mismatches (triplets, grace notes, beamed runs split across barlines, etc.) rather than just forcing the totals to balance.",
     "pitches": "medium-high overall, lower for the specific passages the reviewer itself flagged as editorial judgment calls (see external_review_2027_01_01.explicitly_not_independently_reverified above) -- those passages were not independently re-verified against the scan by this project beyond the single key-signature spot-check.",
     "overall": "A genuine, two-stage reviewed transcription: an initial Audiveris OMR pass that honestly flagged itself as unreliable (blanket low-confidence warnings, 43% duration-check failure), followed by a full independent re-reading of the actual scans by a second AI reviewer whose single highest-value claim was independently spot-checked against the primary source before merging. Not a claim of note-perfect accuracy -- several specific passages remain open editorial questions, explicitly disclosed above rather than hidden."
   },
-
   "not_done": [
     "No repeat expansion needed or performed -- direct visual inspection of all 4 pages found no repeat barlines, D.C./D.S., or Fine markings anywhere in this piece; it is a single continuous pass, confirmed structurally by the 0-repeat-barline count in the final MusicXML.",
     "Several specific pitch/slur-endpoint passages remain editorial judgment calls per the reviewer's own disclosed uncertainty (see external_review_2027_01_01 above) -- not independently re-verified against the scan by this project beyond the one key-signature spot-check.",
     "No cross-check against a second OMR tool (e.g. homr) was performed for this piece -- the independent human/AI visual re-reading served as the cross-check instead."
   ],
-
   "files": {
     "comrades-waltz.mid": "Combined, reviewed MIDI export (type 1, 3 tracks, 480 ticks/quarter, ~140 seconds at quarter=144bpm -- 144bpm is not printed on the scan, which only says 'Tempo di Valse'; chosen as a reasonable period waltz tempo, not a measured/sourced value). First note-on in both parts verified at tick 0 (no spurious lead-in) by direct raw-byte parsing with mido.",
     "comrades-waltz-combined.musicxml": "The single continuous MusicXML document for the whole piece (112 measures, 2 parts: treble/bass), delivered by the external review (codex exec / gpt-6.3-astra), verified and adopted per external_review_2027_01_01 above. Supersedes the original Audiveris-OMR-derived output.",
@@ -89,6 +86,21 @@
     "duration-check.json": "Output of ocr/check_measure_durations.py against the shipped (post-review) file -- 0 of 112 measures flagged.",
     "notes.md": "Prose version of this provenance record plus anything else about the piece."
   },
-
-  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (Felix McGlennon / L. Raymond, 1891) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, the editorial corrections documented above) are original work by this project, released MIT."
+  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (Felix McGlennon / L. Raymond, 1891) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, the editorial corrections documented above) are original work by this project, released MIT.",
+  "story": {
+    "paragraphs": [
+      "Felix McGlennon (1856-1943) was born in Glasgow, the son of an Irish shoemaker, and started out running a penny-songbook printing business in Manchester before emigrating to the United States in the mid-1880s to write vaudeville songs. He was not a trained musician -- according to the writer Richard Baker he would \"pick out his melodies on a toy piano\" -- and was cheerfully cynical about his trade: \"Assume, if you like, that what I write is rubbish. My reply is it is exactly the sort of rubbish I am encouraged by the public to write.\" He wrote hundreds of songs across his career (comic, sentimental, and patriotic), returned to Britain, and in 1909 set up his own London publishing company for his songs and postcards.",
+      "\"Comrades\" (1887), words and music credited to McGlennon with George Horncastle, was a genuine Victorian music-hall hit -- not an obscure song. It was popularized on the British stage by star comic singer Tom Costello starting in 1890 (he reportedly heard it first in America and kept performing it into the 1930s), was published in official and pirated editions on both sides of the Atlantic, and survived long enough in oral tradition to be collected from traditional singers in England, Canada, and Newfoundland as late as the 1950s-70s (Roud Folk Song Index RN1494). Derek B. Scott's scholarship on Victorian music hall singles it out as one of the best-known songs of its type (a soldier's-loyalty ballad), with a musical arrangement attributed to E. Jonghmans.",
+      "What this project actually transcribed is a different thing: a piano-solo instrumental waltz arrangement of the song's tune, credited to 'Felix McGlennon (arr. L. Raymond)' and published in 1891 by Wm. A. Pond & Co. as part of their 'Instrumental Gems' series -- a publisher's repackaging of a hit song's melody as parlor-piano sheet music, a common commercial practice of the era. No evidence was found that this specific instrumental arrangement was ever itself performed, recorded, or re-engraved; it rides on the fame of the vocal original rather than carrying fame of its own. This is the 'well-known song, obscure arrangement' case the project owner flagged -- see the updated obscurity_check and the fame_label on this piece's catalog entry."
+    ],
+    "sources": [
+      "Wikipedia: Felix McGlennon (birth/death dates, biography, list of hit songs including 'Comrades', 1887, with George Horncastle)",
+      "folksongandmusichall.com/index.php/comrades -- first publication year, Roud Index RN1494, list of Tom Costello's music-hall performances and 20th-century folk-tradition collections (Nova Scotia 1952, Suffolk 1969, Yorkshire 1972, Newfoundland 1978)",
+      "folksongandmusichall.com/index.php/felix-mcglennon -- biography, the 'toy piano' quote, his self-description of his songwriting",
+      "victorianweb.org/mt/musichall/5.html -- Derek B. Scott's scholarly commentary on 'Comrades' as a well-known Victorian music-hall loyalty song, with the E. Jonghmans arrangement attribution",
+      "V&A Explore the Collections (collections.vam.ac.uk/item/O1295002) -- period sheet music for the vocal 'Comrades', sung by Tom Costello, published by Francis, Day & Hunter",
+      "IMSLP: Comrades (McGlennon, Felix) -- catalogs the 1887 vocal song, B-flat major, librettist George Horncastle",
+      "This project's own provenance.json (source/public_domain_basis blocks) for the 1891 Wm. A. Pond & Co. piano-solo arrangement's own publication facts"
+    ]
+  }
 }

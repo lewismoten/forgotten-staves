@@ -68,6 +68,13 @@
   .duration-mismatch-highlight { fill: #ffd9d9; fill-opacity: 0.55; stroke: #c0392b; stroke-width: 1; stroke-opacity: 0.4; }
   #duration-legend { margin-top: 1.5rem; font-size: 0.85rem; color: #444; border-top: 1px solid #ddd; padding-top: 0.8rem; }
   #duration-legend .swatch { display: inline-block; width: 1.1em; height: 1.1em; vertical-align: middle; margin-right: 0.4em; background: #ffd9d9; border: 1px solid #c0392b; border-radius: 2px; }
+  .fame-badge { display: inline-block; margin-top: 0.3rem; font-size: 0.78rem; font-weight: bold; color: #5a4a20; background: #fff0c2; border: 1px solid #d9b34b; border-radius: 10px; padding: 0.15rem 0.6rem; }
+  #story { margin-top: 1.5rem; background: #f3f0e6; border: 1px solid #d8d0b8; border-radius: 6px; padding: 0.9rem 1.1rem; font-size: 0.92rem; color: #2a2a2a; }
+  #story h2 { font-size: 1.05rem; margin: 0 0 0.5rem; color: #5a3b2e; }
+  #story p { margin: 0.6rem 0; }
+  #story .story-sources { margin-top: 0.8rem; font-size: 0.8rem; color: #555; }
+  #story .story-sources summary { cursor: pointer; font-weight: bold; }
+  #story .story-sources ul { margin: 0.4rem 0 0; padding-left: 1.2rem; }
 </style>
 </head>
 <body data-piece="bijou-waltz-quadrille">
@@ -84,8 +91,11 @@
     <div class="title-text">
       <h1 id="title">Loading…</h1>
       <p class="subtitle" id="subtitle"></p>
+      <span class="fame-badge" id="fame-badge" hidden></span>
     </div>
   </div>
+
+  <div id="story" hidden></div>
 
   <div class="disclaimer">
     <strong>Automated transcription — known to have errors.</strong> This was read by OMR software from

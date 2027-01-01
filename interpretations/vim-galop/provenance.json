@@ -5,25 +5,27 @@
   "publication_year": 1881,
   "instrumentation": "piano solo",
   "form": "Introduction - Galop (with an internal simple repeat, first/second endings) - Legato/contrasting section - closing section; the supplied scan ends at an ordinary barline with an unresolved forward repeat.",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023840097-vim-galop",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023840097-vim-galop",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
-    "pages_used": ["002.jpg", "003.jpg", "004.jpg", "005.jpg"],
+    "pages_used": [
+      "002.jpg",
+      "003.jpg",
+      "004.jpg",
+      "005.jpg"
+    ],
     "pages_excluded": [
       "001.jpg -- ornate title page (large ornamental 'VIM' lettering, publisher imprint), no music."
     ],
     "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023840097-vim-galop/003.jpg"
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1881,
     "confirmation": "Printed directly on page 002.jpg (p.3 of the score): 'Copyright 1881 by White, Smith & Co.' Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions.'",
     "confidence": "high"
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data: 0 all-time views for this scan before this transcription.",
@@ -31,7 +33,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -40,7 +41,6 @@
     "output_format": "MusicXML (.mxl)",
     "blanket_low_confidence": "Audiveris's raw OMR read was unusable for 3 of the 4 music pages: page 003 logged 'No target duration for measures, please check time signatures' on EVERY system (systems 1-5, local measures 1-27) plus two staves with 'no recognized header clef'; page 004 CRASHED during its own GRID step (ConcurrentModificationException in GridBuilder) and produced ZERO MusicXML output; page 005 logged the identical blanket 'No target duration' warning on every one of its 5 systems (local measures 1-33). Only page 002 produced a usable export, and even that logged 'Time inconsistency' on 2 measures. This matches this project's own documented triage signal for an unreliable whole-piece OMR read (docs/pipeline-guide.md section 5) -- escalation to an independent AI re-transcription was made immediately, without attempting to patch the raw Audiveris output."
   },
-
   "external_review_2027_01_01": {
     "requested": "Full independent manual re-transcription from the real scans via local Astra (codex exec, model gpt-6.3-astra, -s workspace-write), made immediately rather than attempting to patch Audiveris's largely-unusable raw OMR output (see omr.blanket_low_confidence above) -- page 004 produced no OMR output at all.",
     "delivered": "A complete, well-documented, rebuildable kit (run.py + score.txt + requirements.txt + README.md + provenance.json + SHA256SUMS) covering all 144 written measures (numbered 0-143) across the 20 printed systems on the 4 scanned pages, plus a written MIDI (vim-galop.mid, every bar once including both endings in succession) and a repeat-expanded MIDI (vim-galop-repeats-expanded.mid).",
@@ -55,7 +55,6 @@
     "outcome": "ACCEPTED. All verification steps passed: reproducible rebuild, scan-confirmed key signatures, scan-confirmed repeat-ending location, and every automated-check flag traced to an explained, intentional feature of the printed score rather than an unresolved defect.",
     "lesson_for_this_project": "Audiveris can fail so completely on one page (here, page 004: a hard crash producing zero output) that there's no 'raw OMR output' left to even evaluate for blanket-low-confidence -- when even ONE music page produces zero usable export, that alone is sufficient grounds to escalate the whole piece immediately, without first trying to combine whatever partial pages DID export."
   },
-
   "human_review": {
     "reviewer": "this pipeline run",
     "method": "Audiveris OMR was attempted first but unusable (see omr.blanket_low_confidence); escalated immediately to a full independent manual re-transcription (local Astra/codex exec) rather than attempting to patch partial/blanket-failed OMR output. Verified the delivered kit per docs/pipeline-guide.md section 5: fresh-venv rebuild with sha256 match, scan spot-check of the key-signature scheme and the first/second-ending repeat location, and this project's own check_measure_durations.py/timing_check.py/score_check.py/zero_note_scan.py run against the final combined MusicXML with every flag traced to an explained feature.",
@@ -73,6 +72,19 @@
       "No second independent OMR/AI pass was run for cross-checking beyond the single Astra re-transcription (Audiveris's own output was not usable as a second opinion for 3 of 4 pages).",
       "ocr/count.py's geometric bar-counting could not run on these scans (see external_review_2027_01_01.verification above) -- system/measure boundaries were not independently recounted pixel-by-pixel.",
       "Not every individual note was independently re-verified by this reviewer against the scan beyond the key-signature and repeat-ending spot-checks described above -- the remainder relies on Astra's own documented editorial judgment calls, carried forward honestly in known_uncertain_spots."
+    ]
+  },
+  "story": {
+    "paragraphs": [
+      "William F. Sudds (1843-1920) was a locally famous, nationally modest composer: born in London, he moved at age seven with his family to a farm in Gouverneur, in far-upstate New York, where he taught himself violin, cello, guitar, and cornet (walking three miles after farm chores each day just to use a neighbor's piano). He enlisted in the Civil War with the 11th New York Cavalry, serving as a cornet player and eventually bandmaster, and took his first real piano lessons from a teacher in New Orleans late in the war. Afterward he trained formally at the Boston Conservatory of Music, then returned to Gouverneur for the rest of his life, running a music store (selling mostly parlor/reed organs), teaching generations of local students, and directing the town's Choral Union. He published more than 200 pieces -- band works, piano pieces, church music, songs, and especially instruction books for the reed organ -- and was well-enough known nationally in his day that a riddle in Youth's Companion magazine asked, 'What composer is found in every washtub?' (answer: Sudds, i.e. 'suds').",
+      "'Vim Galop,' Op. 75 (1881), published by White, Smith & Co. of Boston, is one of many such functional pieces from Sudds's large catalog. No recording, performance, or modern re-engraving of this specific galop was found, though Sudds himself retains a small sliver of modern recognition among reed-organ-revival hobbyists and has several other works hosted on IMSLP -- 'Vim Galop' itself was not among them. This is a clean case of a real, documented, locally celebrated composer whose specific piece here has left no further trace."
+    ],
+    "sources": [
+      "CPDL (Choral Public Domain Library) biographical note on William F. Sudds -- full biography, Civil War service, Boston Conservatory training, the Youth's Companion riddle",
+      "Gouverneur Museum (gouverneurmuseum.com/parlor-organ) -- local-history account of Sudds's music store, Civil War cornet service, first composition ('Soldiers' Funeral March,' 1864)",
+      "St. Lawrence University Library collection note on the Sudds family photographs -- corroborating biographical dates and career summary",
+      "Daily Gazette (Schenectady-area) article on a Gouverneur community concert honoring Sudds -- local-history detail on his store's location and reputation",
+      "This piece's own provenance.json obscurity_check for the absence-of-reception finding on this specific 1881 galop"
     ]
   }
 }

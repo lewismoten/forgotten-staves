@@ -6,28 +6,28 @@
   "dedication": "None printed on this piece specifically (the bundled publication's title page is dedicated 'To C. Edward Troemner Esq.')",
   "instrumentation": "piano (the printed edition also includes a separate optional violin/flute part for 'Small Orchestra' accompaniment -- see bundling note below; only the piano part is transcribed here)",
   "form": "Moderato (2/4, G major) - A - A (repeat) - B - B (repeat) - Fine - Trio - D.C.",
-
   "bundling_note": {
     "what": "This archive.org scan (loc-american-sheet-mus-2023850520-key-west-march-and-madge-s-polka) is a single 4-page item containing TWO separate, complete, independent compositions by Sep. Winner: 'Key West March' (page 002, piano; page 003 top half, violin) and 'Madge's Polka' (page 004, piano; page 003 bottom half, violin). Each has its own title, its own printed 'Copyright 1883, by Sep. Winner & Son' notice, its own key (C major march vs G major polka), its own meter (4/4 vs 2/4), and its own complete D.C. form -- they are not movements of one work, just two short pieces printed back-to-back in the same publication (a common period practice for brief pieces).",
     "decision": "Shipped as TWO SEPARATE catalog entries (key-west-march and madges-polka), not one combined entry.",
     "reasoning": "Forgotten Staves' catalog is organized by musical work, not by physical publication/scan. Each piece here is a musically complete, independently titled, independently copyrighted composition that a listener would reasonably want to find, play, or skip on its own -- forcing them into one bundled entry would misrepresent two distinct pieces as a single multi-movement work (which they are not; there's no shared key, tempo, or thematic material between them) and would make 'Madge's Polka' impossible to find by its own title in the catalog/search. Both entries cross-reference each other and the shared archive.org source/cover page in this field and in notes.md."
   },
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023850520-key-west-march-and-madge-s-polka",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023850520-key-west-march-and-madge-s-polka",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
-    "pages_used": ["001.jpg (shared cover, 'First Class Duets' collection title page -- not specific to this piece)", "003.jpg (violin/flute accompaniment part for both pieces -- not transcribed, see instrumentation note)", "004.jpg (Madge's Polka, piano part, complete)"],
+    "pages_used": [
+      "001.jpg (shared cover, 'First Class Duets' collection title page -- not specific to this piece)",
+      "003.jpg (violin/flute accompaniment part for both pieces -- not transcribed, see instrumentation note)",
+      "004.jpg (Madge's Polka, piano part, complete)"
+    ],
     "page_scans": "NOT stored in this repo (gitignored per interpretations/*/scans/) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023850520-key-west-march-and-madge-s-polka/004.jpg"
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1883,
     "confirmation": "Printed copyright notice directly on page 004.jpg: 'Copyright 1883, by Sep.Winner & Son.' Also a printed engraver's date code '12.18.83' at the foot of the page. Archive.org / LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).'",
     "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1883 publication, decades before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "IMSLP (no page found for 'Madge's Polka' Sep. Winner)",
@@ -36,7 +36,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance. Sep. Winner (best known as the pseudonymous author of 'Listen to the Mocking Bird') published this polka as a minor, short occasional piece; this appears unplayed since 1883. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -45,7 +44,6 @@
     "output_format": "MusicXML (.mxl), single movement, no section split.",
     "outcome": "DISCARDED -- not shipped. Unlike Key West March, Audiveris did NOT log blanket 'No target duration' MeasureFixer warnings on this page, but this project's own ocr/check_measure_durations.py independently flagged 26 of 40 measures (65%) as not summing to the printed 2/4 time signature -- a dense, syncopated polka whose rhythm Audiveris's engine was clearly mis-reading throughout, not just in a handful of spots. Per this project's own triage rule (roughly a quarter or more of measures flagged = re-transcribe, don't patch), escalated immediately to independent manual re-transcription. The raw, discarded Audiveris export is kept in omr/ for transparency."
   },
-
   "escalation": {
     "reviewer": "Astra (local codex exec CLI, model gpt-6.3-astra), per this project's standing escalation practice",
     "method": "Full manual visual reading of the scan (004.jpg), NOT OMR -- delivered as a rebuildable kit (run.py + requirements.txt + changes.csv + README.md), per external-review/astra-review-README.md.",
@@ -56,7 +54,6 @@
     ],
     "not_independently_reproduced": "Full measure-by-measure, note-by-note hand verification of all 40 measures beyond measure 1 and the structural/duration checks above. Astra's own changes.csv documents its full measure-by-measure comparison against the discarded Audiveris read; that comparison was read and is carried forward honestly but not independently re-derived from the scan for every measure."
   },
-
   "human_review": {
     "reviewer": "This pipeline run, 2027-01-01",
     "known_uncertain_spots": {
@@ -64,9 +61,20 @@
       "playback_tempo": "108 BPM for the Moderato marking is Astra's own editorial choice (no metronome number is printed on the scan) -- reasonable for the genre but not a printed certainty."
     }
   },
-
   "bundled_sibling_piece": {
     "slug": "key-west-march",
     "note": "See bundling_note above. Key West March was transcribed in the same pipeline pass from the same archive.org scan (page 002) and also required Astra escalation (blanket Audiveris 'No target duration' warnings across every system)."
+  },
+  "story": {
+    "paragraphs": [
+      "This piece shares its composer and origin with this project's 'Key West March' (see that piece's story for Septimus Winner's full biography: Philadelphia's prolific 'Alice Hawthorne,' composer of 'Listen to the Mockingbird,' inducted into the Songwriters Hall of Fame in 1970).",
+      "'Madge's Polka' (1883 here) is movement 7 of Winner's own 'The Pet Set of Easy Airs' (Sep. Winner & Son, Philadelphia, 1880-84, dedicated to a Miss Susie Bellows) -- a set of eight short, easy pedagogical pieces for piano or reed organ aimed at young students, alongside 'My Doll's Waltz,' 'Key West March,' 'Baby's Dance,' and others. As with Key West March, a scan of the full collection (including this polka) is hosted on IMSLP, which corrects this piece's original obscurity_check ('no IMSLP page found for Madge's Polka'). MuseScore also hosts at least one user-submitted modern arrangement/performance of the piece under the 'Sep.Winner' artist tag, which is worth disclosing honestly even though it is a fan-made rendering, not a professional recording or scholarly edition. None of this changes the basic picture: the composer is a major, well-documented figure, but this specific easy-teaching polka itself has no known performance or recording history beyond that one amateur modern arrangement."
+    ],
+    "sources": [
+      "IMSLP: The Pet Set of Easy Airs (Winner, Septimus) -- confirms 'Madge's Polka' as movement 7 of this 8-piece 1880-84 collection, with a scanned PDF hosted on IMSLP",
+      "musescore.com/song/madges_polka-2774294 -- a user-submitted modern MuseScore arrangement/recording of 'Madge's Polka' credited to 'Sep.Winner,' confirming this exact title survives in at least one amateur modern rendering",
+      "Wikipedia: Septimus Winner (see Key West March's story/sources for the full composer biography)",
+      "This piece's own provenance.json obscurity_check (corrected here for the same reason as Key West March: the piece appears within a larger IMSLP-hosted collection rather than under its own standalone page, which an earlier search missed)"
+    ]
   }
 }

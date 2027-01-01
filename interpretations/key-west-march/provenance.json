@@ -6,28 +6,28 @@
   "dedication": "None printed on this piece specifically (the bundled publication's title page is dedicated 'To C. Edward Troemner Esq.')",
   "instrumentation": "piano (the printed edition also includes a separate optional violin/flute part for 'Small Orchestra' accompaniment -- see bundling note below; only the piano part is transcribed here)",
   "form": "Marziale (common time, C major) - A - A (repeat) - B - B (repeat) - Fine - Trio - D.C.",
-
   "bundling_note": {
     "what": "This archive.org scan (loc-american-sheet-mus-2023850520-key-west-march-and-madge-s-polka) is a single 4-page item containing TWO separate, complete, independent compositions by Sep. Winner: 'Key West March' (page 002, piano; page 003 top half, violin) and 'Madge's Polka' (page 004, piano; page 003 bottom half, violin). Each has its own title, its own printed 'Copyright 1883, by Sep. Winner & Son' notice, its own key (C major march vs G major polka), its own meter (4/4 vs 2/4), and its own complete D.C. form -- they are not movements of one work, just two short pieces printed back-to-back in the same publication (a common period practice for brief pieces).",
     "decision": "Shipped as TWO SEPARATE catalog entries (key-west-march and madges-polka), not one combined entry.",
     "reasoning": "Forgotten Staves' catalog is organized by musical work, not by physical publication/scan. Each piece here is a musically complete, independently titled, independently copyrighted composition that a listener would reasonably want to find, play, or skip on its own -- forcing them into one bundled entry would misrepresent two distinct pieces as a single multi-movement work (which they are not; there's no shared key, tempo, or thematic material between them) and would make 'Madge's Polka' impossible to find by its own title in the catalog/search. Both entries cross-reference each other and the shared archive.org source/cover page in this field and in notes.md."
   },
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023850520-key-west-march-and-madge-s-polka",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023850520-key-west-march-and-madge-s-polka",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
-    "pages_used": ["001.jpg (shared cover, 'First Class Duets' collection title page -- not specific to this piece)", "002.jpg (Key West March, piano part, complete)", "003.jpg (violin/flute accompaniment part for both pieces -- not transcribed, see instrumentation note)"],
+    "pages_used": [
+      "001.jpg (shared cover, 'First Class Duets' collection title page -- not specific to this piece)",
+      "002.jpg (Key West March, piano part, complete)",
+      "003.jpg (violin/flute accompaniment part for both pieces -- not transcribed, see instrumentation note)"
+    ],
     "page_scans": "NOT stored in this repo (gitignored per interpretations/*/scans/) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023850520-key-west-march-and-madge-s-polka/002.jpg"
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1883,
     "confirmation": "Printed copyright notice directly on page 002.jpg: 'Copyright 1883, by Sep.Winner & Son.' Also a printed engraver's date code '12.18.83' at the foot of the page. Archive.org / LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).'",
     "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1883 publication, decades before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "IMSLP (no page found for 'Key West March' Sep. Winner)",
@@ -36,7 +36,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance. Sep. Winner (best known as the pseudonymous author of 'Listen to the Mocking Bird') published this march as a minor, short occasional piece; this appears unplayed since 1883. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -45,7 +44,6 @@
     "output_format": "MusicXML (.mxl), Audiveris split the single page into two movements (002.mvt1.mxl = intro through Fine, 002.mvt2.mxl = Trio through D.C.) at the internal Trio section break.",
     "outcome": "DISCARDED -- not shipped. Audiveris logged BLANKET 'No target duration for measures, please check time signatures' warnings across EVERY system on this page (System#1 measures 1-6, System#2 measures 7-12, System#3 measures 13-19), plus numerous rhythm-reconstruction conflicts ('Voice too long', 'no correct rhythm') in measures 4, 7, 8, 9, 12, 13, 14, 16. Per this project's own triage rule, a blanket per-system failure (not a handful of isolated measures) means the underlying OMR read is unreliable for the whole piece -- escalated immediately to independent manual re-transcription rather than patched measure-by-measure. The raw, discarded Audiveris export is kept in omr/ for transparency."
   },
-
   "escalation": {
     "reviewer": "Astra (local codex exec CLI, model gpt-6.3-astra), per this project's standing escalation practice for blanket Audiveris failures",
     "method": "Full manual visual reading of the scan (002.jpg), NOT OMR -- delivered as a rebuildable kit (run.py + requirements.txt + changes.csv + README.md), per external-review/astra-review-README.md.",
@@ -56,7 +54,6 @@
     ],
     "not_independently_reproduced": "Full measure-by-measure, note-by-note hand verification of all 35 measures beyond measure 1 and the structural/duration checks above -- a dense 1883 engraving, and the review time available for this pass did not cover an exhaustive note-by-note re-read. Astra's own changes.csv documents its full measure-by-measure comparison against the discarded Audiveris read; that comparison was read and is carried forward honestly but not independently re-derived from the scan for every measure."
   },
-
   "human_review": {
     "reviewer": "This pipeline run, 2027-01-01",
     "known_uncertain_spots": {
@@ -64,9 +61,22 @@
       "short_measures_1_9_10_18_19_35": "All 6 fail the duration-balance check but are intentional pickup/short-close pairs at section boundaries (opening pickup, Fine close + Trio pickup, final D.C. close) per Astra's own analysis -- documented here rather than silently left unexplained. Not independently re-confirmed against the scan measure-by-measure beyond the structural spot-check above."
     }
   },
-
   "bundled_sibling_piece": {
     "slug": "madges-polka",
     "note": "See bundling_note above. Madge's Polka was transcribed in the same pipeline pass from the same archive.org scan (page 004) and also required Astra escalation (its OMR duration-check flagged 26/40 measures, 65%)."
+  },
+  "story": {
+    "paragraphs": [
+      "Sep. Winner is the trade name of Septimus Winner (1827-1905), one of 19th-century Philadelphia's most successful and prolific popular songwriters -- a genuinely well-documented figure, not an obscure one. He was the seventh child of a Philadelphia violin-maker, largely self-taught on violin, guitar, and banjo, and opened his own music-publishing business with his brother Joseph at age twenty. Winner wrote under several pseudonyms, most famously 'Alice Hawthorne' (his mother's maiden name, a relative of novelist Nathaniel Hawthorne), and under that name published 'Listen to the Mockingbird' (1855) -- a tune he adapted from the whistling of a Philadelphia street performer named Richard Milburn, which went on to sell an estimated 15-20 million copies of sheet music, reputedly after Winner sold its rights for just five dollars. He also wrote 'Oh Where, Oh Where Has My Little Dog Gone' and a once-popular, politically controversial Civil War song supporting General McClellan. Winner was inducted into the Songwriters Hall of Fame in 1970 and, over his career, produced more than 200 instruction manuals and roughly 2,000 arrangements across 23 instruments.",
+      "This particular 'Key West March' (1883) is a very minor entry in that enormous output: it is one of eight short pedagogical pieces in Winner's own collection 'The Pet Set of Easy Airs' (published by Sep. Winner & Son, Philadelphia, 1880-84, dedicated to a Miss Susie Bellows), alongside titles like 'My Doll's Waltz,' 'Baby's Dance,' and 'Madge's Polka' -- this project's own other Winner piece (see that piece's story). A scan of the full 'Pet Set' collection, including this march, is hosted on IMSLP -- a correction to this piece's original obscurity_check, which had reported no IMSLP page found; that search evidently missed the collection's own catalog page. This doesn't make the specific scanned Library of Congress copyright-deposit edition transcribed here identical to the IMSLP copy (different printings/plates of the same piece are common for this era), but it means the underlying composition itself has at least one other publicly accessible scan and is attributable with confidence to a well-documented major composer, even though no recording or modern performance of this specific easy teaching march was found."
+    ],
+    "sources": [
+      "Wikipedia: Septimus Winner -- biography, pseudonyms, 'Listen to the Mockingbird' origin story and sales figures, publishing partnership with brother Joseph",
+      "Historical Society of Pennsylvania finding aid (hsp.org/collections/manuscripts/w/Winner1536.html) -- Winner's diaries, music-theory study under Leopold Meignen, publication catalogs",
+      "pdmusic.org/septimus-winner -- 'Give Us Back Our Old Commander' Civil War song controversy, Songwriters Hall of Fame induction (1970)",
+      "IMSLP: The Pet Set of Easy Airs (Winner, Septimus) -- confirms 'Key West March' as movement 4 of this 8-piece 1880-84 collection, with a scanned PDF hosted on IMSLP",
+      "Library of Congress catalog record for 'Key west march,' Philadelphia: Winner, Sep., 1884 (lccn 2023851973) -- a separate LOC-catalogued copy",
+      "This piece's own provenance.json obscurity_check (corrected here: the original 'no IMSLP page found' claim did not account for the piece appearing as a movement within a larger IMSLP-hosted collection, not under its own standalone page)"
+    ]
   }
 }

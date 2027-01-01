@@ -5,26 +5,27 @@
   "publication_year": 1882,
   "instrumentation": "piano solo",
   "form": "Introduction/opening section (measures 1-8, F major) - repeated section A (measures 9-24, F major) - repeated section B (measures 25-40, F major) - closing section (measures 41-80, B-flat major)",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023845399-off-for-school-galop",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023845399-off-for-school-galop",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive by the Hessel Digital Library)",
-    "pages_used": ["002.jpg (printed page 3)", "003.jpg (printed page 4)", "004.jpg (printed page 5)"],
+    "pages_used": [
+      "002.jpg (printed page 3)",
+      "003.jpg (printed page 4)",
+      "004.jpg (printed page 5)"
+    ],
     "pages_excluded": [
       "001.jpg -- ornate title/cover page (\"'Off for School' Galop, for the Piano, by Thos. P. Westendorf\"), no music.",
       "005.jpg -- NOT part of this piece: a full-page advertisement for \"National School for the Piano-Forte\" by W. F. Sudds, printed on the back of this scanned copy. Confirmed by direct visual inspection."
     ],
     "page_scans": "NOT stored in this repo (gitignored, 1.5-2MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023845399-off-for-school-galop/003.jpg . A local working copy is kept outside git at interpretations/off-for-school-galop/scans/ for anyone re-running/re-reviewing the OMR."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1882,
     "confirmation": "Printed directly on the cover scan (001.jpg): a Library of Congress copyright-deposit stamp dated 'OCT 30 1882' and 'Copyright 1882 by W. F. Shaw' printed at the foot of the cover. Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).'",
     "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1882 publication, decades before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data: 0 all-time views recorded for this scan before this transcription (per docs/research/candidate-pieces.md entry #25).",
@@ -33,7 +34,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. Composer Thos. P. Westendorf is well known for the enduring parlor song \"I'll Take You Home Again, Kathleen\" (1875) -- this is another 'well-known songwriter, unknown instrumental piece' case. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -42,7 +42,6 @@
     "output_format": "MusicXML (.mxl), one file per page, 2 parts each (P1-Staff1=treble, P1-Staff2=bass), no dummy Voice-id parts",
     "blanket_low_confidence": "Audiveris logged 'MeasureFixer | SystemN No target duration for measures local IDs [...], please check time signatures' for EVERY system of pages 003 and 004 (11 of the piece's 15 total systems), plus multiple explicit 'Time inconsistency' and 'No timeOffset' warnings on all three pages. A naive music21 combine of the raw OMR output had 34 of 80 measures (42.5%) failing the project's duration-balance check and 6 zero-note dropout measures -- well above this project's ~25% escalation threshold, matching the documented 'blanket failure -> re-transcribe the whole piece' triage signal (docs/pipeline-guide.md section 5)."
   },
-
   "external_review_2027_01_01": {
     "requested": "Full independent manual re-transcription from the real scans via local Astra (codex exec, model gpt-6.3-astra, -s workspace-write), per the project's standing escalation policy.",
     "operational_note": "The first codex exec invocation for this piece was corrupted by a shared-scratch-file race: the prompt file (initially placed at /tmp/astra_prompt.txt, the default Hermes scratch dir) was overwritten by a DIFFERENT concurrent agent's prompt (for an unrelated piece, 'Winchester Storm March Galop') before codex read stdin, so that run transcribed the wrong piece's narrative (though it did read this piece's real scan image files, since codex's cwd was this directory). That run's output (out/ director, Winchester-named) was discarded entirely -- NOT merged or referenced anywhere in this piece's shipped files. The prompt was rewritten to a private, uniquely-named file inside the piece's own worktree directory (not the shared scratch dir) and re-run; that second run is the one documented below.",
@@ -55,7 +54,6 @@
     "outcome": "ACCEPTED and merged as the shipped transcription, replacing the raw Audiveris combine. This is the piece's current, shipped off-for-school-galop-combined.musicxml and off-for-school-galop.mid.",
     "kept_for_reference": "interpretations/off-for-school-galop/external-review/astra-accepted-2027-01-01/ (README.md, changes.csv, balance.csv, score.txt, build.py, check.py, audit.py, requirements.txt, SHA256SUMS)."
   },
-
   "human_review": {
     "reviewer": "this pipeline run",
     "method": "Ran Audiveris OMR and a first-draft music21 combine script (ocr/combine-musicxml-off-for-school-galop.py) that encoded Audiveris's own (partly spurious) key-signature detections; its 42.5% duration-check flagged fraction and blanket Audiveris low-confidence warnings triggered this project's escalation policy. Requested and received an independent manual re-transcription from local Astra (see external_review_2027_01_01 above), verified its reproducibility and its central key-signature/segno claims against the real scans, and adopted it as the shipped transcription after those checks passed.",
@@ -71,6 +69,18 @@
     "not_done": [
       "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
       "A full measure-by-measure vision comparison of every one of the 80 measures against the scan was not performed by this pipeline run directly -- verification relied on Astra's own documented measure-by-measure method plus this run's own spot-checks of the highest-value structural claims (key-signature change location and extent, segno placement) and the automated duration/timing/score checks, all of which passed cleanly."
+    ]
+  },
+  "story": {
+    "paragraphs": [
+      "Thomas Paine Westendorf (1848-1923) is a genuinely well-documented American songwriter, best known for one enduring hit: 'I'll Take You Home Again, Kathleen' (written around 1875, first widely published 1882/1883). Born in Bowling Green, Virginia to a German immigrant father, Westendorf grew up in a poor Chicago neighborhood, was sent to reform school as a teenager after a theft conviction, and went on to spend most of his working life as a music teacher and eventually superintendent at reform schools across several states (Indiana, Kentucky, Illinois, Washington, and Tennessee) -- one of the first educators in the country to introduce formal music instruction, including boy choruses and glee clubs, into juvenile reformatories. He wrote roughly 500 pieces over his career, collaborating frequently with fellow songwriter George Persley. 'Kathleen' became one of the most recorded American ballads of the 20th century (versions by Bing Crosby, Johnny Cash, Elvis Presley, and Mitch Miller among others) and was the only Westendorf song to survive long enough to receive a copyright renewal; its real origin (written during a period of separation from his wife Jane, inspired by a Persley song called 'Barney, Take Me Home Again') later got overgrown by competing, debunked local legends claiming the song for various towns where Westendorf had lived.",
+      "'Off for School' Galop (1882), published by W. F. Shaw, sits in the large shadow of that one famous ballad -- Westendorf published between 10 and 45 pieces a year through the 1880s, many of them light instrumental pieces for piano students (his peak year, 1880, included 20 children's piano pieces alone), and this galop appears to be exactly that kind of minor, functional teaching piece rather than anything with its own performance history. No recording, discussion, or modern re-engraving of this specific galop was found. Its title is a pleasant irony given its composer's actual day job running reform schools for truant and delinquent boys."
+    ],
+    "sources": [
+      "Wikipedia: Thomas Westendorf -- full biography, reform-school teaching career, 'I'll Take You Home Again, Kathleen' origin and reception history, collaboration with George Persley, publication rate through the 1880s",
+      "grainger.de/music/composers/westendorftp.html -- short biographical note",
+      "hymntime.com biography of Thomas Payne Westendorf",
+      "This piece's own provenance.json obscurity_check for the absence-of-reception finding on this specific 1882 galop"
     ]
   }
 }

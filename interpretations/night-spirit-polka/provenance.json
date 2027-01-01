@@ -5,23 +5,23 @@
   "publication_year": 1852,
   "instrumentation": "piano solo",
   "form": "Through-composed, 40 measures, 2/4 throughout, Animato. G major (mm. 1-8) -> D major (mm. 9-24, with a brief return to G major color at m.25's natural) -> Trio in C major (mm. 29-40, marked pp). Two printed D.C. (Da Capo) directions appear, at the end of m.16 and at the end of m.40 (final bar); neither is executed in the shipped transcription -- see 'escalation' below for why.",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023805325-the-night-spirit-polka",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023805325-the-night-spirit-polka",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
-    "pages_used": ["001.jpg", "002.jpg"],
+    "pages_used": [
+      "001.jpg",
+      "002.jpg"
+    ],
     "pages_excluded": [],
     "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023805325-the-night-spirit-polka/001.jpg . The music begins directly on the title page itself (no separate blank title leaf) -- both scanned pages (001.jpg, 002.jpg) carry music. Both scans were downscaled from their archive.org native resolution (~45MP and ~43MP respectively) to ~19 megapixels before Audiveris OMR, to fit its 20-megapixel limit."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1852,
     "confirmation": "Printed directly below the music on page 001.jpg: 'Entered according to Act of Congress in the Year 1852 by S. Winner in the Clerk's Office of the District Court of the Eastern District of Penn'a.' LOC catalog (item 2023805325) independently confirms 'Philadelphia : S. Winner, 1852.' Archive.org/LOC hosts this collection under its own 'no known copyright restrictions' rights statement.",
     "confidence": "high -- printed copyright notice, LOC catalog record, and the hosting institution's rights statement all agree, 77 years before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data for this item: 3 all-time views before this transcription (per docs/research/candidate-pieces.md row 31).",
@@ -29,7 +29,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0 (as installed at /opt/audiveris)",
@@ -39,7 +38,6 @@
     "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
     "result": "Page 001 was clean (2 parts, 10 measures, no blanket warnings). Page 002 was UNRELIABLE -- Audiveris logged 'No target duration for measures, please check time signatures' WARN on EVERY one of its 5 systems (system 1: measures 1-6, system 2: 7-12, system 3: 13-17, system 4: 18-23, system 5: 24-29, local numbering), and its own raw export split the page into 4 parts instead of 2: two dummy placeholder 'Voice' parts (each spanning systems 1,2,3,5 but empty on system 4) alongside a real P3-Staff1/Staff2 pair, plus a separate single-staff dummy part for system 4 alone -- i.e. Audiveris misdetected the 2-staff grand-staff structure across most of the page."
   },
-
   "escalation": {
     "trigger": "Blanket 'No target duration for measures' warnings on every system of page 002 (5 of 5), plus a structurally garbled 4-part/dummy-part split on that same page -- matches this project's documented triage signal for 'escalate, don't patch measure by measure' (docs/pipeline-guide.md section 5). Page 001 alone was clean, but since the piece's single combined transcription needs both pages to be internally consistent (shared key-signature progression, shared numbering), the full piece was sent for independent re-transcription rather than trying to splice one clean Audiveris page with one hand-patched page.",
     "method": "Full independent manual re-transcription via the local codex exec CLI (model gpt-6.3-astra, 'Astra'), run with -s workspace-write so it wrote real local files directly into interpretations/night-spirit-polka/astra-review/ rather than returning an unreachable chatgpt.com link. Astra was given both real page scan images (001.jpg, 002.jpg) plus Audiveris's raw per-page exports for reference only (page 001's clean export, page 002's unreliable one explicitly flagged as such), and asked to read the scans directly (no OMR) and deliver a rebuildable kit (run.py + requirements.txt + README.md) producing a combined MusicXML + MIDI.",
@@ -53,7 +51,6 @@
       "The two printed D.C. (Da Capo) markings (end of m.16 and end of m.40) were read directly from the scan by Astra but are NOT executed as jumps in the shipped night-spirit-polka.mid -- see 'not_done' below."
     ]
   },
-
   "human_review": {
     "reviewer": "this pipeline run, relying on one local independent AI review pass (Astra/codex exec) for the actual note-by-note transcription, per the escalation block above",
     "method": "See 'escalation' above for the full account -- Audiveris's own OMR output was not usable as the basis for page 002 of this piece (blanket rhythm-confidence failure and a garbled part split) and the whole piece was re-transcribed from scratch by Astra after independent verification of its rebuild-reproducibility, its own highest-value disclosed key-signature claim, and this project's own automated QA checks.",
@@ -76,6 +73,20 @@
     "not_done": [
       "The piece's two printed D.C. (Da Capo) markings are NOT executed as jumps/repeats in night-spirit-polka.mid -- it plays straight through all 40 written measures once, per docs/pipeline-guide.md section 4's standing guidance that either choice (linear or D.C.-expanded) is acceptable as long as it's explicitly documented. This was Astra's own choice, adopted as-is.",
       "No second independent OMR/AI pass was run to cross-check Astra's note-by-note reading beyond the automated structural/duration/consistency checks and the single key-signature scan spot-check described above."
+    ]
+  },
+  "story": {
+    "paragraphs": [
+      "The composer credited on this 1852 piece, 'Mast. Jos. E. Winner,' is Joseph Eastburn Winner (c.1837-1918) -- the younger brother of Septimus Winner (see this project's Key West March/Madge's Polka stories). The 'Mast.' (Master) honorific and the publisher being 'S. Winner' (Septimus acting as publisher) reflect that Joseph was a teenager at the time, still working inside his elder brother's music-publishing partnership (the two brothers ran a joint publishing business in Philadelphia from 1845 to 1854, after which Joseph struck out on his own, operating his own Philadelphia publishing house from 1854 to 1907). Joseph Winner's own lasting claim to fame came seventeen years later: 'The Little Brown Jug' (1869), a drinking song originally published under his middle name, 'Eastburn' -- it remained a well-known folk/parlor song into the 20th century, got a popularity boost during Prohibition (songs referencing alcohol being newly provocative), and was immortalized a second time in 1939 when Glenn Miller's swing-band instrumental arrangement of it became one of the best-known recordings of the Big Band era.",
+      "'The Night Spirit Polka,' composed while Joseph was still a teenager working under his brother's imprint, predates all of that by almost two decades and appears to be a juvenile/early work with no documented performance or reception history of its own -- no recordings, discussion, or modern re-engravings were found beyond the Library of Congress's own copyright-deposit catalog listing. This is an honest case of 'the composer became famous for something else entirely, decades later' rather than this specific piece itself having any traceable fame."
+    ],
+    "sources": [
+      "Wikipedia: Joseph Winner -- birth/death dates, 'Little Brown Jug' (1869), Philadelphia publishing business 1854-1907, pseudonym R. A. Eastburn, partnership with brother Septimus 1845-1854",
+      "University of Pennsylvania Special Collections (Keffer Collection) biographical note on Joseph Eastburn Winner",
+      "Traditional Tune Archive (tunearch.org) biography of Joseph Eastburn Winner",
+      "walkerhomeschoolblog.wordpress.com (2018) -- 'Little Brown Jug' history including its Prohibition-era revival and Glenn Miller's 1939 swing recording",
+      "Library of Congress catalog record for 'The night spirit polka,' Philadelphia: S. Winner, 1852 (lccn 2023805325) -- confirms composer credit 'Winner, Jos. E.' and publication facts",
+      "This piece's own provenance.json obscurity_check for the absence-of-reception finding on this specific 1852 piece"
     ]
   }
 }

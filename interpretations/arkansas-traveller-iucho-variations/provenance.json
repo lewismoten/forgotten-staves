@@ -94,5 +94,20 @@
       "Dynamics markings (p/mf/mf/cresc.) visible on the scan were largely carried through via Audiveris's own export but not independently re-verified note-by-note.",
       "Fingering numbers and pedal markings visible on some systems were not carried into the MusicXML/MIDI."
     ]
+  },
+  "story": {
+    "paragraphs": [
+      "The underlying tune, 'Arkansas Traveler,' is one of the most famous and most-recorded pieces in American musical history, not an obscure one. Its traditional origin story centers on Col. Sandford Faulkner (1803-1874), who turned a lost-traveler-meets-a-backwoods-fiddler anecdote into a stage routine by the early 1840s; a near-identical tune and dialogue were independently circulating outside Arkansas around the same time (a Salem, Ohio tavern was drawing crowds for it before 1852), and the first surviving sheet music -- 'The Arkansas Traveller and Rackinsac Waltz,' arranged by William Cumming, Cincinnati, 1847 -- credits no composer at all, crediting it to folk tradition or possibly Cincinnati violinist Jose Tosso. The tune and its comic call-and-response dialogue were kept alive for decades by minstrel and vaudeville performers, became the subject of an 1856 painting by Arkansas artist Edward Payson Washbourne (later a popular Currier & Ives print), was adopted as Arkansas's official state historical song in 1987, and was one of the first fifty recordings inducted into the Library of Congress National Recording Registry (Eck Robertson's 1922 fiddle recording, among the first commercial country-music records ever made).",
+      "William Iucho's 1851 piano piece transcribed here -- 'Arkansas Traveller: A Western Refrain, with Introduction and Easy Variations' -- is a completely different kind of artifact: a genteel parlor-teaching arrangement, dedicated on its title page to 'the Young Ladies of the Academic Department of Abbott's Collegiate Institution, Spingler Institute, New York.' No biographical information beyond the name on the title page was found for Iucho himself -- searches turned up no Wikipedia entry, no IMSLP composer page, and no other identified works securely attributable to this specific William Iucho (the surname appears among German-American 19th-century musicians, but no confirmed connection to this individual was established; this is an honest absence finding, not a claim that none exists). What's documented is the piece itself: a short set of 'easy variations' meant for piano students to practice a famous fiddle tune's melody in a drawing-room idiom, published by Firth, Pond & Co. in New York.",
+      "This piece's own provenance.json already correctly separates these two facts -- the fame of the underlying tune versus the obscurity of this specific teaching arrangement and its engraver -- and that distinction is the template this project now applies consistently to Comrades Waltz as well (see that piece's story and updated fame_label)."
+    ],
+    "sources": [
+      "Encyclopedia of Arkansas: 'Arkansas Traveler' entry -- Faulkner origin story, the painting, Currier & Ives prints, the tune's uncredited 1847 Cincinnati first publication, Jose Tosso attribution theory",
+      "Arkansas Secretary of State: 'The Story of the Arkansas Traveler' -- Faulkner biography, 1987 state-song adoption, Mose Case's 1863 published version",
+      "Library of Congress blog (blogs.loc.gov/nls-music-notes, 2021): Arkansas Traveler entry -- two-part structure, state historical song status (1987), Charles Ives/Country Band March usage, Pete Seeger 1954 recording",
+      "LOC National Recording Preservation Board essay on 'Arkansaw Traveler/Sallie Gooden' -- Eck Robertson's June 1922 recording, National Recording Registry (2002) induction",
+      "This piece's own provenance.json (source, public_domain_basis, obscurity_check blocks) for the 1851 Iucho edition's own publication/dedication facts and the absence-of-biography finding on Iucho himself",
+      "General web search for 'William Iucho' composer biography -- no substantive results beyond this piece's own title page and catalog listings"
+    ]
   }
 }
