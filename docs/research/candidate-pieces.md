@@ -178,7 +178,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 11. Arkansas traveller (1851) — well-recognized old tune
+## 11. Arkansas traveller (1851) — well-recognized old tune — ⭐ TRANSCRIBED (see interpretations/arkansas-traveller-iucho-variations/)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023803842-arkansas-traveller`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023803842-arkansas-traveller
@@ -1057,7 +1057,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 | 8 | River-side schottische | 1870 | Phebe A. Little | loc-american-sheet-mus-2023812784-river-side-schottische | 7 | 3 | Piano solo |
 | 9 | Fame quickstep | 1880 | E. Mack | loc-american-sheet-mus-2023838224-fame-quickstep | 5 | 0 | Piano solo |
 | 10 | Mountain echo quickstep (TRANSCRIBED) | 1880 | J. A. Buxton | loc-american-sheet-mus-2023835681-mountain-echo-quickstep | 5 (4 music pages) | 0 | Piano solo |
-| 11 | Arkansas traveller (Iucho variations) | 1851 | William Iucho | loc-american-sheet-mus-2023803842-arkansas-traveller | 6 | 12 | Piano solo |
+| 11 | Arkansas traveller (Iucho variations) | 1851 | William Iucho | loc-american-sheet-mus-2023803842-arkansas-traveller | 6 | 12 | Piano solo | ⭐ TRANSCRIBED |
 | 12 | Carnival; March brillante | 1884 | Emile De Coen | loc-american-sheet-mus-2023852789-carnival-march-brillante | 7 | 0 | Piano solo |
 | 13 | Light Fantastic Galop | 1870 | Vienna Demorest | loc-american-sheet-mus-2023813620-light-fantastic-galop | 5 | 0 | Piano solo |
 | 14 | Daisy Chain Galop | 1870 | J. M. Lander | loc-american-sheet-mus-2023813876-daisy-chain-galop | 6 | 0 | Piano solo |

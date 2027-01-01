@@ -163,5 +163,20 @@
     "known_issues": "Audiveris's own log shows blanket 'No target duration for measures' rhythm-confidence warnings on every system of every page -- it never recognized the printed 2/4 time signature anywhere. An independent Astra/codex review was attempted given this pattern but was REJECTED: it could not write any reproducible output into the workspace (only unreachable external links), and its one concrete, checkable claim (that the piece opens in Db major/5 flats) was spot-checked directly against the scan and found wrong (the scan clearly shows 3 flats) -- see provenance.json's external_review_attempt_2027_01_01. The duration-balance check flags 45 of 163 measures (~28%, a notably higher fraction than most already-shipped pieces); the richer score_check.py diagnostic reports 312 key-signature-consistency disagreements (mostly OMR cross-page noise, not 312 individual wrong notes) plus many duration/tie/voice flags, all left unresolved and honestly reported rather than patched over. The Trio section's exact key is unresolved (shipped as E major/4 sharps; Audiveris's own independently-exported parts suggest F# major/6 sharps instead). Treble measure 1 is a confirmed OMR dropout (two real notes visible on the scan, not recognized by Audiveris, and not confidently re-readable at available scan resolution) and currently plays as a rest. The printed 1st/2nd-ending repeat near measure 56-58 is not expanded in the audio.",
     "player_url": "player/mountain-echo-quickstep.html",
     "cover_thumbnail": "interpretations/mountain-echo-quickstep/cover-thumb.jpg"
+  },
+  {
+    "slug": "arkansas-traveller-iucho-variations",
+    "title": "Arkansas Traveller: Introduction and Easy Variations",
+    "composer": "William Iucho",
+    "year": 1851,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress — Music for the Nation: American Sheet Music (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2023803842-arkansas-traveller",
+    "duration_seconds": 99.2,
+    "description": "An 1851 parlor-piano treatment of the famous American fiddle tune 'Arkansas Traveler' -- Introduction, Theme, and three 'easy variations' (a straightforward Var. 1, a triplet-heavy 'Scherzando' Var. 2, and a closing polka-flavored Var. 3) -- dedicated to piano students at New York's Spingler Institute. The underlying tune is a widely recognized standard, but this specific arrangement has essentially never been heard since 1851.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "2027-01-01: an independent AI review (codex exec/Astra) caught two real errors in the first combine pass, both independently confirmed and fixed here: the Introduction's time signature was wrongly assumed to be 3/4 (it's printed 2/4), and a leftover, unmatched repeat-barline bug made the first transcription.mid export loop for ~34 minutes (2038.8 seconds) instead of the real ~99-second piece. After those fixes, the measure-duration-balance check still flags 45 of 79 measures (57%), concentrated in Var. 2/Var. 3's dense triplet figuration where Audiveris logged blanket low rhythm-confidence on every system of every page -- these were NOT individually hand-corrected in this pass. Slurs visible on the scan are not present in the shipped MusicXML. Astra's own proposed measure-by-measure corrections (76 rows) were reported behind a private, non-fetchable link and so were not available to merge; only its two independently-reproducible, concrete claims above were incorporated. See provenance.json's external_review_2027_01_01 and human_review blocks for the full accounting.",
+    "player_url": "player/arkansas-traveller-iucho-variations.html",
+    "cover_thumbnail": "interpretations/arkansas-traveller-iucho-variations/cover-thumb.jpg"
   }
 ]

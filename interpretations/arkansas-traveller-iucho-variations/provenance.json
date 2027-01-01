@@ -1,0 +1,98 @@
+{
+  "title": "Arkansas Traveller: A Western Refrain, with Introduction and Easy Variations",
+  "composer": "William Iucho",
+  "publisher": "New York, Firth, Pond & Co.",
+  "publication_year": 1851,
+  "dedication": "Dedicated to the Young Ladies of the Academic Department of Abbott's Collegiate Institution, Spingler Institute, New York -- a parlor/teaching piece for piano students, per the title page.",
+  "instrumentation": "piano solo",
+  "form": "Introduction (Vivace, 2/4) -> Theme (Allegretto, 2/4, 16 measures, ends with a fermata + double barline) -> Var. 1 (2/4, 16 measures) -> Var. 2 'Scherzando' (2/4, 16 measures, continuous triplet figuration) -> Var. 3 'A la Polka' (2/4, 22 measures, ends the piece). 79 measures total.",
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023803842-arkansas-traveller",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023803842-arkansas-traveller",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
+    "pages_used": [
+      "001.jpg: title page only, ornate calligraphic engraving, no music -- identification/dating context only (deposit stamps 'Reed at D.S. 19 April 1852' and 'Deposited in Clerk's Office S. Dist. NY Dec 21 1857' are period library/registration stamps, not the original 1851 publication date).",
+      "002.jpg (printed page '2' implied, unnumbered): Introduction + start of Theme (Allegretto). Audiveris split this single scanned page into 2 internal 'movements' at the Introduction/Allegretto section break (a documented recurring Audiveris behavior in this project) -- handled explicitly in the combine script, not left as a silent offset bug.",
+      "003.jpg (printed page '3'): end of Theme + Var. 1 start. Audiveris again split this page into 2 movements at the 'VAR. 1.' section-label indentation.",
+      "004.jpg (printed page '4' implied): Var. 2 'Scherzando', complete on this one page.",
+      "005.jpg (printed page '5'): Var. 3 'A la Polka', complete on this one page, ends the piece ('Guidor Eng'r' engraver credit printed at the foot)."
+    ],
+    "page_scans": "NOT stored in this repo (gitignored, ~2.5-4.8MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023803842-arkansas-traveller/002.jpg . A local working copy is kept outside git at interpretations/arkansas-traveller-iucho-variations/scans/ for anyone re-running/re-reviewing the OMR."
+  },
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1851,
+    "confirmation": "No single printed copyright-registration year appears on the scan itself in Roman numerals the way some later pieces in this project show it, but the scan carries MULTIPLE independent period library stamps confirming it predates 1858 by a wide margin: 'Reed at D.S. 19 April 1852' and 'Deposited in Clerk's Office S. Dist. NY Dec 21 1857' (both handwritten period annotations on the title page), plus the Library of Congress/archive.org collection metadata dating the item to 1851. archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired.'",
+    "confidence": "high -- 1851-1857 publication/deposit, 70+ years clear of the 1929 cutoff, with two independent period stamps plus the hosting institution's own rights statement agreeing."
+  },
+  "obscurity_check": {
+    "searched": [
+      "archive.org view-count API for this item: 12 all-time views recorded when candidate-pieces.md was written (2027-01-01) -- the highest of its research batch, but still minimal.",
+      "General web search for 'Arkansas Traveller' William Iucho 1851 variations: no recordings, re-engravings, or discussion found of THIS SPECIFIC arrangement.",
+      "IMSLP / Mutopia: no page found for this specific title by Iucho."
+    ],
+    "conclusion": "The underlying folk tune 'Arkansas Traveler' is a widely recognized American fiddle-tune standard, but this specific 1851 Iucho parlor-piano 'Introduction and Easy Variations' treatment -- aimed at genteel young-lady piano students at a New York finishing school -- has essentially never been heard since. Absence/negative finding, not a certainty that no performance has ever existed anywhere."
+  },
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- scans/002_scaled.jpg scans/003_scaled.jpg scans/004_scaled.jpg scans/005_scaled.jpg",
+    "preprocessing_note": "All 4 source JPEGs (40.7-43.0 megapixels each) exceeded Audiveris's 20,000,000-pixel-per-image limit. Downscaled with PIL/Lanczos to ~19M pixels before running (same workaround as several prior pieces in this project).",
+    "movement_splits": "Audiveris split page 002 into 2 internal movements at the Introduction/Allegretto break, and page 003 into 2 internal movements at the 'VAR. 1.' section-label indentation -- both handled explicitly in ocr/combine-musicxml-arkansas-traveller-iucho-variations.py by treating each movement as its own section, not concatenated blindly.",
+    "clef_and_key_signature_corruption": "As on multiple prior pieces, Audiveris's self-reported clef per staff is NOT reliable evidence here (several movements show both staves claiming implausible clefs like GSopranoClef/AltoClef simultaneously, and an average-MIDI-pitch comparison was inconclusive on short/chord-heavy passages). Staff1/Staff2 POSITION (not the clef glyph) was used to assign treble/bass, per this project's established precedent. Key signature was ALSO hallucinated mid-piece in several movements (spurious 0-sharp/1-sharp resets where the scan is constant 2 sharps/D major throughout, confirmed by direct visual inspection on every page) -- the combine script strips every per-measure Clef/KeySignature and reinserts a single constant value.",
+    "multi_voice_repair": "Several movements (especially Var. 1/2/3, pages 003-005) split a measure's content into voice ids like '5','6','7' that do not recur on neighboring measures -- the same defect class first documented for Devil's Blast Galop. Fixed with the documented 3-step repair: renumber each measure's own voices to plain sequential ids, strip Tie markings (a tied pair plays as two separate attacks rather than one sustained note -- a minor, deliberate playback simplification), and pad any measure still missing a voice id present in an immediate neighbor with an empty rest-only placeholder voice.",
+    "rhythm_warnings": "Audiveris logged 'Time inconsistency' and 'No target duration for measures' warnings on every system of every page -- the blanket-low-confidence signal this project's pipeline guide flags as a strong candidate for independent review (see external_review_2027_01_01 below)."
+  },
+  "repeat_barlines_not_expanded": "Audiveris detected backward ('end') repeat barlines at several measures (end of the Theme's first 8-bar half, end of each 8-bar half of Var. 1, end of Var. 2's first half, end of Var. 3's first half) but never detected a matching forward ('start') barline anywhere in any movement. With no reconstructed repeat structure to expand with confidence, these barlines were stripped entirely rather than guessed at -- transcription.mid plays the piece straight through once, Introduction through Var. 3, with no repeats and no D.C. (none is printed on the scan). IMPORTANT BUG CAUGHT AND FIXED during this pass: an earlier version of the combine script stripped Clef/KeySignature/TimeSignature per measure but NOT these leftover Barline/Repeat elements -- music21's own MIDI realization tried to honor the lone unmatched repeat barlines and produced a transcription.mid that looped for ~34 minutes (2038.8 seconds, confirmed directly via `mido.MidiFile(...).length`) instead of the real ~99-second piece. Caught by an independent Astra review (see below), then independently reproduced and confirmed here before fixing.",
+  "external_review_2027_01_01": {
+    "reviewer": "Astra (local codex exec CLI, model gpt-6.3-astra), invoked directly per this project's standing practice of delegating hard-piece review to an independent AI second opinion",
+    "trigger": "check_measure_durations.py flagged 46 of 79 measures (58%) on the first combine pass -- well above this project's ~25% escalation threshold, concentrated in Var. 2/Var. 3 (pages 004-005).",
+    "method": "Asked Astra to review the piece against its own scans (key signatures, bar counts per system, tie continuity) and to produce a corrected MusicXML/MIDI in an out/ subfolder. Astra's sandbox was read-only for this invocation, so it could not write files directly -- its findings were reported as prose plus a private (non-fetchable) ChatGPT Space page link, not as runnable files in this repo. Per this project's 'never merge on trust' rule, each concrete, falsifiable claim was independently re-verified before accepting it:",
+    "claims_verified_true": [
+      "Key signature (2 sharps, D major) is correct throughout the shipped XML/MIDI -- matches this project's own direct visual inspection of every page.",
+      "Page 003's measure count: 4+4+5+6+5=24 raw, matching this piece's combined Theme-page-3-part (8) + Var. 1 (16) = 24 -- matches this project's own combine-script output.",
+      "The Introduction's printed time signature is 2/4, NOT 3/4 -- THIS WAS A REAL ERROR in the first combine pass, caught by Astra and independently re-confirmed here by cropping and re-reading page 002's opening system directly (clef, 2 sharps, then a clear '2/4' time signature, 'Vivace' marking). Fixed in the combine script.",
+      "transcription.mid played for ~34 minutes instead of the real piece length -- independently reproduced here via `mido.MidiFile('transcription.mid').length` == 2038.8 seconds on the pre-fix file. Root-caused to leftover, unmatched Repeat barline elements (see repeat_barlines_not_expanded above) and fixed by stripping them in the combine script's clean_measure() step.",
+      "Measure 63 (combined numbering) contains a genuine OMR content-overflow defect: voice content spilling from raw file-measure 5 of page 005 into file-measure 6 during export (confirmed directly here by parsing omr/005_scaled.mxl's raw bass-staff voice '5' BEFORE any combine-script processing: its measure 5 holds a single C5 at quarterLength=4.0 in a nominal 2/4 bar -- a pre-existing Audiveris defect, not something introduced by this project's own scripts -- and visually confirmed against scans/005.jpg system 2 that nothing in the real print matches this; the bass staff there is plain eighth-note pairs with no unusually long held note)."
+    ],
+    "claims_not_independently_fixed": [
+      "45 of 79 measures (57%) still fail the duration-balance check after the fixes above -- matches Astra's own independently-confirmed count of 45/79. NOT individually hand-corrected in this pass; concentrated in Var. 2/Var. 3's heavily triplet-ornamented passages, where Audiveris's rhythm-reconstruction confidence was logged as low on every system of every page.",
+      "Slurs: Astra reported these are lost from the combined XML relative to what's printed (the scans show extensive slurring over the triplet/sixteenth-note figuration in Var. 2/3). NOT verified independently in this pass beyond confirming slur markings ARE visible on the real scans; not restored, since the combine script's clean_measure() step does not currently touch Spanner/Slur elements at all (an omission, not an intentional strip) -- a real, disclosed gap for a future pass.",
+      "The remaining score_check.py diagnostic categories (key_check:139, duplicate_chord_pitch:29, tie_gap/unmatched_stop/unmatched_start/restarted_tie, duration_disagreement:31, append_drift:78) were NOT individually investigated beyond the measure-63 spot-check above. All of these are far above this project's baseline for already-shipped, reviewed pieces (typically 0, at most ~16) -- disclosed here as an honest, high-density issue cluster concentrated in the same Var. 2/Var. 3 region Audiveris itself flagged as low-confidence, not resolved measure-by-measure in this pass.",
+      "Astra's changes.csv (76 measure-specific proposed corrections) exists only behind a private, non-fetchable ChatGPT Space link as of this writing -- its specific proposed note-level fixes were NOT available to verify or merge in this pass. If that link or an exported copy becomes available, re-run the 'verifying an externally-supplied review' procedure against it before trusting it further."
+    ]
+  },
+  "human_review": {
+    "reviewer": "this pipeline run (2027-01-01)",
+    "spot_check": {
+      "method": "Direct visual comparison of scans/002.jpg (Introduction + start of Theme) against the combined MusicXML's note content for the first system: rhythmic shape (steady 16th-note treble figuration over a held-chord-then-eighths bass pattern) and register matched. Re-confirmed the printed time signature directly (2/4, not the 3/4 originally assumed) and the key signature (2 sharps, D major) on every page by cropping and reading each page's opening system.",
+      "measures_checked": "Page 002's first system (combined measures 1-4) note-by-note; structural/section-boundary checks (VAR.1/VAR.2/VAR.3 labels, fermatas, double barlines) across all 4 pages. Var. 2 and Var. 3's dense triplet passages were NOT given the same full note-by-note read -- flagged instead via the automated duration-balance check and the external review above."
+    },
+    "zero_note_measure_scan": "ocr/zero_note_scan.py found no genuine zero-note-measure dropouts (the 2 flagged bass measures at the very start, measure 8/9, are real -- measure 8 ends the Introduction on a held chord with no new bass attack, and measure 9 begins the Theme restating from the treble alone for one bar; confirmed this pattern is visible on the scan, not a dropout).",
+    "timing_check": "ocr/timing_check.py reports 'unknown meter' on zero measures -- every part/staff has its own declared time signature at measure 1, avoiding the class of bug documented for Climax Galop.",
+    "known_uncertain_spots": {
+      "duration_balance_mismatches": "ocr/check_measure_durations.py flags 45 of 79 measures (57%) -- see interpretations/arkansas-traveller-iucho-variations/duration-check.json for the exact list. Concentrated in Var. 2 (Scherzando, measures 42-57) and Var. 3 (A la Polka, measures 58-79), both heavily triplet-ornamented -- consistent with this check's documented limitation around tuplets, but ALSO includes at least one confirmed genuine content defect (measure 63, see external_review_2027_01_01 above) that was not individually hand-corrected.",
+      "page_003_bar_count_cross_check_failed": "ocr/count.py (the geometric bar-counter normally run as the first-line, Astra-independent defense against missing/fused measures) raised 'check staff grouping manually: 9 complete staves' on scans/003.jpg (expected an even number for 5 systems x 2 staves) and could not be used for this page. It succeeded on pages 002, 004, and 005 ([4,5,4,4]=17, [4,4,5,4,4]=21, [4,5,4,4,5]=22 bars respectively). Page 003's structure was instead confirmed via direct vision crops of each system plus Audiveris's own system/measure detection -- both in agreement that page 003 splits into 2 internal movements (Theme continuation, 2 systems; Var. 1, 3 systems) -- but this page's bar count was NOT independently geometrically verified the way the project's pipeline guide prefers.",
+      "slurs_lost": "Slur/phrase markings visible on the scan (extensive over Var. 2/3's triplet figures) are not present in the combined MusicXML -- reported by the external Astra review and not restored in this pass; see external_review_2027_01_01 above.",
+      "score_check_flag_density": "ocr/score_check.py reports a much higher issue density than any already-shipped piece in this project (key_check:139, over:68, tie_gap:67, duplicate_chord_pitch:29, duration_disagreement:31, append_drift:78, plus several smaller categories) -- disclosed honestly as an unresolved, high-density cluster rather than rounded down; see external_review_2027_01_01 for what was and wasn't independently investigated."
+    },
+    "corrections_made": [
+      "Downscaled all 4 source JPEGs below Audiveris's 20,000,000-pixel limit before OMR.",
+      "Handled 2 internal Audiveris movement-splits (page 002 at Intro/Theme, page 003 at the Var.1 label) explicitly as separate combine-script sections rather than concatenating blindly.",
+      "Stripped Audiveris's hallucinated mid-piece clef/key-signature changes and reinserted constant, scan-verified values (TrebleClef/BassClef by staff position, 2 sharps throughout).",
+      "Fixed Audiveris's multi-voice-id mismatch bug (voice ids like '5'/'6'/'7' not recurring on neighboring measures, which crashed music21's makeTies on export) with the documented 3-step repair: renumber voices sequentially per measure, strip Tie markings, pad missing neighbor voice ids with rest-only placeholders.",
+      "Corrected the Introduction's time signature from an initially-assumed 3/4 to the actually-printed 2/4, after an independent Astra review flagged it and this project re-confirmed it directly against the scan.",
+      "Fixed a real, confirmed bug where leftover unmatched Repeat barline elements caused music21's MIDI export to loop for ~34 minutes instead of playing the ~99-second piece once -- caught by the same external review, independently reproduced (`mido` length check), and fixed by stripping all Barline/Repeat elements in the combine script (no repeat structure was reconstructed with confidence to expand correctly instead; see repeat_barlines_not_expanded above).",
+      "No pitch-level hand-corrections were made beyond the structural/header fixes above. The confirmed measure-63 content-overflow defect and the 45/79 duration-balance flags were NOT individually hand-corrected in this pass."
+    ],
+    "not_done": [
+      "The 45/79 duration-balance-flagged measures (concentrated in Var. 2/3) were not individually hand-corrected against the scan.",
+      "Slurs were not restored.",
+      "Astra's changes.csv (76 proposed measure-level corrections) was not available as a fetchable file in this pass and so was not merged -- only the two concrete claims independently verifiable from within this pass (time signature, MIDI-length bug) were incorporated.",
+      "No independent cross-check against a second OMR tool (e.g. homr) was performed.",
+      "Dynamics markings (p/mf/mf/cresc.) visible on the scan were largely carried through via Audiveris's own export but not independently re-verified note-by-note.",
+      "Fingering numbers and pedal markings visible on some systems were not carried into the MusicXML/MIDI."
+    ]
+  }
+}

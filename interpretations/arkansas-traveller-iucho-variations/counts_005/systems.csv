@@ -1,0 +1,6 @@
+page,system,first,last,scan,xml,difference,borderline
+005.mxl,1,1,4,4,,,0
+005.mxl,2,5,9,5,,,1
+005.mxl,3,10,13,4,,,1
+005.mxl,4,14,17,4,,,0
+005.mxl,5,18,22,5,,,3
