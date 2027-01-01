@@ -1,0 +1,336 @@
+omr_stem,local_measure,edition_measure,scope,omr_only,edition_only
+0002,1,1,signature state,"? fifths, ?","0 fifths, 3/4"
+0002,1,1,upper,rest@0+1q G5@1+3q,G5@0+3q
+0002,1,1,lower,C3@1+1q,C3@0+1q C4@1+1q E3@1+1q G3@1+1q
+0002,1,1,markings,,1.
+0002,2,2,signature state,"? fifths, ?","0 fifths, 3/4"
+0002,2,2,markings,2@1 staccato,
+0002,3,3,signature state,"? fifths, ?","0 fifths, 3/4"
+0002,4,4,signature state,"? fifths, ?","0 fifths, 3/4"
+0002,5,5,signature state,"? fifths, ?","0 fifths, 3/4"
+0002,6,6,signature state,"? fifths, ?","0 fifths, 3/4"
+0002,7,7,signature state,"? fifths, ?","0 fifths, 3/4"
+0002,8,8,signature state,"? fifths, ?","0 fifths, 3/4"
+0002,9,after 8,extra slice,rest@0+1/2q E5@0+2q F4@0+2q | ,no additional bar
+0002,11,10,lower,G4@1/2+1/2q,F4@1/2+1/2q
+0002,11,10,markings,,segno
+0002,12,11,lower,G4@1/2+1/2q,F4@1/2+1/2q
+0002,12,11,markings,2@0 staccato,
+0002,13,12,upper,F5@1/2+1/2q Bb5@1+1/2q A5@3/2+1/2q G5@2+1/2q,F#5@1/2+1/2q Bb5@3/2+1/2q A5@2+1/2q G5@5/2+1/2q
+0002,13,12,lower,C3@1+1q Bb3@2+1q C4@2+1q G4@2+1q,Bb3@1+1/2q C4@1+1/2q G4@1+1/2q C3@3/2+1/2q Bb3@2+1/2q C4@2+1/2q G4@2+1/2q Bb3@5/2+1/2q C4@5/2+1/2q G4@5/2+1/2q
+0002,14,13,lower,,C4@1+1/2q G4@1+1/2q
+0002,14,13,markings,2@1 fermata upright 2@1 staccato,
+0002,15,14,upper,C5@0+1/3q D5@1/3+1/3q E5@2/3+1/3q F5@1+1/2q G5@3/2+1/2q A5@2+1/2q,C5@0+1/2q D5@1/2+1/2q E5@1+1/2q F5@3/2+1/2q G5@2+1/2q A5@5/2+1/2q
+0002,15,14,lower,F3@1+1/2q A3@3/2+1/2q C4@3/2+1/2q G4@3/2+1/2q,F3@3/2+1/2q A3@5/2+1/2q C4@5/2+1/2q F4@5/2+1/2q
+0002,16,15,lower,,F4@1/2+1/2q
+0002,16,15,markings,2@1/2 staccato,
+0002,17,16,upper,rest@3/2+1/2q G5@2+1/2q,A5@3/2+1q G5@5/2+1/2q
+0002,17,16,lower,C3@3/2+1q,C3@3/2+1/2q Bb3@2+1/2q C4@2+1/2q Bb3@5/2+1/2q C4@5/2+1/2q
+0002,18,17,signature state,"-1 fifths, 6/8","-1 fifths, 3/4"
+0002,18,17,upper,A4@1+1q C5@1+1q F5@1+1q,A4@2+1q C5@2+1q F5@2+1q
+0002,18,17,lower,C2@1+1q C3@1+1q,A2@1+1q F1@1+1q C2@2+1q C3@2+1q
+0002,19,18,signature state,"-1 fifths, 6/8","-1 fifths, 3/4"
+0002,19,18,upper,Fb5@0+3q,C5@0+3q Eb5@0+3q F5@0+3q
+0002,21,20,upper,rest@1+3/4q F5@7/4+1/2q,rest@1+1/2q F5@3/2+1/2q
+0002,23,22,upper,Eb6@2+1q,D6@0+1q D6@2+1q
+0002,24,23,upper,,D6@5/2+1/2q F5@5/2+1/2q
+0002,25,24,upper,Eb6@0+1q,D6@0+1q
+0002,26,25,upper,C6@1+1/2q,Bb5@1+1/2q
+0002,29,28,markings,1@3/2 staccato,
+0002,30,29,upper,F5@1+1/2q G5@3/2+3/4q G5@9/4+1q G5@13/4+1/2q,F#5@1+1/2q G5@3/2+1/2q A5@2+1/2q G5@5/2+1/2q
+0002,30,29,lower,Bb3@9/4+1q Eb4@9/4+1q F3@9/4+1q,Bb3@1+1q Eb4@1+1q F3@1+1q Bb3@2+1q Eb4@2+1q F3@2+1q
+0002,30,29,markings,1@13/4 slur stop,1@5/2 slur stop
+0002,32,31,upper,G6@1+1q,F6@1+1q Eb6@2+1q G5@2+1q
+0002,34,33,upper,C6@2+1q,Bb5@2+1q
+0002,35,34,upper,C6@0+1q,Bb5@0+1q
+0002,36,after 34,extra slice, | Ab2@0+2q,no additional bar
+0003.mvt1,1,36,lower,,A3@5/2+1/2q C4@5/2+1/2q F3@5/2+1/2q
+0003.mvt1,2,37,lower,,A3@0+1q C4@0+1q F3@0+1q A3@1+1/2q C4@1+1/2q F3@1+1/2q A3@3/2+1q C4@3/2+1q F3@3/2+1q A3@5/2+1/2q C4@5/2+1/2q F3@5/2+1/2q
+0003.mvt1,3,38,upper,E5@5/2+1q,E5@5/2+1/2q
+0003.mvt1,3,38,lower,rest@5/2+1q,Bb3@5/2+1/2q C4@5/2+1/2q E3@5/2+1/2q
+0003.mvt1,4,39,upper,C5@1+1/2q A4@3/2+1/2q Bb4@2+1/2q,C5@3/2+1/2q A4@2+1/2q Bb4@5/2+1/2q
+0003.mvt1,4,39,lower,Bb3@1+2q F3@1+2q Bb3@2+2q C3@2+2q F3@2+2q,A3@1+1/2q C4@1+1/2q F3@1+1/2q A3@3/2+1q C4@3/2+1q F3@3/2+1q A3@5/2+1/2q C4@5/2+1/2q F3@5/2+1/2q
+0003.mvt1,5,40,lower,,A3@5/2+1/2q C4@5/2+1/2q F3@5/2+1/2q
+0003.mvt1,6,41,lower,A2@5/2+2q Bb3@5/2+2q F3@5/2+2q,A3@0+1q C4@0+1q F3@0+1q A3@1+1/2q C4@1+1/2q F3@1+1/2q A3@3/2+1q C4@3/2+1q F3@3/2+1q A3@5/2+1/2q C4@5/2+1/2q F3@5/2+1/2q
+0003.mvt1,7,42,lower,,Bb3@3/2+1q C4@3/2+1q E3@3/2+1q Bb3@5/2+1/2q C4@5/2+1/2q E3@5/2+1/2q
+0003.mvt1,8,43,signature state,"-1 fifths, 6/8","-1 fifths, 3/4"
+0003.mvt1,8,43,upper,F5@1+1q F5@3+1/2q F5@7/2+1/2q,F5@0+1q F5@1+1/2q F5@3/2+1/2q
+0003.mvt1,8,43,lower,rest@0+1q A3@1+3q C4@1+3q F3@1+3q,A3@0+3q C4@0+3q F3@0+3q
+0003.mvt1,9,44,signature state,"-1 fifths, 6/8","-1 fifths, 3/4"
+0003.mvt1,9,44,lower,A3@0+2q Eb4@0+2q F3@0+2q,A3@0+3q Eb4@0+3q F3@0+3q
+0003.mvt1,10,45,signature state,"-1 fifths, 3/4","-2 fifths, 3/4"
+0003.mvt1,10,45,upper,F4@0+2q F5~@0+2q,F4~@0+3q F5~@0+3q
+0003.mvt1,11,46,signature state,"-1 fifths, 3/4","-2 fifths, 3/4"
+0003.mvt1,11,46,upper,F4@0+1q E4@2+1q E5@2+1q,F4<@0+1q Eb4@2+1q Eb5@2+1q
+0003.mvt1,11,46,markings,1@2 staccato,
+0003.mvt1,12,47,signature state,"-1 fifths, 3/4","-2 fifths, 3/4"
+0003.mvt1,13,48,signature state,"-1 fifths, 3/4","-2 fifths, 3/4"
+0003.mvt1,14,49,signature state,"-1 fifths, 3/4","-2 fifths, 3/4"
+0003.mvt1,14,49,lower,E4@1+1q,D4@1+1q
+0003.mvt1,15,50,signature state,"-1 fifths, 3/4","-2 fifths, 3/4"
+0003.mvt1,15,50,upper,,Bb4@2+1q Bb5@2+1q
+0003.mvt1,15,50,lower,E4@1+1q,D4@1+1q A3@2+1q D4@2+1q F3@2+1q
+0003.mvt1,16,51,signature state,"-1 fifths, 3/4","-2 fifths, 3/4"
+0003.mvt1,16,51,upper,A4@0+2q A5@0+2q,A4@0+3q A5@0+3q
+0003.mvt1,16,51,lower,E4@1+1q E4@2+1q,Eb4@1+1q Eb4@2+1q
+0003.mvt1,16,51,markings,2@2 staccato,
+0003.mvt1,17,52,lower,,Bb3@1+1q Eb4@1+1q G3@1+1q Bb3@2+1q Eb4@2+1q G3@2+1q
+0003.mvt1,20,55+56,"merged span, staff 1",Bb4@1+1q C6@1+1q A4@2+1q A5@2+1q,C5@0+1q C6@0+1q Bb4@1+1q Bb5@1+1q A4@2+1q A5@2+1q | C5@0+1q C6@0+1q Bb4@1+1q Bb5@1+1q G4@2+1q G5@2+1q
+0003.mvt1,20,55+56,"merged span, staff 2",Eb3@0+1q C4@1+1q Eb4@1+1q G3@1+1q C4@2+1q Eb4@2+1q G3@2+1q,Eb3@0+1q C4@1+1q Eb4@1+1q G3@1+1q C4@2+1q Eb4@2+1q G3@2+1q | Bb3@0+3q C#4@0+3q E3@0+3q G3@0+3q
+0003.mvt1,20,55+56,span markings,, | 2@0 accent
+0003.mvt1,21,57,upper,C6@1+1q Eb6@2+1q,Bb5@1+1q D6@2+1q
+0003.mvt1,22,58,lower,F2@0+3/2q A3@3/2+1q Eb4@3/2+1q F3@3/2+1q,F2@0+1q A3@1+1q Eb4@1+1q F3@1+1q
+0003.mvt1,23,59,upper,,Bb4~@0+3q Bb5~@0+3q
+0003.mvt1,24,60,upper,,Bb4<@0+1q Bb5<@0+1q
+0003.mvt1,24,60,markings,2@0 staccato,D.S. segno
+0003.mvt2,1,61,markings,2@2 staccato,2.
+0003.mvt2,4,64,upper,F5@2+1q,F#5@2+1q
+0003.mvt2,6,66,upper,,Bb3@2+1q C5@2+1q F4@2+1q
+0003.mvt2,7,67+68,"merged span, staff 1",Bb4@0+2q C5@0+2q D4~@0+2q F4@0+2q F4~@0+2q Bb4@2+1q D4<@2+1q F4<@2+1q,Bb4~@0+3q D4~@0+3q F4~@0+3q | Bb4<@0+1q D4<@0+1q F4<@0+1q rest@1+1q rest@2+1/2q
+0003.mvt2,7,67+68,"merged span, staff 2",Bb3@0+1q D3@0+1q F3@0+1q F2@1+1q F3@1+1q A1@2+1q Bb2@2+1q C2@2+1q D3@2+1q,Bb3@0+1q D3@0+1q F3@0+1q F2@1+1q F3@1+1q D2@2+1q D3@2+1q | Bb1@0+1q Bb2@0+1q rest@1+1q rest@2+1/2q
+0003.mvt2,7,67+68,span markings,1@0 slur start 1@2 slur stop, | 
+0003.mvt2,8,after 68,extra slice,E#5@0+2q | rest@0+1q,no additional bar
+0003.mvt2,9,69,signature state,"-1 fifths, 3/4","-1 fifths, 2/4"
+0003.mvt2,9,69,upper,C5@2+1/2q C5~@5/2+1/2q C5<@3+1/2q C5@7/2+1/2q,C5@0+1/2q C5@1/2+1/2q B4@1+0q C5@1+1/2q C5@3/2+1/2q
+0003.mvt2,9,69,lower,E3@0+2q E3@0+2q G3@0+2q F3@2+1/2q A3@5/2+1/2q C4@5/2+1/2q F4@5/2+1/2q F3@3+1/2q A3@7/2+1/2q C4@7/2+1/2q F4@7/2+1/2q,F3@0+1/2q A3@1/2+1/2q C4@1/2+1/2q F4@1/2+1/2q F3@1+1/2q A3@3/2+1/2q C4@3/2+1/2q F4@3/2+1/2q
+0003.mvt2,9,69,markings,,1@1 slur start 1@1 slur stop segno
+0003.mvt2,10,70,signature state,"-1 fifths, 3/4","-1 fifths, 2/4"
+0003.mvt2,10,70,lower,G4@1+1/2q,F4@1+1/2q
+0003.mvt2,11,71,signature state,"-1 fifths, 3/4","-1 fifths, 2/4"
+0003.mvt2,12,72,signature state,"-1 fifths, 3/4","-1 fifths, 2/4"
+0003.mvt2,12,72,lower,,G4@1/2+1/2q
+0003.mvt2,12,72,markings,2@1/2 tenuto,
+0003.mvt2,13,73,signature state,"-1 fifths, 3/4","-1 fifths, 2/4"
+0003.mvt2,13,73,upper,,B4@1+0q
+0003.mvt2,13,73,markings,2@3/2 staccato,1@1 slur start 1@1 slur stop
+0003.mvt2,14,74,signature state,"-1 fifths, 3/4","-1 fifths, 2/4"
+0003.mvt2,14,74,upper,Bb4@1/4+1/4q,B4@1/4+1/4q
+0003.mvt2,14,74,lower,G4@1/2+1/2q,F4@1/2+1/2q
+0003.mvt2,15,75,signature state,"-1 fifths, 3/4","-1 fifths, 2/4"
+0003.mvt2,16,76,signature state,"-1 fifths, 3/4","-1 fifths, 2/4"
+0003.mvt2,17,77,signature state,"-1 fifths, 3/4","-1 fifths, 2/4"
+0003.mvt2,17,77,upper,B4@1+1q,B4@1+0q
+0003.mvt2,17,77,lower,G4@3/2+1/2q,F4@3/2+1/2q
+0003.mvt2,18,78,signature state,"-1 fifths, 3/4","-1 fifths, 2/4"
+0003.mvt2,18,78,lower,G4@3/2+1/2q,F4@3/2+1/2q
+0003.mvt2,18,78,markings,1@0 staccato,
+0004.mvt1,1,79,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0004.mvt1,1,79,lower,B3@1/2+1/2q B3@3/2+1/2q,Bb3@1/2+1/2q Bb3@3/2+1/2q
+0004.mvt1,2,80,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0004.mvt1,2,80,lower,E3@0+1q B3@3/2+1/2q,E3@0+1/2q Bb3@1/2+1/2q C4@1/2+1/2q G4@1/2+1/2q Bb3@3/2+1/2q
+0004.mvt1,3,81,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0004.mvt1,3,81,lower,,F4@3/2+1/2q
+0004.mvt1,3,81,markings,2@3/2 staccato,
+0004.mvt1,4,82,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0004.mvt1,4,82,upper,C5@1/2+1/4q,C#5@1/2+1/4q
+0004.mvt1,4,82,lower,B2@0+1/2q B3@1/2+1/2q,Bb2@0+1/2q Bb3@1/2+1/2q
+0004.mvt1,5,83,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0004.mvt1,5,83,upper,Bb4@1/2+1/4q,B4@1/2+1/4q
+0004.mvt1,5,83,lower,G4@0+1q,F4@0+1q Bb3@3/2+1/2q C4@3/2+1/2q E4@3/2+1/2q G3@3/2+1/2q
+0004.mvt1,6,after 83,extra slice,rest@0+1q | ,no additional bar
+0004.mvt1,8,85,lower,,F3@0+3q
+0004.mvt1,9,86,signature state,"-1 fifths, 3/4","-2 fifths, 3/4"
+0004.mvt1,9,86,upper,F5~@1+3q,F5~@0+3q
+0004.mvt1,9,86,lower,rest@0+1q Bb2@1+1q,Bb2@0+1q Bb3@1+1q D4@1+1q F3@1+1q
+0004.mvt1,9,86,markings,2@2 staccato,
+0004.mvt1,10,87,signature state,"-1 fifths, 3/4","-2 fifths, 3/4"
+0004.mvt1,11,88,signature state,"-1 fifths, 3/4","-2 fifths, 3/4"
+0004.mvt1,11,88,lower,E4@1+1q E4@2+1q,Eb4@1+1q Eb4@2+1q
+0004.mvt1,12,89,signature state,"-1 fifths, 3/4","-2 fifths, 3/4"
+0004.mvt1,12,89,lower,E4@1+1q E4@2+1q,Eb4@1+1q Eb4@2+1q
+0004.mvt1,13,90,signature state,"-1 fifths, 3/4","-2 fifths, 3/4"
+0004.mvt1,14,91,signature state,"-1 fifths, 3/4","-2 fifths, 3/4"
+0004.mvt1,15,92,signature state,"-1 fifths, 3/4","-2 fifths, 3/4"
+0004.mvt1,15,92,upper,A5@0+7/2q,A5@0+3q
+0004.mvt1,15,92,lower,E2@0+1q E4@1+1q E4@2+1q,Eb2@0+1q Eb4@1+1q Eb4@2+1q
+0004.mvt1,15,92,markings,2@2 staccato,
+0004.mvt1,16,93,lower,,Bb3@1+1q Eb4@1+1q G3@1+1q Bb3@2+1q Eb4@2+1q G3@2+1q
+0004.mvt1,17,94,upper,F5@1+1q G5@1+1q,F#5@1+1q G5@2+1q
+0004.mvt1,17,94,lower,,Bb3@2+1q Eb4@2+1q G3@2+1q
+0004.mvt1,18,95,lower,C4@1+1q C4@2+1q,C#4@1+1q C#4@2+1q
+0004.mvt1,19,96,lower,Eb4@1+1q,D4@1+1q
+0004.mvt1,21,98,upper,G5@1+1q,A5@1+1q G5@2+1q
+0004.mvt1,21,98,lower,A3@1+1q Eb4@1+1q,A3@2+1q Eb4@2+1q
+0004.mvt1,24,101,lower,,rest@2+1q
+0004.mvt1,24,101,markings,,2@2 fermata upright D.S. segno
+0004.mvt2,1,102,signature state,"? fifths, 3/4","0 fifths, 3/4"
+0004.mvt2,1,102,lower,,C4@1+1q E3@1+1q G3@1+1q C4@2+1q E3@2+1q G3@2+1q
+0004.mvt2,1,102,markings,,3.
+0004.mvt2,2,103,signature state,"? fifths, 3/4","0 fifths, 3/4"
+0004.mvt2,2,103,upper,A4@0+2q A5@0+2q,A4@0+3q A5@0+3q
+0004.mvt2,2,103,lower,,A3@2+1q C4@2+1q F3@2+1q
+0004.mvt2,3,104,signature state,"? fifths, 3/4","0 fifths, 3/4"
+0004.mvt2,3,104,upper,B4@1+1q C6@1+1q,B4@2+1q B5@2+1q
+0004.mvt2,3,104,lower,,C4@2+1q E3@2+1q G3@2+1q
+0004.mvt2,3,104,markings,dynamics fp,
+0004.mvt2,4,105,signature state,"? fifths, 3/4","0 fifths, 3/4"
+0004.mvt2,4,105,upper,,C5@0+1q C6@0+1q
+0004.mvt2,4,105,lower,,C4@2+1q E3@2+1q G3@2+1q
+0004.mvt2,4,105,markings,2@1 accent,
+0004.mvt2,5,106,signature state,"? fifths, 3/4","0 fifths, 3/4"
+0004.mvt2,5,106,upper,E6@1+1q,G5@0+1q G6@0+1q D6@1+1q
+0004.mvt2,6,107,signature state,"? fifths, 3/4","0 fifths, 3/4"
+0004.mvt2,6,107,upper,G6@0+1q C6@2+1q,F6@0+1q B5@2+1q
+0004.mvt2,7,108,signature state,"? fifths, 3/4","0 fifths, 3/4"
+0004.mvt2,7,108,lower,D4@1+1q,C4@1+1q
+0004.mvt2,8,109,signature state,"? fifths, 3/4","0 fifths, 3/4"
+0004.mvt2,8,109,lower,,C3@0+1q C4@0+1q E3@0+1q G3@0+1q
+0004.mvt2,9,after 109,extra slice, | Ab2@0+2q G3@0+2q,no additional bar
+0004.mvt2,10,110,markings,2@1/2 staccato,segno
+0004.mvt2,11,111,lower,,C4@5/2+1/2q
+0004.mvt2,11,111,markings,2@5/2 staccato,
+0004.mvt2,12,112,lower,D4@3/2+1q,Bb3@3/2+1q C4@3/2+1q
+0004.mvt2,13,113,upper,C5@3/2+1/2q,C6@3/2+1q C5@5/2+1/2q
+0004.mvt2,13,113,lower,D4@3/2+1q,Bb3@3/2+1q C4@3/2+1q
+0004.mvt2,14,114,upper,F5@1/4+1/2q F5@3/4+1/2q F5@5/4+1/2q F5@7/4+1/2q E5@9/4+1/2q D5@11/4+1/2q,F5@0+1/2q F5@1/2+1/2q F5@1+1/2q F5@3/2+1/2q E5@2+1/2q D5@5/2+1/2q
+0004.mvt2,14,114,lower,rest@0+1/4q F3@1/4+1/2q A3@3/4+1/2q A3@5/4+1/2q C3@7/4+1/2q A3@9/4+1/2q A3@11/4+1/2q C4@11/4+1/2q,F3@0+1/2q A3@1/2+1/2q C4@1/2+1/2q A3@1+1/2q C4@1+1/2q C3@3/2+1/2q A3@2+1/2q C4@2+1/2q A3@5/2+1/2q C4@5/2+1/2q
+0004.mvt2,14,114,markings,2@3/4 staccato 2@5/4 staccato 2@9/4 staccato,
+0004.mvt2,15,115,upper,E6@5/2+1/2q,D6@5/2+1/2q
+0004.mvt2,15,115,lower,rest@1/2+3q D4@5/2+1/2q,C4@1/2+1/2q C4@1+1/2q C4@5/2+1/2q
+0004.mvt2,15,115,markings,2@5/2 staccato,
+0004.mvt2,16,116,upper,C6@3/2+1/2q,Bb5@3/2+1/2q
+0004.mvt2,16,116,lower,,G3@1/2+1/2q
+0004.mvt2,17,117,signature state,"-1 fifths, 6/8","-1 fifths, 3/4"
+0004.mvt2,17,117,upper,F5@1+1q F4@2+1/2q F5@2+1/2q F4@5/2+1/2q F5@5/2+1/2q,F5@0+1q F4@1+1/2q F5@1+1/2q F4@3/2+1/2q F5@3/2+1/2q F4@2+1q F5@2+1q
+0004.mvt2,17,117,lower,rest@0+1q A3@1+3q C4@1+3q F3@1+3q,A3@0+3q C4@0+3q F3@0+3q
+0004.mvt2,18,118,signature state,"-1 fifths, 6/8","-1 fifths, 3/4"
+0004.mvt2,18,118,lower,Bb3@0+2q Eb4@0+2q F3@0+2q,A3@0+3q C4@0+3q Eb4@0+3q F3@0+3q
+0004.mvt2,18,118,markings,1@0 staccato,
+0004.mvt2,19,after 118,extra slice, | rest@0+1q,no additional bar
+0005.mvt1,1,119,lower,Eb4@2+1q,D4@2+1q
+0005.mvt1,2,120,upper,C5@0+2q Eb5@0+2q,C5@0+3q Eb5@0+3q
+0005.mvt1,3,121,lower,,A3@2+1q Eb4@2+1q F3@2+1q
+0005.mvt1,4,122,upper,A5@0+2q C5@0+2q,A5@0+3q C5@0+3q
+0005.mvt1,5,123,upper,A5@0+2q C5@0+2q,A5@0+3q C5@0+3q
+0005.mvt1,6,124,upper,C5@0+2q G5@0+2q,C5@0+3q G5@0+3q
+0005.mvt1,7,125,upper,E5@0+1q Eb6@2+1q,E5@0+1/2q F5@1/2+1/2q D6@1+1q D6@2+1q
+0005.mvt1,8,126,lower,A1@0+1q,Bb1@0+1q
+0005.mvt1,8,126,markings,2@2 staccato,
+0005.mvt1,9,127,lower,Eb4@1+1q,D4@1+1q
+0005.mvt1,10,128,lower,F3@1+1q F3@2+1q,F#3@1+1q F#3@2+1q
+0005.mvt1,10,128,markings,2@1 staccato,
+0005.mvt1,11,129,upper,Eb6@0+1q Eb6@1+1q B5@2+1/2q,D6@0+1q Eb6@1+3/2q B5@5/2+1/2q
+0005.mvt1,11,129,lower,Eb4@1+1q,D4@1+1q
+0005.mvt1,12,130,upper,,C6@2+1q
+0005.mvt1,12,130,lower,,Eb2@0+1q C4@1+1q Eb4@1+1q G3@1+1q
+0005.mvt1,13,131,upper,F5@0+1/2q,F#5@0+1/2q
+0005.mvt1,13,131,lower,F4@1+1q,Eb2@0+1q Eb4@1+1q Bb3@2+1q Eb4@2+1q G3@2+1q
+0005.mvt1,13,131,markings,1@1 accent,
+0005.mvt1,14,132,lower,Eb4@1+1q,D4@1+1q
+0005.mvt1,16,134,upper,C6@0+1q,Bb5@0+1q
+0005.mvt1,16,134,markings,,D.S. segno
+0005.mvt2,1,135,upper,Bb4@0+1q C5~@0+1q E4@0+1q G4@0+1q Bb4@1+2q C5<@1+2q E4@1+2q,Bb4@0+0q C5@0+0q E4@0+0q G4@0+0q Bb4@0+2q C5@0+2q E4@0+2q G4@0+2q
+0005.mvt2,1,135,lower,C3@0+1/2q C4@0+1/2q C3@1/2+2q C4@1/2+2q,C3@0+0q C4@0+0q C3@0+2q C4@0+2q
+0005.mvt2,1,135,markings,1@1 staccato 2@1/2 fermata upright,1@0 fermata upright 2@0 fermata upright FINALE.
+0005.mvt2,2,136,upper,C5@0+1q,C5@0+1/2q
+0005.mvt2,2,136,markings,,segno
+0005.mvt2,3,137,upper,G5@1/4+1/2q G5@3/4+1/4q F5@1+1/4q,A5@1/4+1/4q G5@1/2+1/4q F5@3/4+1/4q
+0005.mvt2,3,137,markings,1@1/4 staccato,
+0005.mvt2,4,138,upper,A4@0+1q F4@0+1q F5@0+1q A4@0+2q E5@0+2q G4@0+2q C6@1/2+1q G5@3/2+1/2q F5@2+1/4q,F5@0+1/4q A5@1/4+1/4q C6@1/2+1/2q A5@3/2+1/4q F5@7/4+1/4q
+0005.mvt2,4,138,lower,,C4@1+1/2q F4@1+1/2q
+0005.mvt2,4,138,markings,1@3/2 staccato 2@1 staccato,
+0005.mvt2,5,139,upper,C6@5/4+1/4q,Bb5@5/4+1/4q
+0005.mvt2,5,139,lower,,Bb3@3/2+1/2q C4@3/2+1/2q E4@3/2+1/2q
+0005.mvt2,6,140,lower,G4@1/2+1/2q,F4@1/2+1/2q
+0005.mvt2,7,141,upper,G5@1/4+1/2q G5@3/4+1/4q F5@1+1/4q,A5@1/4+1/4q G5@1/2+1/4q F5@3/4+1/4q
+0005.mvt2,7,141,lower,G4@1/2+1/2q D4@3/2+1/2q,F4@1/2+1/2q Bb3@3/2+1/2q C4@3/2+1/2q E4@3/2+1/2q
+0005.mvt2,7,141,markings,1@1/4 staccato 2@1/2 tenuto 2@3/2 staccato,
+0005.mvt2,8,142,lower,G4@1/2+1/2q G4@1+1/2q A3@1+1q C4@1+1q F4@1+1q,F4@1/2+1/2q F4@1+1/2q A3@3/2+1/2q C4@3/2+1/2q F4@3/2+1/2q
+0005.mvt2,9,143,upper,F5@1/4+1/4q G5@1/2+3/8q G5@7/8+1/2q Bb5@11/8+1/4q C6@13/8+1/4q E6@15/8+1/4q E6@17/8+1/4q,F#5@1/4+1/4q G5@1/2+1/4q A5@3/4+1/4q Bb5@1+1/4q C6@5/4+1/4q D6@3/2+1/4q E6@7/4+1/4q
+0005.mvt2,9,143,lower,,Bb3@3/2+1/2q C4@3/2+1/2q E4@3/2+1/2q
+0005.mvt2,9,143,markings,1@11/8 accent,
+0005.mvt2,10,144,upper,,F6@0+1q
+0005.mvt2,10,144,lower,G4@0+1q,F4@0+1q
+0005.mvt2,12,after 145,extra slice, | rest@0+1q,no additional bar
+0005.mvt2,13,146,lower,Eb4@2+1q,D4@2+1q
+0005.mvt2,15,148,lower,Eb4@2+1q,D4@2+1q
+0005.mvt2,15,148,markings,2@1 staccato,
+0005.mvt2,16,149,lower,Eb4@2+1q,D4@2+1q
+0005.mvt2,18,151+152,"merged span, staff 1",Bb5<@0+1q A5@1+1q C6@2+1q D6@2+3q,Bb5<@0+1q A5@1+1q Bb5@2+1q | D6@0+3q
+0005.mvt2,18,151+152,"merged span, staff 2",Bb2@0+1q Bb3@1+1q Eb4@1+1q G3@1+1q,Bb2@0+1q Bb3@1+1q Eb4@1+1q G3@1+1q Bb3@2+1q Eb4@2+1q G3@2+1q | E2@0+1q Bb3@1+1q G3@1+1q Bb3@2+1q G3@2+1q
+0005.mvt2,18,151+152,span markings,, | 
+0005.mvt2,19,153,upper,C6@0+2q,C6@0+3q
+0005.mvt2,20,154,markings,2@0 staccato,
+0005.mvt2,21,155,upper,Bb5@1+1q,Bb5@2+1q
+0005.mvt2,21,155,lower,D4@1+1q,C4@1+1q C4@2+1q G3@2+1q
+0005.mvt2,22,156,upper,C6@0+2q,C6@0+3q
+0005.mvt2,22,156,lower,,C4@1+1q G3@1+1q C4@2+1q G3@2+1q
+0005.mvt2,23,157,upper,Eb6@0+2q,Eb6@0+3q
+0005.mvt2,24,158,upper,,D6@0+2q
+0005.mvt2,25,159,markings,2@0 staccato,
+0005.mvt2,26,160,upper,Bb5@0+3q F5@0+3q,Bb5~@0+3q F5~@0+3q
+0005.mvt2,26,160,lower,Eb4@1+1q,D4@1+1q
+0005.mvt2,26,160,markings,1@0 slur start 1@0 staccato,coda
+0005.mvt2,27,161,upper,C6@0+1q F5@0+1q,Bb5<@0+1q F5<@0+1q rest@2+1q
+0005.mvt2,27,161,lower,Eb4@0+1q,D4@0+1q
+0005.mvt2,27,161,markings,1@0 slur stop,
+0005.mvt2,28,after 161,extra slice,rest@0+1q | ,no additional bar
+0006.mvt1,1,162,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0006.mvt1,1,162,upper,E5@0+2q D4@3+1q D5@3+1q,C4@0+1q C5@0+1q D4@1+1q D5@1+1q
+0006.mvt1,1,162,lower,F3@2+1/2q A3@5/2+1/2q C4@5/2+1/2q C3@3+1/2q A3@7/2+1/2q C4@7/2+1/2q,F3@0+1/2q A3@1/2+1/2q C4@1/2+1/2q C3@1+1/2q A3@3/2+1/2q C4@3/2+1/2q
+0006.mvt1,2,163,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0006.mvt1,2,163,lower,,C4@1/2+1/2q
+0006.mvt1,3,164,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0006.mvt1,3,164,upper,A4@0+2q A5@0+2q,A4~@0+2q A5~@0+2q
+0006.mvt1,4,165,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0006.mvt1,4,165,upper,A4@0+1/2q A5@0+1/2q,A4<@0+1/2q A5<@0+1/2q
+0006.mvt1,4,165,lower,rest@1/2+2q,C4@1/2+1/2q C4@1+1/2q
+0006.mvt1,4,165,markings,2@1 staccato,
+0006.mvt1,5,166,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0006.mvt1,6,167,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0006.mvt1,6,167,upper,G4@1+1q G5@1+1q,G#4@1+1q G#5@1+1q
+0006.mvt1,7,168,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0006.mvt1,7,168,upper,A4@0+2q A4@0+2q A5@0+2q,A4~@0+2q A5~@0+2q
+0006.mvt1,7,168,lower,,C4@3/2+1/2q
+0006.mvt1,7,168,markings,2@3/2 staccato,
+0006.mvt1,8,169,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0006.mvt1,8,169,upper,A4@0+1/2q A5@0+1/2q,A4<@0+1/2q A5<@0+1/2q
+0006.mvt1,8,169,lower,,C4@1/2+1/2q
+0006.mvt1,8,169,markings,2@1/2 staccato,
+0006.mvt1,9,170,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0006.mvt1,9,170,upper,D4@0+3q,C4@0+1q C5@0+1q
+0006.mvt1,10,171,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0006.mvt1,10,171,lower,,C4@1/2+1/2q
+0006.mvt1,10,171,markings,2@1/2 staccato,
+0006.mvt1,11,172,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0006.mvt1,11,172,upper,C6@0+3/2q,Bb5@0+3/2q
+0006.mvt1,12,173,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0006.mvt1,12,173,lower,,D4@1/2+1/2q
+0006.mvt1,12,173,markings,1@1/2 staccato,
+0006.mvt1,13,174,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0006.mvt1,13,174,lower,,Bb3@1/2+1/2q C4@1/2+1/2q Bb3@3/2+1/2q C4@3/2+1/2q
+0006.mvt1,14,175,signature state,"-1 fifths, ?","-1 fifths, 2/4"
+0006.mvt1,14,175,upper,E6@1+1/2q,Bb5@0+1/2q D6@1+1/2q
+0006.mvt1,14,175,lower,,Bb3@1/2+1/2q C4@1/2+1/2q
+0006.mvt1,14,175,markings,1@0 staccato 2@1/2 staccato,
+0006.mvt1,15,176,signature state,"-1 fifths, ?","-1 fifths, 3/4"
+0006.mvt1,16,177,signature state,"-1 fifths, ?","-1 fifths, 3/4"
+0006.mvt1,16,177,lower,A3@0+2q Eb4@0+2q F3@0+2q,A3@0+3q Eb4@0+3q F3@0+3q
+0006.mvt1,17,178,upper,Bb4@0+2q F5@0+2q,Bb4@0+3q F5@0+3q
+0006.mvt1,20,181,upper,Eb6@2+1q,Bb4@0+1q Bb5@0+1q D6@2+1q
+0006.mvt1,21,182,upper,Eb5@0+2q Eb6@0+2q,Eb5@0+3q Eb6@0+3q
+0006.mvt1,22,183,upper,D5@0+2q D6@0+2q,D5@0+3q D6@0+3q
+0006.mvt1,23,184,upper,D6@1+1q,Eb6@1+1q
+0006.mvt1,23,184,lower,Eb4@2+2q,Eb4@2+1q
+0006.mvt1,26,187,upper,C5@0+2q F5@0+2q,C5@0+3q F5@0+3q
+0006.mvt1,28,189,upper,Eb6@2+1q,Bb4@0+1q Bb5@0+1q D6@2+1q
+0006.mvt1,29,190,upper,Bb5@0+2q Eb5@0+2q Eb6@0+2q,Eb5@0+3q Eb6@0+3q
+0006.mvt1,29,190,lower,Bb3@2+2q F3@2+2q,A3@2+1q C4@2+1q F3@2+1q
+0006.mvt1,30,191,upper,D5@0+2q D6@0+2q,D5@0+3q D6@0+3q
+0006.mvt1,31,192,upper,,A4@2+1q
+0006.mvt1,31,192,lower,,F2@0+1q
+0006.mvt1,32,193,markings,,D.S. segno
+0006.mvt2,1,194,markings,,CODA. coda
+0006.mvt2,2,195,lower,A3@0+2q Eb4@0+2q F3~@0+2q,A3@0+3q Eb4@0+3q F3~@0+3q
+0006.mvt2,2,195,markings,2@0 slur start,
+0006.mvt2,3,196,upper,,Bb5@0+1q
+0006.mvt2,3,196,markings,2@0 slur stop,
+0006.mvt2,4,197,upper,C6@0+1q C6@1+1q C6@2+1q,Bb5@0+1q Bb5@1+1q Bb5@2+1q
+0006.mvt2,4,197,lower,C2@2+1q,D2@2+1q
+0006.mvt2,5,198,lower,A1@0+1q A1@1+1/2q,Bb1@0+1q Bb1@1+1/2q
+0006.mvt2,6,199,lower,A1@0+1/2q A1@1+1/2q A1@2+1/2q,Bb1@0+1/2q Bb1@1+1/2q Bb1@2+1/2q
+0006.mvt2,7,200,upper,Bb5@0+2q F5~~@0+2q,Bb5~@0+3q D5~@0+3q F5~@0+3q
+0006.mvt2,7,200,lower,A1@0+1/2q A1@1+1/2q,Bb1@0+1/2q Bb1@1+1/2q
+0006.mvt2,7,200,markings,1@0 slur start,
+0006.mvt2,8,201,upper,D5@0+1q F5<<@0+1q rest@1+7/4q,Bb5<@0+1q D5<@0+1q F5<@0+1q rest@1+1q rest@2+1q
+0006.mvt2,8,201,markings,1@0 slur stop,1@2 fermata upright

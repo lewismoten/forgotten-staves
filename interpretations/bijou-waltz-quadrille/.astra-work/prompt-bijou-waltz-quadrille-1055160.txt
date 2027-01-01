@@ -1,0 +1,53 @@
+You are reviewing/transcribing "Bijou Waltz-Quadrille" by Frank V. Beggs,
+published 1892 by F.E. Stevens, Brooklyn NY (Library of Congress scan,
+archive.org id loc-historic-sheet-mus-2023788284-bijou-waltz-quadrille).
+This is a piano solo, public domain.
+
+Scans are in scans/ (0001.jpg = cover, 0002.jpg..0006.jpg = the 5 music
+pages, printed page numbers 3-7). Audiveris OMR per-page exports (already
+run) are in omr/ (0002.mxl, 0003.mvt1.mxl/0003.mvt2.mxl,
+0004.mvt1.mxl/0004.mvt2.mxl, 0005.mvt1.mxl/0005.mvt2.mxl,
+0006.mvt1.mxl/0006.mvt2.mxl -- Audiveris split each of pages 0003-0006
+into two internal "movements" at a detected page-layout indentation; read
+them in page order, mvt1 before mvt2, as a continuous top-to-bottom read
+of that scan page).
+
+This is a waltz-quadrille: a medley of quadrille figures (numbered "1.",
+"2.", "3." visible printed on the scans), each figure using internal
+repeat structure via a segno (%) mark and "D.S." (Dal Segno) text, ending
+in a section marked "FINALE" and a final "CODA". Audiveris's own log shows
+scattered "no correct rhythm"/"Time inconsistency"/"No target duration"
+warnings on EVERY one of the 5 music pages (not just one page), and the
+per-page MusicXML exports disagree with each other at page-turn
+boundaries about the current time signature and key signature (e.g.
+page 0002 ends implying one key/time state but page 0003's first movement
+opens in a different, inconsistent one) -- a naive concatenation of the
+raw OMR exports would be unreliable.
+
+Please do a genuine independent visual transcription directly from the
+scan images (scans/0002.jpg through scans/0006.jpg), not a patch of the
+OMR output, validated programmatically (python-music21 or equivalent),
+producing:
+  - A full, continuous, correctly time/key-signature-tagged MusicXML of
+    the whole piece, section by section, in printed page order.
+  - Explicitly note, in your README, every key signature and time
+    signature you read directly off the scan, by measure number, and any
+    place you found the OMR's own reading to have been wrong.
+  - Document the segno/D.S. structure (how many named figures, where each
+    segno mark and D.S. text is, where FINALE and CODA begin) in your
+    README, and state clearly whether your delivered MIDI plays the piece
+    as a single straight-through pass in printed page order (simplest,
+    and our default unless you have a strong reason otherwise) or expands
+    the D.S. repeats -- state which, and why.
+  - A runnable Python script (run.py) + requirements.txt that regenerates
+    your MusicXML + MIDI output from scratch, so we can independently
+    verify reproducibility (sha256 of your output files should match on
+    a clean re-run).
+  - Call out your own remaining uncertain spots explicitly (measure
+    numbers + what's ambiguous) rather than presenting anything as fully
+    certain if it isn't.
+
+Write your complete findings as README.md plus changes.csv (if revising
+specific claims) in a new out/ subfolder in this directory
+(interpretations/bijou-waltz-quadrille/out/), with your MusicXML, MIDI,
+and run.py/requirements.txt alongside.

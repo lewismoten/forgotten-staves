@@ -1,0 +1,4 @@
+# Python 3.10+ standard library only for run.py and compare.py.
+# Optional independent check with verify.py, tested on Python 3.14
+# music21==10.5.3
+# mido==1.3.3
