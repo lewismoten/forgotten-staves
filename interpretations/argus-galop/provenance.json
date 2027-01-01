@@ -1,0 +1,76 @@
+{
+  "title": "Argus Galop",
+  "composer": "Ethelbert Baron",
+  "publisher": "Geo. von Kameke, 527 Fulton St., Brooklyn, N.Y.",
+  "publication_year": 1874,
+  "dedication": "To E. J. Case Esq., Brooklyn, N.Y.",
+  "instrumentation": "piano solo",
+  "form": "Introduction - Galop - Trio - Scherzo - Galop D.C.",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023820085-argus-galop",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023820085-argus-galop",
+    "loc_item_url": "http://www.loc.gov/item/2023820085/",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive by the Hessel Digital Library)",
+    "pages_used": ["001.jpg (cover)", "002.jpg", "003.jpg", "004.jpg", "005.jpg"],
+    "page_files_in_this_folder": "scans/001.jpg .. scans/005.jpg (bit-exact copies as distributed by archive.org; not re-processed)"
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1874,
+    "confirmation": "Entered according to Act of Congress in the year 1874 by Geo. von Kameke, in the Office of the Librarian of Congress at Washington (printed directly on the cover scan, page 001.jpg). Archive.org / LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).'",
+    "confidence": "high - both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1874 publication, decades before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "IMSLP (no page found for 'Argus Galop' or composer 'Ethelbert Baron')",
+      "Mutopia Project (no match)",
+      "musicaneo.com free sheet music index (no match for this specific title/composer, unlike some other Lee & Walker-era galops by other composers which do appear there)",
+      "General web search for performances/recordings/re-engravings of 'Argus Galop' Ethelbert Baron (no YouTube, no sheet-music-resale listing, no modern edition found)"
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. This appears to be a piece that has not been played since its 1874 publication, beyond possibly in its own era - exactly the kind of candidate this project is looking for. This is a negative/absence finding (we searched and found nothing), not a certainty that no recording has ever existed anywhere."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output <dir> -- 002.jpg 003.jpg 004.jpg 005.jpg (page 001.jpg is the title/cover page, no music, excluded)",
+    "output_format": "MusicXML (.mxl), one file per input page (page 002.jpg was split by Audiveris into two movements, 'Introduction' and 'Galop', because of the internal double bar + tempo/section break)",
+    "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen"
+  },
+
+  "human_review": {
+    "reviewer": "Lewis Moten (via this pipeline run)",
+    "method": "Combined the 5 per-page MusicXML exports into one continuous score with music21, comparing measure counts and section labels (Introduction / Galop / 1st+2nd endings / Trio / Scherzo / Galop D.C.) against the scanned pages to confirm Audiveris preserved the right structure page-to-page. Spot-checked treble-clef pitch content on page 003 programmatically: of 97 recognized note/chord events, 48 were exact octave-doubled two-note chords, which matches the visually dense, octave-doubled melodic style clearly visible in the scan (thick stacked noteheads with ledger lines) rather than looking like a systematic OMR artifact. Did NOT perform a full measure-by-measure, note-by-note hand verification of all ~110 measures against the scans - the piece is a dense, heavily chorded, syncopated 1874 galop, genuinely difficult notation even for a careful human reader working from a photograph of 150-year-old engraving, and the review time available for this pass did not cover that exhaustively.",
+    "known_uncertain_spots": {
+      "page_003_mvt_galop": "Audiveris logged 'No target duration for measures' warnings across all 5 systems (measures local IDs 1-30): the engine itself was not confident its rhythm/measure-duration reconstruction was correct for this page. Also 2 explicit 'Time inconsistency' conflicts in measure #11 and measure #4 (two different note-slot duration readings that did not agree).",
+      "page_004_trio_scherzo": "4 explicit 'Time inconsistency' warnings in measures #5, #11, #12, #17 (conflicting duration readings between adjacent staves/voices).",
+      "page_005_galop_reprise": "Audiveris logged 'No target duration' warnings across all 5 systems (measures 1-27), 6 explicit 'Time inconsistency' conflicts (measures #7, #13, #16, #18, #20, #24), a failed key-signature replication on staff #3, and a completely unrecognized clef on staff #10 (the engine could not tell if that staff was treble or bass from its header - music21's import defaulted it, which may be wrong)."
+    },
+    "corrections_made": [
+      "Normalized time signature to 2/4 and key signature to 1 sharp (G major) across all 5 exported pages before combining, since two of the five per-page exports (003.mxl, 005.mxl) did not carry a time signature in their MusicXML header and 004.mxl did not carry a key signature - the printed scan is unambiguously 2/4 and one sharp throughout, visible on every system on every page.",
+      "No pitch-level hand-corrections were made in this pass beyond the above. The MIDI file is therefore Audiveris's own pitch/rhythm reading, reviewed at a structural level but not independently re-transcribed note-by-note."
+    ],
+    "not_done": [
+      "The final page ends 'Galop D.C.' (Da Capo - repeat the Galop section from the beginning). This transcription plays through once, start to finish, in the order the pages appear; it does NOT expand the Da Capo repeat. A musically complete performance would replay the Galop section after reaching this marking.",
+      "No independent cross-check against a second OMR tool or a human transcription from scratch was performed."
+    ]
+  },
+
+  "confidence": {
+    "structure_and_form": "high - section labels (Introduction, Galop, 1st/2nd ending, Trio, Scherzo, Galop D.C.), measure counts per system, and the 2/4 time / 1-sharp key signature all match the scans on direct visual comparison.",
+    "pitches_simple_passages": "medium-high - single-line and simple two-note-octave passages were spot-checked and matched the visual density/shape of the scan.",
+    "pitches_dense_chords_and_rhythm": "medium-low - Audiveris's own logged warnings (listed above) cover a meaningful fraction of the piece's ~110 measures; these passages were not independently hand-verified note-by-note against the scans in this pass, only checked for overall plausibility.",
+    "overall": "This is a genuine, reviewed, best-effort OMR transcription with clearly flagged uncertain regions - not a guess presented as fact, and not a claim of note-perfect accuracy. Treat the 'known_uncertain_spots' measures above as the parts most likely to contain a wrong pitch or rhythm if something in playback sounds off."
+  },
+
+  "files": {
+    "transcription.mid": "Combined, reviewed MIDI export of all 5 music pages, 2 parts (right hand / left hand), 2/4 time, 1 sharp, tempo 120bpm (not printed on the original - no tempo marking appears on the scan; chosen as a reasonable galop tempo, not a measured/sourced value).",
+    "notes.md": "Prose version of this provenance record plus anything about the piece itself."
+  },
+
+  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (Ethelbert Baron, 1874) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, any corrections above) are original work by this project, released MIT."
+}
