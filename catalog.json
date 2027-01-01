@@ -403,5 +403,20 @@
     "known_issues": "2027-01-01: Audiveris logged blanket low-rhythm-confidence warnings on every system of every page, and this project's own check_measure_durations.py flags 37 of 101 combined measures (36.6%) as not summing to 2/4 -- above this project's usual escalation threshold. An independent AI review (local codex exec / 'Astra') was requested and delivered a complete, byte-reproducible kit, but its central claim (a key-signature change to 4 flats) was directly contradicted by the real scan (which clearly shows 3 flats) and the review was REJECTED rather than merged (see provenance.json and interpretations/our-watch-galop/external-review/). The single biggest known gap: combined measures 76-80 (page 5's first system) are a confirmed real 5-measure OMR dropout -- the scan clearly shows notes in both hands there, but the current transcription plays silence for that passage. Several other measures (including the very first bass measure) have smaller confirmed or suspected content gaps -- see provenance.json's known_uncertain_spots for the full list. This piece ships as a plain OMR-derived transcription with known issues, not a further, unverified re-transcription attempt.",
     "player_url": "player/our-watch-galop.html",
     "cover_thumbnail": "interpretations/our-watch-galop/cover-thumb.jpg"
+  },
+  {
+    "slug": "night-spirit-polka",
+    "title": "The Night Spirit Polka",
+    "composer": "Mast. Jos. E. Winner",
+    "year": 1852,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress — Music for the Nation: American Sheet Music (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2023805325-the-night-spirit-polka",
+    "duration_seconds": 40.0,
+    "description": "A brief 1852 piano polka dedicated to Miss Fanny A. Perry, published in Philadelphia by S. Winner (Septimus Winner) for his teenage younger brother Joseph E. Winner — 'Mast.' (Master) signals the composer's youth; Joseph later wrote 'Little Brown Jug' (1869). G major, modulating to D major, with a Trio in C major. No existing transcription, recording, or modern edition was found anywhere, and archive.org recorded only 3 all-time views for this scan before this transcription.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "2027-01-01: Audiveris read page 1 cleanly but logged blanket 'No target duration for measures' warnings on every one of page 2's 5 systems and split that page into a garbled 4-part structure — this project's standing signal to escalate rather than patch measure by measure. The whole piece was independently re-transcribed by a local AI review (codex exec / 'Astra'), verified by an independent byte-identical kit rebuild and a scan spot-check of its claimed key-signature change (1 sharp to 2 sharps at measure 9, confirmed). This project's own automated checks (duration balance, timing/meter coverage, zero-note dropout, general consistency) all ran clean: 0 of 40 measures flagged. Several slur endpoints, one articulation choice, and a few crowded bass chords remain genuine visual judgment calls the reviewer itself flagged as less certain — see provenance.json's known_uncertain_spots. The piece's two printed D.C. (Da Capo) markings are not executed as repeats; the transcription plays the 40 written measures straight through once.",
+    "player_url": "player/night-spirit-polka.html",
+    "cover_thumbnail": "interpretations/night-spirit-polka/cover-thumb.jpg"
   }
 ]

@@ -482,7 +482,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 31. The Night Spirit Polka (1852)
+## 31. The Night Spirit Polka (1852) (TRANSCRIBED)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023805325-the-night-spirit-polka`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023805325-the-night-spirit-polka
@@ -2126,7 +2126,7 @@ This continuation fetched 1896 and 1897's `search_archive_by_year_fielded.py`-fi
 | 28 | Gramercy Park Polka (TRANSCRIBED) | 1852 | Giovanni A. Sconcia | loc-american-sheet-mus-2023805224-gramercy-park-polka | 2 | 1 | Piano solo |
 | 29 | El Dorado Polka (TRANSCRIBED) | 1852 | John H. Hewitt | loc-american-sheet-mus-2023805448-el-dorado-polka | 4 | 6 | Piano solo |
 | 30 | Magic Polka | 1852 | Henry G. Thunder | loc-american-sheet-mus-2023805450-magic-polka | 4 | 3 | Piano solo |
-| 31 | The Night Spirit Polka | 1852 | Mast. Jos. E. Winner | loc-american-sheet-mus-2023805325-the-night-spirit-polka | 2 | 3 | Piano solo |
+| 31 | The Night Spirit Polka (TRANSCRIBED) | 1852 | Mast. Jos. E. Winner | loc-american-sheet-mus-2023805325-the-night-spirit-polka | 2 | 3 | Piano solo |
 | 32 | The Young Pupil's Second Galop | 1853 | Francis H. Brown | loc-american-sheet-mus-2023806504-the-young-pupil-s-second-galop | 2 | 3 | Piano solo |
 | 33 | Light of Other Days Quickstep | 1853 | Adam Stewart | loc-american-sheet-mus-2023807888-light-of-other-days-quickstep | 3 | 4 | Piano solo |
 | 34 | The Waterloo Polka (flag: cover also lists piano+cornet edition) | 1857 | D. Godfrey (arr. Bayley) | loc-american-sheet-mus-2023812016-the-waterloo-polka | 2 | 1 | Piano solo (this copy) |

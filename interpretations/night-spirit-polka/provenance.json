@@ -1,0 +1,81 @@
+{
+  "title": "The Night Spirit Polka",
+  "composer": "Mast. Jos. E. Winner (Joseph Eastburn Winner)",
+  "publisher": "Philadelphia, S. Winner (Septimus Winner, the composer's elder brother, acting as publisher)",
+  "publication_year": 1852,
+  "instrumentation": "piano solo",
+  "form": "Through-composed, 40 measures, 2/4 throughout, Animato. G major (mm. 1-8) -> D major (mm. 9-24, with a brief return to G major color at m.25's natural) -> Trio in C major (mm. 29-40, marked pp). Two printed D.C. (Da Capo) directions appear, at the end of m.16 and at the end of m.40 (final bar); neither is executed in the shipped transcription -- see 'escalation' below for why.",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023805325-the-night-spirit-polka",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023805325-the-night-spirit-polka",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
+    "pages_used": ["001.jpg", "002.jpg"],
+    "pages_excluded": [],
+    "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023805325-the-night-spirit-polka/001.jpg . The music begins directly on the title page itself (no separate blank title leaf) -- both scanned pages (001.jpg, 002.jpg) carry music. Both scans were downscaled from their archive.org native resolution (~45MP and ~43MP respectively) to ~19 megapixels before Audiveris OMR, to fit its 20-megapixel limit."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1852,
+    "confirmation": "Printed directly below the music on page 001.jpg: 'Entered according to Act of Congress in the Year 1852 by S. Winner in the Clerk's Office of the District Court of the Eastern District of Penn'a.' LOC catalog (item 2023805325) independently confirms 'Philadelphia : S. Winner, 1852.' Archive.org/LOC hosts this collection under its own 'no known copyright restrictions' rights statement.",
+    "confidence": "high -- printed copyright notice, LOC catalog record, and the hosting institution's rights statement all agree, 77 years before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data for this item: 3 all-time views before this transcription (per docs/research/candidate-pieces.md row 31).",
+      "General web search for 'The Night Spirit Polka' + 'Joseph E. Winner' / 'Mast. Jos. E. Winner': only the LOC catalog entry and a Wikipedia page on Joseph Winner himself (best known for 'Little Brown Jug,' 1869) were found -- no recordings, performances, or modern re-engravings of this specific 1852 piece."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Negative/absence finding, not a certainty."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0 (as installed at /opt/audiveris)",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- omr_input/001.jpg (then omr_input/002.jpg separately, both pre-downscaled to ~19MP)",
+    "output_format": "MusicXML, one file per page, saved at interpretations/night-spirit-polka/omr/00{1,2}.mxl (plus the raw .omr project files)",
+    "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
+    "result": "Page 001 was clean (2 parts, 10 measures, no blanket warnings). Page 002 was UNRELIABLE -- Audiveris logged 'No target duration for measures, please check time signatures' WARN on EVERY one of its 5 systems (system 1: measures 1-6, system 2: 7-12, system 3: 13-17, system 4: 18-23, system 5: 24-29, local numbering), and its own raw export split the page into 4 parts instead of 2: two dummy placeholder 'Voice' parts (each spanning systems 1,2,3,5 but empty on system 4) alongside a real P3-Staff1/Staff2 pair, plus a separate single-staff dummy part for system 4 alone -- i.e. Audiveris misdetected the 2-staff grand-staff structure across most of the page."
+  },
+
+  "escalation": {
+    "trigger": "Blanket 'No target duration for measures' warnings on every system of page 002 (5 of 5), plus a structurally garbled 4-part/dummy-part split on that same page -- matches this project's documented triage signal for 'escalate, don't patch measure by measure' (docs/pipeline-guide.md section 5). Page 001 alone was clean, but since the piece's single combined transcription needs both pages to be internally consistent (shared key-signature progression, shared numbering), the full piece was sent for independent re-transcription rather than trying to splice one clean Audiveris page with one hand-patched page.",
+    "method": "Full independent manual re-transcription via the local codex exec CLI (model gpt-6.3-astra, 'Astra'), run with -s workspace-write so it wrote real local files directly into interpretations/night-spirit-polka/astra-review/ rather than returning an unreachable chatgpt.com link. Astra was given both real page scan images (001.jpg, 002.jpg) plus Audiveris's raw per-page exports for reference only (page 001's clean export, page 002's unreliable one explicitly flagged as such), and asked to read the scans directly (no OMR) and deliver a rebuildable kit (run.py + requirements.txt + README.md) producing a combined MusicXML + MIDI.",
+    "verification_performed": [
+      "Rebuilt the kit from scratch in a fresh venv (python3 -m venv, pip install -r requirements.txt [music21==10.5.3 only], python3 run.py) and confirmed the regenerated night-spirit-polka-combined.musicxml and transcription.mid are BYTE-IDENTICAL (sha256 0846cf8775a8d7354ccecb594d6b319a6a1da7328f9369097c59f9706dea41d4 / 728e55ac7b5daaa7a72bec2985cfa26baea825b2d1b3f7c3a5ada2e61e841d3b) to the files Astra originally wrote -- proves the kit is genuinely reproducible, not a one-off trusted blind.",
+      "Spot-checked Astra's single highest-value claim (a key-signature change from 1 sharp (G major) to 2 sharps (D major) exactly at measure 9, on page 001's second system) directly against the real scan image: cropped the region immediately after the double barline at that point and confirmed, at high zoom, a double barline followed by two stacked sharp symbols positioned as a key signature (not a lone accidental on a single note) -- independently corroborating Astra's claimed key-signature progression.",
+      "Ran this project's own automated checks against the delivered combined MusicXML: ocr/check_measure_durations.py (0 of 40 measures flagged across both staves, 'all measures balance against their time signature'), ocr/timing_check.py (every one of the 40 measures reports 'full' on both staves -- no 'unknown meter' gaps, confirming every part/staff had its own time signature correctly inserted), ocr/zero_note_scan.py (no zero-note-measure dropout candidates found), ocr/score_check.py (returned {} -- no tie-continuity, key-consistency, duplicate-chord-pitch, or voice-span-overlap issues found). All checks ran clean."
+    ],
+    "not_independently_verified": [
+      "Full measure-by-measure note-by-note verification was NOT performed beyond the structural checks above, the measure-9 key-signature spot-check, and a first-system/first-page structural read (matching the project's documented minimum bar, not a complete audit). Astra's own README (astra-review/README.md) discloses a specific list of its own lower-confidence readings (slur endpoints at mm. 2,4,6,26,28,30,40; the exact staccato/staccatissimo articulation at mm. 9,13; crowded bass-chord pitches at mm. 11,15,17-24,35,39; a high treble note at m. 23; slur extents at mm. 12,14,15,18,22) -- these are carried forward honestly below as known_uncertain_spots rather than independently re-confirmed.",
+      "The two printed D.C. (Da Capo) markings (end of m.16 and end of m.40) were read directly from the scan by Astra but are NOT executed as jumps in the shipped transcription.mid -- see 'not_done' below."
+    ]
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run, relying on one local independent AI review pass (Astra/codex exec) for the actual note-by-note transcription, per the escalation block above",
+    "method": "See 'escalation' above for the full account -- Audiveris's own OMR output was not usable as the basis for page 002 of this piece (blanket rhythm-confidence failure and a garbled part split) and the whole piece was re-transcribed from scratch by Astra after independent verification of its rebuild-reproducibility, its own highest-value disclosed key-signature claim, and this project's own automated QA checks.",
+    "confidence": {
+      "structure_and_key_signatures": "high -- section boundaries (G major, D major, Trio in C major) and the measure-9 key-signature change were independently spot-checked against the real scan and confirmed.",
+      "pitches_and_rhythms_overall": "medium-high -- all four automated QA checks (duration balance, timing/meter coverage, zero-note dropout, general score consistency) ran completely clean, and Astra's rebuild is byte-reproducible, but only a partial note-by-note scan spot-check (not a full measure-by-measure audit) was independently performed.",
+      "disclosed_uncertain_passages": "medium-low -- see known_uncertain_spots; these are genuine visual judgment calls on slur endpoints, articulation marks, and a few crowded bass chords that Astra itself flagged as less certain than the rest of the transcription."
+    },
+    "known_uncertain_spots": [
+      "mm. 2, 4, 6, 26, 28, 30, 40: exact slur endpoint for the grace-note-to-principal-note curve is ambiguous in the scan (tiny curve nearly touching a staff line).",
+      "mm. 9, 13: five tapered vertical marks per bar encoded as staccatissimo -- the distinction between a short stroke and an emphatic staccato dot is an interpretive call; the print gives no exact release time.",
+      "mm. 11, 15: bass heads on either side of the stem nearly merge with the top staff line -- read as G3+A3 / E3 and A3+... respectively; plausible alternative readings exist.",
+      "mm. 12, 14, 15: slur extents between stems are ambiguous; chosen readings documented in astra-review/README.md.",
+      "mm. 17-24: ledger lines cross thick bass chords -- specific chord-tone readings (D3-D4, A3-D4-F#4, etc.) are Astra's best reading but not independently re-verified note-by-note.",
+      "mm. 18, 22: a rising slur's exact endpoint, and a possible extra blot near the first F#4 in m.22 (not counted as a note, no distinct stem/flag).",
+      "m. 23: a dotted note sits high above the staff with no ledger line through it -- read as G5.",
+      "mm. 35, 39: a high bass dyad's lower head touches the first ledger line -- read as B3-F4 with G3 on the offbeat."
+    ],
+    "corrections_made": "N/A -- this is a from-scratch independent transcription, not a correction of a prior shipped version.",
+    "not_done": [
+      "The piece's two printed D.C. (Da Capo) markings are NOT executed as jumps/repeats in transcription.mid -- it plays straight through all 40 written measures once, per docs/pipeline-guide.md section 4's standing guidance that either choice (linear or D.C.-expanded) is acceptable as long as it's explicitly documented. This was Astra's own choice, adopted as-is.",
+      "No second independent OMR/AI pass was run to cross-check Astra's note-by-note reading beyond the automated structural/duration/consistency checks and the single key-signature scan spot-check described above."
+    ]
+  }
+}
