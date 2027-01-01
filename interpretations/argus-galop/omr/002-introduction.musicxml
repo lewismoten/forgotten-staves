@@ -1182,9 +1182,9 @@
           <step>E</step>
           <octave>4</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>quarter</type>
+        <type>eighth</type>
         <stem default-y="-64">down</stem>
       </note>
       <note default-x="158">
@@ -1193,9 +1193,9 @@
           <step>E</step>
           <octave>5</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>quarter</type>
+        <type>eighth</type>
         <stem default-y="-64">down</stem>
       </note>
     </measure>
@@ -1765,9 +1765,9 @@
           <alter>1</alter>
           <octave>3</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>quarter</type>
+        <type>eighth</type>
         <accidental>sharp</accidental>
         <stem default-y="-61">down</stem>
       </note>
@@ -1775,11 +1775,13 @@
         <chord/>
         <pitch>
           <step>C</step>
+          <alter>1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>4</duration>
+        <duration>2</duration>
         <voice>1</voice>
-        <type>quarter</type>
+        <type>eighth</type>
+        <accidental>sharp</accidental>
         <stem default-y="-61">down</stem>
         <notations>
           <slur type="start" number="1" placement="above" default-x="9" default-y="38" bezier-x="27" bezier-y="2"></slur>
