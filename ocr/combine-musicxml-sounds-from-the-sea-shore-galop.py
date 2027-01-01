@@ -1,6 +1,6 @@
 """Combine per-page Audiveris MusicXML exports for
 'Sounds from the Sea Shore Galop' (Chas. N. Weisenborn, 1878) into one
-continuous score + transcription.mid.
+continuous score + sounds-from-the-sea-shore-galop.mid.
 
 Source pages (all under interpretations/sounds-from-the-sea-shore-galop/omr/):
   002.mxl  -- printed page 3 (Introduction + start of Tempo di Galop), 2/4, 24 measures
@@ -329,7 +329,7 @@ def main():
     print("wrote", out_xml, "measures:", len(treble_all))
 
     midi_score = copy.deepcopy(score)
-    out_mid = OUT_DIR / "transcription.mid"
+    out_mid = OUT_DIR / "sounds-from-the-sea-shore-galop.mid"
     midi_score.write("midi", fp=str(out_mid))
     print("wrote", out_mid)
 

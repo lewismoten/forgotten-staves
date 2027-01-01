@@ -32,14 +32,14 @@ shortcut taken.
 See `provenance.json` for the full, honest accounting of what was
 checked, what was fixed, and what is still a known gap -- including a
 handful of measures with confirmed real notes that Audiveris simply
-didn't detect (currently silent rests in `transcription.mid`, not
+didn't detect (currently silent rests in `chilperic-galop.mid`, not
 guessed-at pitches) and a repeat sign at the start of the Trio that
 isn't expanded in the audio because its matching repeat-end wasn't
 reliably captured.
 
 ## Files
 
-- `transcription.mid` -- derived MIDI, 120bpm (tempo not printed on the
+- `chilperic-galop.mid` -- derived MIDI, 120bpm (tempo not printed on the
   scan; same galop-tempo convention used for Argus/Circus/Climax Galop).
 - `chilperic-galop-combined.musicxml` -- the combined, two-part
   (treble/bass) score.

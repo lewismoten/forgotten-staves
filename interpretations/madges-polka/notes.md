@@ -63,7 +63,7 @@ dropouts.
 
 - `madges-polka-combined.musicxml` — the shipped transcription (Astra's
   delivered file, independently rebuilt and verified).
-- `transcription.mid` — straight-through performance, ~1:29.
+- `madges-polka.mid` — straight-through performance, ~1:29.
 - `omr/` — the original, discarded Audiveris export, kept for transparency.
 - `external-review/` — Astra's own README, changes log, and rebuildable
   kit (`run.py` + `requirements.txt`).

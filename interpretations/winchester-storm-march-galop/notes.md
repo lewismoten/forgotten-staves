@@ -25,8 +25,8 @@ rather than being shipped as a patched Audiveris export.
 
 ## What's here
 
-- `winchester-storm-march-galop-combined.musicxml` / `transcription.mid` /
-  `transcription-written.mid` -- the shipped transcription, hand-entered
+- `winchester-storm-march-galop-combined.musicxml` / `winchester-storm-march-galop.mid` /
+  `winchester-storm-march-galop-written.mid` -- the shipped transcription, hand-entered
   by an independent AI reviewer ("Astra") reading the scans directly, not
   derived from OMR at all.
 - `omr/` -- Audiveris's rejected raw output and logs, kept as the record

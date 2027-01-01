@@ -50,7 +50,7 @@ exactly where the reviewer's `changes.csv` says it is. See
 `external-review/` for full detail (astra-review-README.md has the
 reviewer's measure-by-measure reasoning).
 
-The shipped `transcription.mid` now expands the printed D.C. al Fine (64
+The shipped `fame-quickstep.mid` now expands the printed D.C. al Fine (64
 written measures -> 80 performed measures: first strain, trio, then the
 first strain again up to "Fine."); the non-expanded "written" MIDI is kept
 at `external-review/Fame-Quickstep-written.mid`.
@@ -86,7 +86,7 @@ to first if something sounds wrong.
 
 ## Files
 
-- `transcription.mid` -- the playable MIDI, derived from the combined score.
+- `fame-quickstep.mid` -- the playable MIDI, derived from the combined score.
 - `fame-quickstep-combined.musicxml` -- the single continuous MusicXML score
   the player renders and the MIDI is derived from.
 - `omr/002.mxl`, `omr/003.mxl`, `omr/004.mxl` -- Audiveris's raw per-page

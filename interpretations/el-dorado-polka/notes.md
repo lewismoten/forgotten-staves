@@ -56,7 +56,7 @@ independently re-verified.
 
 ## Files
 
-- `transcription.mid` -- derived MIDI, editorial tempo quarter=108 (no
+- `el-dorado-polka.mid` -- derived MIDI, editorial tempo quarter=108 (no
   metronome mark printed on the scan; Astra's own choice, documented in
   its README), ~75.6 seconds. No repeats to expand -- the piece has none.
 - `el-dorado-polka-combined.musicxml` -- the combined, two-part

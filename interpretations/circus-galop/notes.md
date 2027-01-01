@@ -59,7 +59,7 @@ has been updated to reflect this.
   "No target duration" rhythm-confidence warnings on both pages -- see
   `provenance.json` for the exact measures. These are carried forward
   honestly as the passages most likely to contain a wrong note or rhythm.
-- The printed "D.C. al Fine" is not expanded -- `transcription.mid` plays
+- The printed "D.C. al Fine" is not expanded -- `circus-galop.mid` plays
   Galop-then-Trio once, start to finish, same simplification choice as
   Argus Galop.
 - A first-system spot check against the scan confirmed rhythmic shape,
@@ -69,7 +69,7 @@ has been updated to reflect this.
 
 ## Files
 
-- `transcription.mid` -- the playable MIDI, ~71 seconds at an assumed
+- `circus-galop.mid` -- the playable MIDI, ~71 seconds at an assumed
   120bpm (no tempo is printed on the source).
 - `circus-galop-combined.musicxml` -- the combined, corrected MusicXML the
   player renders.

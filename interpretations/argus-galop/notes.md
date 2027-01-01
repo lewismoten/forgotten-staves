@@ -56,7 +56,7 @@ expanded in this MIDI; it plays through once, start to finish.
 
 ## Files in this folder
 
-- `transcription.mid` — the playable MIDI, two parts (right hand / left
+- `argus-galop.mid` — the playable MIDI, two parts (right hand / left
   hand piano), 120bpm (chosen; not printed on the source).
 - `provenance.json` — full machine-readable provenance record.
 - `scans/001.jpg`–`005.jpg` — the source page images, unmodified copies

@@ -231,7 +231,7 @@ class ScoreRenderer {
     // innerHTML here is built entirely from this project's own bundled
     // glyph SVGs (player/assets/music-symbols/, fetched same-origin) plus
     // numbers this code computed itself (note times/pitches from our own
-    // transcription.mid) - there is no user-supplied or third-party text
+    // <slug>.mid) - there is no user-supplied or third-party text
     // anywhere in `svg`, so this isn't an XSS vector the way innerHTML of
     // user input would be.
     this.container.innerHTML = svg;

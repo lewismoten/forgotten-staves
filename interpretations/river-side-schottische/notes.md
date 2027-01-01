@@ -51,15 +51,15 @@ The "2d time 8va." markings printed above several strains (`Scherzando.
 2d time 8va.` at m.9, `Leggiero. 2d time 8va. pp` at m.25) are a period
 convention: the right hand jumps up an octave (and often softer) the
 *second* time through a repeated strain. That's encoded in the
-repeat-expanded MIDI (`transcription-repeats-expanded.mid`) but not in the
-straight-through one (`transcription.mid`), since the straight-through file
+repeat-expanded MIDI (`river-side-schottische-repeats-expanded.mid`) but not in the
+straight-through one (`river-side-schottische.mid`), since the straight-through file
 by definition only plays each strain once.
 
 ## Files
 
 - `river-side-schottische-combined.musicxml` — the shipped, full transcription.
-- `transcription.mid` — straight through, each strain once.
-- `transcription-repeats-expanded.mid` — repeats physically expanded (104
+- `river-side-schottische.mid` — straight through, each strain once.
+- `river-side-schottische-repeats-expanded.mid` — repeats physically expanded (104
   measures), including the octave-up second passes.
 - `omr/` — the original, discarded Audiveris per-page exports, kept for
   transparency (see `provenance.json`'s `omr`/`escalation` sections).

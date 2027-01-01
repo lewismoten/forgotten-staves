@@ -54,7 +54,7 @@ pass against the scan.
 
 ## Files
 
-- `transcription.mid` — the written-out MIDI rendering (no repeats expanded).
+- `mountain-echo-quickstep.mid` — the written-out MIDI rendering (no repeats expanded).
 - `mountain-echo-quickstep-combined.musicxml` — the full combined score.
 - `omr/00{2,3,4,5}.mxl` — raw per-page Audiveris exports.
 - `duration-check.json` — the 45 measure numbers flagged by the

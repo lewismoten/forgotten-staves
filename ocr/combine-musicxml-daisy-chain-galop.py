@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 
 HERE = Path(__file__).resolve().parent
 XML = HERE / 'transcription.musicxml'
-MID = HERE / 'transcription.mid'
+MID = HERE / 'daisy-chain-galop.mid'
 TITLE = 'Daisy Chain Galop'
 COMPOSER = 'J. M. Lander'
 # Each numbered row: upper rhythm and notes | lower rhythm and notes.

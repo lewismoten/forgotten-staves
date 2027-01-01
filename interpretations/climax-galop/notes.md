@@ -57,7 +57,7 @@ same as the project's other pieces so far.
 ## Files
 
 - `climax-galop-combined.musicxml` -- the full combined score.
-- `transcription.mid` -- derived MIDI, 2 parts (treble/bass).
+- `climax-galop.mid` -- derived MIDI, 2 parts (treble/bass).
 - `omr/*.musicxml` -- Audiveris's raw per-page exports (with the 2 dropout
   fixes applied), so the whole pipeline is reproducible.
 - `duration-check.json` -- the measure-duration-balance check's flagged list.

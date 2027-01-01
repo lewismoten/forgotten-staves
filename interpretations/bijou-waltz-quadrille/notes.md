@@ -64,7 +64,7 @@ one spot-check above:**
 
 ## Files
 
-- `bijou-waltz-quadrille-combined.musicxml` / `transcription.mid` --
+- `bijou-waltz-quadrille-combined.musicxml` / `bijou-waltz-quadrille.mid` --
   the shipped transcription, adopted wholesale from the external
   review's output.
 - `omr/*.mxl` -- Audiveris's raw per-page/movement exports, kept as an

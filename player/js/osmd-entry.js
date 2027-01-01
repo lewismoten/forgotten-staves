@@ -15,6 +15,6 @@
 //
 // OSMD is used here for VISUAL rendering only (real paginated, justified,
 // beamed, 8.5x11-style sheet music from MusicXML). Audio playback stays on
-// @avioweave/midi-player + WebAudio, wired to transcription.mid
+// @avioweave/midi-player + WebAudio, wired to <slug>.mid
 // separately in main.js -- OSMD's own playback engine is not used.
 export { OpenSheetMusicDisplay } from 'opensheetmusicdisplay';

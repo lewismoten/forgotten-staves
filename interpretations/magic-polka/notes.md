@@ -58,8 +58,8 @@ against the scan at higher resolution in this pass; flagged honestly in
 ## Files
 
 - `magic-polka-combined.musicxml` — the shipped, full transcription.
-- `transcription.mid` — straight through, each repeated strain once.
-- `transcription-repeats-expanded.mid` — repeats physically expanded.
+- `magic-polka.mid` — straight through, each repeated strain once.
+- `magic-polka-repeats-expanded.mid` — repeats physically expanded.
 - `omr/` — the original Audiveris per-page exports. `002.mvt1.mxl` and
   `002.mvt2.mxl` (Introduction, Polka) are what ships. `003.mvt1.mxl`,
   `003.mvt2.mxl`, and `004.mxl` (raw Trio/Coda) are kept for transparency

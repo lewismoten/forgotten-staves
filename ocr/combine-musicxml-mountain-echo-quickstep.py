@@ -3,7 +3,7 @@
 Combine Mountain Echo Quickstep's 4 per-page Audiveris MusicXML exports
 (interpretations/mountain-echo-quickstep/omr/00{2,3,4,5}.mxl) into one
 continuous, two-part (treble/bass) piano score, and derive
-transcription.mid from it.
+mountain-echo-quickstep.mid from it.
 
 Structure (Introduction - Allegretto/Quickstep - Trio - reprise),
 confirmed by direct vision inspection of every page plus cross-checking
@@ -64,7 +64,7 @@ PIECE_DIR = os.path.join(REPO_ROOT, "interpretations", "mountain-echo-quickstep"
 OMR_DIR = os.path.join(PIECE_DIR, "omr")
 
 OUT_MUSICXML = os.path.join(PIECE_DIR, "mountain-echo-quickstep-combined.musicxml")
-OUT_MIDI = os.path.join(PIECE_DIR, "transcription.mid")
+OUT_MIDI = os.path.join(PIECE_DIR, "mountain-echo-quickstep.mid")
 
 TEMPO_BPM = 120  # not printed on the source scan; same galop/quickstep-tempo
                   # convention used throughout this project

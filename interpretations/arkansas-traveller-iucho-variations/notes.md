@@ -19,7 +19,7 @@ and a polka-flavored Var. 3 that closes the piece.
 
 ## What's in this transcription
 
-- `transcription.mid` -- straight-through MIDI, Introduction through Var. 3,
+- `arkansas-traveller-iucho-variations.mid` -- straight-through MIDI, Introduction through Var. 3,
   ~99 seconds. No repeats are expanded (Audiveris detected several
   unmatched backward repeat barlines but never a matching forward one --
   see `provenance.json` for why these were stripped rather than guessed at).

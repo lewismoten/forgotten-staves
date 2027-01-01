@@ -62,7 +62,7 @@ not a dropout).
 
 ## Files
 
-- `transcription.mid` -- derived MIDI (Astra's `dragoons-march-straight.mid`),
+- `dragoons-march.mid` -- derived MIDI (Astra's `dragoons-march-straight.mid`),
   playing all 203 written measures once straight through including both
   repeat endings in sequence, about 3:58.
 - `dragoons-march-combined.musicxml` -- the combined, two-staff (treble/
@@ -79,7 +79,7 @@ not a dropout).
   `diagnostics/` (before/after check-script output). An alternate
   repeat-expanded MIDI (`dragoons-march-expanded.mid`, mm. 1-113, 82-107,
   114-203, about 4:28) is also kept there for anyone who wants the
-  full-repeat listening experience; the shipped `transcription.mid` is
+  full-repeat listening experience; the shipped `dragoons-march.mid` is
   the straight-through reading.
 - `provenance.json` -- full sourcing, OMR, and review detail.
 - `cover-thumb.jpg` -- small derived cover thumbnail for the site.

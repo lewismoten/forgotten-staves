@@ -26,8 +26,8 @@ import music21 as m21
 
 PAGE_FILES = ["omr/001.mxl", "omr/002.mxl"]
 OUT_COMBINED = "zachary-taylors-grand-march-polka-combined.musicxml"
-OUT_MIDI = "transcription.mid"
-OUT_MIDI_REPEATS = "transcription-repeats-expanded.mid"
+OUT_MIDI = "zachary-taylors-grand-march-polka.mid"
+OUT_MIDI_REPEATS = "zachary-taylors-grand-march-polka-repeats-expanded.mid"
 
 KEY_SHARPS = 2  # D major, confirmed by vision check against scan (both pages)
 TIME_NUM, TIME_DEN = 4, 4

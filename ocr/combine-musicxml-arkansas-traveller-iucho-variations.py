@@ -2,7 +2,7 @@
 """
 Combine Arkansas Traveller (Iucho variations)'s per-page/per-movement
 Audiveris MusicXML exports into one continuous, two-part (treble/bass)
-piano score, and derive transcription.mid (written + repeat-expanded) from
+piano score, and derive arkansas-traveller-iucho-variations.mid (written + repeat-expanded) from
 it.
 
 Source layout (confirmed by direct visual inspection of scans/002.jpg-005.jpg):
@@ -69,8 +69,8 @@ OMR_DIR = os.path.join(PIECE_DIR, "omr")
 OUT_MUSICXML = os.path.join(
     PIECE_DIR, "arkansas-traveller-iucho-variations-combined.musicxml"
 )
-OUT_MIDI = os.path.join(PIECE_DIR, "transcription.mid")
-OUT_MIDI_REPEATS = os.path.join(PIECE_DIR, "transcription-repeats-expanded.mid")
+OUT_MIDI = os.path.join(PIECE_DIR, "arkansas-traveller-iucho-variations.mid")
+OUT_MIDI_REPEATS = os.path.join(PIECE_DIR, "arkansas-traveller-iucho-variations-repeats-expanded.mid")
 
 KEY_SHARPS = 2  # D major, confirmed by direct visual inspection on every page
 
@@ -114,7 +114,7 @@ def clean_measure(measure, new_number):
     # barline anywhere -- with no reconstructed repeat structure to expand
     # correctly, leaving these in produced a real, confirmed bug: music21's
     # own MIDI realization tried to honor the lone unmatched repeat
-    # barlines and produced a transcription.mid looping for ~34 minutes
+    # barlines and produced a arkansas-traveller-iucho-variations.mid looping for ~34 minutes
     # instead of the real ~2-3 minute piece (caught by an independent
     # Astra review, then confirmed directly here: `mido.MidiFile(...).length`
     # on the pre-fix file was 2038.8 seconds). Stripping them is the same

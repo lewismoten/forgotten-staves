@@ -82,7 +82,7 @@ README, not hidden.
 
 ## Playback
 
-`transcription.mid` plays the full 178-measure piece straight through once
+`carnival-march-brillante.mid` plays the full 178-measure piece straight through once
 (no repeats exist in the printed score, so there's no separate
 repeats-expanded file). Tempo is editorial (the print gives tempo *words*
 only, no metronome marking): 88 BPM for the Moderato intro, 116 BPM from

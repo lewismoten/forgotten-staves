@@ -2,7 +2,7 @@
 """
 Combine Circus Galop's 2 per-page Audiveris MusicXML exports
 (interpretations/circus-galop/omr/{002,003}.mxl) into one continuous,
-two-part (treble/bass) piano score, and derive transcription.mid from it.
+two-part (treble/bass) piano score, and derive circus-galop.mid from it.
 
 Unlike Argus Galop, Audiveris did NOT split either page into multiple
 "movements" here -- each page produced exactly one Score with one part
@@ -53,7 +53,7 @@ PIECE_DIR = os.path.join(REPO_ROOT, "interpretations", "circus-galop")
 OMR_DIR = os.path.join(PIECE_DIR, "omr")
 
 OUT_MUSICXML = os.path.join(PIECE_DIR, "circus-galop-combined.musicxml")
-OUT_MIDI = os.path.join(PIECE_DIR, "transcription.mid")
+OUT_MIDI = os.path.join(PIECE_DIR, "circus-galop.mid")
 
 TEMPO_BPM = 120  # not printed on the source scan; a reasonable galop tempo,
                   # same convention as Argus Galop

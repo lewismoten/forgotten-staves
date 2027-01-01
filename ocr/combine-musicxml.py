@@ -2,7 +2,7 @@
 """
 Combine Argus Galop's 5 per-page Audiveris MusicXML exports
 (interpretations/argus-galop/omr/*.musicxml) into one continuous,
-two-part (treble / bass) piano score, and derive transcription.mid from it.
+two-part (treble / bass) piano score, and derive argus-galop.mid from it.
 
 Root cause of the previously-documented spurious ~6-second silent lead-in
 (provenance.json `known_defect_confirmed_2027_01_01`, now fixed by this
@@ -25,7 +25,7 @@ script):
   whole Introduction. Whichever pairing it picked, one of the two duplicate
   part-pairs starts with up to 6 measures of pure rest before its real
   content begins -- exactly the ~6-measure (~6-second at 120bpm/2/4) silent
-  lead-in that was confirmed in the shipped transcription.mid.
+  lead-in that was confirmed in the shipped argus-galop.mid.
 
   FIX: reassemble the Introduction's real measures by taking measures 1-6
   from the "Voice" pair and measures 7-12 from the "P1-Staff" pair (the
@@ -48,7 +48,7 @@ PIECE_DIR = os.path.join(REPO_ROOT, "interpretations", "argus-galop")
 OMR_DIR = os.path.join(PIECE_DIR, "omr")
 
 OUT_MUSICXML = os.path.join(PIECE_DIR, "argus-galop-combined.musicxml")
-OUT_MIDI = os.path.join(PIECE_DIR, "transcription.mid")
+OUT_MIDI = os.path.join(PIECE_DIR, "argus-galop.mid")
 
 TEMPO_BPM = 120  # not printed on the source scan; a reasonable galop tempo
 TIME_SIG = "2/4"  # confirmed by direct visual inspection, every system, every page
@@ -260,7 +260,7 @@ def main():
     # though the repeat marks are present in the MusicXML and OSMD renders
     # them visually. Confirmed 2027-01-01 via direct inspection: measures
     # 30-37 carry real forward/backward repeat barlines that were silently
-    # not being honored in transcription.mid. Fix: expand repeats into a
+    # not being honored in argus-galop.mid. Fix: expand repeats into a
     # separate physically-duplicated-measures copy for the MIDI render only
     # -- the visual MusicXML keeps the original single-pass-with-repeat-
     # barline form, since OSMD already draws repeat signs correctly and

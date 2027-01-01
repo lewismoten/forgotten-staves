@@ -2,7 +2,7 @@
 """
 Combine Fame Quickstep's 3 per-page Audiveris MusicXML exports
 (interpretations/fame-quickstep/omr/{002,003,004}.mxl) into one continuous,
-two-part (treble/bass) piano score, and derive transcription.mid from it.
+two-part (treble/bass) piano score, and derive fame-quickstep.mid from it.
 
 Each page exported as a single part split into 2 staves by music21
 (P1-Staff1 = treble, P1-Staff2 = bass) -- unlike Argus Galop, Audiveris did
@@ -52,7 +52,7 @@ PIECE_DIR = os.path.join(REPO_ROOT, "interpretations", "fame-quickstep")
 OMR_DIR = os.path.join(PIECE_DIR, "omr")
 
 OUT_MUSICXML = os.path.join(PIECE_DIR, "fame-quickstep-combined.musicxml")
-OUT_MIDI = os.path.join(PIECE_DIR, "transcription.mid")
+OUT_MIDI = os.path.join(PIECE_DIR, "fame-quickstep.mid")
 
 TEMPO_BPM = 120  # not printed on the source scan; a reasonable quickstep tempo
 TIME_SIG = "2/4"  # confirmed by direct visual inspection on page 002 (002.jpg)

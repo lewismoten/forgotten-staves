@@ -2,7 +2,7 @@
 """
 Combine '"Off for School" Galop's 3 per-page Audiveris MusicXML exports
 (interpretations/off-for-school-galop/omr/*.mxl) into one continuous,
-two-part (treble/bass) piano score, and derive transcription.mid from it.
+two-part (treble/bass) piano score, and derive off-for-school-galop.mid from it.
 
 Source pages used: 002.jpg, 003.jpg, 004.jpg (printed pages 3, 4, 5 of
 the scan). Page 001.jpg is the title/cover page (no music). Page
@@ -60,7 +60,7 @@ PIECE_DIR = os.path.join(REPO_ROOT, "interpretations", "off-for-school-galop")
 OMR_DIR = os.path.join(PIECE_DIR, "omr")
 
 OUT_MUSICXML = os.path.join(PIECE_DIR, "off-for-school-galop-combined.musicxml")
-OUT_MIDI = os.path.join(PIECE_DIR, "transcription.mid")
+OUT_MIDI = os.path.join(PIECE_DIR, "off-for-school-galop.mid")
 
 TEMPO_BPM = 120  # not printed ("Allegro" only) -- project convention, same as
                   # Argus/Circus/Climax/Chilperic/Our Watch Galop.

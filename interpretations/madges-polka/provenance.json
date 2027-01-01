@@ -50,7 +50,7 @@
     "reviewer": "Astra (local codex exec CLI, model gpt-6.3-astra), per this project's standing escalation practice",
     "method": "Full manual visual reading of the scan (004.jpg), NOT OMR -- delivered as a rebuildable kit (run.py + requirements.txt + changes.csv + README.md), per external-review/astra-review-README.md.",
     "independent_verification_performed": [
-      "Rebuilt the kit from scratch in a fresh venv (run.py) and confirmed transcription.musicxml, transcription.mid, and changes.csv are sha256-identical to the delivered files.",
+      "Rebuilt the kit from scratch in a fresh venv (run.py) and confirmed transcription.musicxml, madges-polka.mid, and changes.csv are sha256-identical to the delivered files.",
       "Spot-checked measure 1 directly against the scan image (vision) and independently, programmatically, against the delivered MusicXML (music21): the scan's opening Moderato 2/4 system shows an eighth-rest-then-chord figure in the right hand over an oom-pah eighth-rest bass pattern; the delivered MusicXML's measure 1 is (RH) eighth rest, B3+D4+G4 chord, eighth rest, B3+D4+G4 chord and (LH) G2+G3 chord, eighth rest, G2+G3 chord, eighth rest -- matching pitch content (a G major tonic chord) and the printed oom-pah rhythmic pattern. Also confirmed the key signature (1 sharp, G major) matches the scan.",
       "Re-ran ocr/check_measure_durations.py, ocr/score_check.py, and ocr/zero_note_scan.py against the delivered MusicXML: 0 of 40 measures flagged by the duration-balance check (down from 26/40, 65%, in the discarded OMR read), 0 zero-note-measure dropouts, score_check.py reports only the expected implicit_repeat_start=1 notice (matching the printed, undotted opening repeat Astra's README documents adding)."
     ],

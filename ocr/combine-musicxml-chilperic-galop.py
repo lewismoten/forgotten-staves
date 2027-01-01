@@ -4,7 +4,7 @@ Combine Chilperic Galop's 4 per-page Audiveris MusicXML exports
 (interpretations/chilperic-galop/omr/*.mxl, plus omr/002.mxl produced
 from a specially-rescaled crop of page 002 -- see module docstring
 below) into one continuous, two-part (treble/bass) piano score, and
-derive transcription.mid from it.
+derive chilperic-galop.mid from it.
 
 Page 002 OMR note: Audiveris's GRID step (raw staff-line-cluster
 detection) could not reliably find BOTH staves of EVERY system on this
@@ -61,7 +61,7 @@ PIECE_DIR = os.path.join(REPO_ROOT, "interpretations", "chilperic-galop")
 OMR_DIR = os.path.join(PIECE_DIR, "omr")
 
 OUT_MUSICXML = os.path.join(PIECE_DIR, "chilperic-galop-combined.musicxml")
-OUT_MIDI = os.path.join(PIECE_DIR, "transcription.mid")
+OUT_MIDI = os.path.join(PIECE_DIR, "chilperic-galop.mid")
 
 TEMPO_BPM = 120  # not printed on the source scan; same galop-tempo convention
                   # used throughout this project (Argus/Circus/Climax Galop)

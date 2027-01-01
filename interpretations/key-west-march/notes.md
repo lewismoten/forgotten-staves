@@ -64,7 +64,7 @@ documented, not hidden.
 
 - `key-west-march-combined.musicxml` — the shipped transcription (Astra's
   delivered file, independently rebuilt and verified).
-- `transcription.mid` — straight-through performance, ~2:17.
+- `key-west-march.mid` — straight-through performance, ~2:17.
 - `omr/` — the original, discarded Audiveris export, kept for transparency.
 - `external-review/` — Astra's own README, changes log, and rebuildable
   kit (`run.py` + `requirements.txt`).

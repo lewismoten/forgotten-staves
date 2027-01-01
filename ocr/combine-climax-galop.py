@@ -2,7 +2,7 @@
 """
 Combine Climax Galop's 4 per-page Audiveris MusicXML exports
 (interpretations/climax-galop/omr/*.musicxml) into one continuous,
-two-part (treble / bass) piano score, and derive transcription.mid from it.
+two-part (treble / bass) piano score, and derive climax-galop.mid from it.
 
 Unlike Argus Galop, Audiveris did NOT split any of this piece's 4 pages
 into extra dummy/filler parts -- each page exported cleanly as exactly one
@@ -49,7 +49,7 @@ PIECE_DIR = os.path.join(REPO_ROOT, "interpretations", "climax-galop")
 OMR_DIR = os.path.join(PIECE_DIR, "omr")
 
 OUT_MUSICXML = os.path.join(PIECE_DIR, "climax-galop-combined.musicxml")
-OUT_MIDI = os.path.join(PIECE_DIR, "transcription.mid")
+OUT_MIDI = os.path.join(PIECE_DIR, "climax-galop.mid")
 
 TEMPO_BPM = 120  # not printed on the source scan; a reasonable galop tempo
 TIME_SIG = "2/4"  # confirmed by direct visual inspection, every system, every page

@@ -3,7 +3,7 @@
 Combine Comrades Waltz's 4 per-page Audiveris MusicXML exports
 (interpretations/comrades-waltz/omr/{002,003,004,005}.mxl) into one
 continuous, two-part (treble/bass) piano score, and derive
-transcription.mid from it.
+comrades-waltz.mid from it.
 
 Each page exported as a single part split into 2 staves by music21
 (P1-Staff1 = treble, P1-Staff2 = bass) -- confirmed by clef identity on
@@ -63,7 +63,7 @@ PIECE_DIR = os.path.join(REPO_ROOT, "interpretations", "comrades-waltz")
 OMR_DIR = os.path.join(PIECE_DIR, "omr")
 
 OUT_MUSICXML = os.path.join(PIECE_DIR, "comrades-waltz-combined.musicxml")
-OUT_MIDI = os.path.join(PIECE_DIR, "transcription.mid")
+OUT_MIDI = os.path.join(PIECE_DIR, "comrades-waltz.mid")
 
 TEMPO_BPM = 144  # not printed on the source scan ("Tempo di Valse" only);
                  # a reasonable period waltz tempo, not a measured/sourced value

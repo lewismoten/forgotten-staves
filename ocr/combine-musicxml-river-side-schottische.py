@@ -4,7 +4,7 @@ Combine River-side Schottische's 3 per-page Audiveris MusicXML exports
 (interpretations/river-side-schottische/omr/00{3,4,5}.mxl -- pages 001/002
 and 006 are non-music front/back-matter advertisement pages and were not
 OMR'd) into one continuous, two-part (treble/bass) piano score, and derive
-transcription.mid from it.
+river-side-schottische.mid from it.
 
 Key signature: the printed scan is F major / D minor (1 flat, Bb) on
 EVERY system of all three music pages -- vision-confirmed directly
@@ -62,8 +62,8 @@ PIECE_DIR = os.path.join(REPO_ROOT, "interpretations", "river-side-schottische")
 OMR_DIR = os.path.join(PIECE_DIR, "omr")
 
 OUT_MUSICXML = os.path.join(PIECE_DIR, "river-side-schottische-combined.musicxml")
-OUT_MIDI = os.path.join(PIECE_DIR, "transcription.mid")
-OUT_MIDI_REPEATS = os.path.join(PIECE_DIR, "transcription-repeats-expanded.mid")
+OUT_MIDI = os.path.join(PIECE_DIR, "river-side-schottische.mid")
+OUT_MIDI_REPEATS = os.path.join(PIECE_DIR, "river-side-schottische-repeats-expanded.mid")
 
 TEMPO_BPM = 112  # not printed on the source scan ("Con vivacita" is a
                   # character marking, not a metronome number); a modest

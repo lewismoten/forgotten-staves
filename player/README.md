@@ -1,6 +1,6 @@
 # Forgotten Staves web player
 
-Loads `interpretations/argus-galop/transcription.mid` (currently the only
+Loads `interpretations/argus-galop/argus-galop.mid` (currently the only
 piece this pipeline has produced - see `docs/progress.md`), parses the raw
 MIDI bytes itself in JS (`js/midi-parser.js` - no native `<embed>`/plugin,
 browsers don't play `.mid` natively anymore), plays it with a real WebAudio
@@ -10,7 +10,7 @@ glyphs from `assets/music-symbols/`, not a canned "now playing" graphic.
 
 ## Run it
 
-Any static file server works (the browser's `fetch()` of `transcription.mid`
+Any static file server works (the browser's `fetch()` of the piece's `.mid`
 and the glyph SVGs needs `http://`, not `file://`, for CORS reasons):
 
 ```sh

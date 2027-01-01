@@ -15,10 +15,10 @@ controls, same player/js/main.js -- nothing about the interactive
 experience changes) with:
   - a real per-piece <title> and <meta name="description">
   - Open Graph + Twitter Card tags (title, description, type=music.song,
-    image=cover thumbnail, audio=transcription.mid, url)
+    image=cover thumbnail, audio=<slug>.mid, url)
   - a JSON-LD schema.org MusicComposition + MusicRecording block, with an
     associatedMedia AudioObject pointing at the real, downloadable
-    transcription.mid -- this is the concrete signal a preservation
+    <slug>.mid -- this is the concrete signal a preservation
     crawler (e.g. Internet Archive's) or a rich-results search engine
     needs to identify "there is an audio artifact here worth saving",
     without running any JS.
@@ -62,7 +62,7 @@ def build_head_block(piece):
     title = f"{piece['title']} ({piece['year']}) — Forgotten Staves"
     desc = piece["description"]
     page_url = f"{SITE_BASE_URL}/player/{slug}.html"
-    midi_url = f"{SITE_BASE_URL}/interpretations/{slug}/transcription.mid"
+    midi_url = f"{SITE_BASE_URL}/interpretations/{slug}/{slug}.mid"
     musicxml_url = f"{SITE_BASE_URL}/interpretations/{slug}/{slug}-combined.musicxml"
     cover_url = (
         f"{SITE_BASE_URL}/{piece['cover_thumbnail']}"
@@ -121,7 +121,7 @@ def build_static_files_block(piece, midi_url, musicxml_url):
     return f"""
   <div class="static-files" id="static-files">
     <p>Files for this piece, directly linkable (no JavaScript needed to find these):
-    <a href="../interpretations/{esc(slug)}/transcription.mid">transcription.mid</a> ·
+    <a href="../interpretations/{esc(slug)}/{esc(slug)}.mid">{esc(slug)}.mid</a> ·
     <a href="../interpretations/{esc(slug)}/{esc(slug)}-combined.musicxml">{esc(slug)}-combined.musicxml</a> ·
     <a href="../interpretations/{esc(slug)}/provenance.json">provenance.json</a> ·
     <a href="../interpretations/{esc(slug)}/notes.md">notes.md</a></p>

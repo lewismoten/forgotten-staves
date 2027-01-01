@@ -2,7 +2,7 @@
 """
 Combine "Our Watch" Galop's 5 per-page Audiveris MusicXML exports
 (interpretations/our-watch-galop/omr/*.mxl) into one continuous,
-two-part (treble/bass) piano score, and derive transcription.mid
+two-part (treble/bass) piano score, and derive our-watch-galop.mid
 from it.
 
 Page 002 was exported by Audiveris as TWO movements (a real split at
@@ -61,7 +61,7 @@ PIECE_DIR = os.path.join(REPO_ROOT, "interpretations", "our-watch-galop")
 OMR_DIR = os.path.join(PIECE_DIR, "omr")
 
 OUT_MUSICXML = os.path.join(PIECE_DIR, "our-watch-galop-combined.musicxml")
-OUT_MIDI = os.path.join(PIECE_DIR, "transcription.mid")
+OUT_MIDI = os.path.join(PIECE_DIR, "our-watch-galop.mid")
 
 TEMPO_BPM = 120  # not printed on the scan; same galop-tempo convention used
                   # throughout this project (Argus/Circus/Climax/Chilperic Galop)

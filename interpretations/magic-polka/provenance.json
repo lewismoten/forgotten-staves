@@ -82,7 +82,7 @@
     "not_done": [
       "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
       "The 13 remaining duration-check flags in the Introduction/Polka section were not hand-corrected measure-by-measure; they are carried forward honestly as known, Audiveris-originated rhythm uncertainty, matching the 'don't over-claim confidence on genuinely hard passages' guidance in docs/pipeline-guide.md section 4.",
-      "Repeats are NOT expanded in the shipped transcription.mid (plays the Polka and Trio strains once each, straight through) -- see transcription-repeats-expanded.mid for the physically-repeated version."
+      "Repeats are NOT expanded in the shipped magic-polka.mid (plays the Polka and Trio strains once each, straight through) -- see magic-polka-repeats-expanded.mid for the physically-repeated version."
     ]
   }
 }

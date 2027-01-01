@@ -49,7 +49,7 @@ music pages, delivered as a reproducible kit
 ## What was independently verified before merging
 
 - **Reproducibility**: re-ran the kit from a fresh throwaway venv in an
-  isolated directory — the regenerated `transcription.mid` and
+  isolated directory — the regenerated `clicquot-galop.mid` and
   `clicquot-galop-combined.musicxml` were byte-identical (sha256) to what
   was delivered.
 - **The single highest-value scan spot-check**: `ocr/zero_note_scan.py`
@@ -70,14 +70,14 @@ for the complete, honest accounting of what was and wasn't checked.
 ## What's not done
 
 The piece's internal repeats and its final "Da Capo e poi al Coda"
-direction are **not expanded** in `transcription.mid` — it plays through
+direction are **not expanded** in `clicquot-galop.mid` — it plays through
 once, start to finish, in printed order. This is the same documented
 choice made for every other piece in this catalog that carries an
 unexpanded repeat/D.C. marking.
 
 ## Files in this folder
 
-- `transcription.mid` — the playable MIDI: 4 tracks (Secondo RH, Secondo
+- `clicquot-galop.mid` — the playable MIDI: 4 tracks (Secondo RH, Secondo
   LH, Primo RH, Primo LH).
 - `clicquot-galop-combined.musicxml` — the combined 4-part score used for
   both the MIDI and the player's on-screen notation.

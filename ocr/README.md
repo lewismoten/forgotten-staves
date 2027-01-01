@@ -36,7 +36,10 @@ starting template rather than writing from scratch -- they share most of
 their structure: load each page's Audiveris `.mxl` export, normalize
 key/time signatures Audiveris got wrong or inconsistent across pages,
 strip/renumber voices, splice pages into one continuous `Score`/`Part`,
-write combined MusicXML + MIDI with music21).
+write combined MusicXML + MIDI with music21). **Write the MIDI output as
+`interpretations/<slug>/<slug>.mid`** (and `<slug>-repeats-expanded.mid`
+for a repeat-expanded variant) -- not the old generic `transcription.mid`,
+see `docs/pipeline-guide.md` §6 for the full naming convention and why.
 
 - `combine-musicxml.py` -- Argus Galop (the original, most heavily-commented
   version; read this one first if you're writing a new piece's script).

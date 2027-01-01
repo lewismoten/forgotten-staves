@@ -59,7 +59,7 @@ first glance.
 
 ## Files
 
-- `mazurka-op-58-combined.musicxml` / `transcription.mid` — the shipped
+- `mazurka-op-58-combined.musicxml` / `mazurka-op-58.mid` — the shipped
   transcription (Astra's output, adopted unchanged after verification).
 - `omr/*.mxl` + `omr/*.log` — the raw, unreliable Audiveris per-page
   output, kept for reproducibility/record even though it was not used.

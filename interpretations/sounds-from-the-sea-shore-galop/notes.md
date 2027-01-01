@@ -40,7 +40,7 @@ Headline outcomes:
 - The page-4 repeat-ending fusion is fixed: old combined measure 61 (which
   mixed material from both sides of the repeat barline into one bar) is now
   correctly split into 4 segments, and **the printed 1st/2nd-ending repeat is
-  now expanded in `transcription.mid`** for the first time (previously it
+  now expanded in `sounds-from-the-sea-shore-galop.mid`** for the first time (previously it
   played straight through, unperformed).
 - The duration-balance backlog dropped from 32 of 97 measures to 2 (the
   remaining 2 -- old measures 24/25 -- are an intentional complementary
@@ -61,7 +61,7 @@ Headline outcomes:
   that passage. This has been replaced; see above -- the corrected reading
   is 7 measures, independently verified against the scan.
 - The printed 1st/2nd-ending repeat on page 4 was previously not performed
-  in the audio at all. It is now expanded in `transcription.mid`.
+  in the audio at all. It is now expanded in `sounds-from-the-sea-shore-galop.mid`.
 - Audiveris logged "Time inconsistency" / "No target duration for measures"
   warnings on every page, and an automated duration-balance check flagged
   32 of 97 measures as not summing to their 2/4 time signature. Resolved

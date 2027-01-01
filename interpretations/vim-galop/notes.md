@@ -50,10 +50,10 @@ the kit's own README and cross-checked here, not an unresolved defect.
 
 ## Files
 
-- `transcription.mid` -- written-order MIDI (every bar once, including
+- `vim-galop.mid` -- written-order MIDI (every bar once, including
   both endings in succession), editorial tempo quarter=160 (Vivace, no
   metronome mark printed).
-- `transcription-expanded.mid` -- the same passage with the measure
+- `vim-galop-repeats-expanded.mid` -- the same passage with the measure
   42-74 repeat physically expanded (closed repeat + alternate endings).
 - `vim-galop-combined.musicxml` -- the combined, two-staff piano score.
 - `omr/` -- the real per-page Audiveris exports/logs (mostly failed/

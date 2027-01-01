@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Combine Magic Polka's 4 sections into one continuous, two-part
-(treble/bass) piano score, and derive transcription.mid from it.
+(treble/bass) piano score, and derive magic-polka.mid from it.
 
 Sections (all 2/4 throughout):
   1. Introduction -- omr/002.mvt1.mxl (5 measures, G major/1 sharp).
@@ -52,7 +52,7 @@ See astra-review/ for the full handoff package and verification trail.
 
 Usage: python3 ocr/combine-musicxml-magic-polka.py
 Writes interpretations/magic-polka/magic-polka-combined.musicxml and
-interpretations/magic-polka/transcription.mid
+interpretations/magic-polka/magic-polka.mid
 """
 import copy
 from fractions import Fraction
@@ -210,7 +210,7 @@ def main():
             if isinstance(m.rightBarline, m21.bar.Repeat):
                 m.rightBarline = None
 
-    out_mid = PIECE_DIR / "transcription.mid"
+    out_mid = PIECE_DIR / "magic-polka.mid"
     straight.write("midi", fp=str(out_mid))
     print(f"Wrote {out_mid}")
 
@@ -218,7 +218,7 @@ def main():
     # the primary file -- see provenance.json for which one plays).
     expanded = combined.expandRepeats()
     realize_grace_notes_for_midi(expanded)
-    out_mid_exp = PIECE_DIR / "transcription-repeats-expanded.mid"
+    out_mid_exp = PIECE_DIR / "magic-polka-repeats-expanded.mid"
     expanded.write("midi", fp=str(out_mid_exp))
     print(f"Wrote {out_mid_exp}")
 

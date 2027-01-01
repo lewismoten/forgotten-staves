@@ -15,7 +15,7 @@ to B-flat major (2 flats) at measure 41 through the closing measure 80.
 Matching segno-like signs appear at measure 9 and after the final
 measure 80, but no D.C./D.S./Fine text direction is printed anywhere on
 the three music pages to say what happens at the second sign -- the
-shipped `transcription.mid` plays measures 1-80 once, straight through,
+shipped `off-for-school-galop.mid` plays measures 1-80 once, straight through,
 without inventing a repeat back to measure 9.
 
 Page 001.jpg is the ornate title/cover page (no music). Page 005.jpg is
@@ -59,7 +59,7 @@ intentional full-measure rests, not dropouts.
 
 ## Files
 
-- `transcription.mid` -- derived MIDI, 120bpm (tempo not printed on the
+- `off-for-school-galop.mid` -- derived MIDI, 120bpm (tempo not printed on the
   scan beyond "Allegro"; same galop-tempo convention used throughout
   this project), 80 seconds, playing straight through once.
 - `off-for-school-galop-combined.musicxml` -- the combined, two-part

@@ -99,7 +99,7 @@ changes list, and before/after diagnostic output.
 
 ## Files
 
-- `transcription.mid` -- derived MIDI, 112bpm, D.C. al fine and all
+- `gramercy-park-polka.mid` -- derived MIDI, 112bpm, D.C. al fine and all
   written repeats/endings fully expanded in the audio (104 measures'
   worth of playback from the 49 written/printed measures).
 - `gramercy-park-polka-combined.musicxml` -- the corrected, two-part

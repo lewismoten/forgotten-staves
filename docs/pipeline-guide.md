@@ -141,7 +141,9 @@ over alternatives). Install notes are in that same file.
    missing one (check this — Audiveris sometimes drops the header on a
    page even though the printed signature is visually present and
    unambiguous on every system).
-6. Derive `transcription.mid` from the combined, corrected MusicXML.
+6. Derive `<slug>.mid` from the combined, corrected MusicXML (named after
+   the piece's own slug, not a generic `transcription.mid` -- see §6's
+   file-naming convention).
 
 ## 3. Verifying the transcription is actually accurate
 
@@ -247,9 +249,11 @@ This is the step most tempting to skip or fake. Don't.
   scan).
 - **Da Capo / repeat markings:** Audiveris/music21 won't expand a "D.C." or
   similar repeat automatically. Decide explicitly whether your
-  `transcription.mid` plays the piece once through linearly (simpler,
+  `<slug>.mid` plays the piece once through linearly (simpler,
   honestly documented as such) or expands the repeat (more "complete" but
   more can go wrong) — either is fine, just say which in `provenance.json`.
+  If you ship both, name the repeat-expanded one `<slug>-repeats-expanded.mid`
+  (see §6's file-naming convention) rather than inventing a one-off name.
 
 ## 5. Escalating to an independent AI review (Astra) when OMR isn't enough
 
@@ -415,10 +419,43 @@ new or already-published:
 
 ## 6. Publishing
 
-1. `interpretations/<slug>/` gets: `transcription.mid`, `provenance.json`
+1. `interpretations/<slug>/` gets: `<slug>.mid` (**not** the old generic
+   `transcription.mid` — every piece's MIDI must be named after its own
+   slug so a visitor who clicks "download" gets a file that actually says
+   what it is, instead of every piece colliding on the same
+   `transcription.mid`/`transcription (1).mid`/`transcription (2).mid` in
+   their Downloads folder; fixed project-wide 2027-01-01), `provenance.json`
    (full schema per Argus Galop's — don't drop sections), `notes.md` (prose
    version / anything else about the piece), and optionally `omr/*.musicxml`
    per-page exports + the combine script.
+
+   **File-naming convention for downloadable MIDI** (standing rule, not
+   per-piece judgment call):
+   - Primary, always-present file: `interpretations/<slug>/<slug>.mid`.
+     This is the one `player/js/main.js` fetches and the one linked from
+     the player page's "Files for this piece" block and `og:audio`/JSON-LD.
+   - Repeat-expanded variant (when a piece ships one in addition to the
+     plain/written-order MIDI): `interpretations/<slug>/<slug>-repeats-expanded.mid`.
+   - A secondary "written, not expanded" MIDI kept alongside an already
+     D.C.-expanded primary (rare — e.g. Evening Star March, Winchester
+     Storm March-Galop): `interpretations/<slug>/<slug>-written.mid`.
+   - Every combine/generation script (`ocr/combine-musicxml*.py`,
+     `ocr/combine-climax-galop.py`, `ocr/combine-young-pupils-second-galop.py`)
+     must write its OUTPUT using this convention from the start — don't
+     write `transcription.mid` and rename afterward, and don't regress a
+     future re-run back to the old generic name.
+   - Historical external-review/Astra-kit artifacts already sitting under
+     `interpretations/<slug>/external-review/` (or `astra-review/`, `out/`,
+     `diagnostics/`) keep whatever names they shipped with (e.g.
+     `Argus-Galop-written.mid`, `Circus-Galop-written.mid`,
+     `Fame-Quickstep-written.mid`) — those are archival records of a
+     specific reviewer's delivered kit (sha256-verified against their own
+     README), not live site assets, and renaming them would break that
+     verification trail for zero benefit since nothing on the live site
+     links to them. Only files actually shipped at the piece's own
+     `interpretations/<slug>/` root (or referenced by `player/js/main.js`,
+     `catalog.json`, or a generated `player/<slug>.html`) follow the
+     slug-based convention above.
 2. Add an entry to root `catalog.json`: `slug`, `title`, `composer`, `year`,
    `instrumentation`, `source_name`, `source_url` (the exact archive.org
    item, so the homepage can link to it directly), `duration_seconds`,

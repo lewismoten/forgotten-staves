@@ -58,7 +58,7 @@ That kit was independently verified before being trusted:
 
 - **Rebuilt from scratch** in a fresh venv, in an isolated directory with
   only `run.py`/`score.txt` copied over -- the regenerated
-  `fifth-avenue-galop-combined.musicxml` and `transcription.mid` matched
+  `fifth-avenue-galop-combined.musicxml` and `fifth-avenue-galop.mid` matched
   Astra's own `SHA256SUMS` exactly, byte for byte.
 - **Spot-checked the single highest-value claim against the real scan**:
   the key-signature change claimed at measure 47 (page 003, third system,
@@ -78,7 +78,7 @@ That kit was independently verified before being trusted:
 
 ## Files
 
-- `transcription.mid` -- derived MIDI, performed once through (the piece
+- `fifth-avenue-galop.mid` -- derived MIDI, performed once through (the piece
   has no repeat barlines to expand -- it's fully written out). Editorial
   tempo choices (no metronome mark printed on the scan) documented in
   `external-review/ASTRA_REVIEW.md`.

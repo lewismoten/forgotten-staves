@@ -51,9 +51,9 @@ correct reading on direct re-inspection of the scan.
   into the Coda at measure 80) is an editorial interpretation of a faint
   printed sign, not a certainty -- this project's own diagnostics flag the
   same spot as worth a second look.
-- Neither shipped MIDI file actually plays the D.S. jump: `transcription.mid`
+- Neither shipped MIDI file actually plays the D.S. jump: `company-b-galop.mid`
   plays the 88 written measures straight through once;
-  `transcription-repeats-expanded.mid` additionally expands the piece's
+  `company-b-galop-repeats-expanded.mid` additionally expands the piece's
   three written repeat signs (125 measures total) but still doesn't follow
   the D.S. al Coda text instruction, which music21 doesn't auto-expand.
 - The apparent 5th-flat (D-flat major) key change near the end was not

@@ -3,7 +3,7 @@
 // midi-player-entry.js via `npm run build:player`) and this repo's own
 // score-render.js. Catalog-driven: reads ?piece=<slug> from the URL,
 // looks it up in ../catalog.json for title/composer/year/description/etc,
-// and loads interpretations/<slug>/transcription.mid -- not hardcoded to
+// and loads interpretations/<slug>/<slug>.mid -- not hardcoded to
 // a single piece, so the homepage's catalog list can link to any piece.
 //
 // HEAD START, NOT YET FINISHED: score-render.js still expects the old
@@ -21,7 +21,7 @@
 // osmd-entry.js via `npm run build:osmd`), and this page's controls.
 // Catalog-driven: reads ?piece=<slug> from the URL, looks it up in
 // ../catalog.json for title/composer/year/description/etc, and loads
-// interpretations/<slug>/transcription.mid for audio playback plus
+// interpretations/<slug>/<slug>.mid for audio playback plus
 // interpretations/<slug>/<slug>-combined.musicxml for visual notation
 // (both per-piece, named by convention -- see ocr/combine-musicxml.py
 // for argus-galop's case).
@@ -34,7 +34,7 @@
 //
 // OSMD is used for VISUAL rendering only. Audio playback still goes
 // through @avioweave/midi-player + WebAudio (parseMidiFile/scheduleSong)
-// against transcription.mid, same as before. The "what's playing"
+// against <slug>.mid, same as before. The "what's playing"
 // highlight during playback uses OSMD's own Cursor API
 // (https://opensheetmusicdisplay.org/docs/cursor), driven by elapsed
 // WebAudio time converted to quarter-note position using this piece's
@@ -178,8 +178,8 @@ async function loadAndRender() {
   sourceP.append(provLink, ' · ', notesLink, '.');
   provEl.insertBefore(sourceP, provEl.firstChild);
 
-  setStatus('Fetching transcription.mid…');
-  const midiUrl = `../interpretations/${slug}/transcription.mid`;
+  setStatus(`Fetching ${slug}.mid…`);
+  const midiUrl = `../interpretations/${slug}/${slug}.mid`;
   const res = await fetch(midiUrl);
   if (!res.ok) throw new Error('Could not fetch MIDI file: ' + res.status);
   const buf = await res.arrayBuffer();
@@ -472,7 +472,7 @@ function handleScoreClick(event) {
 // direct seek.
 //
 // BUG FIX (2027-01-01): cursorTimestamps comes from walking OSMD's cursor
-// over the DISPLAYED MusicXML, which is NOT repeat-expanded. transcription.mid
+// over the DISPLAYED MusicXML, which is NOT repeat-expanded. <slug>.mid
 // (the audio) now IS repeat-expanded for pieces whose printed repeat this
 // project plays back in full (Devil's Blast Galop as of this fix; likely
 // others -- check each piece's provenance.json). That means parsedSong's

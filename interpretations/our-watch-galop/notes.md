@@ -42,12 +42,12 @@ review.
 The single most significant known gap: combined measures 76-80 (the
 first system of page 005) are a confirmed, real 5-measure OMR dropout
 -- the scan clearly shows notes in both hands there, but the current
-`transcription.mid` plays silence for that passage. See
+`our-watch-galop.mid` plays silence for that passage. See
 `provenance.json` for this and several smaller known gaps.
 
 ## Files
 
-- `transcription.mid` -- derived MIDI, 120bpm (tempo not printed on the
+- `our-watch-galop.mid` -- derived MIDI, 120bpm (tempo not printed on the
   scan; same galop-tempo convention used throughout this project).
 - `our-watch-galop-combined.musicxml` -- the combined, two-part
   (treble/bass) score.

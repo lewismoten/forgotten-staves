@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Checks a transcription.mid for raw note-on/note-off stream integrity.
+"""Checks a piece's <slug>.mid for raw note-on/note-off stream integrity.
 
 Exists because this project's other diagnostics (check_measure_durations.py,
 timing_check.py, score_check.py, zero_note_scan.py) all operate on the
-MusicXML -- none of them actually open the shipped transcription.mid and
+MusicXML -- none of them actually open the shipped <slug>.mid and
 check that every note-on has a matching note-off at a sane time. That gap
 let two real, audible bugs ship and go undetected by the normal review
 process: magic-polka had 4 notes with NO note-off at all (silently
@@ -20,7 +20,7 @@ raw note-on/off pairing is still broken, because the tie merge happens at
 the MIDI-export step, not in the MusicXML's own <note> elements.
 
 Usage:
-    python3 ocr/midi_integrity_check.py interpretations/<slug>/transcription.mid
+    python3 ocr/midi_integrity_check.py interpretations/<slug>/<slug>.mid
     python3 ocr/midi_integrity_check.py --all   # check every piece in catalog.json
 
 Flags (per track, per (pitch, channel)):
@@ -72,12 +72,12 @@ def check_midi_file(path, long_beats=6):
 
 
 def check_piece(slug, long_beats=6, quiet=False):
-    path = f"interpretations/{slug}/transcription.mid"
+    path = f"interpretations/{slug}/{slug}.mid"
     try:
         unclosed, long_notes, _ = check_midi_file(path, long_beats)
     except FileNotFoundError:
         if not quiet:
-            print(f"{slug}: SKIP (no transcription.mid)")
+            print(f"{slug}: SKIP (no {slug}.mid)")
         return True
     ok = unclosed == 0 and not long_notes
     if not ok and not quiet:
@@ -93,7 +93,7 @@ def check_piece(slug, long_beats=6, quiet=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("midi_path", nargs="?", help="Path to a single transcription.mid to check")
+    parser.add_argument("midi_path", nargs="?", help="Path to a single <slug>.mid to check")
     parser.add_argument("--all", action="store_true", help="Check every piece in catalog.json")
     parser.add_argument("--long-beats", type=float, default=6, help="Flag any single note longer than this many beats (default 6)")
     parser.add_argument("--catalog", default="catalog.json")
@@ -109,7 +109,7 @@ def main():
         sys.exit(0 if all_ok else 1)
 
     if not args.midi_path:
-        parser.error("Provide a transcription.mid path, or use --all")
+        parser.error("Provide a <slug>.mid path, or use --all")
 
     unclosed, long_notes, tpb = check_midi_file(args.midi_path, args.long_beats)
     if unclosed == 0 and not long_notes:

@@ -60,10 +60,10 @@ measure beyond what's listed above).
 
 ## Files
 
-- `transcription.mid` -- straight-through playback, no repeat expansion,
+- `zachary-taylors-grand-march-polka.mid` -- straight-through playback, no repeat expansion,
   120bpm (tempo not printed on the scan; same convention used throughout
   this catalog).
-- `transcription-repeats-expanded.mid` -- the printed 1st/2nd-time repeat
+- `zachary-taylors-grand-march-polka-repeats-expanded.mid` -- the printed 1st/2nd-time repeat
   expanded (57 measures' worth of audio instead of 50).
 - `zachary-taylors-grand-march-polka-combined.musicxml` -- the final,
   shipped score (Astra's delivered transcription, with title/composer
@@ -76,7 +76,7 @@ measure beyond what's listed above).
   this piece needed full re-transcription (see its own
   `combine-known-issues.txt` for the exact per-measure dropout list).
 - `external-review/astra-2027-01-01/` -- Astra's full delivered kit
-  (`README.md`, `run.py`, `transcription.musicxml`, `transcription.mid`,
+  (`README.md`, `run.py`, `transcription.musicxml`, `zachary-taylors-grand-march-polka.mid`,
   `duration-check.json`, `diagnostics/`) plus `changes.csv` enumerating
   what changed vs. the original OMR attempt.
 - `duration-check.json` -- 0 flagged measures.

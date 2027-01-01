@@ -4,8 +4,8 @@ Combine Gramercy Park Polka's 2 per-page Audiveris MusicXML exports
 (interpretations/gramercy-park-polka/omr/001.musicxml,
 interpretations/gramercy-park-polka/omr/002.musicxml) into one
 continuous, two-part (treble/bass) piano score, and derive
-transcription.mid (written, no repeats expanded) and
-transcription-repeat-expanded.mid from it.
+gramercy-park-polka.mid (written, no repeats expanded) and
+gramercy-park-polka-repeats-expanded.mid from it.
 
 Structure (confirmed by direct vision inspection of both scan pages,
 see provenance.json): page 1 is a single continuous section (23
@@ -56,8 +56,8 @@ PIECE_DIR = os.path.join(REPO_ROOT, "interpretations", "gramercy-park-polka")
 OMR_DIR = os.path.join(PIECE_DIR, "omr")
 
 OUT_MUSICXML = os.path.join(PIECE_DIR, "gramercy-park-polka-combined.musicxml")
-OUT_MIDI = os.path.join(PIECE_DIR, "transcription.mid")
-OUT_MIDI_REPEAT = os.path.join(PIECE_DIR, "transcription-repeat-expanded.mid")
+OUT_MIDI = os.path.join(PIECE_DIR, "gramercy-park-polka.mid")
+OUT_MIDI_REPEAT = os.path.join(PIECE_DIR, "gramercy-park-polka-repeats-expanded.mid")
 
 TEMPO_BPM = 112  # not printed on the source scan; moderate polka tempo,
                    # same convention used throughout this project when no

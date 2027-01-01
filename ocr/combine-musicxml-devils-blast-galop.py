@@ -3,7 +3,7 @@
 Combine Devil's Blast Galop's 3 per-page Audiveris MusicXML exports
 (interpretations/devils-blast-galop/omr/{002,003,004}.mxl) into one
 continuous, two-part (treble/bass) piano score, and derive
-transcription.mid from it.
+devils-blast-galop.mid from it.
 
 Like Circus Galop, Audiveris did NOT split any of the 3 pages into
 multiple "movements" or extra garbage dummy parts here -- each page
@@ -78,7 +78,7 @@ PIECE_DIR = os.path.join(REPO_ROOT, "interpretations", "devils-blast-galop")
 OMR_DIR = os.path.join(PIECE_DIR, "omr")
 
 OUT_MUSICXML = os.path.join(PIECE_DIR, "devils-blast-galop-combined.musicxml")
-OUT_MIDI = os.path.join(PIECE_DIR, "transcription.mid")
+OUT_MIDI = os.path.join(PIECE_DIR, "devils-blast-galop.mid")
 
 TEMPO_BPM = 120  # not printed on the source scan; same galop-tempo convention
 TIME_SIG = "2/4"  # confirmed by direct visual inspection, every system, all 3 pages
