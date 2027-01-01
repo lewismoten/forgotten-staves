@@ -142,10 +142,10 @@
     "instrumentation": "piano solo",
     "source_name": "Library of Congress — Music for the Nation: American Sheet Music (via Internet Archive)",
     "source_url": "https://archive.org/details/loc-american-sheet-mus-2023805224-gramercy-park-polka",
-    "duration_seconds": 92.9,
+    "duration_seconds": 112.0,
     "description": "A hyper-local 1852 novelty polka, written just 21 years after Gramercy Park itself was laid out in Manhattan. Archive.org recorded only 1 all-time view for this scan before this transcription; no recording, performance, or modern edition of this piece was found anywhere.",
-    "transcription_status": "reviewed, known issues",
-    "known_issues": "2027-01-01: the measure-duration-balance check flags 15 of 48 measures (31%), a higher-than-usual fraction, and Audiveris logged blanket low-confidence 'No target duration for measures' warnings on every system of page 2. A local independent AI review (codex exec/Astra) caught and fixed one real mistake (a genuine key-signature modulation at measures 12-16 that an earlier draft had wrongly corrected away), confirmed directly against the scan. Its other claims (a possibly-missing measure around measures 12-17, specific clef errors, several disputed ties) could not be independently verified -- its output package pointed at an external link instead of writing findings locally, so it was declined rather than merged on trust. See provenance.json and diagnostics/ASTRA_REVIEW.md for the full accounting.",
+    "transcription_status": "reviewed, re-transcribed",
+    "known_issues": "2027-01-01 re-transcription: a missing measure (new measure 17) was restored (piece is now 49 measures, not 48), the key-signature progression was corrected (Bb starts at measure 9 not 12; page 2 is Ab major/4 flats, not Eb major/3 flats as originally assumed), 16 unsupported ties were removed, 3 clef errors on page 2 were fixed, and all 15 originally duration-flagged measures were corrected. check_measure_durations.py now flags 0 of 49 measures (was 15 of 48). Two independent local AI reviews (Astra/codex exec and Fable/claude -p) both found and confirmed these issues; every claim was independently re-verified against the real scan before merging. See provenance.json and external-review/ for the full accounting, including an honest caveat about a reviewer-isolation setup mistake during this pass.",
     "player_url": "player/gramercy-park-polka.html",
     "cover_thumbnail": "interpretations/gramercy-park-polka/cover-thumb.jpg"
   },

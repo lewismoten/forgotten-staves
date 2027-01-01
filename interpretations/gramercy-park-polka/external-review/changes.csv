@@ -1,0 +1,79 @@
+old_value,new_value,measure,staff,reason
+(absent),"new bar: treble F#4 G4 Bb4 Eb5 (16ths) | Bb4+G5, Bn4+G5 (8ths); bass Eb2+Eb3, G3+Bb3+Eb4, G3+Bb3+Eb4 (8ths), 8th rest; key Eb (3 flats)",17,both,"Printed bar 17 (page 1 system 3, last bar, after the :|| and the key change back to Eb) is missing from the shipped file; every later bar is off by one (shipped m.17-48 = printed 18-49). See missing-measure.md"
+48 measures,49 measures,all,both,Page 1 really has 24 bars (5+6+6+7); page 2 has 25 (5+5+5+5+5)
+key -3 (Eb) at shipped m.9-11,key -2 (Bb) at printed m.9,9,both,"The key change to Bb (flat on B, E + natural on A) is printed at m.9 right after the ||: repeat, not at m.12; m.9-16 are all in Bb"
+Ab4 / Ab3,"A4 / A3 (natural, per Bb key)",9,both,Follows from key fix; m.9 is identical to m.13 in print
+Cb3,C3,9,bass,Cb is a misread of the key-signature flat; same bar as m.13 which OMR read as C3
+Ab4 / Ab3,A4 / A3,11,both,Follows from key fix
+key -3 on page 2 (shipped m.24-48),key -4 (Ab major) from printed m.25,25,both,"Page 2 is printed with 4 flats on both staves; sounding pitches in the shipped file mostly already carried Db, but the signature (and therefore rendering) is wrong"
+F clef line 5,F clef line 4,25,bass,Page 2 system 1 bass clef is an ordinary bass clef in the scan
+G clef with clef-octave-change -1 (shipped m.39),G clef line 2 (no octave change),40,treble,Page 2 system 4 is an ordinary treble clef; the shipped file also stores the treble notes of printed m.40-44 an octave low
+F clef line 3 (shipped m.44),G clef line 2,45,treble,Page 2 system 5 treble staff has a treble clef in the scan; shipped notes for printed m.45-49 treble were read as if bass clef (e.g. C3 for Ab4)
+Ab5+C6 quarter + voice-5 Ab5+C6 8th tie-start,"Ab5+C6 8th, Ab5+C6 8th (no tie)",3,treble,Two separate struck eighth chords; no tie printed
+"Ab5+C6, Ab5+C6(tie-stop), G5+Bb5, G6 16th, Bb5 dotted 8th, Bb5 16th, G5 16th (6 eighths)","Ab5+C6 8th, G5+Bb5 8th, G6 Eb6 Bb5 G5 16ths",4,treble,Duration flag: phantom tie-stop chord and misread 16th run
+Eb3,Eb2+Eb3,4,bass,"Octave on beat 1, as in m.1 and m.5"
+F#4 G4 Eb5 16ths + rests; B#4+G5,"F#4 G4 Bb4 Eb5 16ths; Bb4+G5, Bn4+G5 8ths",5,treble,Same as m.1; B# (=C) is a misread of B-natural
+"Ab4+Eb5, C#5, D5, rest; D5+C6 8th, Bb5 16th (3.5 eighths)","Ab4+Eb5, D5, C#5, D5 16ths; D5+C6 dotted 8th, Bb5 16th",7,treble,Duration flag: dropped first D5 16th and dot on D5+C6
+8th rest 2520 (16th),8th rest,7,bass,Duration flag
+"Eb2+Eb3, Eb2+Eb3, quarter rest","Eb2+Eb3 8th, Eb2+Eb3 8th, Eb2+Eb3 quarter",8,bass,"Third stroke is a printed quarter note, not a rest"
+D5+Bb5 8th (first),"D5+Bb5 16th, C6 16th",10,treble,Same figure as m.14
+F2 quarter + F3+Ab3+Eb4 tie-start,"F2 8th, F3+A3+Eb4 8th",11,bass,No tie printed; four plain eighths
+Ab4+G5,A4+G5,11,treble,Bb key
+phantom F3+Ab3+Eb4 tie-stop chord (5 eighths),removed,12,bass,Duration flag: orphan of bogus m.11 tie
+F3+A3 last chord,F3+A3+Eb4,13,bass,"Print shows 3-note chord, same as m.9"
+F3+Bb3 last chord,F3+Bb3+D4,14,bass,"Print shows 3-note chord, same as m.10"
+"F2 dotted 8th, G3+C4+Eb4, F3+A3 dotted 8th tie-start","Eb2 8th, G3+C4+Eb4 8th, F2 8th, F3+A3 8th (natural shown)",15,bass,Four printed eighths; low note beat 1 is Eb2 on a ledger line; no tie
+phantom F3+A3 16th tie-stop (4.5 eighths),removed,16,bass,Duration flag: orphan of bogus m.15 tie
+"C5+G5, F5, 8th rest (shipped m.17)","C5+G5 8th, F5 8th, Ab4+C5 quarter",18,treble,Duration flag: Ab4+C5 quarter was merged onto the bass staff chord
+"Ab2, Ab3+C4+F4, Ab3+C4+F4+Ab4+C5 (3 eighths)","Ab2, Ab3+C4+F4, Ab3+C4+F4, 8th rest",18,bass,Duration flag
+"Ab4 Bb4 D5 F5 16ths, Ab5+C6 8th, Ab5+C6 8th (shipped m.18)",(unchanged),19,treble,Correct
+"Ab5+C6 quarter, G5+Bb5 quarter, G6 Eb6 G5 (shipped m.19)","Ab5+C6 8th, G5+Bb5 8th, G6 Eb6 Bb5 G5 16ths",20,treble,Duration flag; same as m.4
+"rest, G3+Bb3+Eb4, rest (shipped m.19)","Eb2 8th, G3+Bb3+Eb4 8th, G3+Bb3+Eb4 8th, 8th rest",20,bass,Bass was shifted/dropped
+F#4 Bb4 Eb5 (shipped m.20),"F#4 G4 Bb4 Eb5 16ths; Bb4+G5, Bn4+G5 8ths",21,treble,Duration flag: dropped G4; B# -> B natural
+all rests (shipped m.20),"Eb2 8th, G3+Bb3+Eb4 8th x2, 8th rest",21,bass,Duration flag: bass content dropped entirely
+"Ab2+..+Ab4+C5 chord, C4+F4 quarter (shipped m.21)","Ab2, Ab3+C4+F4, Ab3+C4+F4, 8th rest",22,bass,Treble Ab4+C5 chord mis-staffed into bass
+"C5+G5, F5, quarter rest (shipped m.21)","C5+G5, F5, Ab4+C5 quarter",22,treble,Same as m.2
+D5+C6 8th (shipped m.22),D5+C6 dotted 8th,23,treble,Duration flag
+8th rest 2520 (shipped m.22),8th rest,23,bass,Duration flag
+Eb3 tie-start / tie-stop (shipped m.23),no ties,24,bass,Three separately struck octaves; no tie printed
+sf dynamic (shipped m.24),mf,25,both,Printed mf under bass staff
+voice-2 G5 quarter (shipped m.25),grace G5 (acciaccatura) before F5 16th,26,treble,Slashed grace note misread as a quarter
+Eb3+G3 second chord (shipped m.26),Eb3+G3+Db4,27,bass,3-note chord printed
+D#5 (shipped m.26),D-natural 5,27,treble,"Printed natural sign, not sharp"
+(no grace) (shipped m.26),grace F5 before Eb5 16th,27,treble,Grace note printed
+"voice-2 F5 quarter, D#5 dotted, Eb5 tie-start (shipped m.27)","Ab4+C5+F5 8th, Eb5 8th, grace F5, Eb5 16th, Dn5 16th, Eb5 8th",28,treble,Voice garbage; D natural
+G2; Eb3+Ab3 chords (shipped m.27),Ab2; Eb3+Ab3+C4 chords,28,bass,"Low note sits in the A2 space (checked against m.45, same figure)"
+"G4, Eb5 32nd tie-stop, Ab4, C5, Eb5 (shipped m.28)",G4 Ab4 C5 Eb5 16ths,29,treble,Duration flag: phantom Eb5
+voice-2 G5 quarter (shipped m.29),grace G5,30,treble,Same as m.26
+Eb5 Db5 Bb4 16ths + 16th rest (shipped m.30),Eb5 (courtesy flat) Db5 C5 Bb4 16ths,31,treble,"C5 dropped, phantom rest"
+"Dn3 dotted 8th, C3 16th, C3, rest + voice C2, chord (shipped m.32)","En2+En3, C3+G3+Bb3, C2+C3, C3+G3+Bb3 (8ths)",33,bass,Bass garbage; E-naturals printed
+p dynamic (shipped m.32),ff,33,both,Printed ff
+"G4+G5 dotted 8th, E#4+Eb5, rest, voices (shipped m.33)","Ab4+Ab5, G4+G5, F4+F5, En4+En5, F4+F5, En4+En5 (16ths), F4+F5 8th",34,treble,E# misread of E natural; voice garbage
+F5 Eb5(tie-stop) B#4 B#4 F5 F5 Ab5 G5 F5 (shipped m.34),F5 Bn4 C5 F5 F5 Ab5 G5 F5 (16ths),35,treble,Duration flag
+Db3+F3+Bb3 chords (shipped m.34),Db3+F3+B-natural3 chords,35,bass,Natural printed on top note
+"rest, C6, C5/Eb5/G5 triplet-ish, rest (shipped m.35)",En5 G5 C6 Bn5 | C6 C5 En5 G5 (16ths),36,treble,Content garbled
+C2 8th (shipped m.35),C2+C3 8th,36,bass,Octave printed
+"C2+C3 dotted 8th, C3+G3+Bb3 16th tie-start (shipped m.36)","C2+C3 8th, C3+G3+Bb3 8th (no tie)",37,bass,No tie printed
+"Ab5 half, G4+G5 quarter, ... (shipped m.37)",same as m.34,38,treble,Duration flag
+voice-5 G3 quarter + tied chord (shipped m.37),"F2+F3, C3+F3+Ab3 x2, 8th rest",38,bass,Duration flag
+"Bb4+Bb5, F5 16th, ..., voice-2 Eb tie + F6 quarter (shipped m.38)","Bn4+Bn5 8th, F5+F6 16th x2, F5+F6 8th, Bn4+Bn5 8th",39,treble,Duration flag; naturals printed (German 6th to C)
+"Db3, F3+Ab3+Bn3 quarter... three voices (shipped m.38)","Db2+Db3 8th, Db3+F3+Ab3+Bn3 16th x2, 8th x2",39,bass,Voice garbage
+"C4+C5 quarter, Bn3 C4 E#4 G4 (shipped m.39)","C5+C6 quarter, Bn4 C5 En5 G5 16ths",40,treble,Octave (clef) and E# -> E natural
+C3+Eb3+G3+C4 (shipped m.39),C3+E-natural3+G3+C4,40,bass,Natural printed
+C4+C5 with two dangling tie-starts (shipped m.40),"C5+C6 8th, 16th, 16th, 8th, 8th (no ties)",41,treble,Octave; ties not printed
+Db3+Eb3+F3+C4 half (shipped m.40),"C3+E-natural3+G3+C4 quarter, 8th rest, 8th rest",41,bass,Same chord as m.40
+"G3 Ab3 C4 (triplet 16ths) Eb4, C5, Ab4, rest (shipped m.41)","G4 Ab4 C5 Eb5 16ths, C6 8th, Ab5 8th",42,treble,Octave + durations; = m.25
+"Bb3+Db4+G4, F4, F4 Eb4 F4 (shipped m.42)","Bb4+Db5+G5, F5, grace G5, F5 En5 F5",43,treble,Octave; E natural; = m.26
+G3+Bb3+F4 ... voices (shipped m.43),"G4+Bb4+F5, Eb5, grace F5, Eb5 Dn5 Eb5",44,treble,Octave; = m.27
+"Eb2, chord, quarter rest (shipped m.43)","Eb2, Eb3+G3+Db4, Eb3+G3+Db4, 8th rest",44,bass,Second chord dropped
+"C3+Eb3+Ab3, G3 ... (shipped m.44)","Ab4+C5+F5, Eb5, grace F5, Eb5 Dn5 Eb5",45,treble,Duration flag; treble read with F clef
+Ab2 + chord triplet-ish (2 eighths) (shipped m.44),"Ab2, Eb3+Ab3+C4 x2, 8th rest",45,bass,Duration flag
+half-note stacks Bb2 F2 ... (10 eighths) (shipped m.45),"G4 Ab4 C5 Eb5 16ths, C6 8th, Ab5 8th",46,treble,Duration flag; = m.25
+extra voice + forward (shipped m.45),"Ab2, Eb3+Ab3+C4, Ab2, Eb3+Ab3+C4",46,bass,Duration flag
+"Db3+F3+Bb3, Ab3 ... (shipped m.46)","Bb4+Db5+G5, F5, grace G5, F5 En5 F5",47,treble,Treble read with F clef; = m.26
+"Db2, half rest, ... (8 eighths) (shipped m.46)","Db2, F3+Bb3+Db4 x2, 8th rest",47,bass,Duration flag: phantom half rest; last chord Eb4 -> Db4
+"Bb3 dotted 8th, Ab3 G3 F3 Eb3 Db3 (shipped m.47)","G5 dotted 8th, F5 16th, Eb5 Db5 C5 Bb4 16ths",48,treble,Treble read with F clef
+"C3, G2+Eb3, quarter rest (shipped m.48)","Ab4 8th, Eb4+C5 8th, C4+Ab4 quarter",49,treble,Treble read with F clef; quarter is a printed note
+(none),"Fine at m.24, D.C. al fine at m.49 as <sound fine/dacapo>",24/49,treble,Make the printed form machine-readable
+no <sound tempo>,"<sound tempo=""112""/> in m.1 (no printed text)",1,treble,Player falls back to 120 without it; 112 matches the shipped MIDI; tempo is not printed on the scan
+p dynamic (m.1),removed,1,treble,No dynamic is printed in bar 1
