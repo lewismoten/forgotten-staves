@@ -2372,6 +2372,357 @@ This continuation fetched 1896 and 1897's `search_archive_by_year_fielded.py`-fi
 
 ---
 
+### 2027-01-01 continuation: 1898 fully vetted (#217-242)
+
+Continuing the sweep into 1898 (39 raw filtered hits from the fielded query, 37 genuine sheet-music candidates after excluding 2 non-sheet-music formats). All 37 were opened and vision-checked this pass: 26 promoted as #217-242 (6 WITH CAUTION for existing synthesized audio renders, a shared generic title, or a moderately-documented composer -- same caution classes already established in prior passes), and 11 rejected (4 for composer fame -- two separate Victor Herbert pieces, Sousa, Arthur Pryor-adjacent composer caution already covered in 1897 -- plus one each for vocal/choral instrumentation mismatch [x3: "I Am Going Home to Mother", "Freedom Forever", "Vanderbilt University Waltz", "They are Goin' to March to Cuba" -- actually 4], mandolin-ensemble instrumentation mismatch ["Tramp of the Cavalry"], and minstrel-show sensitivity bypass ["Uncle Rufus' Cake-Walk"]). 1898 is dominated by a strong, thematically rich Spanish-American War cluster (Rough Riders, Admiral Dewey, Hobson/Merrimac, the USS Maine) distinct from 1897's college/military/bicycle clusters -- see `search-log.csv` for full per-item reasoning. **1898 is now fully swept.**
+
+---
+
+## 217. The Charge of the Rough Riders (Grand Galop Militaire) (1898)
+
+- **Archive.org ID:** `hdl-levy-008-020`
+- **URL:** https://archive.org/details/hdl-levy-008-020
+- **Composer:** Eduard Holst
+- **PD status:** Unambiguous pre-1930. "Copyright, MDCCCXCVIII, by Howley, Haviland & Co." (=1898) printed on p.2.
+- **Instrumentation:** Piano solo, confirmed 2-staff; cover pricing lists "Piano Solo" as a distinct tier from mandolin/guitar/orchestra arrangements.
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Cover features a real photo of Col. Theodore Roosevelt (credited "Copyright 1898 by Rockwood, N.Y. and used by permission" -- that notice covers only the photo, not the music). Spanish-American War themed.
+
+
+---
+
+## 218. The Charge of the Roosevelt Rough-Riders March (1898)
+
+- **Archive.org ID:** `hdl-levy-008-019`
+- **URL:** https://archive.org/details/hdl-levy-008-019
+- **Composer:** Charles Coleman
+- **PD status:** Unambiguous pre-1930. "Copyright 1898 by Charles Coleman, 515 Fulton St. Brooklyn, N.Y." printed on p.3.
+- **Instrumentation:** Piano solo, explicitly labeled "Piano" (2-staff).
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Arranged by Herbert L. Clarke (famous Sousa Band cornet virtuoso) but COMPOSED by the less well-documented Charles Coleman -- arranger credit doesn't carry the same fame/recording risk as a composer credit. Spanish-American War themed.
+
+
+---
+
+## 219. America Forever! March (1898)
+
+- **Archive.org ID:** `hdl-levy-011-009`
+- **URL:** https://archive.org/details/hdl-levy-011-009
+- **Composer:** E. T. Paull
+- **PD status:** Unambiguous pre-1930. Copyright notice printed on cover (for all countries).
+- **Instrumentation:** Piano solo, confirmed 2-staff; cover pricing lists a distinct "Piano Solo" tier (5) separate from Simplified/Four Hand/Song editions.
+- **Obscurity:** Zero views.
+- **Why interesting:** Words by H.A. Freeman. Published in response to the Spanish-American War, a month before the war's end per ragpiano.com's own E.T. Paull catalog writeup.
+- **Caution:** PROMOTED WITH CAUTION. billsaudioreferencelibrary.com hosts a synthesized audio render (3:47) of this exact piece -- same caution class as other Paull pieces already logged (#191), not a rejection.
+
+
+---
+
+## 220. Sigsbee-Maine March (1898)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023788663-sigsbee-maine-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023788663-sigsbee-maine-march
+- **Composer:** Mrs. Dr. J. Duff Brown Jr. (music by Mrs. Mattie McLeary Hutchison)
+- **PD status:** Unambiguous pre-1930. "Copyright 1898 by Mrs. J. Duff Brown Jr." printed on cover.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Two female composers credited; commemorates Capt. Charles Sigsbee and the USS Maine (Spanish-American War).
+
+
+---
+
+## 221. March Pierette (Two-Step) (1898)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023789081-march-pierette`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023789081-march-pierette
+- **Composer:** Guy de Ham
+- **PD status:** Unambiguous pre-1930. "Copyright, 1898, by H.A. Logue" printed on cover.
+- **Instrumentation:** Piano solo, confirmed 2-staff; cover pricing lists a distinct "Piano Solo" tier (50) separate from orchestra/violin/mandolin arrangements.
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Dedicated to Lulu Glaser, leading lady of Francis Wilson's comic opera company. Published Basler's Music House, Pittsburg PA.
+
+
+---
+
+## 222. U.S.N. March (1898)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023791106-u-s-n-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023791106-u-s-n-march
+- **Composer:** Carl Bronson
+- **PD status:** Unambiguous pre-1930. "Copyright MDCCCXCVIII by H.F. Chandler" (=1898) printed on last page.
+- **Instrumentation:** Piano solo, confirmed purely instrumental (2-staff, no lyrics/vocal line despite the cover's generic "Words and Music by Carl Bronson" credit line).
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Dedicated to Admirals Dewey and Sampson (Spanish-American War); includes programmatic cues ("Trumpets," "Tutti," "Firing of cannon").
+
+
+---
+
+## 223. Roosevelt's Rough Riders (March-Two Step) (1898)
+
+- **Archive.org ID:** `hdl-levy-008-110`
+- **URL:** https://archive.org/details/hdl-levy-008-110
+- **Composer:** L. F. Haaren
+- **PD status:** Unambiguous pre-1930. "Copyright MDCCCXCVIII by Thos. Goggan & Bro." (=1898) printed on p.3.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Cover is a real group photo of Roosevelt's Rough Riders officers with numbered legend. Distinct from #218 (different composer, publisher, and a different same-titled piece).
+
+
+---
+
+## 224. Under the Starry Banner (March and Two-Step), Op. 14 (1898)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790204-under-the-starry-banner-march-and-two-st`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790204-under-the-starry-banner-march-and-two-st
+- **Composer:** Isidor Sachs
+- **PD status:** Unambiguous pre-1930. "Copyright 1898 by Isidor Sachs" printed on cover.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Published N. Weinstein, New York.
+
+
+---
+
+## 225. The Cardinal March (1898)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790387-the-cardinal-march`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790387-the-cardinal-march
+- **Composer:** Fred S. Stone
+- **PD status:** Unambiguous pre-1930. "Copyright 1898 by The Cadillac Music Co." printed on p.3.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** No recording of the period found.
+- **Why interesting:** Composer has a Wikipedia entry (Fred S. Stone, likely the famous vaudeville/Broadway performer) -- a documented public figure, slightly raising composer-fame risk.
+- **Caution:** PROMOTED WITH CAUTION: billsaudioreferencelibrary.com hosts a synthesized audio render (2:56) of this exact piece -- same caution class as other pieces already logged (#191, #219), not a rejection.
+
+
+---
+
+## 226. Our War President March (1898)
+
+- **Archive.org ID:** `hdl-levy-008-088`
+- **URL:** https://archive.org/details/hdl-levy-008-088
+- **Composer:** Geo. Schleiffarth
+- **PD status:** Unambiguous pre-1930. "Copyright MDCCCXCVIII by P.M. Wolsieffer" (=1898) printed on p.4.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No recording found (SheetMusicPlus listing is a modern digital reprint, not audio).
+- **Why interesting:** Same composer as #117 McKinley's Republican Victory March (1896) -- extends the existing Schleiffarth/McKinley mini-cluster into 1898.
+
+
+---
+
+## 227. Galopp-Impromptu, Op. 42 (1898)
+
+- **Archive.org ID:** `loc-historic-sheet-mus-2023790280-galop-impromptu-op-42`
+- **URL:** https://archive.org/details/loc-historic-sheet-mus-2023790280-galop-impromptu-op-42
+- **Composer:** C. Schulz-Schwerin
+- **PD status:** Unambiguous pre-1930. "Copyright 1898 by Alb. Stahl, Berlin" printed on p.3.
+- **Instrumentation:** Piano solo, explicitly labeled "PIANO" (2-staff).
+- **Obscurity:** No recording of this specific piece found.
+- **Why interesting:** German composer (1845-1913).
+- **Caution:** PROMOTED WITH CAUTION: Presto Music has a "Buy recordings" composer page for Carl Schulz-Schwerin -- unclear from a Cloudflare-gated page whether this reflects actual audio recordings of his works or just printed scores for sale; flagging for a future pass to confirm.
+
+
+---
+
+## 228. The Reading Sesqui-Centennial March (1898)
+
+- **Archive.org ID:** `hdl-levy-059-035`
+- **URL:** https://archive.org/details/hdl-levy-059-035
+- **Composer:** M. A. Althouse
+- **PD status:** Unambiguous pre-1930. "Copyright 1898 by J.S. Althouse & Co. Ltd." printed on cover.
+- **Instrumentation:** Piano solo, explicitly listed as a distinct "Piano Solo" edition tier (50) on cover (2-staff).
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Official souvenir of Reading PA's 150th-anniversary (sesqui-centennial) celebration, June 1898. Distinct from Sousa's unrelated 1926 "Sesquicentennial Exposition March" for the separate Philadelphia exposition.
+
+
+---
+
+## 229. "Sixteen to One" Silver March (1898)
+
+- **Archive.org ID:** `hdl-levy-008-114`
+- **URL:** https://archive.org/details/hdl-levy-008-114
+- **Composer:** E. T. Blair
+- **PD status:** Unambiguous pre-1930. "Copyright, 1898, by E.T. Blair" printed on p.3.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Published A.W. Perry & Sons' Music Co., Sedalia MO. CAUTION note: a DIFFERENT archive.org item (`loc-historic-sheet-mus-2023794666-sixteen-to-one`) is an unrelated 1896-dated piece with the same bare title -- flagging to avoid future confusion.
+
+
+---
+
+## 230. Off to the Races (March and Two-Step) (1898)
+
+- **Archive.org ID:** `hdl-levy-026-070`
+- **URL:** https://archive.org/details/hdl-levy-026-070
+- **Composer:** Russell Hunting
+- **PD status:** Unambiguous pre-1930. "Copyright 1898 by Jos. W. Stern & Co." printed on p.2.
+- **Instrumentation:** Piano solo, explicitly labeled "PIANO" (2-staff).
+- **Obscurity:** Zero views.
+- **Why interesting:** Composer Russell Hunting (billed on the cover as "The Original Michael Casey") was a famous early comedy/spoken-word cylinder recording artist, but grainger.de's bibliography confirms he is a "one-off composer" for THIS piece specifically, with no recording or arrangement of the march itself found.
+
+
+---
+
+## 231. The Derby Two-Step (1898)
+
+- **Archive.org ID:** `hdl-levy-028-037`
+- **URL:** https://archive.org/details/hdl-levy-028-037
+- **Composer:** William J. Corkeck
+- **PD status:** Unambiguous pre-1930. "Copyright, 1898" printed on cover.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Published The Sterling Co., Derby CT.
+
+
+---
+
+## 232. Gallant Commodore (A Brilliant March -- Two Step) (1898)
+
+- **Archive.org ID:** `hdl-levy-040-103`
+- **URL:** https://archive.org/details/hdl-levy-040-103
+- **Composer:** Julius Lenzberg
+- **PD status:** Unambiguous pre-1930. "Copyright 1898, Geo. Willig & Co." printed on cover.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** No recording found.
+- **Why interesting:** Dedicated to Commodore George Dewey, "Hero of the Battle of Manila" -- extends the Spanish-American War naval cluster. Composer Julius Lenzberg (1878-1956) has a Wikipedia entry (later a Broadway/film composer).
+- **Caution:** PROMOTED WITH CAUTION: billsaudioreferencelibrary.com hosts a synthesized audio render (2:58) of this exact piece -- same caution class as other pieces already logged, not a rejection.
+
+
+---
+
+## 233. First Victory (March Two Step) (1898)
+
+- **Archive.org ID:** `hdl-levy-086-034`
+- **URL:** https://archive.org/details/hdl-levy-086-034
+- **Composer:** Rudolph Aronson
+- **PD status:** Unambiguous pre-1930. "Copyright MDCCCXCVIII by T.B. Harms & Co." (=1898) printed on p.3.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views.
+- **Why interesting:** Dedicated to Commodore Dewey. Composer Rudolph Aronson was a notable NYC theatrical impresario (founder of the Casino Theatre) -- a documented historical figure, though no recording of this specific march was found.
+
+
+---
+
+## 234. Hero Hobson (March for Piano) (1898)
+
+- **Archive.org ID:** `hdl-levy-086-043`
+- **URL:** https://archive.org/details/hdl-levy-086-043
+- **Composer:** Phil. Memoli
+- **PD status:** Unambiguous pre-1930. "Copyright, 1898, by Southern Music Co., Birmingham, Ala." printed on last page.
+- **Instrumentation:** Piano solo, explicitly labeled "For Piano" (2-staff).
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Written in memory of the bravery of Lt. Richard P. Hobson (Merrimac, Spanish-American War).
+
+
+---
+
+## 235. Argonaut (March and Two-Step) (1898)
+
+- **Archive.org ID:** `hdl-levy-039-002`
+- **URL:** https://archive.org/details/hdl-levy-039-002
+- **Composer:** W. V. D. Kelley
+- **PD status:** Unambiguous pre-1930. "Copyright 1898, Geo. Willig & Co." printed on cover.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Dedicated to Simon Lake, inventor of the Argonaut submarine -- an unusual technology-history angle distinct from the sweep's many war-themed pieces.
+
+
+---
+
+## 236. The Commander-in-Chief (March and Two-Step) (1898)
+
+- **Archive.org ID:** `hdl-levy-012-063`
+- **URL:** https://archive.org/details/hdl-levy-012-063
+- **Composer:** Max S. Witt
+- **PD status:** Unambiguous pre-1930. "Copyright 1898 by Jos.W. Stern & Co." printed on p.2/p.4.
+- **Instrumentation:** Piano solo, explicitly labeled "PIANO" (2-staff).
+- **Obscurity:** Zero views (archive.org).
+- **Why interesting:** Dedicated to Gen. Nelson A. Miles. NOTE: the Lester S. Levy Sheet Music Collection's own site offers a generic "performance view" (synthesized MIDI playback) for this item -- appears to be a standard feature across much of the Levy catalog, not a distinguishing notable recording; treating as non-disqualifying, same as any other library-generated render.
+
+
+---
+
+## 237. Off to Cuba (March-Two Step) (1898)
+
+- **Archive.org ID:** `hdl-levy-086-062`
+- **URL:** https://archive.org/details/hdl-levy-086-062
+- **Composer:** M. Eidner and A. O. Duncan
+- **PD status:** Unambiguous pre-1930. "Copyright, 1898, by A.O. Duncan" printed on last page.
+- **Instrumentation:** Piano solo, explicitly labeled "PIANO" (2-staff).
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Dedicated to the American Volunteers; published Duncan Publishing Co., NY.
+
+
+---
+
+## 238. Young America (March Two-Step) (1898)
+
+- **Archive.org ID:** `hdl-levy-104-151`
+- **URL:** https://archive.org/details/hdl-levy-104-151
+- **Composer:** O. E. Sutton
+- **PD status:** Unambiguous pre-1930. "Copyright MDCCCXCVIII by O.E. Sutton" (=1898) printed on p.3.
+- **Instrumentation:** Piano solo, explicitly listed as a distinct "Piano Solo" edition tier (50) on cover, separate from band/orchestra/banjo/mandolin editions (2-staff, labeled "PIANO").
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Dedicated "to the rising generation," cover photos of two young children.
+
+
+---
+
+## 239. The Old Sentinel March (1898)
+
+- **Archive.org ID:** `hdl-levy-086-071`
+- **URL:** https://archive.org/details/hdl-levy-086-071
+- **Composer:** R. M. Stults
+- **PD status:** Unambiguous pre-1930 (though the cover's "Design Copyright MDCCCXCVIII" notice technically covers the cover ART, not necessarily the music itself -- flagging the ambiguity).
+- **Instrumentation:** Piano solo, confirmed (Two Hands/Four Hands editions both listed on cover).
+- **Obscurity:** Zero views.
+- **Why interesting:** Published Oliver Ditson Company.
+- **Caution:** PROMOTED WITH CAUTION: same composer as #199 M.A.U. March -- R.M. Stults is moderately well-documented (DAHR lists 67 historic recordings of his OTHER works), though grainger.de's own Stults bibliography lists this specific title with no recording/arrangement remark attached.
+
+
+---
+
+## 240. Admiral Dewey (March and Two-Step) (1898)
+
+- **Archive.org ID:** `hdl-levy-086-001`
+- **URL:** https://archive.org/details/hdl-levy-086-001
+- **Composer:** Helen Frances Phillips
+- **PD status:** Unambiguous pre-1930. "Copyright 1898 by Helen F. Phillips" printed on p.3.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No recording found for this specific piece/composer.
+- **Why interesting:** Female composer; published by The Syracuse Post, dedicated to Admiral George Dewey, "The Hero of Manila."
+- **Caution:** CAUTION: Wikipedia has an article for "Admiral Dewey March" as a widely-shared generic title used by MANY different 1898 composers (A.M. Hall, Paul Marcel, James C. Beckel, Harry C. Smith, etc.) -- Phillips is not among the composers listed there, lowering but not eliminating collision risk; flagging for future reference.
+
+
+---
+
+## 241. Charette's March (1898)
+
+- **Archive.org ID:** `hdl-levy-086-019`
+- **URL:** https://archive.org/details/hdl-levy-086-019
+- **Composer:** A. Mirault
+- **PD status:** Unambiguous pre-1930. "Copyright 1898 by A. Mirault" printed on p.3.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** Zero views. No recording found.
+- **Why interesting:** Commemorates the same Hobson/Merrimac Spanish-American War event as #234 Hero Hobson March, but from a notably different angle -- the cover text is printed in FRENCH ("Souvenir du 3 Juin 1898..."), published A. Mirault, Lowell, Mass.
+
+
+---
+
+## 242. Patriotic Marches: Admiral Dewey's March (Two Step) (1898)
+
+- **Archive.org ID:** `hdl-levy-086-002`
+- **URL:** https://archive.org/details/hdl-levy-086-002
+- **Composer:** Harry C. Smith
+- **PD status:** Unambiguous pre-1930. "Copyright MDCCCXCVIII by Oliver Ditson Company" (=1898) printed on p.2.
+- **Instrumentation:** Piano solo, confirmed 2-staff.
+- **Obscurity:** No recording specifically tied to Smith's version was found.
+- **Why interesting:** This scanned item is specifically "Admiral Dewey's March" by Harry C. Smith (the first of 6 titles listed on the shared "Patriotic Marches" publisher-catalog cover -- NOT a bundled multi-piece scan; confirmed by reading p.2, which carries only this one piece's own title header and music).
+- **Caution:** PROMOTED WITH CAUTION: Wikipedia's "Admiral Dewey March" article explicitly lists "Harry C. Smith" among several composers who wrote different pieces under this same generic shared title in 1898 -- real risk that a recording search could surface a DIFFERENT composer's version of the same title; flag this collision explicitly before transcribing.
+
+
+---
+
 ## Caution case: Menuet Lyrique, Op. 37 No. 1 (Noskowski, 1891) -- rejected: real modern recording exists
 
 - **Archive.org ID:** `loc-historic-sheet-mus-2023789874-menuet-lyrique-op-37-no-2`
