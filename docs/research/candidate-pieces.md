@@ -2023,7 +2023,55 @@ vetted -- see the "what's left" note at the end of this section.
 
 This continuation fetched 1896 and 1897's `search_archive_by_year_fielded.py`-filtered pools fresh (50 and 37 raw hits respectively before dedup against already-logged identifiers), deduped against every identifier already in `search-log.csv`, and vetted **every remaining 1896 item found by the query, including the full 7-item presidential-campaign-march cluster flagged by the prior pass** (McKinley/Hobart, both "Our President" pieces, McKinley Grand March, Republican National Convention March, Our Candidate March, Bryan Free Silver March -- promoted as #165-171) plus a second strong thematic cluster, five 1890s bicycle-craze marches (#174, #184, #187-189, one -- #191 E.T. Paull's New York and Coney Island Cycle March -- promoted with caution for an existing synthesized audio render, not rejected). In total this pass opened 29 distinct 1896 candidates (2 were pre-existing baseball promotions #85/#88/#91 already deduped by identifier before vision-checking, per the prior pass's note) and promoted **27 as #165-191**, all logged with full reasoning in `search-log.csv`. Two items noted by the prior pass as part of the presidential cluster ("McKinley's republican victory march" and "Bryan's democratic success march") were found to already be logged/promoted from an earlier pass (#117 and a bypassed caution entry respectively) -- not re-processed. A non-sheet-music broadside (`loc-broadsides-ephemer-2020780318`) and a multi-piece Foster-Hall biographical reproduction collection (`hdl-levy-070-030`) surfaced by the same title-filter were excluded pre-vision as off-scope. **1896 is now fully swept** by this query/filter combination.
 
-**1897 was fetched (37 raw filtered hits) but NOT opened this pass** -- ran out of turn budget. After removing non-sheet-music formats incidentally caught by the genre-word filter (two LOC stereograph-card items, one LOC film record, one broadside) and excluding items already logged, roughly 29 genuine candidates remain queued for 1897, including a baseball sub-cluster worth prioritizing first (`loc-baseball-sheet-mus-2017570165-the-ball-player-march-two-step`, `loc-baseball-sheet-mus-2016571656-national-league-march-two-step`, `loc-baseball-sheet-mus-2017570103-on-the-diamond-schottische`, `loc-baseball-sheet-mus-2016571694-adelbert-two-step-or-march`) and a second McKinley-adjacent item (`hdl-levy-008-074`, "McKinley's Grand Protection March" -- a distinct piece from any of #165-171, not yet opened) plus several more college/club two-steps (`hdl-levy-027-084` J.A.T., `hdl-levy-027-002` Athletic Club, `hdl-levy-028-016` The Campus, `hdl-levy-012-095` The Examiner's March) and miscellaneous marches (`hdl-levy-041-052` On To Victory, `hdl-levy-016-145` Ye Boston Tea-Party, `hdl-levy-073-013` The Bride-Elect, `hdl-levy-026-035` The Great Duel, `hdl-levy-028-085` Lafayette Two Step Polka, `hdl-levy-040-019` Belle of the Orient, `hdl-levy-061-083` The Pacers, `hdl-levy-104-064` The Sada Fountain Set, `hdl-levy-008-072` McKinley Inauguration March, `hdl-levy-057-027` Big Four, `hdl-levy-008-111` Second Battalion, `hdl-levy-061-105` Rosey's Scorcher, `hdl-levy-059-125` Vanderbilt March, `hdl-levy-061-017` Cyclists National Grand March, `hdl-levy-103-002` Baltimore Letter Carriers March, `loc-historic-sheet-mus-2023790520-march-of-the-famous-op-352`, `loc-historic-sheet-mus-2023789970-zim-caprice`, `loc-historic-sheet-mus-2023788669-charles-galop`, `loc-historic-sheet-mus-2023789980-the-old-battle-flag-march-and-two-step`, `loc-historic-sheet-mus-2023790489-times-star-march`). None of these 1897 candidates have been vision-checked -- all still need the cover + music-page confirmation, PD/instrumentation check, and recording search before any can be promoted. 1898-1928 remain entirely unswept by this query (pool sizes noted in the prior pass's summary above: 1898:39, 1899:30, 1900:16, 1901:42, 1902:65, 1903:31, 1904:116, 1905:68, 1906:58, 1907:52, 1908:117, 1909:74, 1910:90, 1911:94, 1912:86, 1913:50, 1914:49, 1915:80, 1916:53, 1917:50, 1918:44, 1919:23, 1920:15, 1921:18, 1922:35, 1923:64, 1924:34, 1925:5, 1926:0, 1927:1, 1928:4).
+**1897's baseball sub-cluster was opened and vetted this same pass** (4 items, continuing the numbering): `loc-baseball-sheet-mus-2017570165-the-ball-player-march-two-step` promoted clean as #192 (genuine dedicated piano solo, per LOC's own bibliography); `loc-baseball-sheet-mus-2016571656-national-league-march-two-step` and `loc-baseball-sheet-mus-2016571694-adelbert-two-step-or-march` promoted WITH CAUTION as #193-194 (both are salon-orchestra/instrumental sets whose self-contained PIANO part was used -- not dedicated piano-solo publications; #194 additionally may not be the baseball-cover edition LOC's bibliography says exists separately); `loc-baseball-sheet-mus-2017570103-on-the-diamond-schottische` was REJECTED (orchestra-only part-set, no piano part present at all). See their individual entries below and `search-log.csv` for full reasoning.
+
+---
+
+## 192. The Ball Player (March Two-Step) (1897)
+
+- **Archive.org ID:** `loc-baseball-sheet-mus-2017570165-the-ball-player-march-two-step`
+- **URL:** https://archive.org/details/loc-baseball-sheet-mus-2017570165-the-ball-player-march-two-step
+- **Composer:** Burt Brenton
+- **PD status:** Unambiguous pre-1930. "52416-1897" copyright registration stamp visible on cover; LOC's own published bibliography confirms 1897.
+- **Instrumentation:** Piano solo, confirmed p.3 (2-staff) AND independently confirmed by LOC's own bibliography ("Baseball's Greatest Hits") as "For solo piano" -- a pure piano-solo publication.
+- **Scan quality:** Clean blue-ink typographic cover.
+- **Obscurity:** LOC Baseball Sheet Music collection; zero views; no recording found.
+- **Why interesting:** Dedicated "to the ball players of '97." Extends the project's baseball cluster (#85, #88, #91, #136, #164, #177, #192) with a genuinely clean, unambiguous piano-solo publication.
+
+
+---
+
+## 193. National League March (Two-Step) (1897)
+
+- **Archive.org ID:** `loc-baseball-sheet-mus-2016571656-national-league-march-two-step`
+- **URL:** https://archive.org/details/loc-baseball-sheet-mus-2016571656-national-league-march-two-step
+- **Composer:** C. W. Bennet
+- **PD status:** Unambiguous pre-1930. "Copyright MDCCCXCVII by Oliver Ditson Company" (=1897) printed clearly on the PIANO part.
+- **Instrumentation:** Piano solo content confirmed (2-staff, self-contained), but published as the piano part of a larger salon-orchestra set (horns-in-F, cornet, and other instrument parts scanned alongside it).
+- **Scan quality:** Clean, legible music-type engraving.
+- **Obscurity:** LOC Baseball Sheet Music collection; zero views; no recording found.
+- **Why interesting:** PROMOTED WITH CAUTION. LOC's own bibliography lists this as "For salon orchestra"/"Piano and orchestral parts," not a dedicated piano-solo publication -- but the PIANO-labeled part itself is self-contained, full 2-staff notation playable alone (same pattern already accepted for #156 Ideal Railway Galop). Distinct from the already-promoted #177 National League Two Step (Roy B. Simpson, 1896, a genuine dedicated piano solo) -- two different pieces with confusingly similar titles from consecutive years.
+- **Caution:** Originally issued as part of a multi-instrument salon-orchestra set, not a standalone piano-solo edition -- confirm the isolated piano part plays as a complete, satisfying solo before committing to transcription.
+
+
+---
+
+## 194. Adelbert Two Step (or March) (1897)
+
+- **Archive.org ID:** `loc-baseball-sheet-mus-2016571694-adelbert-two-step-or-march`
+- **URL:** https://archive.org/details/loc-baseball-sheet-mus-2016571694-adelbert-two-step-or-march
+- **Composer:** J. D. Johnston
+- **PD status:** Pre-1930; no copyright year visible on scanned pages, but LOC's own bibliography dates it 1897 (copyright registration #20019).
+- **Instrumentation:** Piano solo content confirmed (p.1, 2-staff, self-contained), but published as the piano part of a larger instrumental set (trombone-in-Bb, cello, solo-cornet parts also scanned alongside it).
+- **Scan quality:** Clean, legible music-type engraving.
+- **Obscurity:** LOC Baseball Sheet Music collection; zero views; no recording found.
+- **Why interesting:** PROMOTED WITH CAUTION. Composer J.D. "Jimmy" Johnston was later first principal viola of the Cleveland Orchestra; the piece commemorates Adelbert Hall/Adelbert College (Western Reserve).
+- **Caution:** LOC's own bibliography notes a DIFFERENT, separately-published true solo-piano edition exists with an athletes/baseball-themed cover -- the item opened here has a plain typographic cover with no baseball imagery, meaning this may be the non-baseball instrumental-set edition rather than the baseball-themed one. A future pass should search for and open the baseball-cover edition specifically before treating this as the definitive baseball-cluster entry.
+
+
+---
+
+**The rest of 1897 was NOT opened this pass** -- ran out of turn budget. After removing non-sheet-music formats incidentally caught by the genre-word filter (two LOC stereograph-card items, one LOC film record, one broadside) and excluding items already logged (including the 4 baseball items just processed above), roughly 25 genuine candidates remain queued for 1897, including a second McKinley-adjacent item (`hdl-levy-008-074`, "McKinley's Grand Protection March" -- a distinct piece from any of #165-171, not yet opened) plus several more college/club two-steps (`hdl-levy-027-084` J.A.T., `hdl-levy-027-002` Athletic Club, `hdl-levy-028-016` The Campus, `hdl-levy-012-095` The Examiner's March) and miscellaneous marches (`hdl-levy-041-052` On To Victory, `hdl-levy-016-145` Ye Boston Tea-Party, `hdl-levy-073-013` The Bride-Elect, `hdl-levy-026-035` The Great Duel, `hdl-levy-028-085` Lafayette Two Step Polka, `hdl-levy-040-019` Belle of the Orient, `hdl-levy-061-083` The Pacers, `hdl-levy-104-064` The Sada Fountain Set, `hdl-levy-008-072` McKinley Inauguration March, `hdl-levy-057-027` Big Four, `hdl-levy-008-111` Second Battalion, `hdl-levy-061-105` Rosey's Scorcher, `hdl-levy-059-125` Vanderbilt March, `hdl-levy-061-017` Cyclists National Grand March, `hdl-levy-103-002` Baltimore Letter Carriers March, `loc-historic-sheet-mus-2023790520-march-of-the-famous-op-352`, `loc-historic-sheet-mus-2023789970-zim-caprice`, `loc-historic-sheet-mus-2023788669-charles-galop`, `loc-historic-sheet-mus-2023789980-the-old-battle-flag-march-and-two-step`, `loc-historic-sheet-mus-2023790489-times-star-march`). None of these 1897 candidates have been vision-checked -- all still need the cover + music-page confirmation, PD/instrumentation check, and recording search before any can be promoted. 1898-1928 remain entirely unswept by this query (pool sizes noted in the prior pass's summary above: 1898:39, 1899:30, 1900:16, 1901:42, 1902:65, 1903:31, 1904:116, 1905:68, 1906:58, 1907:52, 1908:117, 1909:74, 1910:90, 1911:94, 1912:86, 1913:50, 1914:49, 1915:80, 1916:53, 1917:50, 1918:44, 1919:23, 1920:15, 1921:18, 1922:35, 1923:64, 1924:34, 1925:5, 1926:0, 1927:1, 1928:4).
 
 ---
 
