@@ -1,0 +1,195 @@
+part,measure,meter_quarters,last_end,status,voice_endpoints
+P0f8d5f9668665f711ab4efdc671b48ea,1,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,2,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,3,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,4,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,5,2,4,over,staff 1 voice 1 = 4
+P0f8d5f9668665f711ab4efdc671b48ea,6,2,5/2,over,staff 1 voice 1 = 5/2
+P0f8d5f9668665f711ab4efdc671b48ea,7,2,3/2,short,staff 1 voice 1 = 3/2
+P0f8d5f9668665f711ab4efdc671b48ea,8,2,3/2,short,staff 1 voice 1 = 3/2
+P0f8d5f9668665f711ab4efdc671b48ea,9,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,10,2,5/2,over,staff 1 voice 1 = 5/2
+P0f8d5f9668665f711ab4efdc671b48ea,11,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,12,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,13,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,14,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,15,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,16,2,5/2,over,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 5/2
+P0f8d5f9668665f711ab4efdc671b48ea,17,2,3,over,staff 1 voice 1 = 3
+P0f8d5f9668665f711ab4efdc671b48ea,18,2,7/2,over,staff 1 voice 1 = 7/2
+P0f8d5f9668665f711ab4efdc671b48ea,19,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,20,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,21,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,22,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,23,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,24,2,1,short,staff 1 voice 1 = 1
+P0f8d5f9668665f711ab4efdc671b48ea,25,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,26,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,27,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,28,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,29,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,30,2,7/2,over,staff 1 voice 1 = 7/2
+P0f8d5f9668665f711ab4efdc671b48ea,31,2,5/2,over,staff 1 voice 1 = 5/2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,32,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,33,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,34,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,35,2,3,over,staff 1 voice 1 = 3
+P0f8d5f9668665f711ab4efdc671b48ea,36,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,37,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,38,2,3,over,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 3
+P0f8d5f9668665f711ab4efdc671b48ea,39,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,40,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,41,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,42,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,43,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,44,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,45,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,46,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,47,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,48,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,49,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,50,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,51,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,52,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,53,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,54,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,55,2,5/2,over,staff 1 voice 1 = 5/2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,56,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,57,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,58,2,5/2,over,staff 1 voice 1 = 5/2
+P0f8d5f9668665f711ab4efdc671b48ea,59,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,60,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,61,2,4,over,staff 1 voice 1 = 4
+P0f8d5f9668665f711ab4efdc671b48ea,62,2,3,over,staff 1 voice 1 = 3
+P0f8d5f9668665f711ab4efdc671b48ea,63,2,5/2,over,staff 1 voice 1 = 5/2
+P0f8d5f9668665f711ab4efdc671b48ea,64,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,65,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,66,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,67,2,3,over,staff 1 voice 1 = 3
+P0f8d5f9668665f711ab4efdc671b48ea,68,2,5/2,over,staff 1 voice 1 = 5/2
+P0f8d5f9668665f711ab4efdc671b48ea,69,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,70,2,5/2,over,staff 1 voice 1 = 5/2
+P0f8d5f9668665f711ab4efdc671b48ea,71,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,72,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,73,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,74,2,5/2,over,staff 1 voice 1 = 5/2
+P0f8d5f9668665f711ab4efdc671b48ea,75,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,76,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,77,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,78,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,79,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,80,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,81,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,82,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,83,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,84,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,85,2,9/2,over,staff 1 voice 1 = 9/2
+P0f8d5f9668665f711ab4efdc671b48ea,86,2,5/2,over,staff 1 voice 1 = 5/2
+P0f8d5f9668665f711ab4efdc671b48ea,87,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,88,2,5/2,over,staff 1 voice 1 = 5/2
+P0f8d5f9668665f711ab4efdc671b48ea,89,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,90,2,5/2,over,staff 1 voice 1 = 2 | staff 1 voice 2 = 5/2
+P0f8d5f9668665f711ab4efdc671b48ea,91,2,5/2,over,staff 1 voice 1 = 5/2
+P0f8d5f9668665f711ab4efdc671b48ea,92,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,93,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,94,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,95,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,96,2,2,full,staff 1 voice 1 = 2
+P0f8d5f9668665f711ab4efdc671b48ea,97,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,1,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,2,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,3,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,4,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,5,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,6,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,7,2,3/2,short,staff 1 voice 1 = 3/2
+Paca997e368d1b62d6722c15379d881dd,8,2,3/2,short,staff 1 voice 1 = 3/2
+Paca997e368d1b62d6722c15379d881dd,9,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,10,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,11,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,12,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,13,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2
+Paca997e368d1b62d6722c15379d881dd,14,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,15,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,16,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,17,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2
+Paca997e368d1b62d6722c15379d881dd,18,2,5/2,over,staff 1 voice 1 = 5/2
+Paca997e368d1b62d6722c15379d881dd,19,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,20,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,21,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,22,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,23,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2
+Paca997e368d1b62d6722c15379d881dd,24,2,1,short,staff 1 voice 1 = 1
+Paca997e368d1b62d6722c15379d881dd,25,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,26,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2
+Paca997e368d1b62d6722c15379d881dd,27,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,28,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,29,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,30,2,5/2,over,staff 1 voice 1 = 5/2
+Paca997e368d1b62d6722c15379d881dd,31,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,32,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,33,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,34,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,35,2,5/2,over,staff 1 voice 1 = 5/2
+Paca997e368d1b62d6722c15379d881dd,36,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,37,2,5/2,over,staff 1 voice 1 = 5/2
+Paca997e368d1b62d6722c15379d881dd,38,2,5/2,over,staff 1 voice 1 = 5/2
+Paca997e368d1b62d6722c15379d881dd,39,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2
+Paca997e368d1b62d6722c15379d881dd,40,2,5/2,over,staff 1 voice 1 = 5/2
+Paca997e368d1b62d6722c15379d881dd,41,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2
+Paca997e368d1b62d6722c15379d881dd,42,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,43,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,44,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,45,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,46,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,47,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,48,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,49,2,5/2,over,staff 1 voice 1 = 5/2
+Paca997e368d1b62d6722c15379d881dd,50,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,51,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,52,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,53,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,54,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,55,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,56,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,57,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+Paca997e368d1b62d6722c15379d881dd,58,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+Paca997e368d1b62d6722c15379d881dd,59,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,60,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+Paca997e368d1b62d6722c15379d881dd,61,2,7/2,over,staff 1 voice 1 = 7/2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+Paca997e368d1b62d6722c15379d881dd,62,2,5/2,over,staff 1 voice 1 = 5/2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+Paca997e368d1b62d6722c15379d881dd,63,2,5/2,over,staff 1 voice 1 = 5/2
+Paca997e368d1b62d6722c15379d881dd,64,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,65,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,66,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,67,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,68,2,3,over,staff 1 voice 1 = 3
+Paca997e368d1b62d6722c15379d881dd,69,2,5/2,over,staff 1 voice 1 = 5/2
+Paca997e368d1b62d6722c15379d881dd,70,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+Paca997e368d1b62d6722c15379d881dd,71,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,72,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,73,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,74,2,3,over,staff 1 voice 1 = 3
+Paca997e368d1b62d6722c15379d881dd,75,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,76,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+Paca997e368d1b62d6722c15379d881dd,77,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,78,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,79,2,5/2,over,staff 1 voice 1 = 5/2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+Paca997e368d1b62d6722c15379d881dd,80,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,81,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,82,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,83,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,84,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+Paca997e368d1b62d6722c15379d881dd,85,2,4,over,staff 1 voice 1 = 5/2 | staff 1 voice 2 = 4 | staff 1 voice 3 = 2
+Paca997e368d1b62d6722c15379d881dd,86,2,7/2,over,staff 1 voice 1 = 2 | staff 1 voice 2 = 7/2 | staff 1 voice 3 = 2
+Paca997e368d1b62d6722c15379d881dd,87,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+Paca997e368d1b62d6722c15379d881dd,88,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,89,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+Paca997e368d1b62d6722c15379d881dd,90,2,5/2,over,staff 1 voice 1 = 5/2
+Paca997e368d1b62d6722c15379d881dd,91,2,2,full,staff 1 voice 1 = 2 | staff 1 voice 2 = 2 | staff 1 voice 3 = 2
+Paca997e368d1b62d6722c15379d881dd,92,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,93,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,94,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,95,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,96,2,2,full,staff 1 voice 1 = 2
+Paca997e368d1b62d6722c15379d881dd,97,2,2,full,staff 1 voice 1 = 2

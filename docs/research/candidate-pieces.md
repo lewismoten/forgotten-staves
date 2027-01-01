@@ -40,7 +40,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 2. Sounds from the sea shore galop (1878)
+## 2. Sounds from the sea shore galop (1878) — ⭐ TRANSCRIBED (see interpretations/sounds-from-the-sea-shore-galop/)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023831634-sounds-from-the-sea-shore-galop`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023831634-sounds-from-the-sea-shore-galop
@@ -48,10 +48,11 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 - **Publisher/Year:** Cincinnati, H. Weisenborn, copyright 1878 (title page literally reads "Copyrighted 1878 by Chas. N. Weisenborn")
 - **PD status:** Unambiguous, pre-1930.
 - **Instrumentation:** Piano solo
-- **Pages:** 6
-- **Scan quality:** Legible but visibly aged — foliated/browned paper, faint rubber-stamp overprint near top-left, a torn corner at top-right, and generally lower contrast/faded ink compared to other candidates here. Still fully readable; would likely OMR fine but may need more contrast correction than others.
+- **Pages:** **Correction (post-transcription):** the archive.org item actually has only 5 images, not 6 -- 001.jpg is the cover/title page (no music), and 002-005.jpg are the 4 music pages (printed page numbers 3-6). Confirmed by checking the item's full file listing and opening every page directly before OMR; see `interpretations/sounds-from-the-sea-shore-galop/notes.md` for detail.
+- **Scan quality:** Legible but visibly aged — foliated/browned paper, faint rubber-stamp overprint near top-left, a torn corner at top-right, and generally lower contrast/faded ink compared to other candidates here. Contrast-corrected (autocontrast) and downscaled before OMR; this worked fine, no further preprocessing was needed.
 - **Obscurity:** 0 all-time views.
 - **Why interesting:** Genre match (galop) with a seaside/novelty program-music title; good "nobody alive has heard this" candidate.
+- **Status:** Transcribed and published. The piece's final 6 measures were hand-reconstructed from the scan (Audiveris's own output for that passage merged both hands into one mis-registered staff); a printed repeat bracket on page 4 was not cleanly captured (forward-repeat barline found, no matching backward repeat) and is not performed. See `interpretations/sounds-from-the-sea-shore-galop/provenance.json` for full review detail.
 
 ---
 
@@ -619,7 +620,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 | # | Title | Year | Composer | Archive.org ID | Pages | Views (all-time) | Instrumentation |
 |---|---|---|---|---|---|---|---|
 | 1 | Circus galop (TRANSCRIBED) | 1878 | Francis Mueller | loc-american-sheet-mus-2023830879-circus-galop | 4 (2 music pages) | 0 | Piano solo |
-| 2 | Sounds from the sea shore galop | 1878 | Chas. N. Weisenborn | loc-american-sheet-mus-2023831634-sounds-from-the-sea-shore-galop | 6 | 0 | Piano solo |
+| 2 | Sounds from the sea shore galop (TRANSCRIBED) | 1878 | Chas. N. Weisenborn | loc-american-sheet-mus-2023831634-sounds-from-the-sea-shore-galop | 5 (4 music pages) | 0 | Piano solo |
 | 3 | Climax galop | 1881 | Gaylord B. White | loc-american-sheet-mus-2023839238-climax-galop | 6 | 0 | Piano solo |
 | 4 | Clicquot galop (arr. Maylath) | 1874 | B. Herman | loc-american-sheet-mus-2023821007-clicquot-galop | 9 | 3 | Piano, 4 hands |
 | 5 | Chilperic galop | 1881 | Chas. D. Blake | loc-american-sheet-mus-2023839953-chilperic-galop | 7 | 0 | Piano solo |

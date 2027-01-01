@@ -1,2 +1,5 @@
 node_modules/
 interpretations/*/scans/
+interpretations/*/scans_prep/
+interpretations/*/omr/*.omr
+interpretations/*/omr/*.log
