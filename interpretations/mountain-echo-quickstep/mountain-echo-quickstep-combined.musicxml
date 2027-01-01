@@ -19,15 +19,15 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Peadc8689a1755fdb3b50ef3653c04f41">
+    <score-part id="P565e4bf5c9783d13e9b579528c5969e4">
       <part-name>Piano (treble)</part-name>
     </score-part>
-    <score-part id="P2e476eef7303439ea1ba660aa4549288">
+    <score-part id="P67a09bdffc1c6044ae1f88606bbbcb6b">
       <part-name>Piano (bass)</part-name>
     </score-part>
   </part-list>
   <!--=========================== Part 1 ===========================-->
-  <part id="Peadc8689a1755fdb3b50ef3653c04f41">
+  <part id="P565e4bf5c9783d13e9b579528c5969e4">
     <!--========================= Measure 1 ==========================-->
     <measure implicit="no" number="1">
       <attributes>
@@ -73,7 +73,7 @@
       </note>
     </measure>
     <!--========================= Measure 2 ==========================-->
-    <measure implicit="no" number="2" width="96">
+    <measure implicit="no" number="2">
       <note default-x="12">
         <pitch>
           <step>F</step>
@@ -137,7 +137,7 @@
       </note>
     </measure>
     <!--========================= Measure 3 ==========================-->
-    <measure implicit="no" number="3" width="125">
+    <measure implicit="no" number="3">
       <note default-x="13">
         <pitch>
           <step>F</step>
@@ -189,7 +189,7 @@
       </note>
     </measure>
     <!--========================= Measure 4 ==========================-->
-    <measure implicit="no" number="4" width="100">
+    <measure implicit="no" number="4">
       <note default-x="13">
         <pitch>
           <step>G</step>
@@ -245,7 +245,7 @@
       </note>
     </measure>
     <!--========================= Measure 5 ==========================-->
-    <measure implicit="no" number="5" width="91">
+    <measure implicit="no" number="5">
       <note default-x="12">
         <pitch>
           <step>A</step>
@@ -295,7 +295,7 @@
       </note>
     </measure>
     <!--========================= Measure 6 ==========================-->
-    <measure implicit="no" number="6" width="121">
+    <measure implicit="no" number="6">
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-59" relative-x="-15">
@@ -391,7 +391,7 @@
       </note>
     </measure>
     <!--========================= Measure 7 ==========================-->
-    <measure implicit="no" number="7" width="115">
+    <measure implicit="no" number="7">
       <note default-x="13">
         <pitch>
           <step>D</step>
@@ -472,7 +472,7 @@
       </note>
     </measure>
     <!--========================= Measure 8 ==========================-->
-    <measure implicit="no" number="8" width="117">
+    <measure implicit="no" number="8">
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>6720</duration>
@@ -548,7 +548,7 @@
       </note>
     </measure>
     <!--========================= Measure 9 ==========================-->
-    <measure implicit="no" number="9" width="86">
+    <measure implicit="no" number="9">
       <note default-x="12">
         <pitch>
           <step>D</step>
@@ -592,12 +592,9 @@
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <barline location="right">
-        <bar-style>light-heavy</bar-style>
-      </barline>
     </measure>
     <!--========================= Measure 10 =========================-->
-    <measure implicit="no" number="10" width="205">
+    <measure implicit="no" number="10">
       <print />
       <attributes>
         <clef>
@@ -644,7 +641,7 @@
       </note>
     </measure>
     <!--========================= Measure 11 =========================-->
-    <measure implicit="no" number="11" width="134">
+    <measure implicit="no" number="11">
       <note default-x="17">
         <pitch>
           <step>A</step>
@@ -787,7 +784,7 @@
       </note>
     </measure>
     <!--========================= Measure 12 =========================-->
-    <measure implicit="no" number="12" width="162">
+    <measure implicit="no" number="12">
       <note default-x="16">
         <pitch>
           <step>D</step>
@@ -916,7 +913,7 @@
       </note>
     </measure>
     <!--========================= Measure 13 =========================-->
-    <measure implicit="no" number="13" width="137">
+    <measure implicit="no" number="13">
       <note default-x="15">
         <pitch>
           <step>A</step>
@@ -934,7 +931,7 @@
       </note>
     </measure>
     <!--========================= Measure 14 =========================-->
-    <measure implicit="no" number="14" width="132">
+    <measure implicit="no" number="14">
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>5040</duration>
@@ -1022,7 +1019,7 @@
       </note>
     </measure>
     <!--========================= Measure 15 =========================-->
-    <measure implicit="no" number="15" width="130">
+    <measure implicit="no" number="15">
       <note default-x="13">
         <pitch>
           <step>A</step>
@@ -1192,7 +1189,7 @@
       </note>
     </measure>
     <!--========================= Measure 16 =========================-->
-    <measure implicit="no" number="16" width="137">
+    <measure implicit="no" number="16">
       <note default-x="16">
         <pitch>
           <step>A</step>
@@ -1335,7 +1332,7 @@
       </note>
     </measure>
     <!--========================= Measure 17 =========================-->
-    <measure implicit="no" number="17" width="200">
+    <measure implicit="no" number="17">
       <print />
       <attributes>
         <clef>
@@ -1400,7 +1397,7 @@
       </note>
     </measure>
     <!--========================= Measure 18 =========================-->
-    <measure implicit="no" number="18" width="145">
+    <measure implicit="no" number="18">
       <note default-x="21">
         <pitch>
           <step>B</step>
@@ -1476,7 +1473,7 @@
       </note>
     </measure>
     <!--========================= Measure 19 =========================-->
-    <measure implicit="no" number="19" width="137">
+    <measure implicit="no" number="19">
       <note default-x="15">
         <pitch>
           <step>A</step>
@@ -1533,7 +1530,7 @@
       </note>
     </measure>
     <!--========================= Measure 20 =========================-->
-    <measure implicit="no" number="20" width="175">
+    <measure implicit="no" number="20">
       <note default-x="14">
         <pitch>
           <step>B</step>
@@ -1719,7 +1716,7 @@
       </note>
     </measure>
     <!--========================= Measure 21 =========================-->
-    <measure implicit="no" number="21" width="121">
+    <measure implicit="no" number="21">
       <note default-x="15">
         <pitch>
           <step>F</step>
@@ -1737,7 +1734,7 @@
       </note>
     </measure>
     <!--========================= Measure 22 =========================-->
-    <measure implicit="no" number="22" width="126">
+    <measure implicit="no" number="22">
       <note default-x="12">
         <pitch>
           <step>F</step>
@@ -1803,7 +1800,7 @@
       </note>
     </measure>
     <!--========================= Measure 23 =========================-->
-    <measure implicit="no" number="23" width="135">
+    <measure implicit="no" number="23">
       <note default-x="16">
         <pitch>
           <step>F</step>
@@ -1906,7 +1903,7 @@
       </note>
     </measure>
     <!--========================= Measure 24 =========================-->
-    <measure implicit="no" number="24" width="208">
+    <measure implicit="no" number="24">
       <print />
       <note default-x="78">
         <pitch>
@@ -2029,7 +2026,7 @@
       </note>
     </measure>
     <!--========================= Measure 25 =========================-->
-    <measure implicit="no" number="25" width="95">
+    <measure implicit="no" number="25">
       <note default-x="15">
         <pitch>
           <step>F</step>
@@ -2076,7 +2073,7 @@
       </note>
     </measure>
     <!--========================= Measure 26 =========================-->
-    <measure implicit="no" number="26" width="145">
+    <measure implicit="no" number="26">
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-79" relative-x="-7">
@@ -2180,7 +2177,7 @@
       </note>
     </measure>
     <!--========================= Measure 27 =========================-->
-    <measure implicit="no" number="27" width="149">
+    <measure implicit="no" number="27">
       <note default-x="19">
         <pitch>
           <step>A</step>
@@ -2272,7 +2269,7 @@
       </note>
     </measure>
     <!--========================= Measure 28 =========================-->
-    <measure implicit="no" number="28" width="150">
+    <measure implicit="no" number="28">
       <note default-x="21">
         <pitch>
           <step>F</step>
@@ -2431,7 +2428,7 @@
       </note>
     </measure>
     <!--========================= Measure 29 =========================-->
-    <measure implicit="no" number="29" width="145">
+    <measure implicit="no" number="29">
       <note default-x="18">
         <pitch>
           <step>E</step>
@@ -2511,7 +2508,7 @@
       </note>
     </measure>
     <!--========================= Measure 30 =========================-->
-    <measure implicit="no" number="30" width="146">
+    <measure implicit="no" number="30">
       <note default-x="16">
         <pitch>
           <step>C</step>
@@ -2630,7 +2627,7 @@
       </note>
     </measure>
     <!--========================= Measure 31 =========================-->
-    <measure implicit="no" number="31" width="201">
+    <measure implicit="no" number="31">
       <print />
       <note default-x="78">
         <pitch>
@@ -2762,7 +2759,7 @@
       </note>
     </measure>
     <!--========================= Measure 32 =========================-->
-    <measure implicit="no" number="32" width="140">
+    <measure implicit="no" number="32">
       <note default-x="14">
         <pitch>
           <step>D</step>
@@ -2947,7 +2944,7 @@
       </note>
     </measure>
     <!--========================= Measure 33 =========================-->
-    <measure implicit="no" number="33" width="142">
+    <measure implicit="no" number="33">
       <note default-x="14">
         <pitch>
           <step>C</step>
@@ -3060,7 +3057,7 @@
       </note>
     </measure>
     <!--========================= Measure 34 =========================-->
-    <measure implicit="no" number="34" width="138">
+    <measure implicit="no" number="34">
       <note default-x="18">
         <pitch>
           <step>A</step>
@@ -3172,7 +3169,7 @@
       </note>
     </measure>
     <!--========================= Measure 35 =========================-->
-    <measure implicit="no" number="35" width="142">
+    <measure implicit="no" number="35">
       <note default-x="16">
         <pitch>
           <step>A</step>
@@ -3268,7 +3265,7 @@
       </note>
     </measure>
     <!--========================= Measure 36 =========================-->
-    <measure implicit="no" number="36" width="137">
+    <measure implicit="no" number="36">
       <note default-x="16">
         <pitch>
           <step>F</step>
@@ -3367,7 +3364,7 @@
       </note>
     </measure>
     <!--========================= Measure 37 =========================-->
-    <measure implicit="no" number="37" width="140">
+    <measure implicit="no" number="37">
       <note default-x="7">
         <rest>
           <display-step>C</display-step>
@@ -3507,7 +3504,7 @@
       </note>
     </measure>
     <!--========================= Measure 38 =========================-->
-    <measure implicit="no" number="38" width="203">
+    <measure implicit="no" number="38">
       <print />
       <attributes>
         <clef>
@@ -3650,7 +3647,13 @@
       </note>
     </measure>
     <!--========================= Measure 39 =========================-->
-    <measure implicit="no" number="39" width="145">
+    <measure implicit="no" number="39">
+      <attributes>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
       <note default-x="18">
         <pitch>
           <step>F</step>
@@ -3780,7 +3783,13 @@
       </note>
     </measure>
     <!--========================= Measure 40 =========================-->
-    <measure implicit="no" number="40" width="139">
+    <measure implicit="no" number="40">
+      <attributes>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
       <note default-x="13">
         <pitch>
           <step>C</step>
@@ -3902,47 +3911,144 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
-      <backup>
-        <duration>20160</duration>
-      </backup>
-      <note print-object="no" print-spacing="yes">
-        <rest />
-        <duration>10080</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-      </note>
-      <note default-x="71">
-        <rest>
-          <display-step>F</display-step>
-          <display-octave>3</display-octave>
-        </rest>
-        <duration>5040</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-      </note>
-      <note print-object="no" print-spacing="yes">
-        <rest />
-        <duration>5040</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-      </note>
     </measure>
     <!--========================= Measure 41 =========================-->
     <measure implicit="no" number="41">
+      <attributes>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
       <note>
-        <rest measure="yes" />
-        <duration>20160</duration>
+        <rest />
+        <duration>5040</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note>
+        <rest />
+        <duration>5040</duration>
+        <type>eighth</type>
       </note>
     </measure>
     <!--========================= Measure 42 =========================-->
     <measure implicit="no" number="42">
+      <attributes>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
       <note>
         <rest measure="yes" />
         <duration>20160</duration>
       </note>
     </measure>
     <!--========================= Measure 43 =========================-->
-    <measure implicit="no" number="43" width="144">
+    <measure implicit="no" number="43">
+      <attributes>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+      </note>
+      <note>
+        <chord />
+        <pitch>
+          <step>D</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+      </note>
+      <note>
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+      </note>
+      <note>
+        <chord />
+        <pitch>
+          <step>D</step>
+          <alter>-1</alter>
+          <octave>5</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <chord />
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+      </note>
+      <note>
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+      </note>
+      <note>
+        <chord />
+        <pitch>
+          <step>A</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <accidental>flat</accidental>
+      </note>
+    </measure>
+    <!--========================= Measure 44 =========================-->
+    <measure implicit="no" number="44">
+      <attributes>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>10080</duration>
@@ -3972,8 +4078,14 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 44 =========================-->
-    <measure implicit="no" number="44" width="136">
+    <!--========================= Measure 45 =========================-->
+    <measure implicit="no" number="45">
+      <attributes>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
       <direction placement="above">
         <direction-type>
           <dynamics default-x="-36" default-y="22" relative-x="-5">
@@ -4041,8 +4153,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--========================= Measure 45 =========================-->
-    <measure implicit="no" number="45" width="202">
+    <!--========================= Measure 46 =========================-->
+    <measure implicit="no" number="46">
       <print />
       <note default-x="84">
         <pitch>
@@ -4061,9 +4173,9 @@
         <voice>1</voice>
         <type>quarter</type>
       </note>
-      <backup>
-        <duration>20160</duration>
-      </backup>
+    </measure>
+    <!--========================= Measure 47 =========================-->
+    <measure implicit="no" number="47">
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>17640</duration>
@@ -4087,16 +4199,8 @@
         </notations>
       </note>
     </measure>
-    <!--========================= Measure 46 =========================-->
-    <measure implicit="no" number="46" width="141">
-      <direction placement="below">
-        <direction-type>
-          <dynamics default-x="-36" default-y="-63" relative-x="-2">
-            <f />
-          </dynamics>
-        </direction-type>
-        <sound dynamics="88" />
-      </direction>
+    <!--========================= Measure 48 =========================-->
+    <measure implicit="no" number="48">
       <note default-x="11">
         <pitch>
           <step>F</step>
@@ -4129,9 +4233,9 @@
         <stem default-y="12">up</stem>
         <beam number="1">end</beam>
       </note>
-      <backup>
-        <duration>20160</duration>
-      </backup>
+    </measure>
+    <!--========================= Measure 49 =========================-->
+    <measure implicit="no" number="49">
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>5040</duration>
@@ -4170,8 +4274,16 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 47 =========================-->
-    <measure implicit="no" number="47" width="138">
+    <!--========================= Measure 50 =========================-->
+    <measure implicit="no" number="50">
+      <direction placement="below">
+        <direction-type>
+          <dynamics default-x="-36" default-y="-63" relative-x="-2">
+            <f />
+          </dynamics>
+        </direction-type>
+        <sound dynamics="88" />
+      </direction>
       <note default-x="12">
         <pitch>
           <step>B</step>
@@ -4276,8 +4388,8 @@
         <stem>up</stem>
       </note>
     </measure>
-    <!--========================= Measure 48 =========================-->
-    <measure implicit="no" number="48" width="138">
+    <!--========================= Measure 51 =========================-->
+    <measure implicit="no" number="51">
       <note default-x="12">
         <pitch>
           <step>F</step>
@@ -4306,8 +4418,8 @@
         </notations>
       </note>
     </measure>
-    <!--========================= Measure 49 =========================-->
-    <measure implicit="no" number="49" width="138">
+    <!--========================= Measure 52 =========================-->
+    <measure implicit="no" number="52">
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-84" relative-x="1">
@@ -4374,8 +4486,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 50 =========================-->
-    <measure implicit="no" number="50" width="277">
+    <!--========================= Measure 53 =========================-->
+    <measure implicit="no" number="53">
       <note default-x="12">
         <pitch>
           <step>F</step>
@@ -4482,8 +4594,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--========================= Measure 51 =========================-->
-    <measure implicit="no" number="51" width="212">
+    <!--========================= Measure 54 =========================-->
+    <measure implicit="no" number="54">
       <print />
       <barline location="left">
         <repeat direction="forward" />
@@ -4546,8 +4658,8 @@
         <type>quarter</type>
       </note>
     </measure>
-    <!--========================= Measure 52 =========================-->
-    <measure implicit="no" number="52" width="121">
+    <!--========================= Measure 55 =========================-->
+    <measure implicit="no" number="55">
       <note default-x="15">
         <pitch>
           <step>B</step>
@@ -4588,14 +4700,15 @@
         </notations>
       </note>
     </measure>
-    <!--========================= Measure 53 =========================-->
-    <measure implicit="no" number="53" width="118">
+    <!--========================= Measure 56 =========================-->
+    <measure implicit="no" number="56">
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-70" relative-x="-6">
             <f />
           </dynamics>
         </direction-type>
+        <offset sound="yes">65520</offset>
         <sound dynamics="88" />
       </direction>
       <note default-x="13">
@@ -4716,8 +4829,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--========================= Measure 54 =========================-->
-    <measure implicit="no" number="54" width="124">
+    <!--========================= Measure 57 =========================-->
+    <measure implicit="no" number="57">
       <note default-x="15">
         <pitch>
           <step>A</step>
@@ -4789,9 +4902,10 @@
         <type>quarter</type>
       </note>
     </measure>
-    <!--========================= Measure 55 =========================-->
-    <measure implicit="no" number="55" width="132">
+    <!--========================= Measure 58 =========================-->
+    <measure implicit="no" number="58">
       <barline location="left">
+        <bar-style>regular</bar-style>
         <ending number="1" type="start" />
       </barline>
       <note default-x="15">
@@ -4957,8 +5071,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--========================= Measure 56 =========================-->
-    <measure implicit="no" number="56" width="132">
+    <!--========================= Measure 59 =========================-->
+    <measure implicit="no" number="59">
       <note default-x="14">
         <pitch>
           <step>F</step>
@@ -5029,9 +5143,10 @@
         <repeat direction="backward" />
       </barline>
     </measure>
-    <!--========================= Measure 57 =========================-->
-    <measure implicit="no" number="57" width="126">
+    <!--========================= Measure 60 =========================-->
+    <measure implicit="no" number="60">
       <barline location="left">
+        <bar-style>regular</bar-style>
         <ending number="2" type="start" />
       </barline>
       <note default-x="18">
@@ -5275,8 +5390,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 58 =========================-->
-    <measure implicit="no" number="58" width="66">
+    <!--========================= Measure 61 =========================-->
+    <measure implicit="no" number="61">
       <note default-x="9">
         <pitch>
           <step>F</step>
@@ -5349,8 +5464,8 @@
         <ending number="2" type="stop" />
       </barline>
     </measure>
-    <!--========================= Measure 59 =========================-->
-    <measure implicit="no" number="59" width="258">
+    <!--========================= Measure 62 =========================-->
+    <measure implicit="no" number="62">
       <print />
       <attributes>
         <key>
@@ -5450,8 +5565,13 @@
         </notations>
       </note>
     </measure>
-    <!--========================= Measure 60 =========================-->
-    <measure implicit="no" number="60" width="128">
+    <!--========================= Measure 63 =========================-->
+    <measure implicit="no" number="63">
+      <attributes>
+        <key>
+          <fifths>0</fifths>
+        </key>
+      </attributes>
       <note default-x="17">
         <pitch>
           <step>C</step>
@@ -5498,6 +5618,14 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
+    </measure>
+    <!--========================= Measure 64 =========================-->
+    <measure implicit="no" number="64">
+      <attributes>
+        <key>
+          <fifths>0</fifths>
+        </key>
+      </attributes>
       <note default-x="73">
         <pitch>
           <step>C</step>
@@ -5528,17 +5656,22 @@
         <stem default-y="-51">down</stem>
         <beam number="1">end</beam>
       </note>
-    </measure>
-    <!--========================= Measure 61 =========================-->
-    <measure implicit="no" number="61" width="130">
-      <direction placement="below">
-        <direction-type>
-          <dynamics default-x="-36" default-y="-59" relative-x="-7">
-            <p />
-          </dynamics>
-        </direction-type>
-        <sound dynamics="44" />
-      </direction>
+      <forward>
+        <duration>6720</duration>
+      </forward>
+      <note>
+        <rest />
+        <duration>3360</duration>
+        <type>eighth</type>
+        <time-modification>
+          <actual-notes>3</actual-notes>
+          <normal-notes>2</normal-notes>
+          <normal-type>eighth</normal-type>
+        </time-modification>
+      </note>
+      <backup>
+        <duration>20160</duration>
+      </backup>
       <note default-x="15">
         <pitch>
           <step>B</step>
@@ -5583,9 +5716,14 @@
         <stem default-y="-28">down</stem>
         <beam number="1">end</beam>
       </note>
-      <backup>
-        <duration>6720</duration>
-      </backup>
+    </measure>
+    <!--========================= Measure 65 =========================-->
+    <measure implicit="no" number="65">
+      <attributes>
+        <key>
+          <fifths>0</fifths>
+        </key>
+      </attributes>
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>10080</duration>
@@ -5640,8 +5778,21 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 62 =========================-->
-    <measure implicit="no" number="62" width="133">
+    <!--========================= Measure 66 =========================-->
+    <measure implicit="no" number="66">
+      <attributes>
+        <key>
+          <fifths>0</fifths>
+        </key>
+      </attributes>
+      <direction placement="below">
+        <direction-type>
+          <dynamics default-x="-36" default-y="-59" relative-x="-7">
+            <p />
+          </dynamics>
+        </direction-type>
+        <sound dynamics="44" />
+      </direction>
       <note default-x="17">
         <pitch>
           <step>G</step>
@@ -5688,23 +5839,117 @@
         <type>eighth</type>
         <stem default-y="-35">down</stem>
       </note>
+      <note>
+        <rest />
+        <duration>1680</duration>
+        <type>16th</type>
+        <time-modification>
+          <actual-notes>3</actual-notes>
+          <normal-notes>2</normal-notes>
+          <normal-type>16th</normal-type>
+        </time-modification>
+      </note>
+    </measure>
+    <!--========================= Measure 67 =========================-->
+    <measure implicit="no" number="67">
+      <attributes>
+        <key>
+          <fifths>0</fifths>
+        </key>
+      </attributes>
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
       </note>
+      <note>
+        <rest />
+        <duration>15120</duration>
+        <type>quarter</type>
+        <dot />
+      </note>
     </measure>
-    <!--========================= Measure 63 =========================-->
-    <measure implicit="no" number="63" width="253">
+    <!--========================= Measure 68 =========================-->
+    <measure implicit="no" number="68">
+      <attributes>
+        <key>
+          <fifths>0</fifths>
+        </key>
+      </attributes>
+      <forward>
+        <duration>75600</duration>
+      </forward>
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-66" relative-x="-35">
             <mf />
           </dynamics>
         </direction-type>
-        <offset sound="yes">5040</offset>
         <sound dynamics="69" />
       </direction>
+      <note default-x="16">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <stem default-y="-41">down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note print-object="no" print-spacing="yes">
+        <rest />
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <note default-x="45">
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <stem default-y="-45">down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <articulations>
+            <tenuto default-y="1" placement="above" />
+          </articulations>
+        </notations>
+      </note>
+      <note print-object="no" print-spacing="yes">
+        <rest />
+        <duration>2520</duration>
+        <type>16th</type>
+      </note>
+      <note default-x="104">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <stem default-y="-51">down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <articulations>
+            <tenuto default-y="10" placement="above" />
+          </articulations>
+        </notations>
+      </note>
+      <note print-object="no" print-spacing="yes">
+        <rest />
+        <duration>2520</duration>
+        <type>16th</type>
+      </note>
+      <note>
+        <rest />
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <backup>
+        <duration>115920</duration>
+      </backup>
       <note default-x="13">
         <pitch>
           <step>G</step>
@@ -5805,66 +6050,8 @@
         <stem default-y="-31">down</stem>
       </note>
     </measure>
-    <!--========================= Measure 64 =========================-->
-    <measure implicit="no" number="64" width="130">
-      <note default-x="16">
-        <pitch>
-          <step>F</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>5040</duration>
-        <type>eighth</type>
-        <stem default-y="-41">down</stem>
-        <beam number="1">begin</beam>
-      </note>
-      <note print-object="no" print-spacing="yes">
-        <rest />
-        <duration>10080</duration>
-        <type>quarter</type>
-      </note>
-      <note default-x="45">
-        <pitch>
-          <step>E</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>5040</duration>
-        <type>eighth</type>
-        <stem default-y="-45">down</stem>
-        <beam number="1">end</beam>
-        <notations>
-          <articulations>
-            <tenuto default-y="1" placement="above" />
-          </articulations>
-        </notations>
-      </note>
-      <note print-object="no" print-spacing="yes">
-        <rest />
-        <duration>2520</duration>
-        <type>16th</type>
-      </note>
-      <note default-x="104">
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>5040</duration>
-        <type>eighth</type>
-        <stem default-y="-51">down</stem>
-        <beam number="1">end</beam>
-        <notations>
-          <articulations>
-            <tenuto default-y="10" placement="above" />
-          </articulations>
-        </notations>
-      </note>
-      <note print-object="no" print-spacing="yes">
-        <rest />
-        <duration>2520</duration>
-        <type>16th</type>
-      </note>
-    </measure>
-    <!--========================= Measure 65 =========================-->
-    <measure implicit="no" number="65" width="201">
+    <!--========================= Measure 69 =========================-->
+    <measure implicit="no" number="69">
       <print />
       <attributes>
         <key>
@@ -5891,8 +6078,8 @@
         <stem default-y="-21">down</stem>
       </note>
     </measure>
-    <!--========================= Measure 66 =========================-->
-    <measure implicit="no" number="66" width="143">
+    <!--========================= Measure 70 =========================-->
+    <measure implicit="no" number="70">
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-83" relative-x="-5">
@@ -5986,8 +6173,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 67 =========================-->
-    <measure implicit="no" number="67" width="136">
+    <!--========================= Measure 71 =========================-->
+    <measure implicit="no" number="71">
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-74" relative-x="-5">
@@ -6065,8 +6252,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 68 =========================-->
-    <measure implicit="no" number="68" width="135">
+    <!--========================= Measure 72 =========================-->
+    <measure implicit="no" number="72">
       <note default-x="12">
         <pitch>
           <step>D</step>
@@ -6112,8 +6299,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 69 =========================-->
-    <measure implicit="no" number="69" width="138">
+    <!--========================= Measure 73 =========================-->
+    <measure implicit="no" number="73">
       <note default-x="14">
         <pitch>
           <step>B</step>
@@ -6198,8 +6385,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 70 =========================-->
-    <measure implicit="no" number="70" width="140">
+    <!--========================= Measure 74 =========================-->
+    <measure implicit="no" number="74">
       <note default-x="15">
         <pitch>
           <step>C</step>
@@ -6271,8 +6458,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 71 =========================-->
-    <measure implicit="no" number="71" width="138">
+    <!--========================= Measure 75 =========================-->
+    <measure implicit="no" number="75">
       <note default-x="14">
         <pitch>
           <step>D</step>
@@ -6321,8 +6508,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 72 =========================-->
-    <measure implicit="no" number="72" width="203">
+    <!--========================= Measure 76 =========================-->
+    <measure implicit="no" number="76">
       <print />
       <attributes>
         <clef>
@@ -6379,8 +6566,8 @@
         <dot />
       </note>
     </measure>
-    <!--========================= Measure 73 =========================-->
-    <measure implicit="no" number="73" width="136">
+    <!--========================= Measure 77 =========================-->
+    <measure implicit="no" number="77">
       <note default-x="12">
         <pitch>
           <step>F</step>
@@ -6418,12 +6605,9 @@
         <duration>10080</duration>
         <type>quarter</type>
       </note>
-      <barline location="right">
-        <bar-style>light-heavy</bar-style>
-      </barline>
     </measure>
-    <!--========================= Measure 74 =========================-->
-    <measure implicit="no" number="74" width="143">
+    <!--========================= Measure 78 =========================-->
+    <measure implicit="no" number="78">
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-75" relative-x="-4">
@@ -6506,8 +6690,8 @@
         <beam number="2">backward hook</beam>
       </note>
     </measure>
-    <!--========================= Measure 75 =========================-->
-    <measure implicit="no" number="75" width="138">
+    <!--========================= Measure 79 =========================-->
+    <measure implicit="no" number="79">
       <note default-x="11">
         <pitch>
           <step>C</step>
@@ -6563,8 +6747,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--========================= Measure 76 =========================-->
-    <measure implicit="no" number="76" width="134">
+    <!--========================= Measure 80 =========================-->
+    <measure implicit="no" number="80">
       <note default-x="9">
         <pitch>
           <step>F</step>
@@ -6608,8 +6792,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 77 =========================-->
-    <measure implicit="no" number="77" width="142">
+    <!--========================= Measure 81 =========================-->
+    <measure implicit="no" number="81">
       <note default-x="14">
         <pitch>
           <step>D</step>
@@ -6652,8 +6836,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--========================= Measure 78 =========================-->
-    <measure implicit="no" number="78" width="135">
+    <!--========================= Measure 82 =========================-->
+    <measure implicit="no" number="82">
       <note default-x="12">
         <pitch>
           <step>B</step>
@@ -6715,8 +6899,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--========================= Measure 79 =========================-->
-    <measure implicit="no" number="79" width="214">
+    <!--========================= Measure 83 =========================-->
+    <measure implicit="no" number="83">
       <print />
       <attributes>
         <clef>
@@ -6771,8 +6955,8 @@
         <stem default-y="6">up</stem>
       </note>
     </measure>
-    <!--========================= Measure 80 =========================-->
-    <measure implicit="no" number="80" width="139">
+    <!--========================= Measure 84 =========================-->
+    <measure implicit="no" number="84">
       <note default-x="17">
         <pitch>
           <step>D</step>
@@ -6918,8 +7102,8 @@
         <stem>up</stem>
       </note>
     </measure>
-    <!--========================= Measure 81 =========================-->
-    <measure implicit="no" number="81" width="135">
+    <!--========================= Measure 85 =========================-->
+    <measure implicit="no" number="85">
       <note default-x="16">
         <pitch>
           <step>D</step>
@@ -6975,8 +7159,8 @@
         <stem>up</stem>
       </note>
     </measure>
-    <!--========================= Measure 82 =========================-->
-    <measure implicit="no" number="82" width="139">
+    <!--========================= Measure 86 =========================-->
+    <measure implicit="no" number="86">
       <note default-x="13">
         <pitch>
           <step>A</step>
@@ -7064,8 +7248,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--========================= Measure 83 =========================-->
-    <measure implicit="no" number="83" width="142">
+    <!--========================= Measure 87 =========================-->
+    <measure implicit="no" number="87">
       <note default-x="12">
         <pitch>
           <step>C</step>
@@ -7127,8 +7311,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 84 =========================-->
-    <measure implicit="no" number="84" width="131">
+    <!--========================= Measure 88 =========================-->
+    <measure implicit="no" number="88">
       <note default-x="12">
         <pitch>
           <step>F</step>
@@ -7179,8 +7363,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 85 =========================-->
-    <measure implicit="no" number="85" width="139">
+    <!--========================= Measure 89 =========================-->
+    <measure implicit="no" number="89">
       <note default-x="11">
         <pitch>
           <step>D</step>
@@ -7225,8 +7409,8 @@
         <stem>up</stem>
       </note>
     </measure>
-    <!--========================= Measure 86 =========================-->
-    <measure implicit="no" number="86" width="212">
+    <!--========================= Measure 90 =========================-->
+    <measure implicit="no" number="90">
       <print />
       <direction placement="below">
         <direction-type>
@@ -7325,8 +7509,8 @@
         <stem>up</stem>
       </note>
     </measure>
-    <!--========================= Measure 87 =========================-->
-    <measure implicit="no" number="87" width="130">
+    <!--========================= Measure 91 =========================-->
+    <measure implicit="no" number="91">
       <note default-x="13">
         <pitch>
           <step>G</step>
@@ -7387,8 +7571,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--========================= Measure 88 =========================-->
-    <measure implicit="no" number="88" width="131">
+    <!--========================= Measure 92 =========================-->
+    <measure implicit="no" number="92">
       <note default-x="14">
         <pitch>
           <step>C</step>
@@ -7442,8 +7626,8 @@
         </notations>
       </note>
     </measure>
-    <!--========================= Measure 89 =========================-->
-    <measure implicit="no" number="89" width="103">
+    <!--========================= Measure 93 =========================-->
+    <measure implicit="no" number="93">
       <note default-x="16">
         <pitch>
           <step>F</step>
@@ -7504,12 +7688,9 @@
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <barline location="right">
-        <bar-style>light-heavy</bar-style>
-      </barline>
     </measure>
-    <!--========================= Measure 90 =========================-->
-    <measure implicit="no" number="90" width="208">
+    <!--========================= Measure 94 =========================-->
+    <measure implicit="no" number="94">
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>315</duration>
@@ -7569,8 +7750,8 @@
         <dot />
       </note>
     </measure>
-    <!--========================= Measure 91 =========================-->
-    <measure implicit="no" number="91" width="127">
+    <!--========================= Measure 95 =========================-->
+    <measure implicit="no" number="95">
       <note default-x="14">
         <pitch>
           <step>F</step>
@@ -7587,8 +7768,8 @@
         <type>quarter</type>
       </note>
     </measure>
-    <!--========================= Measure 92 =========================-->
-    <measure implicit="no" number="92" width="130">
+    <!--========================= Measure 96 =========================-->
+    <measure implicit="no" number="96">
       <note default-x="13">
         <pitch>
           <step>E</step>
@@ -7672,8 +7853,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 93 =========================-->
-    <measure implicit="no" number="93" width="203">
+    <!--========================= Measure 97 =========================-->
+    <measure implicit="no" number="97">
       <print />
       <note default-x="80">
         <pitch>
@@ -7715,8 +7896,8 @@
         <stem default-y="-4">up</stem>
       </note>
     </measure>
-    <!--========================= Measure 94 =========================-->
-    <measure implicit="no" number="94" width="150">
+    <!--========================= Measure 98 =========================-->
+    <measure implicit="no" number="98">
       <note default-x="15">
         <pitch>
           <step>C</step>
@@ -7754,8 +7935,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--========================= Measure 95 =========================-->
-    <measure implicit="no" number="95" width="133">
+    <!--========================= Measure 99 =========================-->
+    <measure implicit="no" number="99">
       <note default-x="14">
         <pitch>
           <step>C</step>
@@ -7798,8 +7979,8 @@
         </notations>
       </note>
     </measure>
-    <!--========================= Measure 96 =========================-->
-    <measure implicit="no" number="96" width="135">
+    <!--======================== Measure 100 =========================-->
+    <measure implicit="no" number="100">
       <note default-x="14">
         <pitch>
           <step>B</step>
@@ -7885,8 +8066,8 @@
         <stem default-y="10">up</stem>
       </note>
     </measure>
-    <!--========================= Measure 97 =========================-->
-    <measure implicit="no" number="97" width="137">
+    <!--======================== Measure 101 =========================-->
+    <measure implicit="no" number="101">
       <note default-x="15">
         <pitch>
           <step>F</step>
@@ -7931,8 +8112,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 98 =========================-->
-    <measure implicit="no" number="98" width="149">
+    <!--======================== Measure 102 =========================-->
+    <measure implicit="no" number="102">
       <note default-x="12">
         <pitch>
           <step>F</step>
@@ -7976,8 +8157,8 @@
         <beam number="2">backward hook</beam>
       </note>
     </measure>
-    <!--========================= Measure 99 =========================-->
-    <measure implicit="no" number="99" width="132">
+    <!--======================== Measure 103 =========================-->
+    <measure implicit="no" number="103">
       <note default-x="17">
         <pitch>
           <step>F</step>
@@ -8021,14 +8202,17 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 100 =========================-->
-    <measure implicit="no" number="100" width="190">
+    <!--======================== Measure 104 =========================-->
+    <measure implicit="no" number="104">
       <print />
       <attributes>
         <key>
           <fifths>0</fifths>
         </key>
       </attributes>
+      <barline location="left">
+        <repeat direction="forward" />
+      </barline>
       <note default-x="42">
         <rest>
           <display-step>D</display-step>
@@ -8111,8 +8295,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--======================== Measure 101 =========================-->
-    <measure implicit="no" number="101" width="121">
+    <!--======================== Measure 105 =========================-->
+    <measure implicit="no" number="105">
       <note default-x="12">
         <pitch>
           <step>B</step>
@@ -8155,8 +8339,8 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 102 =========================-->
-    <measure implicit="no" number="102" width="130">
+    <!--======================== Measure 106 =========================-->
+    <measure implicit="no" number="106">
       <note default-x="14">
         <pitch>
           <step>C</step>
@@ -8211,8 +8395,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--======================== Measure 103 =========================-->
-    <measure implicit="no" number="103" width="121">
+    <!--======================== Measure 107 =========================-->
+    <measure implicit="no" number="107">
       <note default-x="14">
         <pitch>
           <step>C</step>
@@ -8250,8 +8434,8 @@
         <stem default-y="-55">down</stem>
       </note>
     </measure>
-    <!--======================== Measure 104 =========================-->
-    <measure implicit="no" number="104" width="116">
+    <!--======================== Measure 108 =========================-->
+    <measure implicit="no" number="108">
       <note default-x="12">
         <pitch>
           <step>B</step>
@@ -8297,8 +8481,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--======================== Measure 105 =========================-->
-    <measure implicit="no" number="105" width="127">
+    <!--======================== Measure 109 =========================-->
+    <measure implicit="no" number="109">
       <note default-x="10">
         <pitch>
           <step>F</step>
@@ -8322,12 +8506,12 @@
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <barline location="right">
-        <bar-style>light-heavy</bar-style>
-      </barline>
     </measure>
-    <!--======================== Measure 106 =========================-->
-    <measure implicit="no" number="106" width="145">
+    <!--======================== Measure 110 =========================-->
+    <measure implicit="no" number="110">
+      <barline location="left">
+        <ending number="1" type="start" />
+      </barline>
       <note default-x="37">
         <pitch>
           <step>A</step>
@@ -8369,9 +8553,16 @@
         <type>16th</type>
         <dot />
       </note>
+      <barline location="right">
+        <ending number="1" type="stop" />
+        <repeat direction="backward" />
+      </barline>
     </measure>
-    <!--======================== Measure 107 =========================-->
-    <measure implicit="no" number="107" width="83">
+    <!--======================== Measure 111 =========================-->
+    <measure implicit="no" number="111">
+      <barline location="left">
+        <ending number="2" type="start" />
+      </barline>
       <note default-x="14">
         <pitch>
           <step>D</step>
@@ -8388,11 +8579,11 @@
         <type>eighth</type>
       </note>
       <barline location="right">
-        <bar-style>light-heavy</bar-style>
+        <ending number="2" type="stop" />
       </barline>
     </measure>
-    <!--======================== Measure 108 =========================-->
-    <measure implicit="no" number="108" width="201">
+    <!--======================== Measure 112 =========================-->
+    <measure implicit="no" number="112">
       <print />
       <direction placement="below">
         <direction-type>
@@ -8451,8 +8642,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 109 =========================-->
-    <measure implicit="no" number="109" width="132">
+    <!--======================== Measure 113 =========================-->
+    <measure implicit="no" number="113">
       <note default-x="13">
         <pitch>
           <step>A</step>
@@ -8478,8 +8669,8 @@
         <type>quarter</type>
       </note>
     </measure>
-    <!--======================== Measure 110 =========================-->
-    <measure implicit="no" number="110" width="182">
+    <!--======================== Measure 114 =========================-->
+    <measure implicit="no" number="114">
       <note default-x="14">
         <pitch>
           <step>B</step>
@@ -8612,8 +8803,8 @@
         <beam number="2">end</beam>
       </note>
     </measure>
-    <!--======================== Measure 111 =========================-->
-    <measure implicit="no" number="111" width="139">
+    <!--======================== Measure 115 =========================-->
+    <measure implicit="no" number="115">
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>15120</duration>
@@ -8630,8 +8821,8 @@
         <stem default-y="-21">down</stem>
       </note>
     </measure>
-    <!--======================== Measure 112 =========================-->
-    <measure implicit="no" number="112" width="128">
+    <!--======================== Measure 116 =========================-->
+    <measure implicit="no" number="116">
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>5040</duration>
@@ -8688,8 +8879,8 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 113 =========================-->
-    <measure implicit="no" number="113" width="132">
+    <!--======================== Measure 117 =========================-->
+    <measure implicit="no" number="117">
       <note default-x="14">
         <pitch>
           <step>F</step>
@@ -8834,8 +9025,8 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 114 =========================-->
-    <measure implicit="no" number="114" width="126">
+    <!--======================== Measure 118 =========================-->
+    <measure implicit="no" number="118">
       <note default-x="12">
         <pitch>
           <step>E</step>
@@ -8989,8 +9180,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 115 =========================-->
-    <measure implicit="no" number="115" width="196">
+    <!--======================== Measure 119 =========================-->
+    <measure implicit="no" number="119">
       <print />
       <note default-x="78">
         <pitch>
@@ -9046,8 +9237,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 116 =========================-->
-    <measure implicit="no" number="116" width="131">
+    <!--======================== Measure 120 =========================-->
+    <measure implicit="no" number="120">
       <note default-x="15">
         <pitch>
           <step>B</step>
@@ -9111,8 +9302,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 117 =========================-->
-    <measure implicit="no" number="117" width="130">
+    <!--======================== Measure 121 =========================-->
+    <measure implicit="no" number="121">
       <note default-x="19">
         <pitch>
           <step>A</step>
@@ -9175,8 +9366,8 @@
         <stem default-y="-17">down</stem>
       </note>
     </measure>
-    <!--======================== Measure 118 =========================-->
-    <measure implicit="no" number="118" width="192">
+    <!--======================== Measure 122 =========================-->
+    <measure implicit="no" number="122">
       <note default-x="14">
         <pitch>
           <step>B</step>
@@ -9341,8 +9532,8 @@
         <beam number="2">end</beam>
       </note>
     </measure>
-    <!--======================== Measure 119 =========================-->
-    <measure implicit="no" number="119" width="130">
+    <!--======================== Measure 123 =========================-->
+    <measure implicit="no" number="123">
       <note default-x="15">
         <pitch>
           <step>F</step>
@@ -9363,8 +9554,8 @@
         <stem default-y="-21">down</stem>
       </note>
     </measure>
-    <!--======================== Measure 120 =========================-->
-    <measure implicit="no" number="120" width="130">
+    <!--======================== Measure 124 =========================-->
+    <measure implicit="no" number="124">
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>5040</duration>
@@ -9433,8 +9624,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 121 =========================-->
-    <measure implicit="no" number="121" width="131">
+    <!--======================== Measure 125 =========================-->
+    <measure implicit="no" number="125">
       <note default-x="12">
         <pitch>
           <step>F</step>
@@ -9532,8 +9723,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 122 =========================-->
-    <measure implicit="no" number="122" width="210">
+    <!--======================== Measure 126 =========================-->
+    <measure implicit="no" number="126">
       <print />
       <attributes>
         <key>
@@ -9654,8 +9845,17 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 123 =========================-->
-    <measure implicit="no" number="123" width="139">
+    <!--======================== Measure 127 =========================-->
+    <measure implicit="no" number="127">
+      <attributes>
+        <key>
+          <fifths>-4</fifths>
+        </key>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>5040</duration>
@@ -9692,12 +9892,21 @@
         <stem default-y="10">up</stem>
         <beam number="1">end</beam>
       </note>
-      <barline location="right">
+    </measure>
+    <!--======================== Measure 128 =========================-->
+    <measure implicit="no" number="128">
+      <attributes>
+        <key>
+          <fifths>-4</fifths>
+        </key>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
+      <barline location="left">
         <bar-style>light-light</bar-style>
       </barline>
-    </measure>
-    <!--======================== Measure 124 =========================-->
-    <measure implicit="no" number="124" width="138">
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-62" relative-x="-1">
@@ -9736,8 +9945,17 @@
         <type>quarter</type>
       </note>
     </measure>
-    <!--======================== Measure 125 =========================-->
-    <measure implicit="no" number="125" width="132">
+    <!--======================== Measure 129 =========================-->
+    <measure implicit="no" number="129">
+      <attributes>
+        <key>
+          <fifths>-4</fifths>
+        </key>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
       <note default-x="12">
         <pitch>
           <step>F</step>
@@ -9801,8 +10019,17 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 126 =========================-->
-    <measure implicit="no" number="126" width="142">
+    <!--======================== Measure 130 =========================-->
+    <measure implicit="no" number="130">
+      <attributes>
+        <key>
+          <fifths>-4</fifths>
+        </key>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
       <note default-x="13">
         <pitch>
           <step>G</step>
@@ -9904,6 +10131,28 @@
         </time-modification>
         <stem>down</stem>
       </note>
+      <note>
+        <rest />
+        <duration>4200</duration>
+        <type>eighth</type>
+        <time-modification>
+          <actual-notes>6</actual-notes>
+          <normal-notes>5</normal-notes>
+          <normal-type>64th</normal-type>
+        </time-modification>
+      </note>
+    </measure>
+    <!--======================== Measure 131 =========================-->
+    <measure implicit="no" number="131">
+      <attributes>
+        <key>
+          <fifths>-4</fifths>
+        </key>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
       <note default-x="117">
         <pitch>
           <step>B</step>
@@ -9930,9 +10179,6 @@
           <normal-type>16th</normal-type>
         </time-modification>
       </note>
-    </measure>
-    <!--======================== Measure 127 =========================-->
-    <measure implicit="no" number="127" width="137">
       <note default-x="15">
         <pitch>
           <step>B</step>
@@ -9943,14 +10189,33 @@
         <type>quarter</type>
         <stem default-y="16">up</stem>
       </note>
+      <note>
+        <rest />
+        <duration>3360</duration>
+        <type>eighth</type>
+        <time-modification>
+          <actual-notes>3</actual-notes>
+          <normal-notes>2</normal-notes>
+          <normal-type>eighth</normal-type>
+        </time-modification>
+      </note>
+    </measure>
+    <!--======================== Measure 132 =========================-->
+    <measure implicit="no" number="132">
+      <attributes>
+        <key>
+          <fifths>-4</fifths>
+        </key>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>10080</duration>
         <type>quarter</type>
       </note>
-    </measure>
-    <!--======================== Measure 128 =========================-->
-    <measure implicit="no" number="128" width="141">
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-66" relative-x="-3">
@@ -9985,6 +10250,18 @@
           </articulations>
         </notations>
       </note>
+    </measure>
+    <!--======================== Measure 133 =========================-->
+    <measure implicit="no" number="133">
+      <attributes>
+        <key>
+          <fifths>-4</fifths>
+        </key>
+        <clef>
+          <sign>G</sign>
+          <line>2</line>
+        </clef>
+      </attributes>
       <note default-x="80">
         <pitch>
           <step>C</step>
@@ -10006,9 +10283,14 @@
         <stem default-y="11">up</stem>
         <beam number="1">end</beam>
       </note>
+      <note>
+        <rest />
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
     </measure>
-    <!--======================== Measure 129 =========================-->
-    <measure implicit="no" number="129" width="206">
+    <!--======================== Measure 134 =========================-->
+    <measure implicit="no" number="134">
       <print />
       <note default-x="80">
         <pitch>
@@ -10100,8 +10382,8 @@
         <stem>up</stem>
       </note>
     </measure>
-    <!--======================== Measure 130 =========================-->
-    <measure implicit="no" number="130" width="138">
+    <!--======================== Measure 135 =========================-->
+    <measure implicit="no" number="135">
       <note default-x="14">
         <pitch>
           <step>F</step>
@@ -10130,8 +10412,8 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 131 =========================-->
-    <measure implicit="no" number="131" width="138">
+    <!--======================== Measure 136 =========================-->
+    <measure implicit="no" number="136">
       <note default-x="12">
         <pitch>
           <step>F</step>
@@ -10194,24 +10476,15 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--======================== Measure 132 =========================-->
-    <measure implicit="no" number="132">
+    <!--======================== Measure 137 =========================-->
+    <measure implicit="no" number="137">
       <note>
         <rest measure="yes" />
         <duration>20160</duration>
       </note>
     </measure>
-    <!--======================== Measure 133 =========================-->
-    <measure implicit="no" number="133" width="140">
-      <direction placement="above">
-        <direction-type>
-          <dynamics default-x="-36" default-y="23" relative-x="-5">
-            <fp />
-          </dynamics>
-        </direction-type>
-        <offset sound="yes">15960</offset>
-        <sound dynamics="95" />
-      </direction>
+    <!--======================== Measure 138 =========================-->
+    <measure implicit="no" number="138">
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>8400</duration>
@@ -10260,6 +10533,40 @@
           <tied type="start" />
         </notations>
       </note>
+    </measure>
+    <!--======================== Measure 139 =========================-->
+    <measure implicit="no" number="139">
+      <forward>
+        <duration>10080</duration>
+      </forward>
+      <direction placement="above">
+        <direction-type>
+          <dynamics default-x="-36" default-y="23" relative-x="-5">
+            <fp />
+          </dynamics>
+        </direction-type>
+        <sound dynamics="95" />
+      </direction>
+      <note default-x="15">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>down</stem>
+      </note>
+      <note default-x="15">
+        <chord />
+        <pitch>
+          <step>D</step>
+          <alter>-1</alter>
+          <octave>6</octave>
+        </pitch>
+        <duration>10080</duration>
+        <type>quarter</type>
+        <stem>down</stem>
+      </note>
       <backup>
         <duration>20160</duration>
       </backup>
@@ -10296,28 +10603,8 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 134 =========================-->
-    <measure implicit="no" number="134" width="136">
-      <note default-x="15">
-        <pitch>
-          <step>F</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-        <stem>down</stem>
-      </note>
-      <note default-x="15">
-        <chord />
-        <pitch>
-          <step>D</step>
-          <alter>-1</alter>
-          <octave>6</octave>
-        </pitch>
-        <duration>10080</duration>
-        <type>quarter</type>
-        <stem>down</stem>
-      </note>
+    <!--======================== Measure 140 =========================-->
+    <measure implicit="no" number="140">
       <note default-x="115">
         <pitch>
           <step>F</step>
@@ -10353,9 +10640,19 @@
         <duration>10080</duration>
         <type>quarter</type>
       </note>
+      <note>
+        <rest />
+        <duration>9240</duration>
+        <type>quarter</type>
+        <time-modification>
+          <actual-notes>12</actual-notes>
+          <normal-notes>11</normal-notes>
+          <normal-type>64th</normal-type>
+        </time-modification>
+      </note>
     </measure>
-    <!--======================== Measure 135 =========================-->
-    <measure implicit="no" number="135" width="144">
+    <!--======================== Measure 141 =========================-->
+    <measure implicit="no" number="141">
       <note default-x="17">
         <pitch>
           <step>B</step>
@@ -10372,8 +10669,15 @@
         <type>quarter</type>
       </note>
     </measure>
-    <!--======================== Measure 136 =========================-->
-    <measure implicit="no" number="136" width="202">
+    <!--======================== Measure 142 =========================-->
+    <measure implicit="no" number="142">
+      <note>
+        <rest measure="yes" />
+        <duration>20160</duration>
+      </note>
+    </measure>
+    <!--======================== Measure 143 =========================-->
+    <measure implicit="no" number="143">
       <print />
       <attributes>
         <key>
@@ -10386,6 +10690,7 @@
             <f />
           </dynamics>
         </direction-type>
+        <offset sound="yes">40320</offset>
         <sound dynamics="88" />
       </direction>
       <note default-x="80">
@@ -10462,8 +10767,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--======================== Measure 137 =========================-->
-    <measure implicit="no" number="137" width="135">
+    <!--======================== Measure 144 =========================-->
+    <measure implicit="no" number="144">
       <note default-x="17">
         <pitch>
           <step>A</step>
@@ -10562,8 +10867,8 @@
         <type>quarter</type>
       </note>
     </measure>
-    <!--======================== Measure 138 =========================-->
-    <measure implicit="no" number="138" width="147">
+    <!--======================== Measure 145 =========================-->
+    <measure implicit="no" number="145">
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-84" relative-x="-10">
@@ -10725,8 +11030,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 139 =========================-->
-    <measure implicit="no" number="139" width="101">
+    <!--======================== Measure 146 =========================-->
+    <measure implicit="no" number="146">
       <note default-x="15">
         <pitch>
           <step>F</step>
@@ -10766,18 +11071,16 @@
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <barline location="right">
-        <bar-style>light-light</bar-style>
-      </barline>
     </measure>
-    <!--======================== Measure 140 =========================-->
-    <measure implicit="no" number="140" width="148">
+    <!--======================== Measure 147 =========================-->
+    <measure implicit="no" number="147">
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-61" relative-x="-5">
             <f />
           </dynamics>
         </direction-type>
+        <offset sound="yes">40320</offset>
         <sound dynamics="88" />
       </direction>
       <note default-x="13">
@@ -10864,8 +11167,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--======================== Measure 141 =========================-->
-    <measure implicit="no" number="141" width="143">
+    <!--======================== Measure 148 =========================-->
+    <measure implicit="no" number="148">
       <note default-x="12">
         <pitch>
           <step>F</step>
@@ -10907,8 +11210,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--======================== Measure 142 =========================-->
-    <measure implicit="no" number="142" width="161">
+    <!--======================== Measure 149 =========================-->
+    <measure implicit="no" number="149">
       <note default-x="16">
         <pitch>
           <step>C</step>
@@ -11007,8 +11310,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--======================== Measure 143 =========================-->
-    <measure implicit="no" number="143" width="213">
+    <!--======================== Measure 150 =========================-->
+    <measure implicit="no" number="150">
       <print />
       <note default-x="82">
         <pitch>
@@ -11021,8 +11324,8 @@
         <stem default-y="-16">down</stem>
       </note>
     </measure>
-    <!--======================== Measure 144 =========================-->
-    <measure implicit="no" number="144" width="213">
+    <!--======================== Measure 151 =========================-->
+    <measure implicit="no" number="151">
       <note default-x="15">
         <pitch>
           <step>C</step>
@@ -11156,8 +11459,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--======================== Measure 145 =========================-->
-    <measure implicit="no" number="145" width="153">
+    <!--======================== Measure 152 =========================-->
+    <measure implicit="no" number="152">
       <note default-x="16">
         <pitch>
           <step>B</step>
@@ -11208,8 +11511,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--======================== Measure 146 =========================-->
-    <measure implicit="no" number="146" width="152">
+    <!--======================== Measure 153 =========================-->
+    <measure implicit="no" number="153">
       <note default-x="17">
         <pitch>
           <step>B</step>
@@ -11255,8 +11558,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--======================== Measure 147 =========================-->
-    <measure implicit="no" number="147" width="153">
+    <!--======================== Measure 154 =========================-->
+    <measure implicit="no" number="154">
       <note default-x="15">
         <pitch>
           <step>B</step>
@@ -11302,8 +11605,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--======================== Measure 148 =========================-->
-    <measure implicit="no" number="148" width="153">
+    <!--======================== Measure 155 =========================-->
+    <measure implicit="no" number="155">
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-70" relative-x="-1">
@@ -11377,8 +11680,8 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 149 =========================-->
-    <measure implicit="no" number="149" width="212">
+    <!--======================== Measure 156 =========================-->
+    <measure implicit="no" number="156">
       <print />
       <attributes>
         <key>
@@ -11429,8 +11732,8 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 150 =========================-->
-    <measure implicit="no" number="150" width="169">
+    <!--======================== Measure 157 =========================-->
+    <measure implicit="no" number="157">
       <note default-x="13">
         <pitch>
           <step>C</step>
@@ -11534,8 +11837,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--======================== Measure 151 =========================-->
-    <measure implicit="no" number="151" width="140">
+    <!--======================== Measure 158 =========================-->
+    <measure implicit="no" number="158">
       <note default-x="16">
         <pitch>
           <step>B</step>
@@ -11547,8 +11850,8 @@
         <stem default-y="-15">down</stem>
       </note>
     </measure>
-    <!--======================== Measure 152 =========================-->
-    <measure implicit="no" number="152" width="213">
+    <!--======================== Measure 159 =========================-->
+    <measure implicit="no" number="159">
       <note default-x="16">
         <pitch>
           <step>C</step>
@@ -11643,8 +11946,8 @@
         <beam number="2">end</beam>
       </note>
     </measure>
-    <!--======================== Measure 153 =========================-->
-    <measure implicit="no" number="153" width="140">
+    <!--======================== Measure 160 =========================-->
+    <measure implicit="no" number="160">
       <note default-x="16">
         <pitch>
           <step>B</step>
@@ -11694,8 +11997,8 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 154 =========================-->
-    <measure implicit="no" number="154" width="160">
+    <!--======================== Measure 161 =========================-->
+    <measure implicit="no" number="161">
       <note default-x="17">
         <pitch>
           <step>D</step>
@@ -11764,8 +12067,8 @@
         <type>quarter</type>
       </note>
     </measure>
-    <!--======================== Measure 155 =========================-->
-    <measure implicit="no" number="155" width="232">
+    <!--======================== Measure 162 =========================-->
+    <measure implicit="no" number="162">
       <print />
       <note default-x="103">
         <pitch>
@@ -11805,8 +12108,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--======================== Measure 156 =========================-->
-    <measure implicit="no" number="156" width="109">
+    <!--======================== Measure 163 =========================-->
+    <measure implicit="no" number="163">
       <note default-x="21">
         <rest>
           <display-step>C</display-step>
@@ -11822,9 +12125,9 @@
         <voice>1</voice>
         <type>quarter</type>
       </note>
-      <backup>
-        <duration>20160</duration>
-      </backup>
+    </measure>
+    <!--======================== Measure 164 =========================-->
+    <measure implicit="no" number="164">
       <note default-x="20">
         <pitch>
           <step>B</step>
@@ -11849,8 +12152,8 @@
         <stem default-y="12">up</stem>
       </note>
     </measure>
-    <!--======================== Measure 157 =========================-->
-    <measure implicit="no" number="157" width="161">
+    <!--======================== Measure 165 =========================-->
+    <measure implicit="no" number="165">
       <note default-x="21">
         <pitch>
           <step>D</step>
@@ -11889,8 +12192,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--======================== Measure 158 =========================-->
-    <measure implicit="no" number="158" width="103">
+    <!--======================== Measure 166 =========================-->
+    <measure implicit="no" number="166">
       <barline location="left">
         <bar-style>regular</bar-style>
       </barline>
@@ -11915,8 +12218,8 @@
         <stem default-y="11">up</stem>
       </note>
     </measure>
-    <!--======================== Measure 159 =========================-->
-    <measure implicit="no" number="159" width="97">
+    <!--======================== Measure 167 =========================-->
+    <measure implicit="no" number="167">
       <note default-x="15">
         <pitch>
           <step>D</step>
@@ -11938,8 +12241,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--======================== Measure 160 =========================-->
-    <measure implicit="no" number="160" width="60">
+    <!--======================== Measure 168 =========================-->
+    <measure implicit="no" number="168">
       <note default-x="9">
         <pitch>
           <step>D</step>
@@ -11962,8 +12265,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 161 =========================-->
-    <measure implicit="no" number="161" width="101">
+    <!--======================== Measure 169 =========================-->
+    <measure implicit="no" number="169">
       <note default-x="16">
         <pitch>
           <step>B</step>
@@ -12008,8 +12311,8 @@
         <dot />
       </note>
     </measure>
-    <!--======================== Measure 162 =========================-->
-    <measure implicit="no" number="162" width="57">
+    <!--======================== Measure 170 =========================-->
+    <measure implicit="no" number="170">
       <note default-x="23">
         <pitch>
           <step>A</step>
@@ -12053,8 +12356,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 163 =========================-->
-    <measure implicit="no" number="163" width="114">
+    <!--======================== Measure 171 =========================-->
+    <measure implicit="no" number="171">
       <note default-x="15">
         <pitch>
           <step>A</step>
@@ -12133,13 +12436,14 @@
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <barline location="right">
-        <bar-style>light-heavy</bar-style>
-      </barline>
+      <note>
+        <rest measure="yes" />
+        <duration>20160</duration>
+      </note>
     </measure>
   </part>
   <!--=========================== Part 2 ===========================-->
-  <part id="P2e476eef7303439ea1ba660aa4549288">
+  <part id="P67a09bdffc1c6044ae1f88606bbbcb6b">
     <!--========================= Measure 1 ==========================-->
     <measure implicit="no" number="1">
       <attributes>
@@ -12162,7 +12466,7 @@
       </note>
     </measure>
     <!--========================= Measure 2 ==========================-->
-    <measure implicit="no" number="2" width="96">
+    <measure implicit="no" number="2">
       <note default-x="12">
         <pitch>
           <step>D</step>
@@ -12204,7 +12508,7 @@
       </note>
     </measure>
     <!--========================= Measure 4 ==========================-->
-    <measure implicit="no" number="4" width="100">
+    <measure implicit="no" number="4">
       <note default-x="12">
         <pitch>
           <step>G</step>
@@ -12246,7 +12550,7 @@
       </note>
     </measure>
     <!--========================= Measure 7 ==========================-->
-    <measure implicit="no" number="7" width="115">
+    <measure implicit="no" number="7">
       <note default-x="12">
         <pitch>
           <step>A</step>
@@ -12293,7 +12597,7 @@
       </note>
     </measure>
     <!--========================= Measure 8 ==========================-->
-    <measure implicit="no" number="8" width="117">
+    <measure implicit="no" number="8">
       <note default-x="13">
         <pitch>
           <step>A</step>
@@ -12401,7 +12705,7 @@
       </note>
     </measure>
     <!--========================= Measure 9 ==========================-->
-    <measure implicit="no" number="9" width="86">
+    <measure implicit="no" number="9">
       <note default-x="14">
         <pitch>
           <step>D</step>
@@ -12455,12 +12759,9 @@
         <voice>6</voice>
         <type>eighth</type>
       </note>
-      <barline location="right">
-        <bar-style>light-heavy</bar-style>
-      </barline>
     </measure>
     <!--========================= Measure 10 =========================-->
-    <measure implicit="no" number="10" width="205">
+    <measure implicit="no" number="10">
       <print>
         <staff-layout number="2">
           <staff-distance>60</staff-distance>
@@ -12589,7 +12890,7 @@
       </note>
     </measure>
     <!--========================= Measure 11 =========================-->
-    <measure implicit="no" number="11" width="134">
+    <measure implicit="no" number="11">
       <note default-x="15">
         <pitch>
           <step>C</step>
@@ -12643,7 +12944,7 @@
       </note>
     </measure>
     <!--========================= Measure 12 =========================-->
-    <measure implicit="no" number="12" width="162">
+    <measure implicit="no" number="12">
       <note default-x="18">
         <pitch>
           <step>D</step>
@@ -12755,7 +13056,7 @@
       </note>
     </measure>
     <!--========================= Measure 13 =========================-->
-    <measure implicit="no" number="13" width="137">
+    <measure implicit="no" number="13">
       <note default-x="17">
         <pitch>
           <step>D</step>
@@ -12839,7 +13140,7 @@
       </note>
     </measure>
     <!--========================= Measure 14 =========================-->
-    <measure implicit="no" number="14" width="132">
+    <measure implicit="no" number="14">
       <note default-x="16">
         <pitch>
           <step>G</step>
@@ -12952,7 +13253,7 @@
       </note>
     </measure>
     <!--========================= Measure 15 =========================-->
-    <measure implicit="no" number="15" width="130">
+    <measure implicit="no" number="15">
       <note default-x="15">
         <pitch>
           <step>D</step>
@@ -13093,7 +13394,7 @@
       </note>
     </measure>
     <!--========================= Measure 16 =========================-->
-    <measure implicit="no" number="16" width="137">
+    <measure implicit="no" number="16">
       <note default-x="14">
         <pitch>
           <step>G</step>
@@ -13221,7 +13522,7 @@
       </note>
     </measure>
     <!--========================= Measure 17 =========================-->
-    <measure implicit="no" number="17" width="200">
+    <measure implicit="no" number="17">
       <print>
         <staff-layout number="2">
           <staff-distance>58</staff-distance>
@@ -13327,7 +13628,7 @@
       </note>
     </measure>
     <!--========================= Measure 18 =========================-->
-    <measure implicit="no" number="18" width="145">
+    <measure implicit="no" number="18">
       <note default-x="24">
         <pitch>
           <step>D</step>
@@ -13407,7 +13708,7 @@
       </note>
     </measure>
     <!--========================= Measure 19 =========================-->
-    <measure implicit="no" number="19" width="137">
+    <measure implicit="no" number="19">
       <note default-x="17">
         <pitch>
           <step>A</step>
@@ -13540,7 +13841,7 @@
       </note>
     </measure>
     <!--========================= Measure 20 =========================-->
-    <measure implicit="no" number="20" width="175">
+    <measure implicit="no" number="20">
       <note default-x="14">
         <pitch>
           <step>D</step>
@@ -13634,7 +13935,7 @@
       </note>
     </measure>
     <!--========================= Measure 21 =========================-->
-    <measure implicit="no" number="21" width="121">
+    <measure implicit="no" number="21">
       <note default-x="16">
         <pitch>
           <step>D</step>
@@ -13734,7 +14035,7 @@
       </note>
     </measure>
     <!--========================= Measure 22 =========================-->
-    <measure implicit="no" number="22" width="126">
+    <measure implicit="no" number="22">
       <note default-x="13">
         <pitch>
           <step>G</step>
@@ -13881,7 +14182,7 @@
       </note>
     </measure>
     <!--========================= Measure 23 =========================-->
-    <measure implicit="no" number="23" width="135">
+    <measure implicit="no" number="23">
       <note default-x="16">
         <pitch>
           <step>D</step>
@@ -14006,7 +14307,7 @@
       </note>
     </measure>
     <!--========================= Measure 24 =========================-->
-    <measure implicit="no" number="24" width="208">
+    <measure implicit="no" number="24">
       <print>
         <staff-layout number="2">
           <staff-distance>60</staff-distance>
@@ -14182,7 +14483,7 @@
       </note>
     </measure>
     <!--========================= Measure 25 =========================-->
-    <measure implicit="no" number="25" width="95">
+    <measure implicit="no" number="25">
       <note default-x="17">
         <pitch>
           <step>D</step>
@@ -14236,7 +14537,7 @@
       </note>
     </measure>
     <!--========================= Measure 26 =========================-->
-    <measure implicit="no" number="26" width="145">
+    <measure implicit="no" number="26">
       <note default-x="17">
         <pitch>
           <step>A</step>
@@ -14316,7 +14617,7 @@
       </note>
     </measure>
     <!--========================= Measure 27 =========================-->
-    <measure implicit="no" number="27" width="149">
+    <measure implicit="no" number="27">
       <note default-x="21">
         <pitch>
           <step>A</step>
@@ -14447,7 +14748,7 @@
       </note>
     </measure>
     <!--========================= Measure 28 =========================-->
-    <measure implicit="no" number="28" width="150">
+    <measure implicit="no" number="28">
       <note default-x="19">
         <pitch>
           <step>A</step>
@@ -14520,7 +14821,7 @@
       </note>
     </measure>
     <!--========================= Measure 29 =========================-->
-    <measure implicit="no" number="29" width="145">
+    <measure implicit="no" number="29">
       <note default-x="17">
         <pitch>
           <step>E</step>
@@ -14652,7 +14953,7 @@
       </note>
     </measure>
     <!--========================= Measure 30 =========================-->
-    <measure implicit="no" number="30" width="146">
+    <measure implicit="no" number="30">
       <note default-x="17">
         <pitch>
           <step>A</step>
@@ -14752,7 +15053,7 @@
       </note>
     </measure>
     <!--========================= Measure 31 =========================-->
-    <measure implicit="no" number="31" width="201">
+    <measure implicit="no" number="31">
       <print>
         <staff-layout number="2">
           <staff-distance>68</staff-distance>
@@ -14838,7 +15139,7 @@
       </note>
     </measure>
     <!--========================= Measure 32 =========================-->
-    <measure implicit="no" number="32" width="140">
+    <measure implicit="no" number="32">
       <note default-x="16">
         <pitch>
           <step>A</step>
@@ -14916,7 +15217,7 @@
       </note>
     </measure>
     <!--========================= Measure 33 =========================-->
-    <measure implicit="no" number="33" width="142">
+    <measure implicit="no" number="33">
       <note default-x="18">
         <pitch>
           <step>A</step>
@@ -15011,7 +15312,7 @@
       </note>
     </measure>
     <!--========================= Measure 34 =========================-->
-    <measure implicit="no" number="34" width="138">
+    <measure implicit="no" number="34">
       <note default-x="19">
         <pitch>
           <step>A</step>
@@ -15066,7 +15367,7 @@
       </note>
     </measure>
     <!--========================= Measure 35 =========================-->
-    <measure implicit="no" number="35" width="142">
+    <measure implicit="no" number="35">
       <note default-x="18">
         <pitch>
           <step>A</step>
@@ -15187,7 +15488,7 @@
       </note>
     </measure>
     <!--========================= Measure 36 =========================-->
-    <measure implicit="no" number="36" width="137">
+    <measure implicit="no" number="36">
       <note default-x="16">
         <pitch>
           <step>A</step>
@@ -15275,14 +15576,14 @@
       </note>
     </measure>
     <!--========================= Measure 37 =========================-->
-    <measure implicit="no" number="37" width="140">
+    <measure implicit="no" number="37">
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-113" relative-x="-5">
             <fp />
           </dynamics>
         </direction-type>
-        <offset sound="yes">7560</offset>
+        <offset sound="yes">47880</offset>
         <sound dynamics="95" />
       </direction>
       <direction placement="below">
@@ -15291,7 +15592,7 @@
             <fp />
           </dynamics>
         </direction-type>
-        <offset sound="yes">7560</offset>
+        <offset sound="yes">47880</offset>
         <sound dynamics="95" />
       </direction>
       <note print-object="no" print-spacing="yes">
@@ -15519,7 +15820,7 @@
       </note>
     </measure>
     <!--========================= Measure 38 =========================-->
-    <measure implicit="no" number="38" width="203">
+    <measure implicit="no" number="38">
       <print>
         <staff-layout number="2">
           <staff-distance>60</staff-distance>
@@ -15652,7 +15953,13 @@
       </note>
     </measure>
     <!--========================= Measure 39 =========================-->
-    <measure implicit="no" number="39" width="145">
+    <measure implicit="no" number="39">
+      <attributes>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
       <note default-x="19">
         <pitch>
           <step>A</step>
@@ -15746,7 +16053,13 @@
       </note>
     </measure>
     <!--========================= Measure 40 =========================-->
-    <measure implicit="no" number="40" width="139">
+    <measure implicit="no" number="40">
+      <attributes>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
       <note default-x="15">
         <pitch>
           <step>A</step>
@@ -15861,13 +16174,25 @@
     </measure>
     <!--========================= Measure 41 =========================-->
     <measure implicit="no" number="41">
+      <attributes>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
       <note>
         <rest measure="yes" />
         <duration>20160</duration>
       </note>
     </measure>
     <!--========================= Measure 42 =========================-->
-    <measure implicit="no" number="42" width="148">
+    <measure implicit="no" number="42">
+      <attributes>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
       <direction placement="above">
         <direction-type>
           <dynamics default-x="-36" default-y="27" relative-x="-6">
@@ -15992,7 +16317,13 @@
       </note>
     </measure>
     <!--========================= Measure 43 =========================-->
-    <measure implicit="no" number="43" width="144">
+    <measure implicit="no" number="43">
+      <attributes>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
       <note default-x="14">
         <pitch>
           <step>D</step>
@@ -16015,9 +16346,15 @@
         <voice>5</voice>
         <type>quarter</type>
       </note>
-      <backup>
-        <duration>20160</duration>
-      </backup>
+    </measure>
+    <!--========================= Measure 44 =========================-->
+    <measure implicit="no" number="44">
+      <attributes>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
       <note default-x="14">
         <pitch>
           <step>D</step>
@@ -16246,8 +16583,14 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--========================= Measure 44 =========================-->
-    <measure implicit="no" number="44" width="136">
+    <!--========================= Measure 45 =========================-->
+    <measure implicit="no" number="45">
+      <attributes>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
       <note default-x="15">
         <pitch>
           <step>G</step>
@@ -16375,8 +16718,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--========================= Measure 45 =========================-->
-    <measure implicit="no" number="45" width="202">
+    <!--========================= Measure 46 =========================-->
+    <measure implicit="no" number="46">
       <print>
         <staff-layout number="2">
           <staff-distance>63</staff-distance>
@@ -16510,8 +16853,8 @@
         </notations>
       </note>
     </measure>
-    <!--========================= Measure 46 =========================-->
-    <measure implicit="no" number="46" width="141">
+    <!--========================= Measure 47 =========================-->
+    <measure implicit="no" number="47">
       <note default-x="12">
         <pitch>
           <step>A</step>
@@ -16665,6 +17008,14 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
+      <note>
+        <rest />
+        <duration>2520</duration>
+        <type>16th</type>
+      </note>
+    </measure>
+    <!--========================= Measure 48 =========================-->
+    <measure implicit="no" number="48">
       <note default-x="116">
         <pitch>
           <step>A</step>
@@ -16708,9 +17059,6 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
-    </measure>
-    <!--========================= Measure 47 =========================-->
-    <measure implicit="no" number="47" width="138">
       <note default-x="15">
         <pitch>
           <step>A</step>
@@ -16796,6 +17144,9 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
+    </measure>
+    <!--========================= Measure 49 =========================-->
+    <measure implicit="no" number="49">
       <note default-x="114">
         <pitch>
           <step>A</step>
@@ -16839,9 +17190,6 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
-    </measure>
-    <!--========================= Measure 48 =========================-->
-    <measure implicit="no" number="48" width="138">
       <note default-x="12">
         <pitch>
           <step>D</step>
@@ -16918,6 +17266,9 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
+    </measure>
+    <!--========================= Measure 50 =========================-->
+    <measure implicit="no" number="50">
       <note default-x="115">
         <pitch>
           <step>A</step>
@@ -16945,9 +17296,6 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
-    </measure>
-    <!--========================= Measure 49 =========================-->
-    <measure implicit="no" number="49" width="138">
       <note default-x="13">
         <pitch>
           <step>D</step>
@@ -17014,6 +17362,9 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
+    </measure>
+    <!--========================= Measure 51 =========================-->
+    <measure implicit="no" number="51">
       <note default-x="115">
         <pitch>
           <step>A</step>
@@ -17036,9 +17387,15 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
+      <note>
+        <rest />
+        <duration>15120</duration>
+        <type>quarter</type>
+        <dot />
+      </note>
     </measure>
-    <!--========================= Measure 50 =========================-->
-    <measure implicit="no" number="50" width="277">
+    <!--========================= Measure 52 =========================-->
+    <measure implicit="no" number="52">
       <note default-x="14">
         <pitch>
           <step>D</step>
@@ -17178,9 +17535,9 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
-      <backup>
-        <duration>20160</duration>
-      </backup>
+    </measure>
+    <!--========================= Measure 53 =========================-->
+    <measure implicit="no" number="53">
       <note print-object="no" print-spacing="yes">
         <rest measure="yes" />
         <duration>20160</duration>
@@ -17304,8 +17661,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--========================= Measure 51 =========================-->
-    <measure implicit="no" number="51" width="212">
+    <!--========================= Measure 54 =========================-->
+    <measure implicit="no" number="54">
       <print>
         <staff-layout number="2">
           <staff-distance>65</staff-distance>
@@ -17424,8 +17781,8 @@
         </notations>
       </note>
     </measure>
-    <!--========================= Measure 52 =========================-->
-    <measure implicit="no" number="52" width="121">
+    <!--========================= Measure 55 =========================-->
+    <measure implicit="no" number="55">
       <note default-x="10">
         <pitch>
           <step>G</step>
@@ -17566,8 +17923,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--========================= Measure 53 =========================-->
-    <measure implicit="no" number="53" width="118">
+    <!--========================= Measure 56 =========================-->
+    <measure implicit="no" number="56">
       <note default-x="13">
         <pitch>
           <step>A</step>
@@ -17660,8 +18017,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--========================= Measure 54 =========================-->
-    <measure implicit="no" number="54" width="124">
+    <!--========================= Measure 57 =========================-->
+    <measure implicit="no" number="57">
       <note default-x="15">
         <pitch>
           <step>A</step>
@@ -17710,9 +18067,10 @@
         <type>quarter</type>
       </note>
     </measure>
-    <!--========================= Measure 55 =========================-->
-    <measure implicit="no" number="55" width="132">
+    <!--========================= Measure 58 =========================-->
+    <measure implicit="no" number="58">
       <barline location="left">
+        <bar-style>regular</bar-style>
         <ending number="1" type="start" />
       </barline>
       <note default-x="15">
@@ -17804,8 +18162,8 @@
         <stem>up</stem>
       </note>
     </measure>
-    <!--========================= Measure 56 =========================-->
-    <measure implicit="no" number="56" width="132">
+    <!--========================= Measure 59 =========================-->
+    <measure implicit="no" number="59">
       <note default-x="15">
         <pitch>
           <step>D</step>
@@ -17845,9 +18203,10 @@
         <repeat direction="backward" />
       </barline>
     </measure>
-    <!--========================= Measure 57 =========================-->
-    <measure implicit="no" number="57" width="126">
+    <!--========================= Measure 60 =========================-->
+    <measure implicit="no" number="60">
       <barline location="left">
+        <bar-style>regular</bar-style>
         <ending number="2" type="start" />
       </barline>
       <note default-x="17">
@@ -17968,8 +18327,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 58 =========================-->
-    <measure implicit="no" number="58" width="66">
+    <!--========================= Measure 61 =========================-->
+    <measure implicit="no" number="61">
       <note default-x="8">
         <pitch>
           <step>D</step>
@@ -18008,8 +18367,8 @@
         <ending number="2" type="stop" />
       </barline>
     </measure>
-    <!--========================= Measure 59 =========================-->
-    <measure implicit="no" number="59" width="258">
+    <!--========================= Measure 62 =========================-->
+    <measure implicit="no" number="62">
       <print>
         <staff-layout number="2">
           <staff-distance>65</staff-distance>
@@ -18099,8 +18458,13 @@
         <dot />
       </note>
     </measure>
-    <!--========================= Measure 60 =========================-->
-    <measure implicit="no" number="60" width="128">
+    <!--========================= Measure 63 =========================-->
+    <measure implicit="no" number="63">
+      <attributes>
+        <key>
+          <fifths>0</fifths>
+        </key>
+      </attributes>
       <note default-x="15">
         <pitch>
           <step>G</step>
@@ -18185,8 +18549,13 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--========================= Measure 61 =========================-->
-    <measure implicit="no" number="61" width="130">
+    <!--========================= Measure 64 =========================-->
+    <measure implicit="no" number="64">
+      <attributes>
+        <key>
+          <fifths>0</fifths>
+        </key>
+      </attributes>
       <note default-x="15">
         <pitch>
           <step>F</step>
@@ -18292,8 +18661,13 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--========================= Measure 62 =========================-->
-    <measure implicit="no" number="62" width="133">
+    <!--========================= Measure 65 =========================-->
+    <measure implicit="no" number="65">
+      <attributes>
+        <key>
+          <fifths>0</fifths>
+        </key>
+      </attributes>
       <note default-x="16">
         <pitch>
           <step>B</step>
@@ -18380,8 +18754,13 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 63 =========================-->
-    <measure implicit="no" number="63" width="253">
+    <!--========================= Measure 66 =========================-->
+    <measure implicit="no" number="66">
+      <attributes>
+        <key>
+          <fifths>0</fifths>
+        </key>
+      </attributes>
       <note default-x="15">
         <pitch>
           <step>C</step>
@@ -18488,6 +18867,14 @@
           <arpeggiate />
         </notations>
       </note>
+    </measure>
+    <!--========================= Measure 67 =========================-->
+    <measure implicit="no" number="67">
+      <attributes>
+        <key>
+          <fifths>0</fifths>
+        </key>
+      </attributes>
       <note default-x="172">
         <pitch>
           <step>G</step>
@@ -18538,9 +18925,19 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
+      <note>
+        <rest />
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
     </measure>
-    <!--========================= Measure 64 =========================-->
-    <measure implicit="no" number="64" width="130">
+    <!--========================= Measure 68 =========================-->
+    <measure implicit="no" number="68">
+      <attributes>
+        <key>
+          <fifths>0</fifths>
+        </key>
+      </attributes>
       <note default-x="10">
         <pitch>
           <step>F</step>
@@ -18702,8 +19099,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--========================= Measure 65 =========================-->
-    <measure implicit="no" number="65" width="201">
+    <!--========================= Measure 69 =========================-->
+    <measure implicit="no" number="69">
       <print>
         <staff-layout number="2">
           <staff-distance>63</staff-distance>
@@ -18798,8 +19195,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 66 =========================-->
-    <measure implicit="no" number="66" width="143">
+    <!--========================= Measure 70 =========================-->
+    <measure implicit="no" number="70">
       <note default-x="12">
         <pitch>
           <step>C</step>
@@ -18881,8 +19278,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 67 =========================-->
-    <measure implicit="no" number="67" width="136">
+    <!--========================= Measure 71 =========================-->
+    <measure implicit="no" number="71">
       <note default-x="11">
         <pitch>
           <step>E</step>
@@ -18956,8 +19353,8 @@
         <dot />
       </note>
     </measure>
-    <!--========================= Measure 68 =========================-->
-    <measure implicit="no" number="68" width="135">
+    <!--========================= Measure 72 =========================-->
+    <measure implicit="no" number="72">
       <note default-x="12">
         <pitch>
           <step>F</step>
@@ -19063,8 +19460,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--========================= Measure 69 =========================-->
-    <measure implicit="no" number="69" width="138">
+    <!--========================= Measure 73 =========================-->
+    <measure implicit="no" number="73">
       <note default-x="14">
         <pitch>
           <step>B</step>
@@ -19096,14 +19493,15 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 70 =========================-->
-    <measure implicit="no" number="70" width="140">
+    <!--========================= Measure 74 =========================-->
+    <measure implicit="no" number="74">
       <direction placement="below">
         <direction-type>
           <dynamics default-x="-36" default-y="-72" relative-x="-8">
             <mf />
           </dynamics>
         </direction-type>
+        <offset sound="yes">40320</offset>
         <sound dynamics="69" />
       </direction>
       <note default-x="12">
@@ -19197,8 +19595,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 71 =========================-->
-    <measure implicit="no" number="71" width="138">
+    <!--========================= Measure 75 =========================-->
+    <measure implicit="no" number="75">
       <note default-x="17">
         <pitch>
           <step>G</step>
@@ -19290,15 +19688,15 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 72 =========================-->
-    <measure implicit="no" number="72">
+    <!--========================= Measure 76 =========================-->
+    <measure implicit="no" number="76">
       <note>
         <rest measure="yes" />
         <duration>20160</duration>
       </note>
     </measure>
-    <!--========================= Measure 73 =========================-->
-    <measure implicit="no" number="73" width="136">
+    <!--========================= Measure 77 =========================-->
+    <measure implicit="no" number="77">
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>10080</duration>
@@ -19338,12 +19736,9 @@
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <barline location="right">
-        <bar-style>light-heavy</bar-style>
-      </barline>
     </measure>
-    <!--========================= Measure 74 =========================-->
-    <measure implicit="no" number="74" width="143">
+    <!--========================= Measure 78 =========================-->
+    <measure implicit="no" number="78">
       <note default-x="20">
         <pitch>
           <step>C</step>
@@ -19430,8 +19825,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 75 =========================-->
-    <measure implicit="no" number="75" width="138">
+    <!--========================= Measure 79 =========================-->
+    <measure implicit="no" number="79">
       <note default-x="12">
         <pitch>
           <step>C</step>
@@ -19559,8 +19954,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--========================= Measure 76 =========================-->
-    <measure implicit="no" number="76" width="134">
+    <!--========================= Measure 80 =========================-->
+    <measure implicit="no" number="80">
       <note default-x="8">
         <pitch>
           <step>C</step>
@@ -19622,8 +20017,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 77 =========================-->
-    <measure implicit="no" number="77" width="142">
+    <!--========================= Measure 81 =========================-->
+    <measure implicit="no" number="81">
       <note default-x="15">
         <pitch>
           <step>C</step>
@@ -19685,8 +20080,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 78 =========================-->
-    <measure implicit="no" number="78" width="135">
+    <!--========================= Measure 82 =========================-->
+    <measure implicit="no" number="82">
       <note default-x="15">
         <pitch>
           <step>B</step>
@@ -19759,8 +20154,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 79 =========================-->
-    <measure implicit="no" number="79" width="214">
+    <!--========================= Measure 83 =========================-->
+    <measure implicit="no" number="83">
       <print>
         <staff-layout number="2">
           <staff-distance>58</staff-distance>
@@ -19838,8 +20233,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 80 =========================-->
-    <measure implicit="no" number="80" width="139">
+    <!--========================= Measure 84 =========================-->
+    <measure implicit="no" number="84">
       <note default-x="17">
         <pitch>
           <step>B</step>
@@ -19912,8 +20307,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 81 =========================-->
-    <measure implicit="no" number="81" width="135">
+    <!--========================= Measure 85 =========================-->
+    <measure implicit="no" number="85">
       <note default-x="16">
         <pitch>
           <step>B</step>
@@ -19980,8 +20375,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 82 =========================-->
-    <measure implicit="no" number="82" width="139">
+    <!--========================= Measure 86 =========================-->
+    <measure implicit="no" number="86">
       <direction placement="above">
         <direction-type>
           <dynamics default-x="-36" default-y="24" relative-x="-8">
@@ -20077,8 +20472,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 83 =========================-->
-    <measure implicit="no" number="83" width="142">
+    <!--========================= Measure 87 =========================-->
+    <measure implicit="no" number="87">
       <note default-x="15">
         <pitch>
           <step>C</step>
@@ -20196,8 +20591,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--========================= Measure 84 =========================-->
-    <measure implicit="no" number="84" width="131">
+    <!--========================= Measure 88 =========================-->
+    <measure implicit="no" number="88">
       <note default-x="12">
         <pitch>
           <step>C</step>
@@ -20270,8 +20665,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 85 =========================-->
-    <measure implicit="no" number="85" width="139">
+    <!--========================= Measure 89 =========================-->
+    <measure implicit="no" number="89">
       <note default-x="15">
         <pitch>
           <step>C</step>
@@ -20344,8 +20739,8 @@
         <beam number="1">end</beam>
       </note>
     </measure>
-    <!--========================= Measure 86 =========================-->
-    <measure implicit="no" number="86" width="212">
+    <!--========================= Measure 90 =========================-->
+    <measure implicit="no" number="90">
       <print>
         <staff-layout number="2">
           <staff-distance>58</staff-distance>
@@ -20442,15 +20837,15 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 87 =========================-->
-    <measure implicit="no" number="87">
+    <!--========================= Measure 91 =========================-->
+    <measure implicit="no" number="91">
       <note>
         <rest measure="yes" />
         <duration>20160</duration>
       </note>
     </measure>
-    <!--========================= Measure 88 =========================-->
-    <measure implicit="no" number="88" width="131">
+    <!--========================= Measure 92 =========================-->
+    <measure implicit="no" number="92">
       <note default-x="13">
         <pitch>
           <step>C</step>
@@ -20520,8 +20915,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 89 =========================-->
-    <measure implicit="no" number="89" width="103">
+    <!--========================= Measure 93 =========================-->
+    <measure implicit="no" number="93">
       <note default-x="14">
         <pitch>
           <step>F</step>
@@ -20580,12 +20975,9 @@
         <voice>6</voice>
         <type>eighth</type>
       </note>
-      <barline location="right">
-        <bar-style>light-heavy</bar-style>
-      </barline>
     </measure>
-    <!--========================= Measure 90 =========================-->
-    <measure implicit="no" number="90" width="208">
+    <!--========================= Measure 94 =========================-->
+    <measure implicit="no" number="94">
       <note default-x="16">
         <rest>
           <display-step>E</display-step>
@@ -20672,8 +21064,8 @@
         </notations>
       </note>
     </measure>
-    <!--========================= Measure 91 =========================-->
-    <measure implicit="no" number="91" width="127">
+    <!--========================= Measure 95 =========================-->
+    <measure implicit="no" number="95">
       <note default-x="15">
         <pitch>
           <step>D</step>
@@ -20807,8 +21199,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 92 =========================-->
-    <measure implicit="no" number="92" width="130">
+    <!--========================= Measure 96 =========================-->
+    <measure implicit="no" number="96">
       <note default-x="14">
         <pitch>
           <step>G</step>
@@ -20891,8 +21283,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--========================= Measure 93 =========================-->
-    <measure implicit="no" number="93" width="203">
+    <!--========================= Measure 97 =========================-->
+    <measure implicit="no" number="97">
       <print>
         <staff-layout number="2">
           <staff-distance>59</staff-distance>
@@ -20979,8 +21371,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--========================= Measure 94 =========================-->
-    <measure implicit="no" number="94" width="150">
+    <!--========================= Measure 98 =========================-->
+    <measure implicit="no" number="98">
       <note default-x="13">
         <pitch>
           <step>A</step>
@@ -21081,8 +21473,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--========================= Measure 95 =========================-->
-    <measure implicit="no" number="95" width="133">
+    <!--========================= Measure 99 =========================-->
+    <measure implicit="no" number="99">
       <note default-x="14">
         <pitch>
           <step>A</step>
@@ -21188,8 +21580,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--========================= Measure 96 =========================-->
-    <measure implicit="no" number="96" width="135">
+    <!--======================== Measure 100 =========================-->
+    <measure implicit="no" number="100">
       <note default-x="15">
         <pitch>
           <step>D</step>
@@ -21256,8 +21648,8 @@
         </notations>
       </note>
     </measure>
-    <!--========================= Measure 97 =========================-->
-    <measure implicit="no" number="97" width="137">
+    <!--======================== Measure 101 =========================-->
+    <measure implicit="no" number="101">
       <note default-x="14">
         <pitch>
           <step>D</step>
@@ -21364,8 +21756,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--========================= Measure 98 =========================-->
-    <measure implicit="no" number="98" width="149">
+    <!--======================== Measure 102 =========================-->
+    <measure implicit="no" number="102">
       <note default-x="14">
         <pitch>
           <step>D</step>
@@ -21439,8 +21831,8 @@
         <type>32nd</type>
       </note>
     </measure>
-    <!--========================= Measure 99 =========================-->
-    <measure implicit="no" number="99" width="132">
+    <!--======================== Measure 103 =========================-->
+    <measure implicit="no" number="103">
       <note default-x="17">
         <pitch>
           <step>D</step>
@@ -21513,8 +21905,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 100 =========================-->
-    <measure implicit="no" number="100" width="190">
+    <!--======================== Measure 104 =========================-->
+    <measure implicit="no" number="104">
       <print>
         <staff-layout number="2">
           <staff-distance>59</staff-distance>
@@ -21526,6 +21918,9 @@
         </key>
         <staff-details print-object="yes" />
       </attributes>
+      <barline location="left">
+        <repeat direction="forward" />
+      </barline>
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>5040</duration>
@@ -21604,8 +21999,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 101 =========================-->
-    <measure implicit="no" number="101" width="121">
+    <!--======================== Measure 105 =========================-->
+    <measure implicit="no" number="105">
       <note default-x="13">
         <pitch>
           <step>G</step>
@@ -21677,8 +22072,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 102 =========================-->
-    <measure implicit="no" number="102" width="130">
+    <!--======================== Measure 106 =========================-->
+    <measure implicit="no" number="106">
       <note default-x="14">
         <pitch>
           <step>A</step>
@@ -21770,8 +22165,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 103 =========================-->
-    <measure implicit="no" number="103" width="121">
+    <!--======================== Measure 107 =========================-->
+    <measure implicit="no" number="107">
       <note default-x="12">
         <pitch>
           <step>A</step>
@@ -21863,8 +22258,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 104 =========================-->
-    <measure implicit="no" number="104" width="116">
+    <!--======================== Measure 108 =========================-->
+    <measure implicit="no" number="108">
       <note default-x="12">
         <pitch>
           <step>A</step>
@@ -21941,8 +22336,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 105 =========================-->
-    <measure implicit="no" number="105" width="127">
+    <!--======================== Measure 109 =========================-->
+    <measure implicit="no" number="109">
       <note default-x="10">
         <pitch>
           <step>D</step>
@@ -21993,12 +22388,12 @@
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <barline location="right">
-        <bar-style>light-heavy</bar-style>
-      </barline>
     </measure>
-    <!--======================== Measure 106 =========================-->
-    <measure implicit="no" number="106" width="145">
+    <!--======================== Measure 110 =========================-->
+    <measure implicit="no" number="110">
+      <barline location="left">
+        <ending number="1" type="start" />
+      </barline>
       <note default-x="34">
         <pitch>
           <step>A</step>
@@ -22170,16 +22565,26 @@
         <dot />
         <dot />
       </note>
+      <barline location="right">
+        <ending number="1" type="stop" />
+        <repeat direction="backward" />
+      </barline>
     </measure>
-    <!--======================== Measure 107 =========================-->
-    <measure implicit="no" number="107">
+    <!--======================== Measure 111 =========================-->
+    <measure implicit="no" number="111">
+      <barline location="left">
+        <ending number="2" type="start" />
+      </barline>
       <note>
         <rest measure="yes" />
         <duration>20160</duration>
       </note>
+      <barline location="right">
+        <ending number="2" type="stop" />
+      </barline>
     </measure>
-    <!--======================== Measure 108 =========================-->
-    <measure implicit="no" number="108" width="201">
+    <!--======================== Measure 112 =========================-->
+    <measure implicit="no" number="112">
       <print>
         <staff-layout number="2">
           <staff-distance>60</staff-distance>
@@ -22291,8 +22696,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 109 =========================-->
-    <measure implicit="no" number="109" width="132">
+    <!--======================== Measure 113 =========================-->
+    <measure implicit="no" number="113">
       <note default-x="14">
         <pitch>
           <step>A</step>
@@ -22434,8 +22839,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 110 =========================-->
-    <measure implicit="no" number="110" width="182">
+    <!--======================== Measure 114 =========================-->
+    <measure implicit="no" number="114">
       <note default-x="16">
         <pitch>
           <step>D</step>
@@ -22527,8 +22932,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 111 =========================-->
-    <measure implicit="no" number="111" width="139">
+    <!--======================== Measure 115 =========================-->
+    <measure implicit="no" number="115">
       <note default-x="12">
         <pitch>
           <step>D</step>
@@ -22625,8 +23030,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 112 =========================-->
-    <measure implicit="no" number="112" width="128">
+    <!--======================== Measure 116 =========================-->
+    <measure implicit="no" number="116">
       <note default-x="14">
         <pitch>
           <step>G</step>
@@ -22743,8 +23148,8 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 113 =========================-->
-    <measure implicit="no" number="113" width="132">
+    <!--======================== Measure 117 =========================-->
+    <measure implicit="no" number="117">
       <note default-x="17">
         <pitch>
           <step>D</step>
@@ -22869,8 +23274,8 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 114 =========================-->
-    <measure implicit="no" number="114" width="126">
+    <!--======================== Measure 118 =========================-->
+    <measure implicit="no" number="118">
       <note default-x="13">
         <pitch>
           <step>A</step>
@@ -23040,8 +23445,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--======================== Measure 115 =========================-->
-    <measure implicit="no" number="115" width="196">
+    <!--======================== Measure 119 =========================-->
+    <measure implicit="no" number="119">
       <print>
         <staff-layout number="2">
           <staff-distance>62</staff-distance>
@@ -23149,8 +23554,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 116 =========================-->
-    <measure implicit="no" number="116" width="131">
+    <!--======================== Measure 120 =========================-->
+    <measure implicit="no" number="120">
       <note default-x="15">
         <pitch>
           <step>D</step>
@@ -23270,8 +23675,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 117 =========================-->
-    <measure implicit="no" number="117" width="130">
+    <!--======================== Measure 121 =========================-->
+    <measure implicit="no" number="121">
       <note default-x="19">
         <pitch>
           <step>A</step>
@@ -23424,8 +23829,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 118 =========================-->
-    <measure implicit="no" number="118" width="192">
+    <!--======================== Measure 122 =========================-->
+    <measure implicit="no" number="122">
       <note default-x="17">
         <pitch>
           <step>D</step>
@@ -23519,8 +23924,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 119 =========================-->
-    <measure implicit="no" number="119" width="130">
+    <!--======================== Measure 123 =========================-->
+    <measure implicit="no" number="123">
       <note default-x="17">
         <pitch>
           <step>D</step>
@@ -23658,8 +24063,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 120 =========================-->
-    <measure implicit="no" number="120" width="130">
+    <!--======================== Measure 124 =========================-->
+    <measure implicit="no" number="124">
       <note default-x="13">
         <pitch>
           <step>G</step>
@@ -23791,8 +24196,8 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 121 =========================-->
-    <measure implicit="no" number="121" width="131">
+    <!--======================== Measure 125 =========================-->
+    <measure implicit="no" number="125">
       <note default-x="15">
         <pitch>
           <step>D</step>
@@ -23932,8 +24337,8 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 122 =========================-->
-    <measure implicit="no" number="122" width="210">
+    <!--======================== Measure 126 =========================-->
+    <measure implicit="no" number="126">
       <print>
         <staff-layout number="2">
           <staff-distance>60</staff-distance>
@@ -23948,6 +24353,22 @@
           <line>4</line>
         </clef>
         <staff-details print-object="yes" />
+      </attributes>
+      <note>
+        <rest measure="yes" />
+        <duration>20160</duration>
+      </note>
+    </measure>
+    <!--======================== Measure 127 =========================-->
+    <measure implicit="no" number="127">
+      <attributes>
+        <key>
+          <fifths>-4</fifths>
+        </key>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
       </attributes>
       <note default-x="81">
         <pitch>
@@ -24101,9 +24522,18 @@
           </articulations>
         </notations>
       </note>
-      <backup>
-        <duration>22680</duration>
-      </backup>
+    </measure>
+    <!--======================== Measure 128 =========================-->
+    <measure implicit="no" number="128">
+      <attributes>
+        <key>
+          <fifths>-4</fifths>
+        </key>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>15120</duration>
@@ -24121,8 +24551,17 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--======================== Measure 123 =========================-->
-    <measure implicit="no" number="123" width="139">
+    <!--======================== Measure 129 =========================-->
+    <measure implicit="no" number="129">
+      <attributes>
+        <key>
+          <fifths>-4</fifths>
+        </key>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
       <note default-x="14">
         <pitch>
           <step>D</step>
@@ -24154,12 +24593,21 @@
         <duration>10080</duration>
         <type>quarter</type>
       </note>
-      <barline location="right">
+    </measure>
+    <!--======================== Measure 130 =========================-->
+    <measure implicit="no" number="130">
+      <attributes>
+        <key>
+          <fifths>-4</fifths>
+        </key>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
+      <barline location="left">
         <bar-style>light-light</bar-style>
       </barline>
-    </measure>
-    <!--======================== Measure 124 =========================-->
-    <measure implicit="no" number="124" width="138">
       <note default-x="11">
         <pitch>
           <step>D</step>
@@ -24278,8 +24726,17 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 125 =========================-->
-    <measure implicit="no" number="125" width="132">
+    <!--======================== Measure 131 =========================-->
+    <measure implicit="no" number="131">
+      <attributes>
+        <key>
+          <fifths>-4</fifths>
+        </key>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
       <note default-x="12">
         <pitch>
           <step>D</step>
@@ -24379,15 +24836,33 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 126 =========================-->
-    <measure implicit="no" number="126">
+    <!--======================== Measure 132 =========================-->
+    <measure implicit="no" number="132">
+      <attributes>
+        <key>
+          <fifths>-4</fifths>
+        </key>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
       <note>
         <rest measure="yes" />
         <duration>20160</duration>
       </note>
     </measure>
-    <!--======================== Measure 127 =========================-->
-    <measure implicit="no" number="127" width="137">
+    <!--======================== Measure 133 =========================-->
+    <measure implicit="no" number="133">
+      <attributes>
+        <key>
+          <fifths>-4</fifths>
+        </key>
+        <clef>
+          <sign>F</sign>
+          <line>4</line>
+        </clef>
+      </attributes>
       <note default-x="12">
         <pitch>
           <step>G</step>
@@ -24475,9 +24950,6 @@
           <tied type="start" />
         </notations>
       </note>
-    </measure>
-    <!--======================== Measure 128 =========================-->
-    <measure implicit="no" number="128" width="141">
       <note default-x="14">
         <pitch>
           <step>A</step>
@@ -24608,6 +25080,11 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
+      <note>
+        <rest />
+        <duration>2520</duration>
+        <type>16th</type>
+      </note>
       <note default-x="115">
         <pitch>
           <step>A</step>
@@ -24650,9 +25127,15 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
+      <note>
+        <rest />
+        <duration>15120</duration>
+        <type>quarter</type>
+        <dot />
+      </note>
     </measure>
-    <!--======================== Measure 129 =========================-->
-    <measure implicit="no" number="129" width="206">
+    <!--======================== Measure 134 =========================-->
+    <measure implicit="no" number="134">
       <print>
         <staff-layout number="2">
           <staff-distance>56</staff-distance>
@@ -24812,8 +25295,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 130 =========================-->
-    <measure implicit="no" number="130" width="138">
+    <!--======================== Measure 135 =========================-->
+    <measure implicit="no" number="135">
       <note default-x="12">
         <pitch>
           <step>D</step>
@@ -24918,8 +25401,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 131 =========================-->
-    <measure implicit="no" number="131" width="138">
+    <!--======================== Measure 136 =========================-->
+    <measure implicit="no" number="136">
       <direction placement="above">
         <direction-type>
           <dynamics default-x="-36" default-y="17" relative-x="-3">
@@ -25017,8 +25500,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 132 =========================-->
-    <measure implicit="no" number="132" width="136">
+    <!--======================== Measure 137 =========================-->
+    <measure implicit="no" number="137">
       <note default-x="15">
         <pitch>
           <step>D</step>
@@ -25126,8 +25609,19 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 133 =========================-->
-    <measure implicit="no" number="133" width="140">
+    <!--======================== Measure 138 =========================-->
+    <measure implicit="no" number="138">
+      <forward>
+        <duration>10080</duration>
+      </forward>
+      <note>
+        <rest />
+        <duration>10080</duration>
+        <type>quarter</type>
+      </note>
+      <backup>
+        <duration>20160</duration>
+      </backup>
       <note default-x="12">
         <pitch>
           <step>D</step>
@@ -25139,8 +25633,36 @@
         <type>quarter</type>
         <stem default-y="-49">down</stem>
       </note>
+    </measure>
+    <!--======================== Measure 139 =========================-->
+    <measure implicit="no" number="139">
+      <forward>
+        <duration>15120</duration>
+      </forward>
+      <note default-x="15">
+        <pitch>
+          <step>G</step>
+          <alter>-1</alter>
+          <octave>2</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="15">
+        <chord />
+        <pitch>
+          <step>G</step>
+          <alter>-1</alter>
+          <octave>3</octave>
+        </pitch>
+        <duration>5040</duration>
+        <type>eighth</type>
+        <stem>down</stem>
+      </note>
       <backup>
-        <duration>10080</duration>
+        <duration>20160</duration>
       </backup>
       <note default-x="12">
         <pitch>
@@ -25296,30 +25818,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 134 =========================-->
-    <measure implicit="no" number="134" width="136">
-      <note default-x="15">
-        <pitch>
-          <step>G</step>
-          <alter>-1</alter>
-          <octave>2</octave>
-        </pitch>
-        <duration>5040</duration>
-        <type>eighth</type>
-        <stem>down</stem>
-        <beam number="1">begin</beam>
-      </note>
-      <note default-x="15">
-        <chord />
-        <pitch>
-          <step>G</step>
-          <alter>-1</alter>
-          <octave>3</octave>
-        </pitch>
-        <duration>5040</duration>
-        <type>eighth</type>
-        <stem>down</stem>
-      </note>
+    <!--======================== Measure 140 =========================-->
+    <measure implicit="no" number="140">
       <note default-x="47">
         <pitch>
           <step>B</step>
@@ -25419,9 +25919,6 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
-    </measure>
-    <!--======================== Measure 135 =========================-->
-    <measure implicit="no" number="135" width="144">
       <note default-x="13">
         <pitch>
           <step>G</step>
@@ -25444,6 +25941,9 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
+    </measure>
+    <!--======================== Measure 141 =========================-->
+    <measure implicit="no" number="141">
       <note default-x="48">
         <pitch>
           <step>B</step>
@@ -25514,9 +26014,21 @@
         <type>eighth</type>
         <stem>down</stem>
       </note>
+      <note>
+        <rest />
+        <duration>5040</duration>
+        <type>eighth</type>
+      </note>
     </measure>
-    <!--======================== Measure 136 =========================-->
-    <measure implicit="no" number="136" width="202">
+    <!--======================== Measure 142 =========================-->
+    <measure implicit="no" number="142">
+      <note>
+        <rest measure="yes" />
+        <duration>20160</duration>
+      </note>
+    </measure>
+    <!--======================== Measure 143 =========================-->
+    <measure implicit="no" number="143">
       <print>
         <staff-layout number="2">
           <staff-distance>53</staff-distance>
@@ -25685,8 +26197,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 137 =========================-->
-    <measure implicit="no" number="137" width="135">
+    <!--======================== Measure 144 =========================-->
+    <measure implicit="no" number="144">
       <note default-x="18">
         <pitch>
           <step>A</step>
@@ -25735,8 +26247,8 @@
         <type>quarter</type>
       </note>
     </measure>
-    <!--======================== Measure 138 =========================-->
-    <measure implicit="no" number="138" width="147">
+    <!--======================== Measure 145 =========================-->
+    <measure implicit="no" number="145">
       <note default-x="19">
         <pitch>
           <step>D</step>
@@ -25826,8 +26338,8 @@
         <stem>up</stem>
       </note>
     </measure>
-    <!--======================== Measure 139 =========================-->
-    <measure implicit="no" number="139" width="101">
+    <!--======================== Measure 146 =========================-->
+    <measure implicit="no" number="146">
       <note default-x="18">
         <pitch>
           <step>D</step>
@@ -25859,12 +26371,9 @@
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <barline location="right">
-        <bar-style>light-light</bar-style>
-      </barline>
     </measure>
-    <!--======================== Measure 140 =========================-->
-    <measure implicit="no" number="140" width="148">
+    <!--======================== Measure 147 =========================-->
+    <measure implicit="no" number="147">
       <note default-x="15">
         <pitch>
           <step>D</step>
@@ -25936,8 +26445,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 141 =========================-->
-    <measure implicit="no" number="141" width="143">
+    <!--======================== Measure 148 =========================-->
+    <measure implicit="no" number="148">
       <note default-x="13">
         <pitch>
           <step>D</step>
@@ -26015,8 +26524,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--======================== Measure 142 =========================-->
-    <measure implicit="no" number="142" width="161">
+    <!--======================== Measure 149 =========================-->
+    <measure implicit="no" number="149">
       <note default-x="14">
         <pitch>
           <step>G</step>
@@ -26100,8 +26609,8 @@
         <type>16th</type>
       </note>
     </measure>
-    <!--======================== Measure 143 =========================-->
-    <measure implicit="no" number="143" width="211">
+    <!--======================== Measure 150 =========================-->
+    <measure implicit="no" number="150">
       <print>
         <staff-layout number="1">
           <staff-distance>55</staff-distance>
@@ -26188,8 +26697,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 144 =========================-->
-    <measure implicit="no" number="144" width="214">
+    <!--======================== Measure 151 =========================-->
+    <measure implicit="no" number="151">
       <note default-x="18">
         <pitch>
           <step>A</step>
@@ -26282,8 +26791,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 145 =========================-->
-    <measure implicit="no" number="145" width="152">
+    <!--======================== Measure 152 =========================-->
+    <measure implicit="no" number="152">
       <note default-x="15">
         <pitch>
           <step>A</step>
@@ -26382,8 +26891,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 146 =========================-->
-    <measure implicit="no" number="146" width="152">
+    <!--======================== Measure 153 =========================-->
+    <measure implicit="no" number="153">
       <note default-x="15">
         <pitch>
           <step>D</step>
@@ -26449,8 +26958,8 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 147 =========================-->
-    <measure implicit="no" number="147" width="154">
+    <!--======================== Measure 154 =========================-->
+    <measure implicit="no" number="154">
       <note default-x="15">
         <pitch>
           <step>A</step>
@@ -26549,8 +27058,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 148 =========================-->
-    <measure implicit="no" number="148" width="151">
+    <!--======================== Measure 155 =========================-->
+    <measure implicit="no" number="155">
       <note default-x="11">
         <pitch>
           <step>D</step>
@@ -26622,8 +27131,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 149 =========================-->
-    <measure implicit="no" number="149" width="212">
+    <!--======================== Measure 156 =========================-->
+    <measure implicit="no" number="156">
       <print>
         <staff-layout number="2">
           <staff-distance>60</staff-distance>
@@ -26701,8 +27210,8 @@
         </notations>
       </note>
     </measure>
-    <!--======================== Measure 150 =========================-->
-    <measure implicit="no" number="150" width="169">
+    <!--======================== Measure 157 =========================-->
+    <measure implicit="no" number="157">
       <note default-x="14">
         <pitch>
           <step>A</step>
@@ -26786,8 +27295,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 151 =========================-->
-    <measure implicit="no" number="151" width="140">
+    <!--======================== Measure 158 =========================-->
+    <measure implicit="no" number="158">
       <note default-x="16">
         <pitch>
           <step>G</step>
@@ -26866,8 +27375,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 152 =========================-->
-    <measure implicit="no" number="152" width="213">
+    <!--======================== Measure 159 =========================-->
+    <measure implicit="no" number="159">
       <note default-x="18">
         <pitch>
           <step>A</step>
@@ -26961,8 +27470,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 153 =========================-->
-    <measure implicit="no" number="153" width="140">
+    <!--======================== Measure 160 =========================-->
+    <measure implicit="no" number="160">
       <note default-x="15">
         <pitch>
           <step>A</step>
@@ -27049,8 +27558,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 154 =========================-->
-    <measure implicit="no" number="154" width="160">
+    <!--======================== Measure 161 =========================-->
+    <measure implicit="no" number="161">
       <note default-x="18">
         <pitch>
           <step>A</step>
@@ -27130,15 +27639,15 @@
         <type>quarter</type>
       </note>
     </measure>
-    <!--======================== Measure 155 =========================-->
-    <measure implicit="no" number="155">
+    <!--======================== Measure 162 =========================-->
+    <measure implicit="no" number="162">
       <note>
         <rest measure="yes" />
         <duration>20160</duration>
       </note>
     </measure>
-    <!--======================== Measure 156 =========================-->
-    <measure implicit="no" number="156" width="109">
+    <!--======================== Measure 163 =========================-->
+    <measure implicit="no" number="163">
       <note default-x="21">
         <pitch>
           <step>A</step>
@@ -27182,8 +27691,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 157 =========================-->
-    <measure implicit="no" number="157" width="161">
+    <!--======================== Measure 164 =========================-->
+    <measure implicit="no" number="164">
       <note default-x="22">
         <pitch>
           <step>A</step>
@@ -27226,8 +27735,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--======================== Measure 158 =========================-->
-    <measure implicit="no" number="158" width="103">
+    <!--======================== Measure 165 =========================-->
+    <measure implicit="no" number="165">
       <barline location="left">
         <bar-style>regular</bar-style>
       </barline>
@@ -27274,8 +27783,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 159 =========================-->
-    <measure implicit="no" number="159" width="97">
+    <!--======================== Measure 166 =========================-->
+    <measure implicit="no" number="166">
       <note default-x="15">
         <pitch>
           <step>C</step>
@@ -27313,12 +27822,15 @@
         <dot />
       </note>
     </measure>
-    <!--======================== Measure 160 =========================-->
-    <measure implicit="no" number="160" width="60">
+    <!--======================== Measure 167 =========================-->
+    <measure implicit="no" number="167">
       <note print-object="no" print-spacing="yes">
         <rest measure="yes" />
         <duration>20160</duration>
       </note>
+    </measure>
+    <!--======================== Measure 168 =========================-->
+    <measure implicit="no" number="168">
       <note default-x="26">
         <pitch>
           <step>D</step>
@@ -27379,8 +27891,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 161 =========================-->
-    <measure implicit="no" number="161" width="101">
+    <!--======================== Measure 169 =========================-->
+    <measure implicit="no" number="169">
       <note default-x="19">
         <pitch>
           <step>D</step>
@@ -27424,8 +27936,8 @@
         <type>eighth</type>
       </note>
     </measure>
-    <!--======================== Measure 162 =========================-->
-    <measure implicit="no" number="162" width="57">
+    <!--======================== Measure 170 =========================-->
+    <measure implicit="no" number="170">
       <note default-x="27">
         <pitch>
           <step>G</step>
@@ -27469,8 +27981,8 @@
         <stem>down</stem>
       </note>
     </measure>
-    <!--======================== Measure 163 =========================-->
-    <measure implicit="no" number="163" width="114">
+    <!--======================== Measure 171 =========================-->
+    <measure implicit="no" number="171">
       <note print-object="no" print-spacing="yes">
         <rest />
         <duration>5040</duration>
@@ -27507,9 +28019,10 @@
         <duration>5040</duration>
         <type>eighth</type>
       </note>
-      <barline location="right">
-        <bar-style>light-heavy</bar-style>
-      </barline>
+      <note>
+        <rest measure="yes" />
+        <duration>20160</duration>
+      </note>
     </measure>
   </part>
 </score-partwise>
