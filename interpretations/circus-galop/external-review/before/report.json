@@ -1,0 +1,2276 @@
+{
+  "counts": {
+    "unmatched_stop": 8,
+    "over": 42,
+    "restarted_tie": 2,
+    "key_check": 7,
+    "short": 1,
+    "early_voice": 2,
+    "gap": 7,
+    "implicit_repeat_start": 2,
+    "unmatched_start": 6,
+    "tie_gap": 7,
+    "duration_disagreement": 26,
+    "append_drift": 39
+  },
+  "boundaries": {
+    "repeat_backward": 1
+  },
+  "issues": [
+    {
+      "severity": "review",
+      "code": "unmatched_stop",
+      "number": "16",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "(('1', '1'), ('E', Fraction(0, 1), '5'))"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "16",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "18",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "unmatched_stop",
+      "number": "20",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "(('1', '1'), ('D', Fraction(0, 1), '6'))"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "20",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "22",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "unmatched_stop",
+      "number": "26",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "(('1', '1'), ('F', Fraction(1, 1), '5'))"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "26",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "restarted_tie",
+      "number": "27",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "(('1', '2'), ('D', Fraction(0, 1), '6'))"
+    },
+    {
+      "severity": "review",
+      "code": "unmatched_stop",
+      "number": "28",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "(('1', '1'), ('D', Fraction(0, 1), '6'))"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "28",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "11/4 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "key_check",
+      "number": "30",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "F5 at 2 changes alteration from 1 to 0 without a printed mark"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "30",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "unmatched_stop",
+      "number": "33",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "(('1', '1'), ('G', Fraction(0, 1), '5'))"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "33",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "key_check",
+      "number": "34",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "F5 at 1/2 changes alteration from 1 to 0 without a printed mark"
+    },
+    {
+      "severity": "error",
+      "code": "short",
+      "number": "36",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "11/6 < 2"
+    },
+    {
+      "severity": "review",
+      "code": "early_voice",
+      "number": "36",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "('1', '1') ends at 1 of 2"
+    },
+    {
+      "severity": "review",
+      "code": "early_voice",
+      "number": "36",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "('1', '2') ends at 11/6 of 2"
+    },
+    {
+      "severity": "review",
+      "code": "key_check",
+      "number": "38",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "F5 at 1/2 changes alteration from 1 to 0 without a printed mark"
+    },
+    {
+      "severity": "review",
+      "code": "gap",
+      "number": "40",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "('1', '1') 2 to 7/2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "40",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "4 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "41",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "7/2 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "42",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "3 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "45",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "49",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "53",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "implicit_repeat_start",
+      "number": "55",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "Check return point"
+    },
+    {
+      "severity": "review",
+      "code": "unmatched_start",
+      "number": "15",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "(('1', '2'), ('E', Fraction(0, 1), '5'))"
+    },
+    {
+      "severity": "review",
+      "code": "unmatched_start",
+      "number": "27",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "(('1', '2'), ('D', Fraction(0, 1), '6'))"
+    },
+    {
+      "severity": "review",
+      "code": "unmatched_start",
+      "number": "25",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "(('1', '2'), ('F', Fraction(1, 1), '5'))"
+    },
+    {
+      "severity": "review",
+      "code": "unmatched_start",
+      "number": "32",
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "detail": "(('1', '2'), ('G', Fraction(0, 1), '5'))"
+    },
+    {
+      "severity": "review",
+      "code": "tie_gap",
+      "number": "17",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "(('1', '1'), ('B', Fraction(0, 1), '3'))"
+    },
+    {
+      "severity": "review",
+      "code": "gap",
+      "number": "17",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "('1', '1') 2 to 9/4"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "17",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "11/4 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "unmatched_stop",
+      "number": "18",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "(('1', '1'), ('B', Fraction(0, 1), '3'))"
+    },
+    {
+      "severity": "review",
+      "code": "gap",
+      "number": "18",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "('1', '1') 9/4 to 7/2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "18",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "9/2 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "19",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "4 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "restarted_tie",
+      "number": "20",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "(('1', '1'), ('B', Fraction(0, 1), '3'))"
+    },
+    {
+      "severity": "review",
+      "code": "gap",
+      "number": "20",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "('1', '1') 2 to 9/4"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "20",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "11/4 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "tie_gap",
+      "number": "21",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "(('1', '1'), ('B', Fraction(0, 1), '3'))"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "21",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "11/4 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "22",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "23",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "3 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "tie_gap",
+      "number": "24",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "(('1', '1'), ('B', Fraction(0, 1), '3'))"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "24",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "3 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "25",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "gap",
+      "number": "27",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "('1', '1') 2 to 9/4"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "27",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "11/4 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "tie_gap",
+      "number": "28",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "(('1', '1'), ('B', Fraction(0, 1), '3'))"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "28",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "11/4 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "29",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "30",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "32",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "key_check",
+      "number": "33",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "F4 at 0 changes alteration from 1 to 0 without a printed mark"
+    },
+    {
+      "severity": "review",
+      "code": "key_check",
+      "number": "34",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "F4 at 0 changes alteration from 1 to 0 without a printed mark"
+    },
+    {
+      "severity": "review",
+      "code": "unmatched_stop",
+      "number": "36",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "(('1', '1'), ('G', Fraction(0, 1), '3'))"
+    },
+    {
+      "severity": "review",
+      "code": "key_check",
+      "number": "37",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "F4 at 0 changes alteration from 1 to 0 without a printed mark"
+    },
+    {
+      "severity": "review",
+      "code": "key_check",
+      "number": "38",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "F4 at 0 changes alteration from 1 to 0 without a printed mark"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "40",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "41",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "9/2 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "gap",
+      "number": "42",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "('1', '1') 2 to 5/2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "42",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "3 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "tie_gap",
+      "number": "43",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "(('1', '1'), ('D', Fraction(0, 1), '4'))"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "43",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "13/4 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "tie_gap",
+      "number": "44",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "(('1', '1'), ('D', Fraction(0, 1), '4'))"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "44",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "11/4 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "45",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "46",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "9/2 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "47",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "gap",
+      "number": "48",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "('1', '1') 3 to 7/2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "48",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "9/2 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "49",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "4 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "unmatched_stop",
+      "number": "51",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "(('1', '1'), ('D', Fraction(0, 1), '4'))"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "51",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "13/4 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "tie_gap",
+      "number": "52",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "(('1', '1'), ('D', Fraction(0, 1), '4'))"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "52",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "39/8 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "53",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "error",
+      "code": "over",
+      "number": "54",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "5/2 > 2"
+    },
+    {
+      "severity": "review",
+      "code": "implicit_repeat_start",
+      "number": "55",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "Check return point"
+    },
+    {
+      "severity": "review",
+      "code": "unmatched_start",
+      "number": "35",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "(('1', '6'), ('G', Fraction(0, 1), '3'))"
+    },
+    {
+      "severity": "review",
+      "code": "unmatched_start",
+      "number": "50",
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "detail": "(('1', '7'), ('D', Fraction(0, 1), '4'))"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 16,
+      "part": "",
+      "detail": "['5/2', '2']"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 17,
+      "part": "",
+      "detail": "['2', '11/4']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 17,
+      "part": "",
+      "detail": "1/2 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 18,
+      "part": "",
+      "detail": "['5/2', '9/2']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 18,
+      "part": "",
+      "detail": "1/4 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 19,
+      "part": "",
+      "detail": "['2', '4']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 19,
+      "part": "",
+      "detail": "9/4 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 20,
+      "part": "",
+      "detail": "['5/2', '11/4']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 20,
+      "part": "",
+      "detail": "17/4 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 21,
+      "part": "",
+      "detail": "['2', '11/4']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 21,
+      "part": "",
+      "detail": "9/2 quarter beats if appended separately"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 22,
+      "part": "",
+      "detail": "21/4 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 23,
+      "part": "",
+      "detail": "['2', '3']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 23,
+      "part": "",
+      "detail": "21/4 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 24,
+      "part": "",
+      "detail": "['2', '3']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 24,
+      "part": "",
+      "detail": "25/4 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 25,
+      "part": "",
+      "detail": "['2', '5/2']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 25,
+      "part": "",
+      "detail": "29/4 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 26,
+      "part": "",
+      "detail": "['5/2', '2']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 26,
+      "part": "",
+      "detail": "31/4 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 27,
+      "part": "",
+      "detail": "['2', '11/4']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 27,
+      "part": "",
+      "detail": "29/4 quarter beats if appended separately"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 28,
+      "part": "",
+      "detail": "8 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 29,
+      "part": "",
+      "detail": "['2', '5/2']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 29,
+      "part": "",
+      "detail": "8 quarter beats if appended separately"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 30,
+      "part": "",
+      "detail": "17/2 quarter beats if appended separately"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 31,
+      "part": "",
+      "detail": "17/2 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 32,
+      "part": "",
+      "detail": "['2', '5/2']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 32,
+      "part": "",
+      "detail": "17/2 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 33,
+      "part": "",
+      "detail": "['5/2', '2']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 33,
+      "part": "",
+      "detail": "9 quarter beats if appended separately"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 34,
+      "part": "",
+      "detail": "17/2 quarter beats if appended separately"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 35,
+      "part": "",
+      "detail": "17/2 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 36,
+      "part": "",
+      "detail": "['11/6', '2']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 36,
+      "part": "",
+      "detail": "17/2 quarter beats if appended separately"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 37,
+      "part": "",
+      "detail": "26/3 quarter beats if appended separately"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 38,
+      "part": "",
+      "detail": "26/3 quarter beats if appended separately"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 39,
+      "part": "",
+      "detail": "26/3 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 40,
+      "part": "",
+      "detail": "['4', '5/2']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 40,
+      "part": "",
+      "detail": "26/3 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 41,
+      "part": "",
+      "detail": "['7/2', '9/2']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 41,
+      "part": "",
+      "detail": "43/6 quarter beats if appended separately"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 42,
+      "part": "",
+      "detail": "49/6 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 43,
+      "part": "",
+      "detail": "['2', '13/4']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 43,
+      "part": "",
+      "detail": "49/6 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 44,
+      "part": "",
+      "detail": "['2', '11/4']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 44,
+      "part": "",
+      "detail": "113/12 quarter beats if appended separately"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 45,
+      "part": "",
+      "detail": "61/6 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 46,
+      "part": "",
+      "detail": "['2', '9/2']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 46,
+      "part": "",
+      "detail": "61/6 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 47,
+      "part": "",
+      "detail": "['2', '5/2']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 47,
+      "part": "",
+      "detail": "38/3 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 48,
+      "part": "",
+      "detail": "['2', '9/2']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 48,
+      "part": "",
+      "detail": "79/6 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 49,
+      "part": "",
+      "detail": "['5/2', '4']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 49,
+      "part": "",
+      "detail": "47/3 quarter beats if appended separately"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 50,
+      "part": "",
+      "detail": "103/6 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 51,
+      "part": "",
+      "detail": "['2', '13/4']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 51,
+      "part": "",
+      "detail": "103/6 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 52,
+      "part": "",
+      "detail": "['2', '39/8']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 52,
+      "part": "",
+      "detail": "221/12 quarter beats if appended separately"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 53,
+      "part": "",
+      "detail": "511/24 quarter beats if appended separately"
+    },
+    {
+      "severity": "error",
+      "code": "duration_disagreement",
+      "number": 54,
+      "part": "",
+      "detail": "['2', '5/2']"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 54,
+      "part": "",
+      "detail": "511/24 quarter beats if appended separately"
+    },
+    {
+      "severity": "review",
+      "code": "append_drift",
+      "number": 55,
+      "part": "",
+      "detail": "523/24 quarter beats if appended separately"
+    }
+  ],
+  "rows": [
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 1,
+      "number": "1",
+      "start": "0",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 2
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 2,
+      "number": "2",
+      "start": "2",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 2
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 3,
+      "number": "3",
+      "start": "4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 3
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 4,
+      "number": "4",
+      "start": "6",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 3
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 5,
+      "number": "5",
+      "start": "8",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 4
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 6,
+      "number": "6",
+      "start": "10",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 2
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 7,
+      "number": "7",
+      "start": "12",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 6
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 8,
+      "number": "8",
+      "start": "14",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 1
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 9,
+      "number": "9",
+      "start": "16",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 2
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 10,
+      "number": "10",
+      "start": "18",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 2
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 11,
+      "number": "11",
+      "start": "20",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 3
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 12,
+      "number": "12",
+      "start": "22",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 3
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 13,
+      "number": "13",
+      "start": "24",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 2
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 14,
+      "number": "14",
+      "start": "26",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 2
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 15,
+      "number": "15",
+      "start": "28",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 16,
+      "number": "16",
+      "start": "30",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 1
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 17,
+      "number": "17",
+      "start": "65/2",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 4
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 18,
+      "number": "18",
+      "start": "69/2",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 3
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 19,
+      "number": "19",
+      "start": "37",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 3
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 20,
+      "number": "20",
+      "start": "39",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 21,
+      "number": "21",
+      "start": "83/2",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 22,
+      "number": "22",
+      "start": "87/2",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 3
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 23,
+      "number": "23",
+      "start": "46",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 1
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 24,
+      "number": "24",
+      "start": "48",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 3
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 25,
+      "number": "25",
+      "start": "50",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 2
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 26,
+      "number": "26",
+      "start": "52",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 4
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 27,
+      "number": "27",
+      "start": "109/2",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 3
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 28,
+      "number": "28",
+      "start": "113/2",
+      "duration": "11/4",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 29,
+      "number": "29",
+      "start": "237/4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 30,
+      "number": "30",
+      "start": "245/4",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 3
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 31,
+      "number": "31",
+      "start": "255/4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 2
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 32,
+      "number": "32",
+      "start": "263/4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 3
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 33,
+      "number": "33",
+      "start": "271/4",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 4
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 34,
+      "number": "34",
+      "start": "281/4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 3
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 35,
+      "number": "35",
+      "start": "289/4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 3
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 36,
+      "number": "36",
+      "start": "297/4",
+      "duration": "11/6",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 3
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 37,
+      "number": "37",
+      "start": "913/12",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 3
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 38,
+      "number": "38",
+      "start": "937/12",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 6
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 39,
+      "number": "39",
+      "start": "961/12",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 1
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 40,
+      "number": "40",
+      "start": "985/12",
+      "duration": "4",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 8
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 41,
+      "number": "41",
+      "start": "1033/12",
+      "duration": "7/2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 4
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 42,
+      "number": "42",
+      "start": "1075/12",
+      "duration": "3",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 8
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 43,
+      "number": "43",
+      "start": "1111/12",
+      "duration": "2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 2
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 44,
+      "number": "44",
+      "start": "1135/12",
+      "duration": "2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 8
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 45,
+      "number": "45",
+      "start": "1159/12",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 4
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 46,
+      "number": "46",
+      "start": "1189/12",
+      "duration": "2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 8
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 47,
+      "number": "47",
+      "start": "1213/12",
+      "duration": "2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 2
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 48,
+      "number": "48",
+      "start": "1237/12",
+      "duration": "2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 8
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 49,
+      "number": "49",
+      "start": "1261/12",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 4
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 50,
+      "number": "50",
+      "start": "1291/12",
+      "duration": "2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 8
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 51,
+      "number": "51",
+      "start": "1315/12",
+      "duration": "2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 2
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 52,
+      "number": "52",
+      "start": "1339/12",
+      "duration": "2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 8
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 53,
+      "number": "53",
+      "start": "1363/12",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 4
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 54,
+      "number": "54",
+      "start": "1393/12",
+      "duration": "2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 8
+    },
+    {
+      "part": "Pb2ca9353ede8da7e932dd69acb489818",
+      "position": 55,
+      "number": "55",
+      "start": "1417/12",
+      "duration": "2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 2
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 1,
+      "number": "1",
+      "start": "0",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 2,
+      "number": "2",
+      "start": "2",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 4
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 3,
+      "number": "3",
+      "start": "4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 6
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 4,
+      "number": "4",
+      "start": "6",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 4
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 5,
+      "number": "5",
+      "start": "8",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 6
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 6,
+      "number": "6",
+      "start": "10",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 6
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 7,
+      "number": "7",
+      "start": "12",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 6
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 8,
+      "number": "8",
+      "start": "14",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 9,
+      "number": "9",
+      "start": "16",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 10,
+      "number": "10",
+      "start": "18",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 11,
+      "number": "11",
+      "start": "20",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 6
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 12,
+      "number": "12",
+      "start": "22",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 6
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 13,
+      "number": "13",
+      "start": "24",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 4
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 14,
+      "number": "14",
+      "start": "26",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 15,
+      "number": "15",
+      "start": "28",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 4
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 16,
+      "number": "16",
+      "start": "30",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 17,
+      "number": "17",
+      "start": "32",
+      "duration": "11/4",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 18,
+      "number": "18",
+      "start": "139/4",
+      "duration": "9/2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 7
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 19,
+      "number": "19",
+      "start": "157/4",
+      "duration": "4",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 20,
+      "number": "20",
+      "start": "173/4",
+      "duration": "11/4",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 4
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 21,
+      "number": "21",
+      "start": "46",
+      "duration": "11/4",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 8
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 22,
+      "number": "22",
+      "start": "195/4",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 7
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 23,
+      "number": "23",
+      "start": "205/4",
+      "duration": "3",
+      "expected": "2",
+      "fifths": 0,
+      "graces": 0,
+      "pitches": 4
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 24,
+      "number": "24",
+      "start": "217/4",
+      "duration": "3",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 8
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 25,
+      "number": "25",
+      "start": "229/4",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 7
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 26,
+      "number": "26",
+      "start": "239/4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 27,
+      "number": "27",
+      "start": "247/4",
+      "duration": "11/4",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 28,
+      "number": "28",
+      "start": "129/2",
+      "duration": "11/4",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 7
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 29,
+      "number": "29",
+      "start": "269/4",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 7
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 30,
+      "number": "30",
+      "start": "279/4",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 7
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 31,
+      "number": "31",
+      "start": "289/4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 2
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 32,
+      "number": "32",
+      "start": "297/4",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 33,
+      "number": "33",
+      "start": "307/4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 6
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 34,
+      "number": "34",
+      "start": "315/4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 6
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 35,
+      "number": "35",
+      "start": "323/4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 6
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 36,
+      "number": "36",
+      "start": "331/4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 6
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 37,
+      "number": "37",
+      "start": "339/4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 6
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 38,
+      "number": "38",
+      "start": "347/4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 6
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 39,
+      "number": "39",
+      "start": "355/4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": 1,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 40,
+      "number": "40",
+      "start": "363/4",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 7
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 41,
+      "number": "41",
+      "start": "373/4",
+      "duration": "9/2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 7
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 42,
+      "number": "42",
+      "start": "391/4",
+      "duration": "3",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 43,
+      "number": "43",
+      "start": "403/4",
+      "duration": "13/4",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 5
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 44,
+      "number": "44",
+      "start": "104",
+      "duration": "11/4",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 8
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 45,
+      "number": "45",
+      "start": "427/4",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 7
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 46,
+      "number": "46",
+      "start": "437/4",
+      "duration": "9/2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 7
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 47,
+      "number": "47",
+      "start": "455/4",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 7
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 48,
+      "number": "48",
+      "start": "465/4",
+      "duration": "9/2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 6
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 49,
+      "number": "49",
+      "start": "483/4",
+      "duration": "4",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 7
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 50,
+      "number": "50",
+      "start": "499/4",
+      "duration": "2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 3
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 51,
+      "number": "51",
+      "start": "507/4",
+      "duration": "13/4",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 6
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 52,
+      "number": "52",
+      "start": "130",
+      "duration": "39/8",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 8
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 53,
+      "number": "53",
+      "start": "1079/8",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 7
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 54,
+      "number": "54",
+      "start": "1099/8",
+      "duration": "5/2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 7
+    },
+    {
+      "part": "P135c0a77a45eb7283bd5ba6c515be52c",
+      "position": 55,
+      "number": "55",
+      "start": "1119/8",
+      "duration": "2",
+      "expected": "2",
+      "fifths": -1,
+      "graces": 0,
+      "pitches": 3
+    }
+  ]
+}

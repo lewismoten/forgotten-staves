@@ -1,0 +1,5 @@
+CairoSVG==2.9.1
+lxml==6.1.1
+mido==1.3.3
+PyMuPDF==1.26.6
+verovio==6.5.0

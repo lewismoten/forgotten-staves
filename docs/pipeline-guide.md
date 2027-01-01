@@ -260,9 +260,9 @@ Audiveris log), is a strong candidate for the same treatment. As of
 | piece | flagged / total | status |
 |---|---|---|
 | devils-blast-galop | 54/67 (81%) | **not yet escalated — top priority** |
-| circus-galop | 32/55 (58%) | **not yet escalated, and this exact count was missing from `catalog.json`'s `known_issues` until this note — check that field actually states the real number before trusting it** |
 | fame-quickstep | 12/64 (19%) | borderline, not yet escalated |
 | argus-galop | 5/111 (4.5%) | escalated and fixed 2027-01-01 |
+| circus-galop | 0/56 (0%) | escalated and fixed 2027-01-01 (was 32/55, 58% -- a genuinely missing measure was found) |
 | climax-galop | 2/122 (1.6%) | escalated and fixed 2027-01-01 |
 
 Keep this table updated as pieces get escalated or newly published —

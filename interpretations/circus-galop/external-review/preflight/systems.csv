@@ -1,0 +1,11 @@
+file,part,system,recognized,expected,difference
+002.mxl,P1,1,6,6,0
+002.mxl,P1,2,6,6,0
+002.mxl,P1,3,5,6,-1
+002.mxl,P1,4,6,6,0
+002.mxl,P1,5,6,6,0
+003.mxl,P1,1,5,5,0
+003.mxl,P1,2,5,5,0
+003.mxl,P1,3,5,5,0
+003.mxl,P1,4,5,5,0
+003.mxl,P1,5,6,6,0
