@@ -1,0 +1,99 @@
+# Manual reading of the three music pages. Bar | upper | lower.
+# Explicit sounding pitches including key alterations. Juxtapose chord tones.
+# q quarter, q. dotted quarter, e eighth, s sixteenth, t triplet sixteenth,
+# g slashed grace, R rest, m entire bar. A slash separates beamed groups.
+# 002, p. 3, system 1
+ 1 | C5e C5t C5t C5t / C5e C5e | F3A3C4q Rq
+ 2 | C5e A4e F4e A4e | F3A3C4q Rq
+ 3 | F4A4C5q F4Bb4D5q | F3A3C4q F3Bb3D4q
+ 4 | F4A4C5q Rq | F3A3C4q Rq
+ 5 | E5e C5s E5s / G5e E5s G5s | C3E3G3Bb3q C3E3G3Bb3q
+# 2
+ 6 | Bb5e D6s C6s / G5s E5s A5s G5s | C3E3G3Bb3q C3E3G3Bb3q
+ 7 | F5e C5t C5t C5t / C5e C5e | F3A3q Rq
+ 8 | C5e C5e C5e C5e | Rm
+ 9 | E5g D5e C5q A4e | F3e A3C4e C3e A3C4e
+# 3
+10 | E5g D5e C5q A4e | F3e A3C4e C3e A3C4e
+11 | F5e E5e D5e C5e | F3e A3C4e C3e A3C4e
+12 | E5q. Re | E3e G3Bb3C4e C3e G3Bb3C4e
+13 | F5g E5e D5q C5e | E3e G3Bb3C4e C3e G3Bb3C4e
+14 | F5g E5e D5q C5e | E3e G3Bb3C4e C3e G3Bb3C4e
+# 4
+15 | E5e D5e C5e Bb4e | E3e G3Bb3C4e C3e G3Bb3C4e
+16 | A4e C5t C5t C5t / C5e C5e | F3A3C4q Rq
+17 | E5g D5e C5q A4e | F3e A3C4e C3e A3C4e
+18 | E5g D5e C5q A4e | F3e A3C4e C3e A3C4e
+19 | F5e E5e D5e C5e | F3e A3C4e C3e A3C4e
+# 5
+20 | E5q. Re | E3e G3Bb3C4e C3e G3Bb3C4e
+21 | D5e A4s D5s / F5e D5s F5s | D3F3A3q D3F3A3q
+22 | A5e A5q A5e | D3F3A3e D3F3A3q D3F3A3e
+23 | A5e G5s F5s / E5e F5s E5s | A2C#3E3A3q A2C#3E3A3q
+24 | D5q C5q | D3F3A3q C3E3G3Bb3q
+# 003, p. 4, system 1
+25 | Bb4D5Bb5q Bb4D5Bb5q | E3e G3Bb3C4e C3e G3Bb3C4e
+26 | A4C5A5q G4Bb4G5q | E3e G3Bb3C4e C3e G3Bb3C4e
+27 | F4A4F5e F4A4F5q F4A4F5e | F3e A3C4e C3e A3C4e
+28 | A4e C5e F5e C5e | F3e A3C4e C3e A3C4e
+29 | E4G4E5e E4G4E5q E4G4E5e | E3e G3Bb3C4e C3e G3Bb3C4e
+# 2
+30 | G4e Bb4e E5e Bb4e | E3e G3Bb3C4e C3e G3Bb3C4e
+31 | F4A4F5e F4A4F5q F4A4F5e | F3e A3C4e C3e A3C4e
+32 | A4e C5e F5e A5e | F3e A3C4e C3e A3C4e
+33 | Bb4D5Bb5q Bb4D5Bb5q | E3e G3Bb3C4e C3e G3Bb3C4e
+34 | A4C5A5q G4Bb4G5q | E3e G3Bb3C4e C3e G3Bb3C4e
+# 3
+35 | F4A4F5e F4A4F5q F4A4F5e | F3e A3C4e C3e A3C4e
+36 | A4e C5e F5e C5e | F3e A3C4e C3e A3C4e
+37 | E4G4E5e E4G4E5q E4G4E5e | E3e G3Bb3C4e C3e G3Bb3C4e
+38 | G4e Bb4e E5e G5e | E3e G3Bb3C4e C3e G3Bb3C4e
+39 | F4A4F5e F4F5s F4F5s / F4F5e F4F5e | F3A3C4q Rq
+40 | F4F5e F4F5e F4F5e F4F5e | Rm
+# 4, two flats
+41 | D5F5q. C#5E5e | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+42 | D5F5q. C#5E5e | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+43 | F5e D5e Bb4e G4e | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+44 | F4q. Re | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+45 | F4e A4s C5s / Eb5e C5s Eb5s | F2F3e Eb3F3A3e Eb3F3A3e Eb3F3A3e
+# 5
+46 | F5A5q. Eb5G5e | F2F3e Eb3F3A3e Eb3F3A3e Eb3F3A3e
+47 | D5F5e D5Bb5e D5Bb5e Bb4D5e | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+48 | D5F5q. Re | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+49 | D5F5q. C#5E5e | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+50 | D5F5q. C#5E5e | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+# 004, p. 5, system 1
+51 | F5e D5e Bb4e G4e | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+52 | F4q. Re | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+53 | F4e A4s C5s / Eb5e C5s Eb5s | F2F3e Eb3F3A3e Eb3F3A3e Eb3F3A3e
+54 | A4A5q. G4G5e | F2F3e Eb3F3A3e Eb3F3A3e Eb3F3A3e
+55 | F4F5e F#4F#5e G4G5e A4A5e | F2F3e Eb3F3A3e F2F3e Eb3F3A3e
+56 | Bb4D5Bb5q Rq | Bb2F3Bb3q Rq
+# 2
+57 | G4Bb4D5G5q G4Bb4D5q | G2G3q G2G3q
+58 | G4Bb4D5q. G4Bb4D5e | G3e D3e Bb2e G2e
+59 | A4e D5e A4e D5e | D3e F3A3D4e D3e F3A3D4e
+60 | Bb4s C5s Bb4s A4s / G4q | G3Bb3D4e G3Bb3D4e G3Bb3D4q
+61 | F4A4C5F5q F4A4C5q | F2F3q F2F3q
+62 | F4A4C5q. C5e | F3e C3e A2e F2e
+# 3
+63 | C5e C#5e D5e E5e | C3e E3G3Bb3e C3e E3G3Bb3e
+64 | F5q F5q | F3A3C4q F3A3C4Eb4q
+65 | D5F5q. C#5E5e | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+66 | D5F5q. C#5E5e | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+67 | F5e D5e Bb4e G4e | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+68 | F4q. Re | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+# 4
+69 | F4e A4s C5s / Eb5e C5s Eb5s | F2F3e Eb3F3A3e Eb3F3A3e Eb3F3A3e
+70 | F5A5q. Eb5G5e | F2F3e Eb3F3A3e Eb3F3A3e Eb3F3A3e
+71 | D5F5e D5Bb5e D5Bb5e Bb4D5e | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+72 | D5F5q Rq | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+73 | D5F5q. C#5E5e | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+74 | D5F5q. C#5E5e | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+# 5
+75 | F5e D5e Bb4e G4e | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+76 | F4q. Re | Bb2e D3F3Bb3e D3F3Bb3e D3F3Bb3e
+77 | F4e A4s C5s / Eb5e C5s Eb5s | F2F3e Eb3F3A3e Eb3F3A3e Eb3F3A3e
+78 | A4A5q. G4G5e | F2F3e Eb3F3A3e Eb3F3A3e Eb3F3A3e
+79 | F4F5e F#4F#5e G4G5e A4A5e | F2F3e Eb3F3A3e F2F3e Eb3F3A3e
+80 | Bb4D5Bb5q Rq | Bb2F3Bb3q Rq

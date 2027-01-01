@@ -1,0 +1,209 @@
+measure,printed_page,hand,field,old_value,new_value,reason
+1,3,RH,events,0:C5[1/2] 1/2:C5[1/4] 3/4:C5[1/4] 1:C5[1/4] 5/4:C5[1/2] 7/4:C5[1/2],0:C5[1/2] 1/2:C5[1/6] 2/3:C5[1/6] 5/6:C5[1/6] 1:C5[1/2] 3/2:C5[1/2],Printed 3 over the three short Cs. Use 3:2 sixteenths.
+1,3,RH,marks,"1/2:C5 staccato, 1:C5 tenuto, 5/4:C5 tenuto",(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+1,3,RH,directions and bars,0:quarter=120,"0:Allegro., 0:mf",Printed Allegro and mf. Keep 120 only for playback.
+1,3,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+1,3,LH,events,0:F3+A3+C4[1],0:F3+A3+C4[1] 1:rest[1],Quarter rest follows the quarter chord.
+2,3,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+2,3,LH,events,0:F3+A3+C4[1],0:F3+A3+C4[1] 1:rest[1],Quarter rest follows the quarter chord.
+3,3,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+4,3,RH,events,0:F4+A4+C5[1],0:F4+A4+C5[1] 1:rest[1],Quarter rest after the chord.
+4,3,RH,marks,0:F4 accent,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+4,3,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+4,3,LH,events,0:F3+A3[1],0:F3+A3+C4[1] 1:rest[1],Restore C4 in the F chord and the following quarter rest.
+5,3,RH,events,0:E5[1/2] 1/2:C5[1/4] 3/4:E5[1/4] 1:G5[3/4] 7/4:E5[1/4] 2:G5[1/4],0:E5[1/2] 1/2:C5[1/4] 3/4:E5[1/4] 1:G5[1/2] 3/2:E5[1/4] 7/4:G5[1/4],Omit the anomalous dot at G5. Both beams show eighth plus two sixteenths.
+5,3,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+6,3,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+6,3,LH,events,0:E3+G3+Bb3[1] 1:C3+E3+G3+Bb3[1] 0:Bb2[1],0:C3+E3+G3+Bb3[1] 1:C3+E3+G3+Bb3[1],"Two identical four-note chords on C3, no extra voice."
+6,3,LH,marks,1:C3 staccato,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+7,3,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+7,3,RH,events,0:F5[1/2] 1/2:C5[1/4] 3/4:C5[1/4] 1:C5[1/4] 5/4:C5[1/2] 7/4:C5[1/2],0:F5[1/2] 1/2:C5[1/6] 2/3:C5[1/6] 5/6:C5[1/6] 1:C5[1/2] 3/2:C5[1/2],Triplet sixteenths after F5.
+7,3,LH,events,0:F3+A3[1],0:F3+A3[1] 1:rest[1],Quarter rest follows the quarter chord.
+8,3,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+8,3,RH,marks,"1/2:C5 accent, 1:C5 tenuto",(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+9,3,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+9,3,RH,events,0:E5[1] 1:rest[1/2] 1:E4+D5[1] 3/2:C5[1] 5/2:A4[1/2],0:E5[grace] 0:D5[1/2] 1/2:C5[1] 3/2:A4[1/2],"Slashed E grace into D, then quarter C and eighth A."
+9,3,RH,marks,(none),"0:E5 slur start, 0:D5 slur stop",Short slur from the grace into D5.
+9,3,RH,directions and bars,(none),"left repeat forward, 0:segno, 0:mf","Segno, forward repeat and mf at the start of the strain."
+9,3,LH,events,1:F3[1/2] 3/2:A3+C4[1/2] 2:C3[1/2] 5/2:A3+C4[1/2],0:F3[1/2] 1/2:A3+C4[1/2] 1:C3[1/2] 3/2:A3+C4[1/2],First eighth begins on the downbeat. Remove the spurious forward shift.
+10,3,RH,events,0:E5[1] 0:E4+D5[1] 3/2:C5[1] 5/2:A4[1/2],0:E5[grace] 0:D5[1/2] 1/2:C5[1] 3/2:A4[1/2],"Slashed E grace into D, then quarter C and eighth A."
+10,3,RH,marks,0:E5 staccato,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+10,3,LH,events,1:F3[1/2] 3/2:A3+C4[1/2] 2:C3[1/2] 5/2:A3+C4[1/2],0:F3[1/2] 1/2:A3+C4[1/2] 1:C3[1/2] 3/2:A3+C4[1/2],First eighth begins on the downbeat. Remove the spurious forward shift.
+11,3,RH,events,0:F5[1/2] 1/2:E5[1/2] 1:C5[1/2] 3/2:D5[1] 0:rest[2] 0:rest[2],0:F5[1/2] 1/2:E5[1/2] 1:D5[1/2] 3/2:C5[1/2],One descending beam of four eighths.
+11,3,LH,events,0:F3[1/2] 1/2:A3+C4[1/2] 1/2:A3+C4[1],0:F3[1/2] 1/2:A3+C4[1/2] 1:C3[1/2] 3/2:A3+C4[1/2],Restore C3 at beat two and keep all four eighths.
+12,3,RH,events,1:rest[1/2],0:E5[3/2] 3/2:rest[1/2],Restore dotted E5 before the eighth rest.
+12,3,LH,events,0:E3[1/3] 1/3:F3+Bb3+C4[1/3] 2/3:C3[1/3] 1:G3[1/2],0:E3[1/2] 1/2:G3+Bb3+C4[1/2] 1:C3[1/2] 3/2:G3+Bb3+C4[1/2],"Four beamed eighths. Both offbeats have G, B-flat, C."
+13,3,RH,events,0:F5[2],0:F5[grace] 0:E5[1/2] 1/2:D5[1] 3/2:C5[1/2],"Slashed F grace into E, quarter D, eighth C."
+13,3,LH,events,(empty),0:E3[1/2] 1/2:G3+Bb3+C4[1/2] 1:C3[1/2] 3/2:G3+Bb3+C4[1/2],Restore alternating E3 and C3 with three-note offbeats.
+14,3,RH,events,0:F5[1] 1:rest[1/2] 1:F4+E5[2/3] 3/2:D5[2/3] 5/2:D4+C5[2/3],0:F5[grace] 0:E5[1/2] 1/2:D5[1] 3/2:C5[1/2],"Slashed F grace into E, quarter D, eighth C. No triplet."
+14,3,RH,marks,5/2:D4 tenuto,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+14,3,LH,events,1:E3[1/2] 3/2:G3+Bb3+C4[1/2] 2:C3[1/2] 5/2:G3+Bb3+C4[1/2],0:E3[1/2] 1/2:G3+Bb3+C4[1/2] 1:C3[1/2] 3/2:G3+Bb3+C4[1/2],First eighth begins on the downbeat. Remove the spurious forward shift.
+15,3,LH,marks,0:E3 tenuto,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+16,3,RH,events,0:A4[1/2] 1/2:C5[1/4] 3/4:C5[1/4] 1:C5[1/4] 5/4:C5[1/2] 7/4:C5[1/2],0:A4[1/2] 1/2:C5[1/6] 2/3:C5[1/6] 5/6:C5[1/6] 1:C5[1/2] 3/2:C5[1/2],Triplet sixteenths after A4.
+16,3,LH,events,0:F3+A3+C4[1],0:F3+A3+C4[1] 1:rest[1],Quarter rest follows the quarter chord.
+17,3,RH,events,0:D5[1/2] 1/2:C5[1] 1:A4[1/2] 0:rest[2] 0:rest[2],0:E5[grace] 0:D5[1/2] 1/2:C5[1] 3/2:A4[1/2],E5 grace before D5. No additional resting voices.
+17,3,RH,marks,0:D5 staccato,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+17,3,LH,events,0:F3[1/2] 1/2:C3[1/2] 1:A3+C4[1/2] 1/2:A3+C4[1],0:F3[1/2] 1/2:A3+C4[1/2] 1:C3[1/2] 3/2:A3+C4[1/2],"Even accompaniment eighths, one beam."
+18,3,RH,events,0:E5[1] 1:rest[1/2] 1:E4+D5[1] 3/2:C5[1] 5/2:A4[1/2],0:E5[grace] 0:D5[1/2] 1/2:C5[1] 3/2:A4[1/2],"Slashed E grace into D, then quarter C and eighth A."
+18,3,RH,marks,5/2:A4 tenuto,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+18,3,LH,events,1:F3[1/2] 3/2:A3+C4[1/2] 2:C3[1/2] 5/2:A3+C4[1/2],0:F3[1/2] 1/2:A3+C4[1/2] 1:C3[1/2] 3/2:A3+C4[1/2],First eighth begins on the downbeat. Remove the spurious forward shift.
+19,3,RH,marks,"1/2:E5 tenuto, 3/2:C5 tenuto",(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+22,3,RH,events,0:Bb4+A5[1] 1:A5[1],0:A5[1/2] 1/2:A5[1] 3/2:A5[1/2],"Three single A5 attacks in eighth, quarter, eighth rhythm."
+22,3,LH,events,0:F2+D3+F3+A3[1] 1:D3+F3+A3[1],0:D3+F3+A3[1/2] 1/2:D3+F3+A3[1] 3/2:D3+F3+A3[1/2],"Three D minor chords in eighth, quarter, eighth rhythm."
+23,3,RH,marks,7/4:E5 tenuto,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+25,4,RH,directions and bars,"left regular, 0:ff","left repeat forward, 0:ff","Repeat dots to the right of the opening barline, with ff."
+26,4,LH,events,0:E3[1/2] 1/2:G3+Bb3+C4[1/2] 1:C3[1/2] 3/2:G3[1/2],0:E3[1/2] 1/2:G3+Bb3+C4[1/2] 1:C3[1/2] 3/2:G3+Bb3+C4[1/2],Both offbeats show the full G3/B-flat3/C4 chord.
+26,4,LH,marks,3/2:G3 staccato,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+27,4,RH,events,0:F4+A4+F5[1] 1/2:F4+A4+F5[1] 3/2:F4+A4+F5[1/2] 0:rest[2] 0:rest[2],0:F4+A4+F5[1/2] 1/2:F4+A4+F5[1] 3/2:F4+A4+F5[1/2],"Three F-major chords in eighth, quarter, eighth rhythm."
+28,4,RH,marks,"1/2:C5 tenuto, 3/2:C5 tenuto",(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+29,4,LH,events,0:E3[1/2] 1/2:G3+Bb3+C4[1/2] 1:C3[1/2] 3/2:G3[1/2],0:E3[1/2] 1/2:G3+Bb3+C4[1/2] 1:C3[1/2] 3/2:G3+Bb3+C4[1/2],Both offbeats show the full G3/B-flat3/C4 chord.
+31,4,RH,events,0:F4+A4+F5[1] 1/2:F4+A4+F5[1] 3/2:F4+A4+F5[1] 0:rest[2] 0:rest[2],0:F4+A4+F5[1/2] 1/2:F4+A4+F5[1] 3/2:F4+A4+F5[1/2],"Three F-major chords in eighth, quarter, eighth rhythm."
+32,4,RH,events,0:A4[1/2] 1/2:F5[1/2] 1:A5[1/2] 1/2:C5[1] 0:rest[2] 0:rest[2],0:A4[1/2] 1/2:C5[1/2] 1:F5[1/2] 3/2:A5[1/2],"Four eighths on one rising beam, including C5."
+32,4,LH,marks,1:C3 staccato,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+33,4,RH,events,0:D5+Bb5[1] 1:Bb4+D5+Bb5[1] 0:Bb4[1] 0:rest[2] 0:rest[2],0:Bb4+D5+Bb5[1] 1:Bb4+D5+Bb5[1],Two complete quarter chords with all three heads on each stem.
+33,4,RH,marks,"0:D5 staccato, 1:Bb4 staccato",(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+34,4,RH,marks,1:G4 staccato,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+34,4,LH,events,0:E3[1/2] 1/2:F3+Bb3+C4[1/2] 1:C3[1/2] 3/2:Bb3+C4[1/2],0:E3[1/2] 1/2:G3+Bb3+C4[1/2] 1:C3[1/2] 3/2:G3+Bb3+C4[1/2],Both offbeats show the full G3/B-flat3/C4 chord.
+34,4,LH,marks,0:E3 tenuto,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+35,4,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+35,4,RH,events,0:F4+A4+F5[1] 1/2:F4+A4+F5[1] 3/2:F4+A4+F5[1] 0:rest[2] 0:rest[2],0:F4+A4+F5[1/2] 1/2:F4+A4+F5[1] 3/2:F4+A4+F5[1/2],"Three F-major chords in eighth, quarter, eighth rhythm."
+35,4,RH,marks,3/2:F4 staccato,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+35,4,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+36,4,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+36,4,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+37,4,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+37,4,RH,marks,"0:E4 accent, 0:E5 tie start, 1/2:E5 tie stop, 1/2:E5 tie start, 3/2:E4 staccato, 3/2:E5 tie stop",(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+37,4,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+37,4,LH,events,0:E3[1/2] 1/2:G3[1/2] 1:C3[1/2] 3/2:G3+Bb3+C4[1/2],0:E3[1/2] 1/2:G3+Bb3+C4[1/2] 1:C3[1/2] 3/2:G3+Bb3+C4[1/2],Both offbeats show the full G3/B-flat3/C4 chord.
+38,4,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+38,4,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+38,4,LH,events,0:E3[1/2] 1/2:G3[1/2] 1:C3[1/2] 3/2:G3+Bb3+C4[1/2],0:E3[1/2] 1/2:G3+Bb3+C4[1/2] 1:C3[1/2] 3/2:G3+Bb3+C4[1/2],Both offbeats show the full G3/B-flat3/C4 chord.
+38,4,LH,marks,0:E3 breath-mark,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+39,4,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+39,4,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+39,4,LH,events,0:F3+A3+C4[1],0:F3+A3+C4[1] 1:rest[1],Quarter rest follows the quarter chord.
+40,4,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+40,4,RH,marks,"0:F5 tie start, 1/2:F5 tie stop",(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+40,4,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+40,4,LH,events,0:rest[4],0:rest[2],Full-measure rest occupies two quarter units in 2/4.
+41,4,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+41,4,RH,events,0:D5+F5[3/2] 3/2:C#5+E5[1],0:D5+F5[3/2] 3/2:C#5+E5[1/2],Dotted D/F followed by a single flagged C-sharp/E-natural dyad.
+41,4,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+41,4,LH,events,0:Bb2[1/2] 1/2:D3+F3+C4[1/2] 1:D3+F3+C4[1/2] 3/2:D3+F3+Bb3[1/2],0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+Bb3[1/2] 3/2:D3+F3+Bb3[1/2],B-flat bass and three D/F/B-flat chords. Top heads sit above the staff without ledgers.
+41,4,LH,marks,1:D3 staccato,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+42,4,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+42,4,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+42,4,LH,events,0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+C4[1/2] 3/2:D3+F3+Bb3[1/2],0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+Bb3[1/2] 3/2:D3+F3+Bb3[1/2],B-flat bass and three D/F/B-flat chords. Top heads sit above the staff without ledgers.
+43,4,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+43,4,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+44,4,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+44,4,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+44,4,LH,marks,"1/2:D3 staccato, 3/2:D3 staccato",(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+45,4,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+45,4,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+45,4,LH,events,0:F2+F3[1/2] 1/2:Eb3+F3+A3[1/2] 1:F3+A3[1/2] 3/2:Eb3+F3+A3[1/2],0:F2+F3[1/2] 1/2:Eb3+F3+A3[1/2] 1:Eb3+F3+A3[1/2] 3/2:Eb3+F3+A3[1/2],Retain the displaced E-flat head on the third eighth.
+46,4,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+46,4,RH,events,0:F5+A5[1] 3/2:G4+Eb5+G5[1] 0:rest[2] 0:rest[2],0:F5+A5[3/2] 3/2:Eb5+G5[1/2],"Two dyads, dotted quarter and eighth. No low G4."
+47,4,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+47,4,RH,marks,1/2:D5 staccato,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+48,4,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+48,4,LH,marks,3/2:D3 staccato,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+49,4,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+49,4,RH,events,0:D5+F5[3/2] 3/2:Eb4+C#5+E5[1],0:D5+F5[3/2] 3/2:C#5+E5[1/2],Dotted D/F followed by a single flagged C-sharp/E-natural dyad.
+49,4,RH,marks,"0:D5 staccato, 3/2:Eb4 accent",(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+49,4,LH,events,0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+C4[1/2] 3/2:D3+F3+Bb3[1/2],0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+Bb3[1/2] 3/2:D3+F3+Bb3[1/2],B-flat bass and three D/F/B-flat chords. Top heads sit above the staff without ledgers.
+50,4,RH,clef in force,G1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+50,4,RH,events,0:D5+F5[3/2] 3/2:D4+C#5+E5[1],0:D5+F5[3/2] 3/2:C#5+E5[1/2],Dotted D/F followed by a single flagged C-sharp/E-natural dyad.
+50,4,RH,marks,3/2:D4 accent,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+51,5,RH,clef in force,G2 octave -1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+51,5,RH,events,0:F4[1/2] 1/2:D4[1/2] 1:Bb3[1/2] 3/2:G3[1/2],0:F5[1/2] 1/2:D5[1/2] 1:Bb4[1/2] 3/2:G4[1/2],Ordinary treble clef. Descending eighths begin on F5.
+51,5,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+51,5,LH,events,0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+A3+C4[1/2] 3/2:D3+F3+Bb3[1/2],0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+Bb3[1/2] 3/2:D3+F3+Bb3[1/2],B-flat bass and three D/F/B-flat chords. Top heads sit above the staff without ledgers.
+52,5,RH,clef in force,G2 octave -1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+52,5,RH,events,0:F3[1] 0:rest[2] 0:rest[2] 0:rest[2],0:F4[3/2] 3/2:rest[1/2],Dotted F4 followed by eighth rest in ordinary treble clef.
+52,5,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+52,5,LH,events,0:Bb2[1/2] 1/2:D3+F3+A3+C4[1/2] 1:D3+F3+C4[1/2] 3/2:D3+F3+Bb3[1/2],0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+Bb3[1/2] 3/2:D3+F3+Bb3[1/2],B-flat bass and three D/F/B-flat chords. Top heads sit above the staff without ledgers.
+53,5,RH,clef in force,G2 octave -1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+53,5,RH,events,0:F3[1/2] 1/2:A3[1/4] 3/4:C4[1/4] 1:Eb4[1/2] 3/2:C4[1/4] 7/4:Eb4[1/4],0:F4[1/2] 1/2:A4[1/4] 3/4:C5[1/4] 1:Eb5[1/2] 3/2:C5[1/4] 7/4:Eb5[1/4],"Restore treble register, starting on F4."
+53,5,RH,marks,"1/2:A3 tenuto, 3/2:C4 tenuto",(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+53,5,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+54,5,RH,clef in force,G2 octave -1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+54,5,RH,events,0:A3+A4[3/2] 3/2:G3+F4+A4[1],0:A4+A5[3/2] 3/2:G4+G5[1/2],"A octaves then G octaves, dotted quarter and eighth."
+54,5,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+54,5,LH,events,0:F2+F3[1] 1:Eb3+F3+A3[1] 3/2:G3[2],0:F2+F3[1/2] 1/2:Eb3+F3+A3[1/2] 1:Eb3+F3+A3[1/2] 3/2:Eb3+F3+A3[1/2],F octave followed by three E-flat/F/A chords.
+55,5,RH,clef in force,G2 octave -1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+55,5,RH,events,0:F3+F4[1/2] 1/2:F#3+F#4[1/4] 3/4:G3+G4[1/2] 5/4:A3+A4[1/2],0:F4+F5[1/2] 1/2:F#4+F#5[1/2] 1:G4+G5[1/2] 3/2:A4+A5[1/2],"Four even octaves F, F-sharp, G, A in ordinary treble clef."
+55,5,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+56,5,RH,clef in force,G2 octave -1,G2,Standard treble G on line 2 and bass F on line 4 throughout.
+56,5,RH,events,0:Bb3+D4+Bb4[1],0:Bb4+D5+Bb5[1] 1:rest[1],Restore treble register and quarter rest after the cadence.
+56,5,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+56,5,LH,events,0:Bb2+F3+C4[1],0:Bb2+F3+Bb3[1] 1:rest[1],"B-flat, F, B-flat and a quarter rest."
+57,5,RH,events,0:G4+Bb4+D5+A5[1] 1:G4+Bb4+D5[1],0:G4+Bb4+D5+G5[1] 1:G4+Bb4+D5[1],G5 above the top line without a ledger. Reattack the lower triad.
+57,5,RH,marks,"0:G4 tie start, 0:D5 tie start, 1:G4 tie stop, 1:D5 tie stop",(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+58,5,RH,events,0:G4+Bb4+D5[3/2] 1:G4+Bb4+D5[1/2] 0:rest[2] 0:rest[2],0:G4+Bb4+D5[3/2] 3/2:G4+Bb4+D5[1/2],Dotted quarter and eighth on one staff voice.
+58,5,LH,events,3/2:Bb2[1] 0:G3[1/2] 1/2:D3[1/2] 1:G2[1/2],0:G3[1/2] 1/2:D3[1/2] 1:Bb2[1/2] 3/2:G2[1/2],"Descending G minor arpeggio, four beamed eighths."
+59,5,LH,events,0:D3[1/2] 1/2:F3+A3[1/2] 1:D3[1/2] 3/2:F3+A3[1/2],0:D3[1/2] 1/2:F3+A3+D4[1/2] 1:D3[1/2] 3/2:F3+A3+D4[1/2],D4 above the C4 ledger on each offbeat.
+59,5,LH,marks,1/2:F3 staccato,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+60,5,RH,events,(empty),0:Bb4[1/4] 1/4:C5[1/4] 1/2:Bb4[1/4] 3/4:A4[1/4] 1:G4[1],Restore the four beamed sixteenths and quarter G4.
+60,5,LH,events,0:G3+Bb3[1/2] 1/2:G3+Bb3[1/2],0:G3+Bb3+D4[1/2] 1/2:G3+Bb3+D4[1/2] 1:G3+Bb3+D4[1],"Three G minor chords through D4, ending with a quarter."
+60,5,LH,marks,"0:G3 staccato, 1/2:G3 staccato",(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+61,5,RH,marks,1:F4 tenuto,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+62,5,RH,events,0:F4+A4+C5[3/2] 3/2:C5[1],0:F4+A4+C5[3/2] 3/2:C5[1/2],Single flagged C5 ends the bar.
+62,5,RH,marks,0:F4 tenuto,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+62,5,LH,marks,"1/2:C3 accent, 1:A2 staccato",(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+63,5,RH,events,0:C5[1/2] 1/2:D5[1/2] 1:E5[1/2] 1/2:C#5[1] 0:rest[2] 0:rest[2],0:C5[1/2] 1/2:C#5[1/2] 1:D5[1/2] 3/2:E5[1/2],"One eighth-note beam. C, C-sharp, D, E-natural."
+63,5,LH,events,0:C3[1/2] 1/2:Eb3+G3+Bb3[1/2] 1:C3[1/2] 3/2:Eb3+G3+Bb3[1/2],0:C3[1/2] 1/2:E3+G3+Bb3[1/2] 1:C3[1/2] 3/2:E3+G3+Bb3[1/2],Printed natural on E3 carries to the second chord.
+63,5,LH,marks,0:C3 staccato,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+64,5,LH,events,0:F3+A3[1],0:F3+A3+C4[1] 1:F3+A3+C4+Eb4[1],"Two quarter chords, first through C4, second through E-flat4."
+65,5,RH,events,0:D5+G5[1] 1:Eb5[2] 3/2:F4+D5[2] 0:rest[2] 0:rest[2],0:D5+F5[3/2] 3/2:C#5+E5[1/2],Dotted D/F followed by a single flagged C-sharp/E-natural dyad.
+65,5,LH,marks,"1:D3 tie start, 3/2:D3 tie stop",(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+66,5,RH,events,0:D5+F5[3/2] 3/2:Eb5[2] 3/2:F4+Db5[1] 0:rest[2] 0:rest[2],0:D5+F5[3/2] 3/2:C#5+E5[1/2],Dotted D/F followed by a single flagged C-sharp/E-natural dyad.
+66,5,LH,marks,3/2:D3 staccato,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+67,5,LH,events,0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+Bb3[1/2] 3/2:D3+F3+C4[1/2],0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+Bb3[1/2] 3/2:D3+F3+Bb3[1/2],B-flat bass and three D/F/B-flat chords. Top heads sit above the staff without ledgers.
+68,5,LH,events,0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+C4[1/2] 3/2:D3+F3+Bb3[1/2],0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+Bb3[1/2] 3/2:D3+F3+Bb3[1/2],B-flat bass and three D/F/B-flat chords. Top heads sit above the staff without ledgers.
+68,5,LH,marks,"1/2:D3 tie start, 1:D3 tie stop",(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+69,5,RH,key in force,0 fifths,-2 fifths,Both staves show two flats in this system.
+69,5,RH,events,0:rest[1/4] 1/4:F4[1/2] 3/4:A4[1/4] 1:C5[1/4] 5/4:E5[1/2] 7/4:C5[1/4] 2:E5[1/4],0:F4[1/2] 1/2:A4[1/4] 3/4:C5[1/4] 1:Eb5[1/2] 3/2:C5[1/4] 7/4:Eb5[1/4],"No initial rest. Two flats still in force, including E-flat."
+69,5,RH,marks,7/4:C5 tenuto,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+69,5,LH,key in force,0 fifths,-2 fifths,Both staves show two flats in this system.
+69,5,LH,events,(empty),0:F2+F3[1/2] 1/2:Eb3+F3+A3[1/2] 1:Eb3+F3+A3[1/2] 3/2:Eb3+F3+A3[1/2],Restore F octave and all three E-flat/F/A offbeats.
+69,5,both,explicit key instruction,0 fifths,(none),The two-flat key established at m. 41 continues across both system breaks.
+70,5,RH,key in force,0 fifths,-2 fifths,Both staves show two flats in this system.
+70,5,RH,events,0:F5[3] 3/2:E5+A5[1] 0:rest[2] 0:rest[2],0:F5+A5[3/2] 3/2:Eb5+G5[1/2],Dotted F/A and flagged E-flat/G dyads.
+70,5,RH,marks,3/2:E5 staccato,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+70,5,LH,key in force,0 fifths,-2 fifths,Both staves show two flats in this system.
+70,5,LH,events,0:F2+F3[1/2] 1/2:E3+F3+A3[1/2] 1:E3+F3+A3[1/2] 3/2:E3+F3+A3[1/2],0:F2+F3[1/2] 1/2:Eb3+F3+A3[1/2] 1:Eb3+F3+A3[1/2] 3/2:Eb3+F3+A3[1/2],The E-flat in each offbeat is still in the signature.
+71,5,RH,key in force,0 fifths,-2 fifths,Both staves show two flats in this system.
+71,5,RH,events,0:D5+F5[1/2] 1/2:D5+B5[1/2] 1:D5[1/2] 3/2:B4+D5[1/2],0:D5+F5[1/2] 1/2:D5+Bb5[1/2] 1:D5+Bb5[1/2] 3/2:Bb4+D5[1/2],Two flats and two complete D/B-flat dyads in the middle.
+71,5,LH,key in force,0 fifths,-2 fifths,Both staves show two flats in this system.
+71,5,LH,events,0:B2[1/2] 1/2:D3+F3+C4[1/2] 1:D3+F3+B3[1/2] 3/2:D3+F3+B3[1/2],0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+Bb3[1/2] 3/2:D3+F3+Bb3[1/2],B-flat bass and three D/F/B-flat chords. Top heads sit above the staff without ledgers.
+72,5,RH,key in force,0 fifths,-2 fifths,Both staves show two flats in this system.
+72,5,RH,events,0:D5+F5[1],0:D5+F5[1] 1:rest[1],"Printed quarter rest after the undotted dyad, unlike m. 48."
+72,5,LH,key in force,0 fifths,-2 fifths,Both staves show two flats in this system.
+72,5,LH,events,0:B2[1/2] 1/2:D3+F3+B3[1/2] 1:D3+F3+B3[1/2] 3/2:D3+F3+C4[1/2],0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+Bb3[1/2] 3/2:D3+F3+Bb3[1/2],B-flat bass and three D/F/B-flat chords. Top heads sit above the staff without ledgers.
+73,5,RH,key in force,0 fifths,-2 fifths,Both staves show two flats in this system.
+73,5,RH,events,0:D5+F5[3/2] 3/2:C5+E5[2] 3/2:E4+C5+E5[1] 0:rest[2] 0:rest[2],0:D5+F5[3/2] 3/2:C#5+E5[1/2],Dotted D/F followed by a single flagged C-sharp/E-natural dyad.
+73,5,LH,key in force,0 fifths,-2 fifths,Both staves show two flats in this system.
+73,5,LH,events,0:B2[1/2] 1/2:D3+F3+B3[1/2] 1:D3+F3+B3[1/2] 3/2:D3+F3+B3[1/2],0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+Bb3[1/2] 3/2:D3+F3+Bb3[1/2],B-flat bass and three D/F/B-flat chords. Top heads sit above the staff without ledgers.
+74,5,RH,key in force,0 fifths,-2 fifths,Both staves show two flats in this system.
+74,5,RH,events,0:D5+F5[3/2] 3/2:D4+C#5+E5[1],0:D5+F5[3/2] 3/2:C#5+E5[1/2],Dotted D/F followed by a single flagged C-sharp/E-natural dyad.
+74,5,RH,marks,3/2:D4 tenuto,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+74,5,LH,key in force,0 fifths,-2 fifths,Both staves show two flats in this system.
+74,5,LH,events,0:B2[1/2] 1/2:D3+F3+B3[1/2] 1:D3+F3+B3[1/2] 3/2:D3+F3+C4[1/2],0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+Bb3[1/2] 3/2:D3+F3+Bb3[1/2],B-flat bass and three D/F/B-flat chords. Top heads sit above the staff without ledgers.
+74,5,LH,marks,"1/2:D3 staccato, 1:D3 staccato",(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+75,5,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+75,5,LH,events,0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+Bb3[1/2] 3/2:D3+F3+Bb3[1/2] 0:rest[2],0:Bb2[1/2] 1/2:D3+F3+Bb3[1/2] 1:D3+F3+Bb3[1/2] 3/2:D3+F3+Bb3[1/2],One accompaniment pattern. No simultaneous whole-bar rest.
+75,5,both,explicit key instruction,-2 fifths,(none),The two-flat key established at m. 41 continues across both system breaks.
+76,5,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+77,5,RH,marks,3/2:C5 tenuto,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+77,5,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+77,5,LH,events,0:F2+F3[1/2] 1/2:Eb3+F3+A3[1/3] 5/6:Eb3+F3+A3[1/3] 7/6:Eb3+F3+A3[1/3],0:F2+F3[1/2] 1/2:Eb3+F3+A3[1/2] 1:Eb3+F3+A3[1/2] 3/2:Eb3+F3+A3[1/2],"Four even eighths on a single beam, no triplet sign."
+78,5,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+78,5,LH,events,0:F2+F3[1/2] 1/2:Eb3+F3[1/2] 1:Eb3+F3+A3[1/2] 3/2:Eb3+F3+A3[1/2],0:F2+F3[1/2] 1/2:Eb3+F3+A3[1/2] 1:Eb3+F3+A3[1/2] 3/2:Eb3+F3+A3[1/2],Include A3 on the first offbeat too.
+79,5,RH,events,0:F4+F5[1/2] 1/2:F#4+F#5[1/2] 1:G4+A5[1/2] 3/2:A4+A5[1/4],0:F4+F5[1/2] 1/2:F#4+F#5[1/2] 1:G4+G5[1/2] 3/2:A4+A5[1/2],"Four even octaves including G4/G5, as in m. 55."
+79,5,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+80,5,RH,events,0:Bb4+D5+Bb5[1],0:Bb4+D5+Bb5[1] 1:rest[1],Quarter rest before the terminal double bar.
+80,5,RH,marks,0:Bb4 staccato,(none),No clear corresponding tie or articulation in the print. Keep separate attacks.
+80,5,RH,directions and bars,right light-light,"2:segno, right heavy-heavy",Two heavy strokes with a sign above the end. No written jump.
+80,5,LH,clef in force,F3,F4,Standard treble G on line 2 and bass F on line 4 throughout.
+80,5,LH,events,0:Bb2+F3+Bb3[1],0:Bb2+F3+Bb3[1] 1:rest[1],Quarter rest follows the quarter chord.

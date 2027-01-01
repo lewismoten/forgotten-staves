@@ -1,0 +1,76 @@
+{
+  "title": "\"Off for School\" Galop",
+  "composer": "Thos. P. Westendorf",
+  "publisher": "W. F. Shaw",
+  "publication_year": 1882,
+  "instrumentation": "piano solo",
+  "form": "Introduction/opening section (measures 1-8, F major) - repeated section A (measures 9-24, F major) - repeated section B (measures 25-40, F major) - closing section (measures 41-80, B-flat major)",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023845399-off-for-school-galop",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023845399-off-for-school-galop",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive by the Hessel Digital Library)",
+    "pages_used": ["002.jpg (printed page 3)", "003.jpg (printed page 4)", "004.jpg (printed page 5)"],
+    "pages_excluded": [
+      "001.jpg -- ornate title/cover page (\"'Off for School' Galop, for the Piano, by Thos. P. Westendorf\"), no music.",
+      "005.jpg -- NOT part of this piece: a full-page advertisement for \"National School for the Piano-Forte\" by W. F. Sudds, printed on the back of this scanned copy. Confirmed by direct visual inspection."
+    ],
+    "page_scans": "NOT stored in this repo (gitignored, 1.5-2MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023845399-off-for-school-galop/003.jpg . A local working copy is kept outside git at interpretations/off-for-school-galop/scans/ for anyone re-running/re-reviewing the OMR."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1882,
+    "confirmation": "Printed directly on the cover scan (001.jpg): a Library of Congress copyright-deposit stamp dated 'OCT 30 1882' and 'Copyright 1882 by W. F. Shaw' printed at the foot of the cover. Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).'",
+    "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1882 publication, decades before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data: 0 all-time views recorded for this scan before this transcription (per docs/research/candidate-pieces.md entry #25).",
+      "General web search for '\"Off for School\" Galop' Thos. P. Westendorf -- no recordings, performances, or modern re-engravings found.",
+      "IMSLP / Mutopia Project -- no match for this specific title."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. Composer Thos. P. Westendorf is well known for the enduring parlor song \"I'll Take You Home Again, Kathleen\" (1875) -- this is another 'well-known songwriter, unknown instrumental piece' case. Negative/absence finding, not a certainty."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- scans/resized/002.jpg scans/resized/003.jpg scans/resized/004.jpg (source JPEGs downscaled ~82% first; Audiveris refuses inputs over 20 megapixels and the raw archive.org JPEGs are ~26MP)",
+    "output_format": "MusicXML (.mxl), one file per page, 2 parts each (P1-Staff1=treble, P1-Staff2=bass), no dummy Voice-id parts",
+    "blanket_low_confidence": "Audiveris logged 'MeasureFixer | SystemN No target duration for measures local IDs [...], please check time signatures' for EVERY system of pages 003 and 004 (11 of the piece's 15 total systems), plus multiple explicit 'Time inconsistency' and 'No timeOffset' warnings on all three pages. A naive music21 combine of the raw OMR output had 34 of 80 measures (42.5%) failing the project's duration-balance check and 6 zero-note dropout measures -- well above this project's ~25% escalation threshold, matching the documented 'blanket failure -> re-transcribe the whole piece' triage signal (docs/pipeline-guide.md section 5)."
+  },
+
+  "external_review_2027_01_01": {
+    "requested": "Full independent manual re-transcription from the real scans via local Astra (codex exec, model gpt-6.3-astra, -s workspace-write), per the project's standing escalation policy.",
+    "operational_note": "The first codex exec invocation for this piece was corrupted by a shared-scratch-file race: the prompt file (initially placed at /tmp/astra_prompt.txt, the default Hermes scratch dir) was overwritten by a DIFFERENT concurrent agent's prompt (for an unrelated piece, 'Winchester Storm March Galop') before codex read stdin, so that run transcribed the wrong piece's narrative (though it did read this piece's real scan image files, since codex's cwd was this directory). That run's output (out/ director, Winchester-named) was discarded entirely -- NOT merged or referenced anywhere in this piece's shipped files. The prompt was rewritten to a private, uniquely-named file inside the piece's own worktree directory (not the shared scratch dir) and re-run; that second run is the one documented below.",
+    "delivered": "A complete, well-documented, rebuildable kit (build.py + check.py + audit.py + score.txt + requirements.txt + README.md + changes.csv + balance.csv) claiming all 80 written measures re-entered from the scans by hand, a single key-signature change at combined measure 41 (F major -> B-flat major, continuing through measure 80), and matching segno-like signs at measure 9 and after measure 80 with no written D.S./D.C./Fine direction anywhere in the piece.",
+    "verification": {
+      "reproducibility": "Rebuilt from scratch in a brand-new venv (copying only score.txt/build.py/check.py/audit.py/requirements.txt/README.md, no other files) and confirmed sha256-IDENTICAL output for both off-for-school-galop-combined.musicxml and transcription.mid versus the delivered files. check.py's own internal verification (991 MIDI note attacks cross-checked against the manual source, 160 continuous staff-bars with no gaps/overlaps) also passed in the fresh rebuild.",
+      "scan_spot_check": "Vision-checked the single highest-value claim -- the key-signature change location -- directly against the real scan (printed page 4 / scans/003.jpg): confirmed the key signature is 1 flat at the start of every one of that page's first three systems (combined measures 25-40) and changes to 2 flats exactly at the double-bar/repeat sign ending the third system, i.e. at the start of the fourth system (combined measure 41) -- matching Astra's claim exactly. Also confirmed by vision that printed page 5 (scans/004.jpg) stays at 2 flats across all 5 of its systems with no further key change (the numerous natural/sharp signs visible there are local accidentals, not signature changes) -- this directly CONTRADICTS what the raw, un-reviewed Audiveris OMR output had suggested (spurious extra key changes at page 004 local measures 19 and 25, which the first combine-script draft had mistakenly encoded before this review). Also vision-confirmed a segno-like sign is printed at the start of measure 9 and again after the final measure 80, with no D.C./D.S./Fine text found anywhere on the three music pages.",
+      "diagnostics": "check_measure_durations.py: 0/80 measures flagged (down from 34/80, 42.5%, on the raw OMR combine). timing_check.py: 80/80 measures 'full' (0 'short'/'over'/'unknown meter'). score_check.py: empty result (no issues of any category). zero_note_scan.py: 2 flagged bass measures (8, 40) -- both confirmed in Astra's README and by the surrounding musical context to be intentional full-measure rests (the treble plays alone during the piece's repeated opening phrase), not dropouts."
+    },
+    "outcome": "ACCEPTED and merged as the shipped transcription, replacing the raw Audiveris combine. This is the piece's current, shipped off-for-school-galop-combined.musicxml and transcription.mid.",
+    "kept_for_reference": "interpretations/off-for-school-galop/external-review/astra-accepted-2027-01-01/ (README.md, changes.csv, balance.csv, score.txt, build.py, check.py, audit.py, requirements.txt, SHA256SUMS)."
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run",
+    "method": "Ran Audiveris OMR and a first-draft music21 combine script (ocr/combine-musicxml-off-for-school-galop.py) that encoded Audiveris's own (partly spurious) key-signature detections; its 42.5% duration-check flagged fraction and blanket Audiveris low-confidence warnings triggered this project's escalation policy. Requested and received an independent manual re-transcription from local Astra (see external_review_2027_01_01 above), verified its reproducibility and its central key-signature/segno claims against the real scans, and adopted it as the shipped transcription after those checks passed.",
+    "key_and_time_signature": "2/4 throughout. F major (1 flat) for measures 1-40, modulating to B-flat major (2 flats) at measure 41 through the end (measure 80) -- vision-confirmed directly against the scan at the exact system boundary where the change is printed.",
+    "corrections_made": [
+      "Replaced the raw OMR-derived combine (which had 34/80 measures failing the duration-balance check, 6 zero-note dropout measures, and two spurious extra key-signature changes on page 004 inherited from Audiveris's own mis-detection) with Astra's from-scratch manual re-transcription of all 80 measures, verified as described above."
+    ],
+    "known_uncertain_spots": {
+      "measure_5_dotted_note": "Astra's README flags one remaining editorial judgment call: a printed dot after the first note of measure 5's second beat would produce 9/16 in a 2/4 measure if taken literally. The dot was treated as spurious/omitted to preserve the 2/4 meter, consistent with the parallel passage at measure 21. This is an editorial correction to a literal reading of the mark, not a confirmed OMR error -- flagged here per this project's disclosure policy.",
+      "segno_destination_unspecified": "The piece carries matching segno-like signs at the start of measure 9 and after the final measure 80, but no written D.S./Dal Segno/D.C./Fine text was found anywhere on the three music pages to specify what should happen at that second sign. This transcription's transcription.mid plays measures 1-80 once, straight through, and does NOT add an inferred repeat/jump back to measure 9 -- the printed ending point after any such return is genuinely unspecified by the source, so none is invented here.",
+      "measures_8_and_40_bass_rests": "Bass measures 8 and 40 are full-measure rests (the treble plays alone) -- confirmed as intentional by the surrounding musical phrase structure (end of an antecedent phrase before a repeat), not a content dropout, despite being flagged by zero_note_scan.py's context-based heuristic."
+    },
+    "not_done": [
+      "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
+      "A full measure-by-measure vision comparison of every one of the 80 measures against the scan was not performed by this pipeline run directly -- verification relied on Astra's own documented measure-by-measure method plus this run's own spot-checks of the highest-value structural claims (key-signature change location and extent, segno placement) and the automated duration/timing/score checks, all of which passed cleanly."
+    ]
+  }
+}

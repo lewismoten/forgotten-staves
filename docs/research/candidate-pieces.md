@@ -393,7 +393,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 25. "Off for School" Galop (1882)
+## 25. "Off for School" Galop (1882) (TRANSCRIBED)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023845399-off-for-school-galop`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023845399-off-for-school-galop
@@ -2121,7 +2121,7 @@ This continuation fetched 1896 and 1897's `search_archive_by_year_fielded.py`-fi
 | 22 | Devil's Blast Galop | 1880 | H. B. Hart | loc-american-sheet-mus-2023836585-devil-s-blast-galop | 6 | 0 | Piano solo |
 | 23 | Vim Galop (TRANSCRIBED) | 1881 | W. F. Sudds | loc-american-sheet-mus-2023840097-vim-galop | 5 | 0 | Piano solo |
 | 24 | Company B. Galop (TRANSCRIBED) | 1881 | Jno. P. Dougherty | loc-american-sheet-mus-2023842204-company-b-galop | 4 | 0 | Piano solo |
-| 25 | "Off for School" Galop | 1882 | Thos. P. Westendorf | loc-american-sheet-mus-2023845399-off-for-school-galop | 5 | 0 | Piano solo |
+| 25 | "Off for School" Galop (TRANSCRIBED) | 1882 | Thos. P. Westendorf | loc-american-sheet-mus-2023845399-off-for-school-galop | 5 | 0 | Piano solo |
 | 26 | Un de Plus Galop | 1887 | Carrie Uhlmann | loc-american-sheet-mus-2024749157-un-de-plus-galop | 6 | 0 | Piano solo |
 | 27 | Artistic Galop Brillante (flag: cover-only verified) | 1884 | Frank Blackett | loc-american-sheet-mus-2023851773-artistic-galop | ? | 0 | Believed piano solo |
 | 28 | Gramercy Park Polka (TRANSCRIBED) | 1852 | Giovanni A. Sconcia | loc-american-sheet-mus-2023805224-gramercy-park-polka | 2 | 1 | Piano solo |
