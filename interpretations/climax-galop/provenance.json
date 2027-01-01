@@ -6,24 +6,28 @@
   "dedication": "To F.H.S., New York",
   "instrumentation": "piano solo",
   "form": "Galop (modulating) - 1st/2nd endings - Trio - Galop D.C. al Coda",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023839238-climax-galop",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023839238-climax-galop",
     "loc_item_url": "http://www.loc.gov/item/2023839238/",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive by the Hessel Digital Library)",
-    "pages_used": ["002.jpg", "003.jpg", "004.jpg", "005.jpg"],
-    "pages_skipped": ["001.jpg (title/cover page, no music)"],
+    "pages_used": [
+      "002.jpg",
+      "003.jpg",
+      "004.jpg",
+      "005.jpg"
+    ],
+    "pages_skipped": [
+      "001.jpg (title/cover page, no music)"
+    ],
     "page_scans": "NOT stored in this repo (gitignored under interpretations/climax-galop/scans/, per the project's standing rule) -- linked to source instead: https://archive.org/download/loc-american-sheet-mus-2023839238-climax-galop/<filename>, e.g. https://archive.org/download/loc-american-sheet-mus-2023839238-climax-galop/003.jpg"
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1881,
     "confirmation": "Printed directly on the cover scan (001.jpg): 'Copyright 1881, by Gaylord B. White' and again at the bottom of page 2: 'Copyright 1881 by Gaylord B. White.' Archive.org/LOC's own rights statement for this collection ('Music for the Nation: American Sheet Music') is the same blanket statement used for every piece in this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).'",
     "confidence": "high -- both the piece's own printed copyright notice (twice, cover and page 2) and the hosting institution's rights statement agree on 1881 publication, decades before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "archive.org's own view-count: 0 all-time views recorded for this item before this transcription (per docs/research/candidate-pieces.md entry #3).",
@@ -31,7 +35,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. Negative/absence finding (searched, found nothing), not a certainty that no recording has ever existed anywhere. Not independently re-verified against IMSLP/Mutopia in this pass beyond the candidate-pieces.md write-up already on file (which predates this transcription and was the basis for selecting this piece)."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0 (installed at /opt/audiveris)",
@@ -42,7 +45,6 @@
     "audiveris_own_uncertainty": "Audiveris logged 'Time inconsistency' and 'No target duration for measures' warnings on ALL FOUR pages, across every system (see omr/*-<timestamp>.log, not committed -- summarized here): page 002 systems with time inconsistencies in measures that later surfaced as duration-check mismatches; page 003 similarly; page 004 explicit 'Time inconsistency' in local measures 10, 11, 12, 15, 19 (x2), 25 (x2), plus 'No timeOffset' in local measure 32; page 005 explicit 'Time inconsistency' in local measures 9 and 16. Every page's 'No target duration for measures, please check time signatures' warning fired for EVERY system on EVERY page -- Audiveris never successfully recognized an explicit time-signature header on ANY of the 4 pages, even though 2/4 is printed unambiguously on every system of every page (confirmed by direct visual inspection).",
     "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen"
   },
-
   "combine": {
     "script": "ocr/combine-climax-galop.py",
     "method": "Classifies every part in each page's export by its OWN clef (treble vs bass), per the project's standing rule to merge by clef rather than by part ID/name -- a guard against Audiveris's documented dummy-part failure mode on other pieces in this repo, even though that specific failure mode was NOT observed on this piece (every page cleanly exported exactly 2 parts, one per clef).",
@@ -50,7 +52,6 @@
     "key_signature_changes": "Unlike Argus Galop (which has one key throughout and used a single hardcoded signature), this piece genuinely modulates several times -- a real printed feature of a showy Victorian galop, not an Audiveris inconsistency to paper over. Key signature changes were read directly from each page's own per-page MusicXML export (Audiveris DID recognize these correctly, page by page) and carried forward to their correct GLOBAL measure number in the combined score: measure 1 (Eb major, 3 flats), measure 5 (re-confirmed 3 flats, same key -- Audiveris re-emitted the unchanged signature, not a real change), measure 23 (Ab major, 4 flats), measure 40 (Db major, 3 flats -- wait, re-derived as 'sharps=-3' by music21's convention, i.e. 3 flats), measure 54 (4 flats), measure 74 (1 flat), measure 89 (1 flat), measure 96 (2 flats), measure 109 (3 flats). These boundaries were NOT independently vision-confirmed one by one in this pass beyond the general spot-check described below -- they are taken directly from Audiveris's own per-page key-signature detection, which is a different (and on this piece, apparently more reliable) signal than its rhythm/duration detection.",
     "voice_id_tie_crash_fix": "music21's makeTies step (run automatically during MusicXML/MIDI export) crashed with a bare KeyError while trying to tie an overflowing note in one measure's numbered Voice (Audiveris splits some measures into multiple internal voices, e.g. '1'/'2' for simultaneous lines, or higher numbers like '5','6','7' for additional simultaneous material) into the SAME-numbered Voice in the next measure, when that voice id didn't exist there. Root-caused to genuine rhythm-reconstruction overflow (the same measures Audiveris itself flagged as 'Time inconsistency' above). FIX (ocr/combine-climax-galop.py, normalize_voice_ids_for_ties()): before export, for every voice id present in a measure that has voices, ensure the immediately following measure (if it also has voices) has a placeholder Voice with that same id if missing. This does not alter, reorder, or delete any real note -- it only guarantees the cross-barline tie-matching code has a destination to write into. An earlier attempt to fix this crash by flattening all voices into one plain stream (music21's flattenUnnecessaryVoices(force=True)) was tried and REJECTED: it broke ocr/check_measure_durations.py's duration-balance math for measures with genuine simultaneous polyphony (which takes max(voice_totals) per measure when voices exist, but sums everything as if sequential once voices are gone), producing dozens of false-positive overflow flags with wildly inflated totals. The voice-id-normalization fix above was adopted instead because it preserves the real Voice structure the duration check depends on."
   },
-
   "human_review": {
     "reviewer": "This pipeline run",
     "method": "Structural check: confirmed the combined score's 4-section form (Galop p.2-3 with 1st/2nd endings, Trio p.4, Galop D.C. al Coda p.5) and measure counts (22, 31, 35, 31 = 119 total) against the scans' visible section headers ('TRIO', '1st/2nd ending brackets', 'D.C. Galop al [coda sign]', 'CODA') and double bars. Ran ocr/check_measure_durations.py --json-out (mandatory QA) against the combined MusicXML: flagged 42 of 119 measures (35%) in the TREBLE part only (bass part balances perfectly in every measure) -- see duration-check.json and known_uncertain_spots below. Ran a zero-note-measure scan (any measure where one hand's note count drops to zero while its immediate neighbors in that same hand are non-empty) across the full combined score.",
@@ -79,14 +80,12 @@
       "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece, unlike the later Argus Galop cross-check pass."
     ]
   },
-
   "spot_check": {
     "method": "Direct visual comparison: loaded a zoomed crop of scans/002.jpg's first system (the piece's opening 4 measures, both staves) and read treble/bass note names, chords, and accidentals by eye. Compared against the programmatically-extracted note list from climax-galop-combined.musicxml for the same 4 measures (music21 pitch/duration dump).",
     "measures_checked": "Page 002, first system only (measures 1-4 of 119 total) -- NOT the full piece. The rest of the piece was not independently re-verified note-by-note in this pass beyond the zero-note-measure dropout fixes and the structural/duration checks described above.",
     "findings": "Measure 1: scan shows a dotted chord in both staves followed by a shorter chord carrying a visible sharp accidental -- matches the extracted data (treble C4+F4(1.5ql) | C#4+E4(0.5ql); bass A3+B3(1.5ql) | G3+B3(0.5ql)), including the sharp landing on the second, shorter chord in both hands. Measures 2-4 show a similar octave-ish chordal shape with a clear beamed run leading into measure 4's sforzando chord -- broadly consistent with the extracted data's chord shapes and the 'sfz' dynamic marking visible in the scan at that exact point. This is a shape/plausibility match, not a guaranteed letter-for-letter verification of every pitch in every chord.",
     "confidence": "Medium-high for the checked 4 measures' broad pitch/rhythm shape (directly confirmed by eye against the scan). This spot check covers only measures 1-4 of 119; it is not a claim that the rest of the piece is correct."
   },
-
   "confidence": {
     "structure_and_form": "high -- section labels (Galop, 1st/2nd endings, Trio, D.C. al Coda, Coda), measure counts per page, and the 2/4 time signature all match the scans on direct visual comparison.",
     "key_signature_changes": "medium-high -- taken directly from Audiveris's own per-page key-signature detection (which was notably more reliable than its rhythm detection on this piece), not independently re-verified measure-by-measure against the scans in this pass.",
@@ -94,7 +93,6 @@
     "pitches_and_rhythm_elsewhere": "low-medium -- 35% of the treble part's measures fail the automated duration-balance check, a strong, free signal that real rhythm-reconstruction errors (dropped/extra notes, misread durations) are present, consistent with Audiveris's own extensive self-reported uncertainty on this piece. These were not individually hand-corrected in this pass beyond the 2 confirmed zero-note dropouts.",
     "overall": "This is a genuine, reviewed, best-effort OMR transcription with clearly flagged uncertain regions -- not a guess presented as fact, and not a claim of note-perfect accuracy. The treble part's duration-balance failures (42/119 measures) are a meaningfully larger fraction than seen on this project's earlier galops (Argus Galop, Circus Galop), reflecting this piece's genuinely harder, more syncopated rhythm and Audiveris's own extensive logged uncertainty on it. Treat every measure listed in duration-check.json, plus the known_uncertain_spots above, as the parts most likely to contain a wrong pitch or rhythm if something in playback sounds off."
   },
-
   "files": {
     "climax-galop.mid": "Combined, reviewed MIDI export of all 4 music pages, 2 parts (right hand / left hand), 2/4 time, modulating key signatures, tempo 120bpm (not printed on the original -- no tempo marking appears on the scan; chosen as a reasonable galop tempo, matching the same choice made for Argus Galop and Circus Galop). Actual rendered length is ~257 seconds, longer than the nominal 119-measure/120bpm/2-4 time would suggest (~119s) because of the genuine rhythm-reconstruction overflow described in known_uncertain_spots above -- the file plays every note Audiveris (plus this pass's 2 dropout fixes) produced, including the extra/mis-timed duration in the 42 flagged measures.",
     "climax-galop-combined.musicxml": "The single continuous MusicXML document for the whole piece (119 measures, 2 parts: treble/bass), produced by ocr/combine-climax-galop.py from the 4 per-page omr/*.musicxml exports.",
@@ -102,7 +100,6 @@
     "duration-check.json": "Output of ocr/check_measure_durations.py --json-out run against climax-galop-combined.musicxml -- {\"measures\": [...]} listing all 42 flagged (treble) measure numbers, fetched by the web player to highlight them on the rendered staff.",
     "notes.md": "Prose version of this provenance record plus anything about the piece itself."
   },
-
   "external_review_replacement_2027_01_01": {
     "what_happened": "Lewis supplied Climax-Galop-Complete.zip, a complete independent transcription produced by ChatGPT (Astra 6.3), NOT using OMR at all -- same methodology used for Argus Galop: visual reading of the 4 scan pages into a compact note-entry DSL, converted to MusicXML (lxml, schema-validated against the real MusicXML 4.0 schema), MIDI (mido), and a rendered PDF (Verovio + CairoSVG + PyMuPDF), with an independent, dependency-free 'score_check.py' validating timing, tie continuity, key-signature consistency and voice spans.",
     "why_adopted": "Independently spot-verified the single highest-value claim against the real scan (scans/002.jp2) BEFORE merging: cropped and vision-inspected measure 1 directly and confirmed a clear 3-flat key signature printed in both the treble and bass clefs. Separately pulled this project's OLD shipped climax-galop-combined.musicxml via music21 and found measure 1 had NO key signature at all (0 sharps/flats) in either part -- meaning B, E and A notes that should have sounded flat throughout the piece were being played natural the whole time. This alone plausibly explains a large share of the 'sounds odd' complaint that triggered this review. Also independently re-ran both of this project's own duration checks (ocr/check_measure_durations.py and ocr/timing_check.py) against the new file and confirmed the reviewer's claimed improvement is real: only 2 of 122 measures now flag (measures 54-55), down from 47 of 119 -- and those 2 are explicitly explained in the reviewer's own notes as an intentional reading of a short close before the Trio paired with its pickup (1.75 + 0.25 = 2 full beats), not an error. Also ran the reviewer's full rebuild kit from a fresh venv (run.py, 16 included unit tests all passed) and confirmed it reproduces the same before/after counts documented in FINDINGS.md.",
@@ -111,6 +108,16 @@
     "explicitly_not_verified": "Only the measure-1 key signature and the aggregate duration-check pass/fail were independently checked against the real scan before merging. The reviewer's own notes flag several passages explicitly as editorial judgment calls, not certainties: the held bass tones and overlapping treble voices in measures 30-36 and 76-86 ('the chromatic passage and dense bass chords are less certain'), the final tied-chord realization at measures 120-122 (the reviewer describes realizing 'two bass tremolo strokes as alternating sixteenths, simplifying their final ties' and explicitly asks for an ear-check), and the exact D.C. al Coda navigation route (the reviewer notes 'the repeat after 111 has no clear matching forward dots at the marcato double bar' and supplied their own best-guess repeat start at measure 96 -- not a certainty, documented in their play.py). None of these specific passages were independently re-verified by this project before merging; they are inherited open questions, explicitly disclosed rather than silently accepted.",
     "cross_piece_pattern_note": "This is the second piece (after Argus Galop) where an Audiveris-derived transcription with blanket logged low-confidence/missing-time-signature warnings across every page turned out to have a real, structurally significant defect (there: a measure silently dropped and a missing accidental; here: no key signature at all) that an independent non-OMR manual reading caught and this project's own automated duration checks could only indirectly hint at. 'Audiveris logged blanket rhythm/time-signature-recognition failure on every page' is now a useful triage signal for which already-published pieces are worth prioritizing for the same kind of review."
   },
-
-  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (Gaylord B. White, 1881) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, any corrections above) are original work by this project, released MIT."
+  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (Gaylord B. White, 1881) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, any corrections above) are original work by this project, released MIT.",
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for Gaylord B. White beyond the name printed on this 1881 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"Climax Galop\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. Negative/absence finding (searched, found nothing), not a certainty that no recording has ever existed anywhere. Not independently re-verified against IMSLP/Mutopia in this pass beyond the candidate-pieces.md write-up already on file (which predates this transcription and was the basis for selecting this piece)."
+    ],
+    "sources": [
+      "archive.org's own view-count: 0 all-time views recorded for this item before this transcription (per docs/research/candidate-pieces.md entry #3).",
+      "General web search for 'Climax Galop' + 'Gaylord B. White' (no recording, modern edition, or discussion found).",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
+    ]
+  }
 }

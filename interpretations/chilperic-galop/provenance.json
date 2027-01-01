@@ -5,26 +5,28 @@
   "publication_year": 1881,
   "instrumentation": "piano solo",
   "form": "Introduction - Galop - Trio (\"Con amore\") - Galop (reprise) - Fine",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023839953-chilperic-galop",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023839953-chilperic-galop",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
-    "pages_used": ["002.jpg", "003.jpg", "004.jpg", "005.jpg"],
+    "pages_used": [
+      "002.jpg",
+      "003.jpg",
+      "004.jpg",
+      "005.jpg"
+    ],
     "pages_excluded": [
       "001.jpg -- a reused 'Chilperic' opera-bouffe advertisement cover (lists the whole White, Smith & Co. sheet-music set: waltz/quadrille/galop), not this piece's own title page. The real title + music ('CHILPERIC GALOP. By Chas. D. Blake') begins cleanly on 002.jpg.",
       "006.jpg -- another publisher's advertisement page ('La Mascotte' / 'Olivette' opera editions), not music for this piece."
     ],
     "page_scans": "NOT stored in this repo (gitignored, 1.5-2.5MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023839953-chilperic-galop/003.jpg . A local working copy was kept outside git at interpretations/chilperic-galop/scans/ while transcribing."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1881,
     "confirmation": "Printed directly on page 002.jpg: 'Copyright 1881 by White, Smith & Co.' Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).'",
     "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1881 publication, decades before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data for this item: 0 all-time views before this transcription.",
@@ -34,7 +36,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific 1881 piano arrangement. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -44,7 +45,6 @@
     "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
     "page_002_note": "Page 002 (Introduction + 'Tempo di Galop', 5 systems) resisted Audiveris's own GRID staff-line-cluster detection at its native scan resolution and at several single-system crop/upscale strategies tried (many combinations returned only 1 of the page's 2 staves per system, or 'No system found' entirely for 2 of the 5 systems specifically -- reproducible across a wide sweep of resize percentages and crop boundaries, not a one-off fluke). The combination that successfully detected all 5 systems with both staves was a WHOLE-PAGE resize to 68% of native resolution (omr/002.mxl is this 68%-scale export, not a plain copy of the original scan -- regenerate by resizing 002.jpg to 68% and re-running Audiveris if re-deriving from scratch). No other page of this piece needed anything beyond a plain resize-to-fit-Audiveris's-20-megapixel-limit."
   },
-
   "human_review": {
     "reviewer": "this pipeline run",
     "method": "Combined the 4 per-page MusicXML exports with music21 (ocr/combine-musicxml-chilperic-galop.py), comparing section labels ('INTRODUCTION', 'Tempo di Galop', 'Con amore', 'Fine') and measure counts against the scanned pages. Classified each measure's treble/bass role by comparing that specific measure's OWN mean pitch against its neighbor, not by Audiveris's self-reported part id or clef label (per established pipeline lesson) -- this was necessary because on page 004 Audiveris's two real-content staff exports were effectively pitch-swapped relative to their own labels. Ran both mandated automated checks (ocr/check_measure_durations.py and the independent stdlib-only ocr/timing_check.py) and reconciled their output: after two rounds of fixes (see corrections_made below) the two checkers agree almost exactly on which measures are flagged (10 treble + 6 bass), which is itself a good cross-check signal. Ran the zero-note-measure dropout scan and vision-spot-checked every flagged dropout against the real scan image (see known_uncertain_spots below) rather than trusting the flag alone.",
@@ -64,6 +64,20 @@
       "A repeat barline IS visible on the real scan at the start of page 004's 'Con amore' Trio, but its matching repeat-end was not reliably captured by OMR anywhere in the exported MusicXML. chilperic-galop.mid therefore plays through once, start to finish, WITHOUT expanding this repeat. Flagging this explicitly rather than guessing where the repeat-end belongs and fabricating an expansion.",
       "No independent cross-check against a second OMR tool (e.g. homr) or a from-scratch human transcription was performed for this piece.",
       "Not every one of the 69 measures was individually hand-verified note-by-note against the scan -- verification effort concentrated on the measures flagged by the automated checks (duration balance, timing, zero-note) plus a structural pass over every page's section labels and measure counts."
+    ]
+  },
+  "story": {
+    "paragraphs": [
+      "Charles Dupee Blake (1847-1903) was an extraordinarily prolific, if now largely forgotten, Boston composer of what a modern publisher's note calls '19th century salon trifles' -- he may have written as many as 3,000-5,000 works across his career, the vast majority light piano pieces, plus songs and at least one light opera ('The Light-Keeper's Daughter,' 1882, libretto by Geo. M. Vickers). Born in Walpole, Massachusetts, he began music study at seven and produced his first composition at ten; his teachers included John Knowles Paine and James Cutler Dunn Parker, both serious academic composers of the day. Blake worked under an exclusive publishing contract with the major Boston house White, Smith & Co. until 1888, after which he self-published, often using one of ten or more pseudonyms. Despite his sheer output, a Wikipedia contributor researching him in the early 2000s noted 'the dearth of information on him as a person seems odd' given his music's popularity -- his best-remembered pieces today are probably 'Clayton's Grand March' (a 19th-century favorite) and the disputed-authorship lullaby 'Rock-a-Bye Baby.'",
+      "'Chilperic Galop' (1881) -- its title likely drawn from the popular 1868 Herve opera-bouffe 'Chilperic,' a common period practice of naming light dance pieces after currently fashionable stage works -- is one piece among Blake's enormous commercial output, written squarely within his White, Smith & Co. contract years. No recording, performance, or modern discussion of this specific galop was found; it's a clean case of 'genuinely prolific, moderately documented composer, but this particular piece among thousands has left no further trace.'"
+    ],
+    "sources": [
+      "Sheet Music Plus program notes for 'Impeachment Polka' (Jari A. Villanueva arrangement) -- Blake biography, White-Smith contract, self-publishing after 1888, output estimate (up to 5,000 works), pseudonym use, best-known pieces",
+      "Library of Congress Name Authority File (id.loc.gov/authorities/names/nr94024537.html) -- confirmed birth/death dates (Sept. 13, 1847 - Nov. 23, 1903) via contemporary NY Times obituary citation",
+      "classicalmidi.co.uk biographical note on Charles Dupree Blake -- corroborating career summary and output estimate",
+      "IMSLP: Category:Blake, Charles Dupee -- catalogs his works and teachers (J.K. Paine, J.C.D. Parker, likely Thomas Philando Ryder)",
+      "Wikipedia contributor research page ('User:Haruo/Charles D. Blake') quoting an 1884 biographical sketch and noting the scarcity of personal (as opposed to bibliographic) information about him",
+      "This piece's own provenance.json for the absence-of-reception finding on this specific 1881 galop"
     ]
   }
 }

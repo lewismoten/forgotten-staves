@@ -64,5 +64,16 @@
     "pitch_accuracy": "medium -- not independently hand-verified note-by-note beyond one spot-check; Audiveris's own clef self-report was found to be actively wrong on page 2 and corrected by register, which is a good sign the underlying pitch data itself (not just clef display) was sanity-checked, but this is not a full verification.",
     "rhythm_accuracy": "medium-low -- 58% of measures (both parts) are flagged by the duration-balance check; the errors are bounded and plausibly explained by dense ornamentation rather than dropped/duplicated measures, but this was not confirmed measure-by-measure.",
     "overall": "reviewed, known issues -- a real, honestly-documented first transcription with a higher-than-typical duration-flag rate for this project; good for a first listen, not a note-perfect edition."
+  },
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for Francis H. Brown beyond the name printed on this 1853 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"The Young Pupil's Second Galop\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Absence/negative finding, not a certainty."
+    ],
+    "sources": [
+      "archive.org view-count API: 3 all-time views recorded when candidate-pieces.md was written (2027-01-01).",
+      "General web search for 'The Young Pupil's Second Galop' Francis H. Brown: no recordings, re-engravings, or discussion found -- only the LOC catalog record, which also lists the unrecorded sibling pieces in the same series.",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
+    ]
   }
 }

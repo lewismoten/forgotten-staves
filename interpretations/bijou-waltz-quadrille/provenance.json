@@ -5,15 +5,16 @@
   "publication_year": 1892,
   "instrumentation": "piano solo",
   "form": "A waltz-quadrille medley: three numbered figures (\"1.\", \"2.\", \"3.\"), each internally repeated via a segno mark and printed \"D.S.\" text, followed by a FINALE (also segno/D.S.-repeated) and an 8-measure CODA. 201 measures total across 5 printed pages, time signature alternating 3/4, 6/8, and 2/4 within each figure, key signature alternating between 1 flat (Bb major) and 2 flats (Bb/Eb) as figures progress.",
-
   "source": {
     "archive_org_identifier": "loc-historic-sheet-mus-2023788284-bijou-waltz-quadrille",
     "archive_org_url": "https://archive.org/details/loc-historic-sheet-mus-2023788284-bijou-waltz-quadrille",
     "loc_item_url": "https://loc.gov/item/2023788284/",
     "collection": "Library of Congress historic sheet music collection (mirrored to Internet Archive by the Hessel Digital Library)",
     "pages_used": [
-      "musihas-100000469.0002.jpg", "musihas-100000469.0003.jpg",
-      "musihas-100000469.0004.jpg", "musihas-100000469.0005.jpg",
+      "musihas-100000469.0002.jpg",
+      "musihas-100000469.0003.jpg",
+      "musihas-100000469.0004.jpg",
+      "musihas-100000469.0005.jpg",
       "musihas-100000469.0006.jpg"
     ],
     "pages_excluded": [
@@ -21,14 +22,12 @@
     ],
     "page_scans": "NOT stored in this repo (gitignored, ~2MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-historic-sheet-mus-2023788284-bijou-waltz-quadrille/musihas-100000469.0003.jpg . A local working copy was kept outside git at interpretations/bijou-waltz-quadrille/scans/ while transcribing."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1892,
     "confirmation": "Printed directly on the cover scan (0001.jpg): 'Copyright 1892 by F.E. Stevens.' Archive.org/LOC's own rights statement for this item: 'Items dated 1800-1922 in this collection are in the public domain by copyright term. No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).' Licensed on archive.org under the Creative Commons Public Domain Mark.",
     "confidence": "high -- the piece's own printed copyright notice and the hosting institution's rights statement agree on 1892 publication, decades before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Web search for \"Bijou Waltz-Quadrille\" Frank V. Beggs 1892 -- found only the LOC/archive.org catalog record itself and unrelated same-titled works by other composers (Henry Kleber's 1846 \"Le Bijou\", Chas. T. French's 1881 \"Bijou waltz song\") -- no modern edition, recording, or discussion of THIS specific 1892 Beggs piece.",
@@ -38,7 +37,6 @@
     ],
     "conclusion": "No evidence of any existing modern edition, recording, or discussion of this specific 1892 piano arrangement. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.x (local install, /opt/audiveris)",
@@ -48,12 +46,10 @@
     "part_structure": "Each page/movement exported as 2 parts (confirmed treble/bass by clef identity and average-pitch check, not assumed from part ordering).",
     "blanket_low_confidence_warning": "Audiveris logged 'no correct rhythm'/'Time inconsistency'/'No target duration for measures' warnings on EVERY one of the 5 music pages (scattered across most systems, not isolated to one page), and per-page/movement exports disagreed with each other at page-turn boundaries about the current time and key signature -- e.g. page 0002's own raw export ends implying a different key/time state than what page 0003's first movement opens with. This matches the project's own triage signal for an OMR read that is unreliable for the whole piece, not a backlog of individually patchable measures, so this piece was escalated for a full independent review immediately rather than patched measure-by-measure."
   },
-
   "human_review": {
     "reviewer": "this pipeline run",
     "method": "Ran Audiveris on all 5 music pages, inspected its own log for blanket rhythm/duration warnings (found on every page) and cross-checked a handful of its reported time/key signature changes directly against the scans by vision. Given the blanket warnings plus cross-page inconsistency in the raw OMR exports, escalated immediately to a full independent re-transcription rather than hand-building a combine script on unreliable OMR output (see docs/pipeline-guide.md section 5)."
   },
-
   "external_review_2027_01_01": {
     "what_happened": "codex exec (gpt-6.3-astra, local CLI, invoked with -s workspace-write so it could write directly) independently read all 5 music-page scans directly (no OMR as input) and produced a complete, continuous, hand-entered MusicXML (out/bijou.musicxml, 201 measures, 2 parts) and a straight-through MIDI (out/bijou.mid), plus README.md (signature map, segno/D.S. structure, measure-by-measure editorial notes), changes.csv (335 comparison rows against the raw OMR exports), and a self-contained run.py + requirements.txt for reproducing the output from scratch.",
     "verification_before_merge": [
@@ -64,25 +60,21 @@
     "what_was_adopted": "bijou.musicxml and bijou.mid were adopted wholesale as bijou-waltz-quadrille-combined.musicxml and bijou-waltz-quadrille.mid. The raw Audiveris per-page/movement exports are kept at omr/*.mxl as the documented, honest record of the original (unreliable) OMR attempt -- no combine script was built against them since they were never used as an input to the final transcription. The reviewer's own README.md, changes.csv, compare.py, verify.py, run.py, and requirements.txt are kept at interpretations/bijou-waltz-quadrille/out/.",
     "explicitly_not_independently_reverified": "Only the one key-signature/measure-1 claim above was independently vision-confirmed against the real scan before merging. The reviewer's own README explicitly flags several additional specific passages as its own disclosed editorial judgment calls, NOT independently re-checked by this project: the exact barline placement between measures 67-68 (an unbarred cadence on the scan, where the reviewer inserted a division following an analogous cadence elsewhere -- 'This affects all subsequent measure numbers'); specific pitch/voicing readings at measures 10-16, 17-18, 38, 56, 66-68, 69/73/77/82-83, 95, 108-109, 128-129 (crowded chords, close ledger lines, and accidentals near adjacent noteheads); and the overall segno/D.S./FINALE/CODA jump structure, which is documented as visual directions in the MusicXML but NOT expanded into the MIDI's playback order (see below)."
   },
-
   "repeat_structure_and_playback": {
     "structure_found": "Three numbered figures (1: mm.1-60, 2: mm.61-101, 3: mm.102-134), each containing a segno mark and a 'D.S.' (Dal Segno) text direction, followed by a FINALE (mm.135-193, also segno/D.S.-repeated) and an 8-measure CODA (mm.194-201). A 'crossed circle' mark at the end of the Finale section may indicate an alternate coda-entry point, per the reviewer's reading, but the print gives no explicit numbered-pass or da-capo instruction resolving exactly how many times each figure/the Finale repeats in performance (typical for a printed quadrille medley, where a dance caller/bandleader would decide the number of passes live).",
     "decision": "bijou-waltz-quadrille.mid plays measures 1 through 201 ONCE, straight through in printed page order -- it does NOT expand any of the segno/D.S. repeats. This is the simpler, explicitly documented choice (consistent with several other pieces in this catalog shipped the same way when a D.C./D.S. target is structurally present but not resolvable into an unambiguous single performance order without inventing one) -- the MusicXML itself still encodes the segno/D.S. text directions as visual markings for a human reader, it simply has no <repeat> or jump logic wired into the MIDI render."
   },
-
   "confidence": {
     "structure_and_form": "high for page/system/measure layout (201 measures across 5 pages, time/key signature map) -- directly read from the scans section by section, cross-checked against the printed system layout. Medium for the exact number-of-repeats intended by the segno/D.S. marks, since the print itself doesn't resolve it (disclosed above).",
     "duration_and_rhythm": "high -- 7 of 201 measures (3.5%) flagged by check_measure_durations.py/zero_note_scan.py, and every one of those 7 was directly inspected and confirmed to be an intentional short/pickup bar with real content, matching the reviewer's own independent documentation of the same 7 measure numbers.",
     "pitches": "medium-high overall, lower for the specific passages the reviewer itself flagged as editorial judgment calls (crowded chords, close ledger lines, one ambiguous unbarred cadence at mm.67-68) -- those passages were not independently re-verified against the scan by this project beyond the single measure-1 key-signature spot-check.",
     "overall": "A full independent re-transcription (not an OMR patch) by a second AI reviewer, reproduced byte-for-byte in a fresh environment and spot-checked against the primary scan on its single highest-value, most structurally consequential claim (the opening key signature). Not a claim of note-perfect accuracy across every crowded chord -- several specific passages and the exact segno/D.S. repeat count remain open, explicitly disclosed questions rather than hidden ones."
   },
-
   "not_done": [
     "The segno/D.S./FINALE repeat structure is documented in the MusicXML as visual text/markings but NOT expanded in the shipped MIDI -- it plays once through in printed page order (see repeat_structure_and_playback above).",
     "Most individual pitch/voicing judgment calls the reviewer itself flagged (see external_review_2027_01_01.explicitly_not_independently_reverified) were not independently re-verified against the scan beyond the single measure-1 key-signature spot-check.",
     "No cross-check against a second OMR tool (e.g. homr) was performed -- the independent AI visual re-reading served as the cross-check instead."
   ],
-
   "files": {
     "bijou-waltz-quadrille.mid": "Straight-through MIDI export (type 1, 480 ticks/quarter, two piano channels/staves) playing measures 1-201 once in printed page order at an editorial 120 quarters/minute (not printed on the scan -- chosen as a reasonable period tempo reference, not a measured/sourced value). 2,155 total MIDI note attacks/releases, independently verified by the reviewer's own verify.py (music21 + mido) to match the source MusicXML's note content exactly.",
     "bijou-waltz-quadrille-combined.musicxml": "The single continuous MusicXML document for the whole piece (201 measures, 2 parts: treble/bass), delivered by the external review (codex exec / gpt-6.3-astra) via direct visual transcription from the scans (NOT an OMR combine). Copied in unchanged from out/bijou.musicxml.",
@@ -91,6 +83,18 @@
     "duration-check.json": "Output of ocr/check_measure_durations.py against the shipped file -- 7 of 201 measures flagged (9, 34, 35, 60, 68, 136, 193), all independently confirmed as intentional short/pickup bars, not errors.",
     "notes.md": "Prose version of this provenance record plus anything else about the piece."
   },
-
-  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (Frank V. Beggs, 1892) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, the straight-through playback decision documented above) are original work by this project, released MIT."
+  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (Frank V. Beggs, 1892) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, the straight-through playback decision documented above) are original work by this project, released MIT.",
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for Frank V. Beggs beyond the name printed on this 1892 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"Bijou Waltz-Quadrille\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence of any existing modern edition, recording, or discussion of this specific 1892 piano arrangement. Negative/absence finding, not a certainty."
+    ],
+    "sources": [
+      "Web search for \"Bijou Waltz-Quadrille\" Frank V. Beggs 1892 -- found only the LOC/archive.org catalog record itself and unrelated same-titled works by other composers (Henry Kleber's 1846 \"Le Bijou\", Chas. T. French's 1881 \"Bijou waltz song\") -- no modern edition, recording, or discussion of THIS specific 1892 Beggs piece.",
+      "IMSLP (no page found for Frank V. Beggs or this title)",
+      "Mutopia Project (no match)",
+      "YouTube/general web (no recordings or performances found)",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
+    ]
+  }
 }

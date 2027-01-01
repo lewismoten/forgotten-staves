@@ -5,24 +5,29 @@
   "publication_year": 1874,
   "instrumentation": "PIANO, FOUR HANDS (duet) -- NOT a piano solo. This is a documented exception in this catalog: the underlying galop was presumably composable for solo piano, but this specific scanned print is H. Maylath's duet arrangement (\"Primo\"/\"Secondo\"), bundled in a 5-piece compilation titled \"Popular Compositions Arranged for Four Hands by Henry Maylath.\" Promoted and transcribed anyway (per docs/research/candidate-pieces.md row #4, which flags this exact trap) because it is a genuinely complete, obscure, public-domain piece and a useful test of the pipeline against a non-solo layout.",
   "form": "Introduzione (Presto, 2/4) - Galop with a repeated 16-measure strain (1st/2nd endings, m.21-37) - a second strain with its own repeat (1st/2nd endings, m.58-74) - a third strain with its own repeat (1st/2nd endings, m.79-95) marked 'Da Capo e poi al Coda' - Coda (m.96-106).",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023821007-clicquot-galop",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023821007-clicquot-galop",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
-    "pages_used": ["001.jpg (cover/index, no music)", "002.jpg (Secondo p.2)", "003.jpg (Primo p.3)", "004.jpg (Secondo p.4)", "005.jpg (Primo p.5)", "006.jpg (Secondo p.6, Coda)", "007.jpg (Primo p.7, Coda)"],
+    "pages_used": [
+      "001.jpg (cover/index, no music)",
+      "002.jpg (Secondo p.2)",
+      "003.jpg (Primo p.3)",
+      "004.jpg (Secondo p.4)",
+      "005.jpg (Primo p.5)",
+      "006.jpg (Secondo p.6, Coda)",
+      "007.jpg (Primo p.7, Coda)"
+    ],
     "pages_excluded": "008.jpg is an unrelated ad page (Gordon's edition of Richardson's Modern School for the Piano-Forte) bound into the same pamphlet -- not part of this piece, excluded.",
     "page_layout_note": "Confirmed by direct visual inspection of every scanned page (not assumed from the cover index): this four-hands print is NOT laid out as simultaneous Primo+Secondo systems on one page. Instead the Secondo (bass-register) part is printed complete-per-opening on the EVEN page (002, 004, 006) and the Primo (treble-register, 8va-marked) part on the facing ODD page (003, 005, 007) -- a standard 'open book, performers face each other' four-hands layout where each opening's two facing pages sound simultaneously, not sequentially. Verified the measure counts match 1:1 between each Secondo/Primo page pair before combining (002<->003: 38 measures each pre-combine-renumbering; 004<->005: 37 each; 006<->007: split the same way into the same two movements by Audiveris).",
     "page_scans": "NOT stored in this repo (gitignored, per project convention). Link to https://archive.org/download/loc-american-sheet-mus-2023821007-clicquot-galop/<filename>, e.g. .../003.jpg."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1874,
     "confirmation": "Printed directly on scans/002.jpg and scans/003.jpg: 'Entered according to Act of Congress in the year 1874 by S.T. Gordon & Son, in the Office of the Librarian of Congress at Washington.' Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930).'",
     "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1874 publication, 55 years before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data for this item: 3 all-time views.",
@@ -31,7 +36,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance. Absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -40,7 +44,6 @@
     "output_format": "MusicXML (.mxl) per page; omr/006.jpg and omr/007.jpg were each split by Audiveris into two 'movements' (it detected an internal page break after the repeat/D.C. marking near the Coda).",
     "result": "Blanket 'No target duration for measures' rhythm-confidence warnings on EVERY system of pages 004, 005, 006, and 007 (not isolated measures), plus several explicit 'Time inconsistency' conflicts on pages 003, 004, and 007, plus Audiveris exporting pages 002/003 as 3 separate dummy/real part fragments per system instead of one consistent 2-staff part. Per docs/pipeline-guide.md section 5's triage rule (blanket-OMR-failure across most systems is a signal to re-transcribe, not patch measure-by-measure), this piece was escalated to an independent manual re-transcription rather than hand-corrected from the Audiveris export. Raw per-page exports are kept at omr/*.mxl for reference only -- not trusted for rhythm/measure boundaries."
   },
-
   "external_review_replacement_2027_01_01": {
     "reviewer": "Astra (local codex exec CLI, model gpt-6.3-astra), invoked with -s workspace-write so it wrote real files directly into this workspace (no external chatgpt.com links were returned or followed).",
     "method": "Full from-scratch manual transcription reading scans/002.jpg-007.jpg directly (Audiveris's omr/*.mxl was offered only as optional reference, explicitly not used as a base). Delivered a self-contained kit: external-review/notes.txt (a compact per-measure, per-part pitch/rhythm transcript covering all 4 simultaneous staves -- Secondo RH, Secondo LH, Primo RH, Primo LH), external-review/run.py (stdlib-only generator that builds clicquot-galop-combined.musicxml and clicquot-galop.mid from notes.txt), and external-review/requirements.txt (stdlib only, Python 3.9+).",
@@ -49,7 +52,6 @@
     "spot_check": "The single highest-value claim checked directly against the real scan: ocr/zero_note_scan.py flagged Secondo LH measure 97 (in the Coda) as having zero notes while its neighbors are non-empty -- the classic OMR-dropout signature this project watches for. Opened scans/006.jpg directly (vision) and confirmed the printed Coda's second measure genuinely carries an explicit half-rest in the Secondo (bass) staff while the Primo staff above it is active -- matching notes.txt's own 'hr' (half-rest) entry for that exact cell. This is a real printed rest, not a dropped note. The opening-measure duration flag (measure 0, all 4 parts, see diagnostics below) was also independently checked against scans/003.jpg: the Introduzione's very first measure is printed as a 3-note tied triplet figure crossing into measure 1 (visually confirmed the triplet-bracketed group at the start of the first system), matching notes.txt's own tie-across-the-barline encoding for that spot.",
     "not_independently_verified": "Full note-by-note re-verification of all 107 measures x 4 parts against the scans was NOT performed beyond the two spot-checks above and the general structural/measure-count agreement between each Secondo/Primo page pair -- this is a dense, syncopated 1874 four-hands galop and a complete manual re-check of every chord was outside this pass's time budget, same honest limitation documented on every other piece in this catalog."
   },
-
   "diagnostics": {
     "check_measure_durations.py": "1 of 107 measures flagged, identically across all 4 parts: measure 0 (the tied triplet pickup, see spot_check above -- not a dropped note, see duration-check.json).",
     "timing_check.py": "Matches check_measure_durations.py's finding; all other measures report 'full' against the declared 2/4 meter.",
@@ -57,10 +59,23 @@
     "zero_note_scan.py": "Flags Secondo RH/LH measure 0 (expected -- it's the Primo-only pickup, Secondo has a printed rest there) and Secondo LH measure 97 (spot-checked and confirmed a genuine printed half-rest, see spot_check above, not a dropout).",
     "byte_level_midi_check": "Parsed clicquot-galop.mid directly with mido (not trusting any prior claim): type-1 file, 5 tracks (1 meta + Secondo RH + Secondo LH + Primo RH + Primo LH), ticks_per_beat=480. First note-on events: Primo RH tick 0 pitch 84 (C6), Primo LH tick 0 pitch 72 (C5) -- matches the scan's Primo part starting immediately on the triplet pickup; Secondo RH/LH first note-on at tick 480 (start of measure 1) -- matches the Secondo part's printed rest through measure 0."
   },
-
   "not_done": [
     "The piece's internal repeats (m.21-37, m.58-74, m.79-95) and its final 'Da Capo e poi al Coda' direction are documented as MusicXML <words> text directions (see external-review/run.py's WORDS table) but are NOT expanded into the MIDI -- clicquot-galop.mid plays straight through once, in printed order (m.0 through m.106), same documented choice made for every other piece in this catalog with unexpanded D.C./repeat markings. A musically complete performance would replay each repeated strain and the whole Galop-through-second-ending before the Coda, which this transcription does not do.",
     "No independent cross-check against a second OMR tool was performed.",
     "Full note-by-note hand verification of all 107 measures was not performed -- see external_review_replacement_2027_01_01.not_independently_verified above."
-  ]
+  ],
+  "story": {
+    "paragraphs": [
+      "The name on this piece's cover, 'H. Herman (arr. H. Maylath),' points to a genuinely prolific and moderately well-remembered arranger: Heinrich ('Henry') Maylath (1827-1883), an Austrian-born concert pianist who emigrated to New York in 1867 and built a substantial reputation there as a performer, teacher, and composer/arranger for piano. IMSLP catalogs 179 compositions and 55 separate arrangements under his name -- an enormous output even by the standards of this era's commercial salon-piano trade. His arrangement work ranged widely: piano transcriptions of opera excerpts (Bizet's Carmen, Gounod's Faust, Wagner's Die Walkure and Tannhauser), orchestral works (Beethoven's 5th and 7th Symphonies, Mozart's 39th), and popular songs of the day (Silver Threads Among the Gold), published by major houses including Wm. A. Pond & Co. and Oliver Ditson & Co. He died in New York in 1883, the same general period this piece was published.",
+      "No biographical information was found for the credited original composer 'H. Herman' beyond the name on the cover -- this is an honest absence finding, a common enough initial-plus-surname combination that no confident identification could be made. 'Clicquot Galop' (1874, named for the famous Veuve Clicquot champagne house, a common period naming convention for light dance music evoking luxury/celebration) appears to be one of Maylath's enormous volume of commercial piano arrangements rather than one of his own original compositions; no recording, performance, or modern discussion of this specific piece was found."
+    ],
+    "sources": [
+      "pianorarescores.com biographical note on Henry Maylath -- birth/death dates, Austrian origin, 1867 emigration to New York, reputation as player/teacher/composer",
+      "IMSLP: Category:Maylath, Henry -- confirms 179 cataloged compositions and 55 separate arrangements, including major-publisher piano transcriptions of opera and orchestral repertoire",
+      "Online Books Page (onlinebooks.library.upenn.edu) author listing for H. (Heinrich) Maylath -- corroborating publisher list (Wm. A. Pond & Co., Oliver Ditson & Co., and others) and publication-year range",
+      "musopen.org composer page for Henry Maylath -- birth/death dates and birthplace (Vienna, Austria)",
+      "General web search for 'H. Herman' composer 1874 -- no confident biographical match found; absence finding, not a certainty",
+      "This piece's own provenance.json for the absence-of-reception finding on this specific 1874 galop"
+    ]
+  }
 }

@@ -6,23 +6,27 @@
   "dedication": "Miss Clara M. Brinckerhoff of New York",
   "instrumentation": "piano solo",
   "form": "Introduction (mm.1-4) - Galop (mm.5-38, two repeated strains, 1st/2nd endings at mm.33-38) - Trio (mm.39-91, B-flat major, varied return of the Trio melody marked 'brill:'/'marcato', cancelling back to 1 flat at m.88) - Galop reprise, written out in full (mm.92-135). 2/4 throughout. No D.C./D.S./Fine marking found anywhere in the print -- the Galop reprise after the Trio is written out note-for-note rather than indicated by a repeat/jump marking.",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023813620-light-fantastic-galop",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023813620-light-fantastic-galop",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
-    "pages_used": ["002.jpg", "003.jpg", "004.jpg", "005.jpg"],
-    "pages_excluded": ["001.jpg (cover/title page, dedication to Miss Clara M. Brinckerhoff, no music)"],
+    "pages_used": [
+      "002.jpg",
+      "003.jpg",
+      "004.jpg",
+      "005.jpg"
+    ],
+    "pages_excluded": [
+      "001.jpg (cover/title page, dedication to Miss Clara M. Brinckerhoff, no music)"
+    ],
     "page_scans": "NOT stored in this repo (gitignored, ~0.7-2.3MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023813620-light-fantastic-galop/002.jpg . A local working copy was kept outside git at interpretations/light-fantastic-galop/scans/ while transcribing."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1870,
     "confirmation": "Printed at the foot of page 002.jpg: 'Entered according to Act of Congress in the Year 1870 by Wm. A. Pond & Co. in the Office of the Librarian of Congress at Washington.' candidate-pieces.md independently confirms this same notice. Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain.'",
     "confidence": "high -- the piece's own printed copyright notice and the hosting institution's rights statement agree on 1870 publication, 59 years before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data for this item: 0 all-time views before this transcription (per docs/research/candidate-pieces.md row 13).",
@@ -31,7 +35,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. Negative/absence finding, not a certainty. 'Vienna Demorest' is an unusual composer name for the period and candidate-pieces.md flagged it as worth a footnote if anyone researches attribution further -- no independent trace of the composer was found beyond this item."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -41,7 +44,6 @@
     "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
     "result": "UNUSABLE on 2 of the 4 music pages -- these are hard crashes, not just low-confidence warnings. Page 002 (the piece's opening, 'GALOP.' heading) failed at the GRID step with an internal StepException (no specific exception message surfaced to the console) on both the original and the 25%-downscaled image -- Audiveris could not complete transcription and explicitly logged 'Could not export since transcription did not complete successfully'. Page 004 (mid-Trio) failed at the same stage with 'java.lang.IllegalArgumentException: no such edge in graph: Exclusion', also reproduced at both resolutions. Page 003 (Galop repeat endings + start of Trio) DID export successfully but logged 8 'Time inconsistency'/'No target duration for measures' warnings across its systems. Page 005 (final page) also exported, but logged blanket 'No target duration for measures' WARN on EVERY one of its 6 systems (all 38 of its local measures) -- Audiveris's rhythm reconstruction had zero confidence anywhere on this page."
   },
-
   "escalation": {
     "trigger": "2 of 4 music pages (50%) produced NO usable OMR export at all (internal Audiveris crashes, reproduced at two different image resolutions), and the 2 pages that did export both logged blanket low-confidence rhythm warnings (8 warnings across page 003's 5 systems; blanket 'No target duration' warnings on literally every system of page 005). This is a stronger failure than this project's usual 'roughly a quarter of measures flagged' escalation threshold -- half the piece produced no machine-readable output whatsoever -- so the decision was made to escalate the WHOLE piece immediately rather than attempt to patch a partial Audiveris combine, per the documented 'blanket OMR failure -> re-transcribe, don't patch' triage rule.",
     "method": "Full independent manual re-transcription via the local codex exec CLI (model gpt-6.3-astra, 'Astra'), invoked with `codex exec --skip-git-repo-check -s workspace-write -` (workspace-write so it could write real local files rather than returning an unreachable chatgpt.com link). Astra was given all 4 real page scan images (002.jpg-005.jpg) directly and asked to read them visually with no OMR at all, count real printed barlines per system, identify key/time signatures and section labels, and deliver a rebuildable kit (run.py + requirements.txt + README.md + changes.csv) producing a combined MusicXML plus two MIDI files (straight-through and repeats-expanded).",
@@ -58,7 +60,6 @@
       "Astra's own README discloses a long list of additional lower-confidence readings (damaged/streaked ink at measures 56 and 58, several accidental-spelling judgment calls at measures 59-62/125/129, a meter correction at measure 63, register/octave judgment calls at measures 69-71/113/118-124/130-133, grace-note readings at measures 92/94/100/102, and a clef/voicing judgment call at measures 98-99) -- carried forward honestly below rather than independently re-confirmed."
     ]
   },
-
   "human_review": {
     "reviewer": "this pipeline run, relying on one local independent AI review pass (Astra/codex exec) for the actual note-by-note transcription, per the escalation block above",
     "method": "See 'escalation' above for the full account -- Audiveris's own OMR output was not usable as the basis for this piece (2 of 4 pages crashed entirely, the other 2 logged blanket low-confidence warnings) and was discarded in favor of Astra's from-scratch scan reading, after independent verification of its rebuild-reproducibility, one structurally confirmed high-value claim (Trio key signature), one attempted-but-inconclusive claim (opening key signature), one spot-checked automated-check flag, and this project's own automated QA checks.",
@@ -76,6 +77,20 @@
       "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
       "Full measure-by-measure note-by-note hand verification was not performed beyond the checks described in the escalation block -- see known_uncertain_spots above for the specific list of lower-confidence readings carried forward from the reviewer's own disclosure.",
       "ocr/count.py's geometric bar-counter could not be used as an independent structural cross-check on page 002 of this scan (it returned 0 detected complete staves, a detection failure on this scan rather than a real finding)."
+    ]
+  },
+  "story": {
+    "paragraphs": [
+      "Vienna Demorest was a real, if short-lived, figure in the New York musical press of the early 1870s -- the daughter of the famous fashion/publishing couple behind Demorest's Monthly Magazine and the Madame Demorest pattern empire. Contemporary newspaper coverage (New York Herald, New York Sun, New York Times, and the Connersville, Indiana Times, which picked up the New York story) describes her as a teenage singer and composer making her public debut in Brooklyn and at Chickering's Hall in New York around 1870-71, with one of her songs ('Birdie,' 1870, words by George Cooper) reportedly taken up by the celebrated Swedish soprano Christine Nilsson -- a genuine, if modest, brush with operatic fame for the era. Press notices were mixed but attentive: some called her a 'charming young soprano and composer of rare ability' with 'a bright future,' while more skeptical reviewers in the New York Sun and New York Times found her vocal technique still underdeveloped and pushed back explicitly against the 'injudicious flattery of friends' surrounding her debut -- an unusually candid contemporary record of a young composer's reception, warts and all. A second song, dedicated to the singer Madame Pauline Lucca, was noted in Demorest's Monthly Magazine in 1873.",
+      "'Light Fantastic Galop' (1870) falls right in the window of this brief flurry of attention, when Demorest was publishing through her family's considerable media reach (the magazine regularly promoted her work) as much as through ordinary commercial sheet-music channels. No recording, performance, or modern discussion of this specific galop was found, and no further trace of Demorest's career was found past the early-to-mid 1870s -- whether she continued composing, married, or simply faded from the press is not established here; this is an honest gap in the record, not a claim that nothing more exists to find. She is nonetheless a genuine, named, reasonably well-covered young woman composer from this era -- a rarer and more substantive find than most of this project's other 'name on the sheet music only' cases, and a useful one for the project's own stated goal of surfacing women composers."
+    ],
+    "sources": [
+      "newspaperarchive.com: Connersville Times, Apr 5, 1871 -- profile of Vienna Demorest, daughter of publisher 'Mac' Demorest, praising her as a singer/composer with operatic potential",
+      "historyworm.com: New York Herald, Dec 19, 1870, p.10 -- contemporary notice of her Brooklyn Tabernacle debut and Christine Nilsson's adoption of her song 'Birdie'",
+      "pdmusic.org (dirkncl.github.io mirror): 'Birdie' (1870) sheet music front matter -- confirms the Nilsson dedication, lyricist George Cooper, publisher Wm. A. Pond & Co.",
+      "victorianvoices.net: Demorest's Monthly Magazine, 1873 -- notice of a second Vienna Demorest song dedicated to Madame Lucca",
+      "musicingotham.org event record #199117 -- detailed primary-source compilation of contemporary reviews (New York Herald, Sun, Times, Post) of her Feb. 25, 1871 Chickering's Rooms debut, including the more skeptical notices",
+      "This piece's own provenance.json for the absence-of-reception finding on this specific 1870 galop"
     ]
   }
 }

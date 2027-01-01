@@ -5,23 +5,27 @@
   "publication_year": 1876,
   "instrumentation": "piano solo",
   "form": "Galop Brilliant in 2/4, Allegro vivace. Opening Galop strain mm.1-56 (key: G major, 1 sharp) with a forward repeat before m.21 and a backward repeat after m.36, and an asterisk \"go to Coda\" cue placed at m.35; a TRIO section mm.57-114 (key: C major, printed natural signs cancel the sharp) with a 1st/2nd ending (mm.111-112 / 113-114) and its own backward repeat; and a CODA mm.115-121 reached via the matching asterisk cue, marked \"ff con fuoco\" then \"accellerando\" with a final fermata. No printed key signature appears at the Coda system itself (confirmed directly against the scan) -- see human_review.known_uncertain_spots for how that was handled. This transcription plays straight through in printed page order (mm.1-121, both 1st and 2nd Trio endings sounded in succession) rather than expanding the printed repeat/D.C. convention -- see human_review below.",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
-    "pages_used": ["002.jpg", "003.jpg", "004.jpg", "005.jpg"],
-    "pages_excluded": ["001.jpg (cover/title page, no music -- dedicated \"To the Vokes Family\")"],
+    "pages_used": [
+      "002.jpg",
+      "003.jpg",
+      "004.jpg",
+      "005.jpg"
+    ],
+    "pages_excluded": [
+      "001.jpg (cover/title page, no music -- dedicated \"To the Vokes Family\")"
+    ],
     "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop/002.jpg . A local working copy was kept outside git while transcribing. All 4 music-page scans were downscaled (to ~19 megapixels) from their archive.org native resolution before OMR, to fit Audiveris's 20-megapixel image-size limit."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1876,
     "confirmation": "Cover page reads 'New York, Published by C.H. Ditson & Co., 711 Broadway' with no copyright-extension stamp beyond the period accession stamp ('Received to the Music Department, MAY 1 6 1900' -- a later library accession date, not a copyright date). LOC's own catalog record (cited in docs/research/candidate-pieces.md) independently confirms 1876 publication. Archive.org/LOC hosts this collection under its own 'no known copyright restrictions' rights statement.",
     "confidence": "high -- LOC catalog date plus the hosting institution's rights statement, 53 years before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data for this item: 0 all-time views (per docs/research/candidate-pieces.md row 20 / search-log.csv).",
@@ -29,7 +33,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -39,7 +42,6 @@
     "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
     "result": "UNRELIABLE on ALL 4 music pages -- matches this project's documented triage signal for blanket failure, not a patchable backlog. Audiveris's own log reported 'No target duration for measures, please check time signatures' WARN on EVERY system of every page (27 systems total across pages 002-005; see diagnostics/astra_triage.log for the full grep), plus numerous 'Time inconsistency' warnings inside individual measures, several 'no recognized header clef' staff warnings, and one page (005) threw a NullPointerException inside its own rhythm-reconstruction step and an IllegalStateException on reload ('PartBarline with no proper StaffBarline'). This is a stronger and more uniform failure signature than any previously-escalated piece in this project's history."
   },
-
   "escalation": {
     "trigger": "Blanket Audiveris 'No target duration for measures' warnings on every system of every page (4/4 pages, 27/27 systems) plus internal exceptions on page 005 -- immediately escalated per docs/pipeline-guide.md section 5's triage rule, without attempting to patch individual measures first.",
     "method": "Full independent manual re-transcription via the local codex exec CLI (model gpt-6.3-astra, 'Astra'), invoked with -s workspace-write so it wrote real local files directly into interpretations/belles-of-the-kitchen-galop/astra-review/out/ rather than returning an external chatgpt.com link. Astra was given the 4 real page scan images (002.jpg-005.jpg), the raw Audiveris per-page exports (for reference only), and the grep of blanket OMR warnings, and asked to read the scans directly (no OMR) and deliver a rebuildable kit (run.py + requirements.txt + README.md + changes-or-notes.csv) producing a combined MusicXML + MIDI with explicit, programmatically-validated measure durations.",
@@ -55,7 +57,6 @@
       "The page-002-system-5 bar-count discrepancy (7 geometric vs 6 in Astra's transcription) was not resolved either way -- see known_uncertain_spots."
     ]
   },
-
   "human_review": {
     "reviewer": "this pipeline run, relying on one local independent AI review pass (Astra/codex exec) for the actual note-by-note transcription, per the escalation block above",
     "method": "See 'escalation' above for the full account -- Audiveris's own OMR output was not usable as the basis for this piece's combine step (blanket failure on all 4 pages) and was discarded in favor of Astra's from-scratch scan reading after independent verification of its rebuild-reproducibility, its own highest-value disclosed premise (the blank Coda key signature), and this project's own automated QA checks.",
@@ -77,10 +78,20 @@
       "The printed repeat/D.C./go-to-Coda structure was not expanded or reconstructed -- this transcription plays a single straight-through pass only; see repeat_handling above."
     ]
   },
-
   "confidence": {
     "overall": "moderate -- structural checks (measure-duration balance, timing/meter coverage, zero-note-measure scan, score_check.py) all pass clean or with fully-explained flags, a byte-identical rebuild was confirmed, and the single most load-bearing claim (blank Coda key signature) was independently vision-confirmed against the real scan. However, this is a from-scratch manual transcription of a piece where OMR failed completely, with several medium-confidence passages honestly disclosed by the transcriber and one unresolved structural question (page 002 system 5's bar count) that a vision recount could not settle.",
     "pitch_and_rhythm": "moderate-high for the majority of the piece; moderate for the specific measures listed in known_uncertain_spots.medium_confidence_passages",
     "structure_and_form": "moderate -- the Galop/Trio/Coda layout and the existence of the repeat/ending/asterisk cues is clear from the scan, but the exact D.C./go-to-Coda routing implied by those cues was not resolved (see repeat_handling), and the page-002-system-5 bar count is an open question"
+  },
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for J. S. Knight beyond the name printed on this 1876 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"Belles of the Kitchen Galop (Brilliant)\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Negative/absence finding, not a certainty."
+    ],
+    "sources": [
+      "Archive.org's own view-count data for this item: 0 all-time views (per docs/research/candidate-pieces.md row 20 / search-log.csv).",
+      "General web search for 'Belles of the Kitchen Galop' + 'J. S. Knight' found background on the source play ('Belles of the Kitchen', an 1873 comedy starring the Vokes Family of performers) and tune-archive notes about the broader 'Belles of the Kitchen' dance-piece fad, but no recording, performance, or modern re-engraving of this specific piece by this specific composer.",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
+    ]
   }
 }

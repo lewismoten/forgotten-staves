@@ -5,23 +5,23 @@
   "publication_year": 1852,
   "instrumentation": "piano solo",
   "form": "Polka (Fine) - second section with internal repeat and a 1st/2nd ending - D.C. al fine (repeats the first section in full)",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023805224-gramercy-park-polka",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023805224-gramercy-park-polka",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
-    "pages_used": ["001.jpg", "002.jpg"],
+    "pages_used": [
+      "001.jpg",
+      "002.jpg"
+    ],
     "pages_excluded": [],
     "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023805224-gramercy-park-polka/001.jpg . A local working copy was kept outside git at interpretations/gramercy-park-polka/scans/ while transcribing. Both scans were downscaled (to ~19 megapixels) from their archive.org native resolution before OMR, to fit Audiveris's image-size limit."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1852,
     "confirmation": "Printed directly below the music on page 001.jpg: 'Entered according to Act of Congress A.D. 1852 by Sidney Pearson in the Clerk's Office of the District Court of the Southern District of New York.' A handwritten period deposit stamp is also visible at the bottom of the page: 'Deposited in Clerk's Office So. Dist. N.Y. Dec. 31, 1852.' Archive.org/LOC hosts this collection under its own 'no known copyright restrictions' rights statement.",
     "confidence": "high -- printed copyright notice, handwritten contemporaneous deposit date, and the hosting institution's rights statement all agree, 77 years before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data for this item: 1 all-time view before this transcription.",
@@ -31,7 +31,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -41,7 +40,6 @@
     "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
     "structural_detection": "Audiveris's own export for page 2 correctly detected a forward/backward repeat pair and a genuine 1st/2nd ending pair (MusicXML <repeat> and <ending> elements) independent of any manual input -- this matches direct vision inspection of the scan and was a meaningful positive signal for trusting its measure segmentation overall, though NOT a guarantee every measure boundary is right (see known_uncertain_spots)."
   },
-
   "human_review": {
     "reviewer": "this pipeline run, plus two independent local AI review passes run 2027-01-01 (Astra/codex exec and Fable/claude -p) -- see external-review/ for full detail",
     "method": "Originally combined the 2 per-page MusicXML exports with music21 (ocr/combine-musicxml-gramercy-park-polka.py). That combined file flagged 15 of 48 measures (31%) on ocr/check_measure_durations.py, and ocr/count.py's independent geometric bar-counter disagreed with Audiveris's own declared measure count on page 1 system 3 (6 bars on the scan vs 5 declared). On 2027-01-01, fresh scans were re-downloaded from archive.org and two independent local AI reviews were dispatched against them: 'Astra' (codex exec -s workspace-write, model gpt-6.3-astra) and 'Fable' (claude -p, Claude Code CLI), each reading the real scan images directly, working from the same prompt, without being shown the other's output beforehand. Every concrete claim from both reviews was then independently vision-checked against the actual scan crops (not accepted on the strength of either review's prose alone) before anything was merged. See external-review/ASTRA_REVIEW.md, external-review/FABLE_REVIEW.md, external-review/changes.csv and external-review/evidence/ for the full writeups and scan-crop evidence.",
@@ -70,6 +68,19 @@
       "Two specific pitches in the corrected file were read from the OMR rather than confirmed pixel-by-pixel by both reviewers, due to scan resolution at that specific spot: (old numbering) measure 11 beat 2, and measure 34's last chord. Flagged here rather than silently treated as fully confirmed.",
       "The raw ocr/00{1,2}.musicxml per-page Audiveris exports were NOT regenerated/fixed at the OMR-export level -- they still reflect the original (missing-measure, wrong-key) OMR read. Only the combined, shipped gramercy-park-polka-combined.musicxml was corrected. This means re-running ocr/combine-musicxml-gramercy-park-polka.py from scratch against the raw omr/ exports would NOT reproduce the current shipped file; the corrected file is a hand/AI-reviewed artifact layered on top, following the same external-review/ pattern already used elsewhere in this project for pieces that needed this kind of fix.",
       "The directory-isolation mistake described in reviewer_setup_caveat above means the two AI reviews cannot be certified as perfectly independent by process alone, even though their outputs agree and every substantive claim was separately re-verified against the real scan by this pipeline run."
+    ]
+  },
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for Giovanni A. Sconcia beyond the name printed on this 1852 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"Gramercy Park Polka\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence found of any existing transcription, modern engraving, recording, or performance. Negative/absence finding, not a certainty."
+    ],
+    "sources": [
+      "Archive.org's own view-count data for this item: 1 all-time view before this transcription.",
+      "IMSLP (no page found for 'Gramercy Park Polka' / Giovanni A. Sconcia)",
+      "Mutopia Project (no match)",
+      "General web search: only hit was a 2020s-era Gramercy Park neighborhood-history blog post mentioning the piece's title existed historically -- no recordings, performances, or modern re-engravings found.",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
     ]
   }
 }

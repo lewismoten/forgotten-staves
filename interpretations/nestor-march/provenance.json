@@ -5,26 +5,27 @@
   "publication_year": 1891,
   "instrumentation": "piano solo",
   "form": "March strain (measures 1-39, D major, common time, internally repeated with 1st/2nd endings) then Trio (measures 40-78, G major, common time, also internally repeated with 1st/2nd endings). No D.C./D.S./Fine direction anywhere on the scans -- the piece plays each strain's own repeat once and does not return to the opening strain.",
-
   "source": {
     "archive_org_identifier": "loc-historic-sheet-mus-2023790119-nestor-march",
     "archive_org_url": "https://archive.org/details/loc-historic-sheet-mus-2023790119-nestor-march",
     "collection": "Library of Congress Music Division (digitized sheet music, mirrored to Internet Archive)",
-    "pages_used": ["0002.jpg (printed page 3, start of piece)", "0003.jpg (printed page 4, continues strain A and begins the Trio)", "0004.jpg (printed page 5, continues and ends the Trio)"],
+    "pages_used": [
+      "0002.jpg (printed page 3, start of piece)",
+      "0003.jpg (printed page 4, continues strain A and begins the Trio)",
+      "0004.jpg (printed page 5, continues and ends the Trio)"
+    ],
     "pages_excluded": [
       "0001.jpg -- \"T.H. Rollinson's Popular Concert Programme,\" a catalog/cover page listing 6 separately-sold titles (Col. Frost's March, Riding through the Glen Schottisch, Golden Trumpets Military Schottisch, Nestor March, King of The Road Galop, Diabolus Galop). This archive.org item isolates just Nestor March -- confirmed by direct visual inspection that pages 0002-0004 are the complete, self-contained music for Nestor March alone.",
       "0005.jpg -- NOT part of this piece: a full-page advertisement (\"CHOICE PIANO MUSIC\") for six unrelated Oliver Ditson titles, printed on the back of this scanned copy. Confirmed by direct visual inspection."
     ],
     "page_scans": "NOT stored in this repo (gitignored, 1.5-2MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-historic-sheet-mus-2023790119-nestor-march/musihas-100003035.0002.jpg . A local working copy is kept outside git at interpretations/nestor-march/scans/ for anyone re-running/re-reviewing the OMR."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1891,
     "confirmation": "Printed directly on the music page itself (scans/0002.jpg, bottom margin): 'Copyright MDCCCXCI by Oliver Ditson Company' (1891 in Roman numerals). Archive.org/LOC's own metadata for this item: rights field 'No known copyright restrictions ... ', possible-copyright-status 'Public domain. Published before 1930 (copyright expired or not renewed) or LOC statement of free use.', and a CC0-style licenseurl (creativecommons.org/publicdomain/mark/1.0/).",
     "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1891 publication, decades before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data: 0 all-time views recorded for this scan before this transcription (per docs/research/candidate-pieces.md entry #59).",
@@ -33,7 +34,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. T. H. Rollinson was a prolific, still largely-unrecorded period bandmaster/arranger -- this project has already transcribed one other Rollinson piece (General Banks' March, #49). Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -42,7 +42,6 @@
     "output_format": "MusicXML (.mxl/.mvt*.mxl), one file per page, 2 parts each (P1-Staff1=treble, P1-Staff2=bass)",
     "blanket_low_confidence": "Audiveris logged 'MeasureFixer | SystemN No target duration for measures local IDs [...], please check time signatures' across EVERY system of page 0003 (4 of 4 systems) and on 2 of page 0004's 6 systems, plus numerous 'No timeOffset'/'Voice excess' warnings on pages 0003 and 0004. Audiveris also split page 0003 into two separate 'movements' at the internal Trio section break (a known Audiveris failure mode for this project), and misread the key signature on every page it touched: it reported 1 sharp (G major) for the opening strain, where direct pixel-level zoom on the real scan clearly shows 2 sharps (D major); it never correctly detected the Trio's 1-sharp (G major) key signature either. This blanket-failure pattern (every system of at least one page) matches the documented 'blanket failure -> re-transcribe the whole piece' triage signal (docs/pipeline-guide.md section 5) and triggered immediate escalation rather than measure-by-measure patching."
   },
-
   "external_review_2027_01_01": {
     "requested": "Full independent manual re-transcription from the real scans via local Astra (codex exec, model gpt-6.3-astra, -s workspace-write), per the project's standing escalation policy. Prompt written to a private file inside this piece's own worktree (interpretations/nestor-march/.astra-work/), not the shared scratch dir.",
     "first_attempt_rejected": "Astra's FIRST transcription attempt (out-attempt1, not shipped) confidently claimed the opening strain was G major in CUT time, modulating to C major in COMMON time at measure 40. This was checked against the real scan BEFORE being trusted (per this project's standing 'spot-check the highest-value claim' rule) and found to be wrong on every point: direct pixel-level zoom crops of the scan's opening system and of the 'Trio.' system both show a plain, unbarred 'C' (common time, not cut time) in every system, and the opening key signature is unambiguously 2 sharps (D major, not G major) while the Trio's is 1 sharp (G major, not C major, no naturals present). This is the same failure pattern documented for 'Our Watch' Galop (a reproducible Astra kit built on a wrong key-signature premise) -- the first attempt was discarded entirely and NOT merged or referenced in any shipped file.",
@@ -55,7 +54,6 @@
     "outcome": "Second attempt ACCEPTED and merged as the shipped transcription. This is the piece's current, shipped nestor-march-combined.musicxml and nestor-march.mid.",
     "kept_for_reference": "interpretations/nestor-march/external-review/astra-accepted-2027-01-01/ (README.md, run.py, score.txt, requirements.txt, SHA256SUMS)."
   },
-
   "human_review": {
     "reviewer": "this pipeline run",
     "method": "Ran Audiveris OMR on all 3 music pages; its blanket 'No target duration' warnings across every system of page 0003 plus a wrong key-signature detection on every page triggered this project's immediate-escalation policy rather than a patch-by-patch attempt. Requested an independent manual re-transcription from local Astra. Rejected Astra's first attempt after its central key/time-signature claim failed a direct scan spot-check. Re-prompted Astra with the vision-confirmed correct signatures and accepted its second attempt only after independently reproducing it byte-for-byte in a fresh venv and re-confirming the corrected key scheme against the scan a second, independent time.",
@@ -72,6 +70,19 @@
       "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
       "A full measure-by-measure vision comparison of every one of the 78 measures against the scan was not performed directly by this pipeline run -- verification relied on Astra's own documented measure-by-measure method plus this run's own spot-checks of the highest-value structural claim (the key-signature scheme, checked twice, once to reject the first attempt and once to confirm the second) and the automated duration/timing/score/zero-note checks.",
       "Measure 61's silent-both-hands flag (see known_uncertain_spots above) was not independently vision-confirmed against a dedicated fresh crop of the scan."
+    ]
+  },
+  "story": {
+    "paragraphs": [
+      "T. H. Rollinson (Thomas H. \"Rollie\" Rollinson, 1844-1928) was a genuinely prolific and well-documented American band composer/arranger, born in Ware, Massachusetts to English immigrant parents. Trained at the Providence Conservatory of Music under Eben Tourjee (founder of the New England Conservatory and an associate of the famous bandmaster Patrick Gilmore), Rollinson founded and led the Willimantic Brass Band from 1872, played solo cornet with the Boston Cadet Band, and directed the Waltham Watch Company Band (1883-1892), itself the regimental band of the First Cavalry Regiment of Massachusetts -- Rollinson reportedly played cornet on horseback leading the regiment's parades. From 1887 until his death in 1928 he worked for the Oliver Ditson Company, one of America's largest music publishers, as head of its band/orchestra music division; over that 40-year tenure he is credited with roughly 400-478 original compositions and around 1,200-1,500 arrangements, helping grow Ditson's catalog of band works past 450 titles. His best-surviving-to-today piece is probably his grand fantasia arrangement of George F. Root's Civil War song 'Tramp, Tramp, Tramp' (1888).",
+      "'Nestor March' (1891) is one piece among that very large output -- Rollinson wrote dozens of marches, many dedicated to specific officers of the military units his bands served (titles like 'Adjutant Keeler' and 'Capt. Keyser'), and 'Nestor' appears to be one more commercial march from the same prolific pipeline. No recording, performance, or modern discussion of this specific march was found; per the windrep.org Wind Repertory Project's own assessment, most of Rollinson's output 'is difficult to find in most current band catalogues' outside his handful of still-remembered arrangements."
+    ],
+    "sources": [
+      "Wind Repertory Project (windrep.org/T_H_Rollinson) -- full biography, training under Eben Tourjee, Willimantic/Boston Cadet/Waltham Watch Co. band career, 1887-1928 Oliver Ditson tenure, ~400 original works / ~1200 arrangements estimate",
+      "Smithsonian American History blog (americanhistory.si.edu) -- Rollinson's band-constitution writing and Willimantic Brass Band organizational history",
+      "BandMusic PDF Library (bandmusicpdf.org, 'Tramp, Tramp, Tramp' program notes) -- corroborating biography and best-known-surviving-work context",
+      "IMSLP: Category:Rollinson, Thomas H. -- confirms 52 cataloged compositions, pseudonym 'Rollin Thompson'",
+      "This piece's own provenance.json for the absence-of-reception finding on this specific 1891 march"
     ]
   }
 }

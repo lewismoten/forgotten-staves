@@ -6,23 +6,27 @@
   "collection_context": "A single piano solo galop, dedicated to 'Chas. A. Brutting'. The archive.org item has only 5 images (001.jpg cover, 002-005.jpg the 4 music pages, printed page numbers 3-6) -- the candidate-pieces.md write-up's '6 pages' note reflects the piece's own printed pagination (starting at '3'), not 6 scanned images; same kind of pre-transcription page-count assumption later corrected for Circus Galop.",
   "instrumentation": "piano solo",
   "form": "Introduction - Tempo di Galop, continuous through-composed (modulating C major/A minor area on page 3 into D major on page 4, with an unresolved repeat bracket, back to G major for the final page) - ends on a final G major tonic chord.",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023831634-sounds-from-the-sea-shore-galop",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023831634-sounds-from-the-sea-shore-galop",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive by the Hessel Digital Library)",
-    "pages_used": ["002.jpg (printed p.3, Introduction + start of Tempo di Galop)", "003.jpg (printed p.4)", "004.jpg (printed p.5)", "005.jpg (printed p.6, final page)"],
-    "pages_not_music": ["001.jpg: title/cover page -- 'Sounds from the Sea Shore Galop, by Chas. N. Weisenborn', 'Respectfully Dedicated to Chas. A. Brutting', 'Copyrighted 1878 by Chas. N. Weisenborn' -- no music on it."],
+    "pages_used": [
+      "002.jpg (printed p.3, Introduction + start of Tempo di Galop)",
+      "003.jpg (printed p.4)",
+      "004.jpg (printed p.5)",
+      "005.jpg (printed p.6, final page)"
+    ],
+    "pages_not_music": [
+      "001.jpg: title/cover page -- 'Sounds from the Sea Shore Galop, by Chas. N. Weisenborn', 'Respectfully Dedicated to Chas. A. Brutting', 'Copyrighted 1878 by Chas. N. Weisenborn' -- no music on it."
+    ],
     "page_scans": "NOT stored in this repo (gitignored, ~2MB/page). Linked to source instead: https://archive.org/download/loc-american-sheet-mus-2023831634-sounds-from-the-sea-shore-galop/<filename>. A local working copy (both raw and contrast-corrected/downscaled versions used for OMR) is kept outside git at interpretations/sounds-from-the-sea-shore-galop/scans/ and scans_prep/ (both gitignored)."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1878,
     "confirmation": "'Copyrighted 1878 by Chas. N. Weisenborn' printed at the foot of the first music page (002.jpg) and again at the very bottom of the cover page (001.jpg). Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).'",
     "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1878 publication, decades before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "archive.org view-count API for this item: 0 all-time views recorded when candidate-pieces.md was written (2027-01-01).",
@@ -31,7 +35,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Absence/negative finding, not a certainty that no recording has ever existed anywhere."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -42,7 +45,6 @@
     "multivoice_repair": "Several measures across all 4 pages had Audiveris-assigned Voice sub-stream ids (e.g. '5','6','7') that did not recur on neighboring measures, which crashes music21's makeTies on export (KeyError looking up a missing voice id in the next measure). Fixed per the project's established 3-step repair (renumber voice ids to sequential per-measure ids, strip Tie markings -- tied pairs now play as two separate attacks, a documented minor playback simplification -- then pad any measure missing a voice id present in an immediate neighbor with an empty rest-only placeholder voice). See ocr/combine-musicxml-sounds-from-the-sea-shore-galop.py's repair_multivoice_measures().",
     "beam_duration_bug": "2 notes (one in the treble at measure 55, one in the bass at measure 69) carried a leftover Beam element despite having a quarter-note (or longer) duration type -- a known Audiveris export artifact that makes OpenSheetMusicDisplay refuse to render the ENTIRE page with a raw JS error ('Beams can only be applied to notes shorter than a quarter note'). Both were real quarter notes Audiveris left tagged mid-beam from a neighboring eighth-note group; beams were stripped from both (strip_beams_on_long_notes() in the combine script). Checked this was the only 2 occurrences in the whole piece before publishing."
   },
-
   "human_review": {
     "reviewer": "this pipeline run (2027-01-01)",
     "method": "Parsed all per-page MusicXML exports with music21, classified each page's 2 parts as treble/bass by BOTH self-reported clef AND average MIDI pitch register (the latter as a cross-check per the project's established 'clef label can itself be wrong' lesson -- no disagreement found on this piece, all 4 pages' clef labels matched their register). Combined all 4 pages (using 005.mvt1 only, not mvt2, for page 5) into one continuous 97-measure score with ocr/combine-musicxml-sounds-from-the-sea-shore-galop.py. Verified the combined MIDI's first note-on event is at tick 0 in both melodic tracks by writing a raw VLQ/MIDI-event parser from scratch and reading sounds-from-the-sea-shore-galop.mid's bytes directly (track 1/treble: 1213 events; track 2/bass: 1413 events, both starting tick 0). Cross-verified total duration against mido's own parser (95.875s at default 120bpm, matching the raw-byte read).",
@@ -67,7 +69,6 @@
       "Pitch content was spot-checked for overall rhythmic/register shape on the first system only (page 002, measures 1-5), not letter-by-letter across the full 97 measures."
     ]
   },
-
   "spot_check_2027_01_01": {
     "method": "Direct visual comparison of scans/002.jpg's first system (Introduction, combined-score measures 1-5) against the programmatically-extracted note list (music21 pitch/quarterLength dump) for the same measures.",
     "measures_checked": "Page 002, first system only (combined-score measures 1-5 of 97 total).",
@@ -78,7 +79,6 @@
     ],
     "not_verified": "Exact letter-by-letter pitch naming for every note in this system was not independently re-derived with full confidence at the available (faded, downscaled) scan resolution -- this is a shape/register-level match, same rigor level as prior pieces' first-system spot checks, not a guaranteed note-for-note confirmation."
   },
-
   "duration_balance_check": {
     "tool": "ocr/check_measure_durations.py --json-out",
     "result": "32 of 97 measures flagged (27 in the treble part, 20 in the bass part, with overlap) as not summing to their 2/4 time signature. Full list in duration-check.json.",
@@ -88,33 +88,36 @@
     },
     "interpretation": "Both independent checkers agree exactly on which measures don't balance and on how many were actually evaluated -- a genuine and not-yet-individually-hand-corrected backlog, concentrated in the same passages Audiveris itself logged 'Time inconsistency'/'No target duration' warnings for (see omr.known_uncertain_spots). Not every flagged measure was individually re-verified against the scan beyond the zero-note-measure scan below and the general first-system spot check above."
   },
-
   "zero_note_measure_scan": {
     "tool": "ocr/zero_note_scan.py",
     "result": "7 dropout-candidate flags (5 in the treble part: measures 12, 24, 33, 59, 78; 2 in the bass part: measures 25, 65). Two additional flags (measures 95-96, both parts) are the manually-encoded whole-measure rests at the piece's very end and are expected/correct, not dropout candidates.",
     "vision_check": "Directly inspected the scan at the bass-measure-25 position (page 003, the start of its first system): confirmed a printed rest symbol genuinely appears in the bass staff there (not an OMR blank/dropout) -- the other staff (treble) has notes at that same point, matching the check's own prev/next context. All 7 flagged candidates show the identical pattern (one hand printed silent for exactly one full measure while the other hand continues an unbroken repeating figure), which is consistent with this being a real, deliberately-printed 'melody rests over a continuing accompaniment' compositional device recurring through this galop's Tempo di Galop sections, rather than scattered random OMR corruption. Only the one measure above (bass m25) was independently confirmed against the scan at pixel level; the other 6 were NOT individually re-verified beyond this pattern-consistency argument -- flagged here as a genuine gap in verification, not claimed as fully confirmed."
   },
-
   "confidence": {
     "overall": "medium -- structural page/measure count is solid, both independent duration-balance checkers agree exactly and found no evaluation gaps, and the known beam/voice-repair bugs were caught and fixed before publishing. The two weakest points are the manually-reconstructed final 6 measures (page 005) and the un-individually-verified zero-note-measure candidates -- both explicitly flagged above, not smoothed over.",
     "pitch_accuracy": "medium -- only the first system was spot-checked note-by-note (shape/register level); the rest of the piece is Audiveris's own OMR reading, reviewed structurally but not independently re-transcribed.",
     "rhythm_accuracy": "medium-low -- Audiveris logged its own rhythm-confidence warnings on every page, and an independent duration-balance check flags 32 of 97 measures as not summing correctly.",
     "completeness": "medium -- the printed 1st/2nd-ending repeat on page 004 is not performed; the final 6 measures are a manual reconstruction, not raw OMR output."
   },
-
   "transcription_status": "reviewed, known issues",
-
   "external_review_replacement_2027_01_01": {
     "what_happened": "This project's own agent packaged this piece for external review ('Astra 6.3', the same reviewer that previously fixed Argus Galop, Climax Galop, Circus Galop and Devil's Blast Galop) after running ocr/count.py (the image-based, no-OCR bar-counting tool contributed with the Devil's Blast Galop review) against all 4 scanned pages. That found a real structural defect (page 4, system 3/old combined measure 61: the scan geometrically shows 5 bars, Audiveris's own XML only captured 4 -- the same signature class as Devil's Blast Galop's fused measure) and raised an open question this project could not resolve on its own: whether its own earlier hand-reconstruction of the final system (page 5, 6 measures, built because Audiveris's OMR output there was an unusable merged-staff mess) was actually missing a 7th measure -- count.py's geometric detector said 7, but with no OMR cross-check available for that system, this project didn't trust its own hand count enough to act on it, and said so explicitly in HANDOFF.md.",
-
     "why_adopted": "Independently reproduced Astra's kit from a fresh venv (python3 -m venv, pip install -r requirements.txt, python run.py) and confirmed the rebuild's own final strict score_check (--strict --plan plan.json) reports exactly {'rest_only': 2} -- matching the README's own claim ('the only two rest-only notices after rebuilding') verbatim, a strong reproducibility signal. (Process note, disclosed honestly: the rebuild was run in-place inside the delivered package directory before its own out/ files were backed up, destroying this project's ability to sha256-diff the rebuild against Astra's original delivered bytes; the package's pre-review input zip was recovered separately to confirm the inputs, but a true byte-for-byte output diff against Astra's own out/ was not possible this time -- unlike the Devil's Blast Galop review, where that diff was byte-identical. Reproducibility was instead confirmed functionally: the rebuild's score_check/triage/tie_audit numbers exactly match every specific number the reviewer's own README claims.) The two structural claims were independently checked directly against the scan images with this project's own vision inspection, not accepted on the reviewer's word: (1) page 4's repeat-ending system does show a 1st/2nd-ending bracket with a heavy double barline, and the printed material visibly changes character right at that boundary, consistent with the claimed measure-61 fusion; (2) the page 5 final system was recounted bar-by-bar directly from the scan and found to be 7 measures, not 6 -- a short accented chord, a full-measure rest, a second accented (higher-register) chord, another full-measure rest, and finally two chords tied across a barline under fermata marks -- matching the reviewer's claimed content measure-for-measure. This independently overturns this project's own prior 6-measure hand-reconstruction. This project's own check_measure_durations.py/timing_check.py re-run against the new file shows the duration-balance backlog dropping from 32 of 97 flagged measures to 2 (old measures 24/25, an intentional complementary pickup pair the reviewer's README explains and this project accepts as by-design, not a residual defect). ocr/tie_audit.py (new tool, included in this same package) shows 102 individual playback-tie endpoints in the old file dropping to 6 in the new file (the three sustained pitches tying the final two measures together). ocr/triage.py (also new) shows the key-signature reading cleaning up from roughly 22 scattered per-part changes to exactly 3 (G at m1, D at m25, G at m42), matching the reviewer's README narrative and directly confirmed by running the tool, not by trusting the README's prose.",
-
     "what_was_replaced": "interpretations/sounds-from-the-sea-shore-galop/sounds-from-the-sea-shore-galop-combined.musicxml and interpretations/sounds-from-the-sea-shore-galop/sounds-from-the-sea-shore-galop.mid were both overwritten wholesale with the reviewer's versions (sounds-from-the-sea-shore-galop.mid uses the repeat-expanded MIDI, since this piece's printed 1st/2nd-ending repeat -- previously stripped unperformed -- is now genuinely expanded in playback). interpretations/sounds-from-the-sea-shore-galop/duration-check.json and timing-check.csv were regenerated against the new file (32 of 97 -> 2 of 99 flagged measures; total measure count also changed, old combined slot 61 containing fused repeat-ending material -- see external-review/astra-review-README.md for the exact split into new segments 60-63). The previous 6-measure hand-reconstructed ending and every other judgment call documented above in this file (omr, human_review, duration_balance_check, zero_note_measure_scan, confidence) are now historical record of the SUPERSEDED pipeline output, kept in git history, not deleted.",
-
     "what_was_kept_from_the_zip": "interpretations/sounds-from-the-sea-shore-galop/external-review/ holds the reviewer's README (astra-review-README.md, with a per-segment table of what to listen for around the repeat-ending split and a detailed tie-flag-category breakdown), the before/after score_check.py reports, the counts/ geometric bar-count cross-check (Count.html + counts.json + layout.json + systems.csv, confirming the page 4 5-vs-4 mismatch and the page 5 6-vs-7 question this project itself had raised), the preflight/ comparison tables, triage/ (new tool output backing the key-signature and tie-cluster claims), a full old-vs-new changes.csv, the alternate 'written' (non-repeat-expanded) MIDI, and the reviewer's full rebuildable kit under external-review/source-scripts/ including two NEW general-purpose tools: ocr/triage.py (geometric overhead-line/key-change/tie-cluster grouping, built on count.py) and ocr/tie_audit.py (playback-tie immediate-neighbor inspection). Both new tools were already promoted into this repo's own root ocr/ directory by a concurrently-running sibling task (Fame Quickstep's review merge) before this review reached that step; this review independently re-ran both against this piece's own files to confirm they work correctly here too, rather than re-adding duplicate copies.",
-
     "explicitly_not_verified": "The exact inner chord voicing of the final system's two accented chords (measures 94 and 96) was visually spot-checked for overall shape/register only, not confirmed note-for-note at this scan's resolution -- same rigor level as this project's other first-pass spot checks. The reviewer's own 'tentative A3' ornament reading before the final right-hand G was not independently confirmed; this project's own zoomed inspection of that passage did not clearly resolve a grace-note symbol at the available scan resolution, consistent with the reviewer's own hedge that this specific reading is tentative. The repeat-ending segment content table (segments 60-64, see astra-review-README.md) was spot-checked for the existence and rough location of the repeat-ending boundary and a qualitative change in musical material there, not for letter-exact pitch content of every listed chord. A true sha256 byte-diff of this project's own rebuild against Astra's originally-delivered out/ files was not possible (see why_adopted's process note) -- reproducibility here rests on matching every specific number in the reviewer's README via independent tool runs, not a byte-identical artifact comparison.",
-
     "cross_piece_pattern_note": "Fifth piece in the same pattern, and the one with the most open structural uncertainty going in (this project's own prior hand-reconstruction of an ending, not just an OMR defect). count.py (from Devil's Blast Galop's review) correctly flagged both the genuine page-4 defect and the real gap in the page-5 hand-reconstruction, reinforcing it as this project's standing first-line defense against silently fused/missing/miscounted measures -- run it on every new piece, and also re-run it against this project's own prior hand-transcribed passages, not just OMR output."
+  },
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for Chas. N. Weisenborn beyond the name printed on this 1878 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"Sounds from the Sea Shore Galop\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Absence/negative finding, not a certainty that no recording has ever existed anywhere."
+    ],
+    "sources": [
+      "archive.org view-count API for this item: 0 all-time views recorded when candidate-pieces.md was written (2027-01-01).",
+      "General web search for 'Sounds from the Sea Shore Galop' Weisenborn 1878: no recordings, re-engravings, or discussion found.",
+      "IMSLP / Mutopia: no page found for Chas. N. Weisenborn or this title.",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
+    ]
   }
 }

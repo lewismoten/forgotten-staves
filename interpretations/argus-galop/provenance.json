@@ -6,23 +6,26 @@
   "dedication": "To E. J. Case Esq., Brooklyn, N.Y.",
   "instrumentation": "piano solo",
   "form": "Introduction - Galop - Trio - Scherzo - Galop D.C.",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023820085-argus-galop",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023820085-argus-galop",
     "loc_item_url": "http://www.loc.gov/item/2023820085/",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive by the Hessel Digital Library)",
-    "pages_used": ["001.jpg (cover)", "002.jpg", "003.jpg", "004.jpg", "005.jpg"],
+    "pages_used": [
+      "001.jpg (cover)",
+      "002.jpg",
+      "003.jpg",
+      "004.jpg",
+      "005.jpg"
+    ],
     "page_scans": "NOT stored in this repo (each original page scan is 1.5-2MB, too large to commit 5-per-piece at scale) -- linked to source instead, per https://archive.org/download/loc-american-sheet-mus-2023820085-argus-galop/<filename>, e.g. https://archive.org/download/loc-american-sheet-mus-2023820085-argus-galop/003.jpg . A local working copy is kept outside git at interpretations/argus-galop/scans/ (gitignored) for anyone re-running/re-reviewing the OMR."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1874,
     "confirmation": "Entered according to Act of Congress in the year 1874 by Geo. von Kameke, in the Office of the Librarian of Congress at Washington (printed directly on the cover scan, page 001.jpg). Archive.org / LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).'",
     "confidence": "high - both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1874 publication, decades before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "IMSLP (no page found for 'Argus Galop' or composer 'Ethelbert Baron')",
@@ -32,7 +35,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. This appears to be a piece that has not been played since its 1874 publication, beyond possibly in its own era - exactly the kind of candidate this project is looking for. This is a negative/absence finding (we searched and found nothing), not a certainty that no recording has ever existed anywhere."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -41,7 +43,6 @@
     "output_format": "MusicXML (.mxl), one file per input page (page 002.jpg was split by Audiveris into two movements, 'Introduction' and 'Galop', because of the internal double bar + tempo/section break)",
     "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen"
   },
-
   "human_review": {
     "reviewer": "Lewis Moten (via this pipeline run)",
     "method": "Combined the 5 per-page MusicXML exports into one continuous score with music21, comparing measure counts and section labels (Introduction / Galop / 1st+2nd endings / Trio / Scherzo / Galop D.C.) against the scanned pages to confirm Audiveris preserved the right structure page-to-page. Spot-checked treble-clef pitch content on page 003 programmatically: of 97 recognized note/chord events, 48 were exact octave-doubled two-note chords, which matches the visually dense, octave-doubled melodic style clearly visible in the scan (thick stacked noteheads with ledger lines) rather than looking like a systematic OMR artifact. Did NOT perform a full measure-by-measure, note-by-note hand verification of all ~110 measures against the scans - the piece is a dense, heavily chorded, syncopated 1874 galop, genuinely difficult notation even for a careful human reader working from a photograph of 150-year-old engraving, and the review time available for this pass did not cover that exhaustively.",
@@ -104,7 +105,6 @@
       "confidence": "High for findings #1, #2, #3 and the re-verification in #5 -- each was confirmed with a reproducible, falsifiable check (direct pixel measurement against the scan, a standalone JS repro of the old vs. new cursor math, and music21's own measure-duration dump), not a single eyeballed guess. Medium for #4 -- the wedge/stem-convergence explanation is plausible and grounded in what's actually in the scan and the data, but the piece-wide spanner-dropping bug means the true rendered cause at the time of the user's report could not be reproduced and directly observed in this pass."
     }
   },
-
   "spot_check_2027_01_01": {
     "method": "Direct visual comparison: loaded scans/002.jpg (the first, highest-resolution music page) with a vision model, zoomed into the first system (measures 1-6 of the 'Introduction', the page's top staff group), and read treble/bass note names, rhythms, and octave-doubling by eye, measure by measure. Compared that reading against the programmatically-extracted note list from the regenerated argus-galop-combined.musicxml for the same 6 measures (music21 .pitches / .quarterLength dump). This is the same rigor standard as the known_defect_confirmed_2027_01_01 finding: a direct read of the primary source, not an assumption.",
     "measures_checked": "Page 002, first system only (Introduction, measures 1-6 of 110 total in the combined piece) -- NOT the full piece. This is the depth explicitly requested for this pass; the rest of the piece (measures 7-110) was NOT re-verified note-by-note in this pass beyond what the existing human_review section already documents (Audiveris's own structural/rhythm-uncertainty warnings, spot-checked octave-doubling density on page 003).",
@@ -121,12 +121,16 @@
     ],
     "confidence": "Medium-high for the checked measures' broad pitch/rhythm shape and octave-doubling pattern (directly confirmed by eye against the scan). The missing-accidental question was more precisely re-investigated and fixed 2027-01-02 (see human_review.user_reported_issues_2027_01_02) -- it was on a different note than first suspected here. The ottava-marking question remains open (confirmed present in the scan and completely absent from the data, but not yet corrected). This spot check covers only measures 1-6 of 110; it is not a claim that the rest of the piece is correct."
   },
-
   "omr_cross_check_homr_2027_01_01": {
     "what": "Extension of the earlier homr-vs-Audiveris head-to-head (docs/research/omr-tool-choice.md, 'Update, 2027-01-01' section, which covered only page 002.jpg measures 1-3) to the REST of the piece: pages 003.jpg, 004.jpg, 005.jpg. homr (liebharc/homr, AGPL-3.0, deep-learning OMR) was re-run on all three pages (onnxruntime installed manually, models via `homr --init`, same as the prior pass) and its per-page MusicXML output was diffed, measure-by-measure, against the current Audiveris-derived omr/003.musicxml, omr/004.musicxml, omr/005.musicxml (post-merge of the notation-fixes branch).",
     "method": "A music21-based diff script (ocr/dump_notes.py, ocr/diff_notes.py, both committed) parsed both tools' MusicXML exports into per-part, per-measure note/chord/rest event lists (pitch classes + duration, ignoring voice-grouping/beaming differences) and flagged every measure where the two tools' pitch-class sets disagreed. This is a coarse, automated first pass -- it catches real pitch disagreements but also flags benign differences in how a measure's notes are split across beats/voices, and (especially on pages 004 and 005) a number of measures where the two tools' INTERNAL measure numbering itself appears to drift apart after a repeat/volta/section break, producing large blocks of lookalike-but-shifted 'disagreements' that are really an alignment artifact, not a content disagreement. That alignment-drift possibility was NOT separately diagnosed or fixed in this pass -- flagged here as a known gap, not resolved.",
     "disagreement_counts": {
-      "raw_measure_level_diffs_found_by_script": {"page_003": 36, "page_004": 54, "page_005": 38, "total": 128},
+      "raw_measure_level_diffs_found_by_script": {
+        "page_003": 36,
+        "page_004": 54,
+        "page_005": 38,
+        "total": 128
+      },
       "caveat": "These are raw automated flags, not all independently human/vision-verified. Given the piece's density (dense octave-doubled chords, syncopation, repeats/voltas) and the time available in this pass, only a targeted subset -- prioritizing Audiveris's OWN explicitly-logged uncertain measures (human_review.known_uncertain_spots above) plus the clearest, most visually-checkable recurring pattern -- was independently vision-verified against the actual scans. The remaining diffs (the large majority) were NOT individually checked in this pass and should not be read as 'confirmed errors' in either direction."
     },
     "vision_verified_findings": [
@@ -154,23 +158,19 @@
     "tools_added_to_repo": "ocr/dump_notes.py (per-measure note/chord/rest dumper for any MusicXML file) and ocr/diff_notes.py (measure-level pitch-class diff between two MusicXML files of the same piece) -- both usable for future cross-check passes on this or other pieces.",
     "confidence": "High for the 3 confirmed-and-fixed page_003 octave-drop errors (vision-confirmed against the scan at full zoom, and independently verified in the regenerated MIDI's raw bytes). Medium for the page_005 clef-change finding (direction confirmed, exact pitches not independently re-derived). Low/unknown for the bulk of the remaining 122 automated diffs, which were not individually reviewed -- this cross-check pass should be read as a representative, honest sample, not exhaustive coverage of pages 003-005."
   },
-
   "confidence": {
     "structure_and_form": "high - section labels (Introduction, Galop, 1st/2nd ending, Trio, Scherzo, Galop D.C.), measure counts per system, and the 2/4 time / 1-sharp key signature all match the scans on direct visual comparison.",
     "pitches_simple_passages": "medium-high - single-line and simple two-note-octave passages were spot-checked and matched the visual density/shape of the scan.",
     "pitches_dense_chords_and_rhythm": "medium-low - Audiveris's own logged warnings (listed above) cover a meaningful fraction of the piece's ~110 measures; these passages were not independently hand-verified note-by-note against the scans in this pass, only checked for overall plausibility.",
     "overall": "This is a genuine, reviewed, best-effort OMR transcription with clearly flagged uncertain regions - not a guess presented as fact, and not a claim of note-perfect accuracy. Treat the 'known_uncertain_spots' measures above as the parts most likely to contain a wrong pitch or rhythm if something in playback sounds off."
   },
-
   "files": {
     "argus-galop.mid": "Combined, reviewed MIDI export of all 5 music pages, 2 parts (right hand / left hand), 2/4 time, 1 sharp, tempo 120bpm (not printed on the original - no tempo marking appears on the scan; chosen as a reasonable galop tempo, not a measured/sourced value). Regenerated 2027-01-01 from argus-galop-combined.musicxml via ocr/combine-musicxml.py, fixing the spurious lead-in defect documented above.",
     "argus-galop-combined.musicxml": "The single continuous MusicXML document for the whole piece (110 measures, 2 parts: treble/bass), produced by ocr/combine-musicxml.py from the 5 per-page omr/*.musicxml exports. This is the source argus-galop.mid is derived from, and what the web player's OSMD-based renderer displays.",
     "omr/*.musicxml": "Audiveris's own raw per-page MusicXML exports (002 split into 002-introduction.musicxml and 002-galop.musicxml per Audiveris's own movement split; 003/004/005 one file each), saved this time so the pipeline is reproducible -- re-running ocr/combine-musicxml.py against these files (after re-installing Audiveris 5.7.0 and re-running OMR on scans/002.jpg..005.jpg) reproduces argus-galop-combined.musicxml and argus-galop.mid exactly.",
     "notes.md": "Prose version of this provenance record plus anything about the piece itself."
   },
-
   "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (Ethelbert Baron, 1874) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, any corrections above) are original work by this project, released MIT.",
-
   "clef_and_repeat_fix_2027_01_01": {
     "reported_by": "Lewis, directly observing the live player: 'the clefs at the top and bottom of rows 3 and 4... at the end of the 2nd line, the top staff changed the clef' and 'sheet music is not obeying the double thick bar with a colon before it to repeat from the starting bar.'",
     "clef_bug": {
@@ -187,7 +187,6 @@
       "superseded_note": "Both of these were Audiveris/combine-script-pipeline fixes. The whole pipeline output was superseded 2027-01-01 by an independently produced manual transcription -- see external_review_replacement_2027_01_01 below, which supersedes argus-galop-combined.musicxml and argus-galop.mid entirely (not just these two bugs)."
     }
   },
-
   "external_review_replacement_2027_01_01": {
     "what_happened": "Lewis supplied Argus-Galop-review.zip, a complete independent transcription of this piece produced by ChatGPT (Astra 6.3), NOT using OMR (Audiveris/homr) at all. Per the reviewer's own description: 'manual musical interpretation combined with programmatic validation' -- notes, stems, beams and surrounding musical context were read visually and entered directly into a compact note-entry DSL (documented in external-review/astra-review-notes.txt), then converted to MusicXML (lxml, schema-validated), MIDI (mido), and a rendered PDF (Verovio + CairoSVG + PyMuPDF), with voice-by-voice beat-sum validation done in code.",
     "why_adopted": "Independently spot-verified 2 of the reviewer's claimed corrections directly against interpretations/argus-galop/scans/002.jpg BEFORE merging, not taken on faith: (1) measure 2's treble chords -- this project's old pipeline output plain F4/F5 with no sharp; the real scan's key signature is 1 sharp (F#), and the reviewer's file correctly carries F#4/F#5 -- confirmed by reading the raw pitch/accidental data out of both MusicXML files directly, not just the reviewer's own claim. (2) a measure this project's old pipeline had silently dropped: comparing both files' raw note content measure-by-measure around measures 61-66 confirmed the reviewer's claim that 'the missing independent bar is 63' -- the old file's measure 63 content matches the new file's measure 64, i.e. everything from that point had been shifted/merged by one measure in the old transcription. Also independently confirmed: check_measure_durations.py flags only 5 of 111 measures in the new file (12, 13, 74, 75, 111) vs 43 of 110 in the old file -- and the reviewer's own notes (astra-review-notes.txt, 'Editorial review' section) already explain all 5 as intentional short bars ('Bars 12 and 13 divide 1\u00bd + \u00bd... Filling these to two beats would delay the next entrance'), not errors the duration check merely failed to explain away.",
@@ -195,5 +194,18 @@
     "what_was_kept_from_the_zip": "interpretations/argus-galop/external-review/ holds the reviewer's own README, detailed editorial notes (astra-review-notes.txt), the measure-by-measure old-vs-new audit CSV (measure-audit.csv, useful for anyone wanting to see exactly what changed, measure by measure), the alternate 'written' MIDI that plays all 111 printed segments once in page order rather than with the D.C. expanded (useful for checking against the raw page order), and the reviewer's own Python source scripts (requires lxml, mido; optionally verovio/cairosvg/pymupdf for the PDF/render step) for anyone wanting to re-run or extend this style of transcription.",
     "explicitly_not_verified": "Only 2 of 111 measures were independently checked against the real scan before merging (measure 2 and the 62-66 region), plus the aggregate duration-check pass/fail. The reviewer's own notes flag several passages as editorial judgment calls rather than certainties -- measure 63's exact content ('the correspondence is editorial'), the rhythm mark in measure 75 ('the mark between the E notes in 75 is unclear'), the chromatic spelling in 87-88, the bass-clef changes in 92-95 (this is the SAME page-5 clef-confusion passage already flagged unresolved in this project's own prior work, now independently flagged again by a completely different method -- strong convergent evidence it's a real, hard passage, not resolved by either party), and the ledger-line chords in 99-102 and 110. None of these specific passages were independently re-verified by this project before merging; they are inherited open questions, explicitly disclosed rather than silently accepted.",
     "methodology_note_for_future_pieces": "The reviewer (same ChatGPT/Astra 6.3 session that built the Type Workshop font toolkit) also recommended introducing an intermediate 'musical reconciliation and verification stage' between OMR and shipping: automatically flag overfilled/underfilled measures, OMR-tool disagreements, suspicious octave jumps, duplicate-passage inconsistencies, key-signature-inconsistent accidentals, missing/misgrouped chords, and staff-assignment errors, THEN have an AI examine only the flagged measures alongside their original image crop -- 'OMR handles the initial recognition, AI handles ambiguous interpretation, and deterministic code verifies the musical mathematics.' This project's check_measure_durations.py and zero_note_scan.py already implement pieces of this (duration-balance and zero-note-dropout flags); the recommendation to route flagged measures specifically paired with their scan crop to a vision check, rather than reviewing whole pages, is a genuine process improvement not yet built -- worth doing for the next piece rather than just this one."
+  },
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for Ethelbert Baron beyond the name printed on this 1874 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"Argus Galop\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. This appears to be a piece that has not been played since its 1874 publication, beyond possibly in its own era - exactly the kind of candidate this project is looking for. This is a negative/absence finding (we searched and found nothing), not a certainty that no recording has ever existed anywhere."
+    ],
+    "sources": [
+      "IMSLP (no page found for 'Argus Galop' or composer 'Ethelbert Baron')",
+      "Mutopia Project (no match)",
+      "musicaneo.com free sheet music index (no match for this specific title/composer, unlike some other Lee & Walker-era galops by other composers which do appear there)",
+      "General web search for performances/recordings/re-engravings of 'Argus Galop' Ethelbert Baron (no YouTube, no sheet-music-resale listing, no modern edition found)",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
+    ]
   }
 }

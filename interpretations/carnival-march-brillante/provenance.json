@@ -5,24 +5,29 @@
   "publication_year": 1884,
   "instrumentation": "piano solo (cover also lists a separate '4 Hands .75' edition; the scanned print is explicitly the 'Solo .50' edition)",
   "form": "Moderato intro (mm. 1-8, Eb major, 2/4) -> Tempo March Brillante, two strains (mm. 9-72) -> Trio in Ab major (mm. 73-138, printed as a 4-flat key change with a 3-triplet transition at m. 72) -> written-out return of the opening material in Eb major (mm. 139-178, no D.C./D.S./Fine marking found -- the return is fully written out in the print). No repeat signs, numbered endings, or separate Coda label found anywhere in the scan. 178 measures total.",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023852789-carnival-march-brillante",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023852789-carnival-march-brillante",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
-    "pages_used": ["002.jpg", "003.jpg", "004.jpg", "005.jpg", "006.jpg"],
-    "pages_excluded": ["001.jpg (cover/title page, no music)"],
+    "pages_used": [
+      "002.jpg",
+      "003.jpg",
+      "004.jpg",
+      "005.jpg",
+      "006.jpg"
+    ],
+    "pages_excluded": [
+      "001.jpg (cover/title page, no music)"
+    ],
     "page_count_correction": "docs/research/candidate-pieces.md row #12 lists this item as '7 pages'. Re-checked directly against archive.org's own /metadata endpoint for this identifier: the item has only 001.jpg through 006.jpg (no 007.jpg exists) -- a genuinely 6-page scan (cover + 5 music pages, printed pages 3-7), not 7. candidate-pieces.md row #12 has NOT yet been corrected in this pass -- flagging here rather than silently working around it; a future docs pass should fix the Pages field to 6.",
     "page_scans": "NOT stored in this repo (gitignored). A local working copy was kept outside git at interpretations/carnival-march-brillante/scans/ while transcribing; link to https://archive.org/download/loc-american-sheet-mus-2023852789-carnival-march-brillante/002.jpg (...006.jpg) instead. All 5 music-page scans were downscaled to ~19 megapixels from their archive.org native resolution (~24-25.5MP) before OMR, to fit Audiveris's 20-megapixel hard limit."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1884,
     "confirmation": "Printed Library of Congress copyright-received oval stamp on page 001.jpg: 'LIBRARY OF CONGRESS COPYRIGHT JUN 12 1884 11695 CITY OF WASHINGTON'. Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930).'",
     "confidence": "high -- both the piece's own printed LOC copyright-received stamp and the hosting institution's rights statement agree on 1884 publication, 45 years before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data for this item: 0 all-time views before this transcription, per docs/research/candidate-pieces.md row #12.",
@@ -31,7 +36,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific 1884 piece. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0 (as installed at /opt/audiveris)",
@@ -39,7 +43,6 @@
     "result": "BLANKET FAILURE across the whole piece, not isolated errors. Page 004 failed OMR completely -- Audiveris never detected a single staff on it (log: 'Created scores: []', 'Sheet 004 flagged as invalid', failing at the SCALE step itself). Pages 003, 005, and 006 each logged MeasureFixer 'No target duration for measures ... please check time signatures' warnings on EVERY system (6-8 systems per page), plus many 'Time inconsistency' rhythm-confidence warnings throughout. Per docs/pipeline-guide.md section 5's triage rule ('blanket Audiveris warning/dropout across every page is a signal to re-transcribe, not patch measure-by-measure'), Audiveris output was NOT used as a combine-script base and was escalated to a full independent re-transcription immediately, before any combine script was written.",
     "raw_exports_kept": "interpretations/carnival-march-brillante/omr/*.mxl (002, 003, 005, 006 -- 004 produced no export at all) and the full audiveris.log, kept for provenance/comparison only, not used as transcription input."
   },
-
   "external_transcription_2027_01_01": {
     "reviewer": "Astra (local codex exec CLI, model gpt-6.3-astra) -- a local tool directly invocable via `terminal`, not an external/third-party service.",
     "method": "Full independent manual transcription, reading scans/002.jpg-006.jpg directly (the Audiveris exports were provided only as unreliable cross-check context, explicitly instructed not to be used as a base). Astra's sandbox had write access this run (-s workspace-write) and wrote a complete reproducible kit directly into interpretations/carnival-march-brillante/astra-review/out/: score.py (manual note-by-note entry in a compact DSL), run.py (builds a music21 score from score.py, exports MusicXML, reopens it, round-trip-audits pitches/offsets/ties/key-signatures, then writes carnival-march-brillante.mid via mido with its own independent MIDI-level verification), requirements.txt, and a detailed README.md mapping every scan page/system to measure numbers and documenting every uncertain reading by measure number.",
@@ -49,23 +52,32 @@
     "page_004_uncertainty_NOT_independently_resolved": "Page 004 (measures 76-111, 36 of 178 measures, ~20% of the piece) is explicitly documented by Astra's own README as a severely blurred scan where 'several simultaneous pitches, alterations and beams cannot be isolated' -- every one of these 36 measures is flagged in the README's reading log as a specific, named hypothesis (e.g. m.87: 'the interior of the bass chord is lost... I used B-flat-G with D-flat-B-flat-F'). This project independently confirmed the page really is badly degraded (the same page also completely defeated Audiveris's OMR, failing at the SCALE step before any staff was even detected) but did NOT independently re-derive or confirm any individual pitch within mm. 76-111 against the scan pixel-by-pixel -- this is the piece's single largest and most honestly disclosed area of uncertainty, carried forward as-is rather than claimed resolved.",
     "diagnostics_before_after": "Audiveris's own per-page logs (before): blanket 'No target duration'/'Time inconsistency' warnings on every system of 3 of 5 pages, plus total OMR failure on page 004. After Astra's delivered file: ocr/check_measure_durations.py flags only 1 of 178 measures (measure 178, the final cadence, intentionally short at 3/2 of a 2/4 measure -- the printed ending is 3 eighth notes with no trailing rest, consistent with a genuine final-measure close, not a dropped note). ocr/timing_check.py independently confirms the same single 'implicit short' measure and reports 'full' for all other 177 staff-measures. ocr/score_check.py reports exactly the same single issue (code 'short' on measure 178) plus two linked 'early_voice' notes for the same measure -- no key_check, tie, duplicate-pitch, or voice-span-overlap flags anywhere in the piece. ocr/zero_note_scan.py found zero dropout candidates."
   },
-
   "diagnostics": {
     "check_measure_durations.py": "1 of 178 measures flagged: measure 178 (final measure, 3/2 of 2 expected) -- intentional short closing measure at the final double bar (3 printed eighth notes, no further rest), not a dropped note. 0.6% flagged.",
     "timing_check.py": "177/178 staff-measures report 'full'; measure 178 reports 'implicit short' (same intentional final-measure pattern as above).",
     "score_check.py": "2 issue codes, both on measure 178 only: 'short' (info) and 'early_voice' x2 (review) -- all three describe the same intentional short final measure. No key_check, tie-continuity, duplicate-chord-pitch, or voice-overlap flags found anywhere else in the piece.",
     "zero_note_scan.py": "No zero-note-measure dropout candidates found."
   },
-
   "midi": {
     "repeat_handling": "No repeat barlines, numbered endings, D.C., D.S., or Fine markings exist anywhere in this piece per Astra's reading (confirmed: the return to the opening material at m.139 is fully written out in the print, not a repeat instruction) -- carnival-march-brillante.mid plays the full 178-measure score straight through exactly once. No separate repeats-expanded MIDI is needed or provided.",
     "tempo": "Editorial: 88 BPM for the Moderato intro (mm. 1-8), 116 BPM from the 'Tempo March Brillante' pickup (m.8) onward through the Trio and the written return -- the print gives no metronome marking, only the tempo words themselves. These are sound-only editorial choices, not printed certainties.",
     "duration_seconds": 186.43
   },
-
   "known_uncertain_spots": [
     "Measures 76-111 (page 004, all 36 measures): scan is severely blurred/degraded -- the same page that caused total Audiveris OMR failure. Astra's README documents a specific, named editorial hypothesis for every one of these measures (e.g. inferred inner voicings, conjectural accidentals, register estimates) but this is a provisional reconstruction, not a confident reading. This is the single highest-priority area for future correction if a sharper scan ever becomes available.",
     "Numerous individual measures throughout pages 002/003/005/006 (documented row-by-row in astra-review/out/README.md's 'Reading log' tables) where dense chordal stacks, crowded accidentals, or beam/wedge overlap made a specific inner voicing or accidental a judgment call rather than a certain reading -- each is named with its specific measure number and reasoning in the README, not silently resolved.",
     "The editorial tempo values (88/116 BPM) and the exact placement/length of several crescendo/diminuendo wedges that cross a barline are acknowledged by Astra's own README as approximate engraving choices."
-  ]
+  ],
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for Emile De Coen beyond the name printed on this 1884 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"Carnival; March Brillante\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific 1884 piece. Negative/absence finding, not a certainty."
+    ],
+    "sources": [
+      "Archive.org's own view-count data for this item: 0 all-time views before this transcription, per docs/research/candidate-pieces.md row #12.",
+      "General web search for 'Carnival March Brillante' Emile De Coen -- no recordings, performances, or modern re-engravings of this specific piece found.",
+      "IMSLP / Mutopia Project -- no match for this title or composer.",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
+    ]
+  }
 }

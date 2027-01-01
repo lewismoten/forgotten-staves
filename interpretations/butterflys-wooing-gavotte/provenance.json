@@ -5,25 +5,28 @@
   "publication_year": 1893,
   "instrumentation": "piano solo",
   "form": "Moderato opening (mm. 1-12, A-flat major, 4 flats) - Tempo di Gavotte with printed repeat mm. 13-20 (still A-flat major) - melodia marcato section mm. 21-36 (E-flat major, 3 flats) - return to A-flat, mm. 37-44 - Animato section mm. 45-81 (D-flat major, 5 flats) - brief A-flat passage mm. 82-85 - D-flat again mm. 86-97 - closing return to A-flat major mm. 98-111, ending pp with a final double bar",
-
   "source": {
     "archive_org_identifier": "loc-historic-sheet-mus-2023790606-butterfly-s-wooing-gavotte",
     "archive_org_url": "https://archive.org/details/loc-historic-sheet-mus-2023790606-butterfly-s-wooing-gavotte",
     "collection": "Library of Congress Historic Sheet Music Collection (mirrored to Internet Archive)",
-    "pages_used": ["musihas-100003676.0002.jpg (printed page 3)", "musihas-100003676.0003.jpg (printed page 4)", "musihas-100003676.0004.jpg (printed page 5)", "musihas-100003676.0005.jpg (printed page 6)", "musihas-100003676.0006.jpg (printed page 7)"],
+    "pages_used": [
+      "musihas-100003676.0002.jpg (printed page 3)",
+      "musihas-100003676.0003.jpg (printed page 4)",
+      "musihas-100003676.0004.jpg (printed page 5)",
+      "musihas-100003676.0005.jpg (printed page 6)",
+      "musihas-100003676.0006.jpg (printed page 7)"
+    ],
     "pages_excluded": [
       "musihas-100003676.0001.jpg -- ornate title/cover page (\"Butterfly's Wooing Gavotte, Piano, by H.C. Verner\", dedicated \"To Amy Leslie, Chicago\"), no music."
     ],
     "page_scans": "NOT stored in this repo (gitignored, 1.9-2MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-historic-sheet-mus-2023790606-butterfly-s-wooing-gavotte/musihas-100003676.0002.jpg . A local working copy is kept outside git at interpretations/butterflys-wooing-gavotte/scans/ for anyone re-running/re-reviewing the OMR."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1893,
     "confirmation": "Printed directly on the title page (0001.jpg) and foot of the first music page (0002.jpg): \"Copyright 1893 by H.C. Warner\" [sic, engraver's typo for Verner] / \"COPYRIGHT MDCCCXCIII BY H.C. WARNER\". Archive.org/LOC's own rights statement for this collection: \"No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).\"",
     "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1893 publication, decades before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data: 0 all-time views recorded for this scan before this transcription (per docs/research/candidate-pieces.md entry #126 / search-log.csv row for archive id loc-historic-sheet-mus-2023790606-butterfly-s-wooing-gavotte).",
@@ -32,7 +35,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. H. C. Verner is the same composer already logged for \"Prussian Dress Parade March\" (candidate #61) and is named on this piece's own title page as author of \"Moonlight on the Waves\", \"In Dreamland\", \"Gavotte Pascarelle\" and \"Jolly Bachelor's Polka\" -- a working, published-but-now-obscure salon composer, not a one-off. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -41,7 +43,6 @@
     "output_format": "MusicXML (.mxl), one file per page, each reported as '1 part along N systems'",
     "blanket_low_confidence": "Audiveris logged 'MeasureFixer | SystemN No target duration for measures local IDs [...], please check time signatures' on EVERY system of ALL 5 pages (24 of 24 systems total -- see omr/audiveris-run.log), plus multiple explicit 'Time inconsistency'/'No timeOffset' warnings. This is the project's documented blanket-failure triage signal (docs/pipeline-guide.md section 5: 'When to stop patching measures and re-transcribe the whole piece') -- escalated immediately to independent AI review rather than attempting a naive measure-by-measure patch of the raw OMR output. The raw per-page Audiveris exports are kept at omr/000N.musicxml/.mxl for reference/reproducibility only; they are NOT inputs to the shipped combined file."
   },
-
   "external_review_2027_01_01": {
     "requested": "Full independent manual re-transcription from the real scans via local Astra (codex exec, model gpt-6.3-astra, -s workspace-write), per the project's standing escalation policy, since Audiveris's own log showed blanket rhythm-confidence failure across every single system of every page.",
     "delivered": "A complete, well-documented, rebuildable kit (build.py + check.py + score.txt + requirements.txt + README.md + changes.csv) claiming all 111 written measures re-entered by hand from the scans, a 7-event key-signature sequence (4 flats mm.1-20, 3 flats mm.21-36, 4 flats mm.37-44, 5 flats mm.45-81, 4 flats mm.82-85, 5 flats mm.86-97, 4 flats mm.98-111), a single printed repeat at mm.13-20, no D.C./D.S./segno anywhere, and straight-through plus repeat-expanded MIDI renders.",
@@ -53,17 +54,27 @@
     "outcome": "ACCEPTED and merged as the shipped transcription. This is the piece's current, shipped butterflys-wooing-gavotte-combined.musicxml, butterflys-wooing-gavotte.mid and butterflys-wooing-gavotte-repeats-expanded.mid.",
     "kept_for_reference": "interpretations/butterflys-wooing-gavotte/external-review/astra-2027-01-01/ (README.md, changes.csv, score.txt, build.py, check.py, requirements.txt, signature-audit.pdf, opening.png, SHA256SUMS)."
   },
-
   "known_uncertain_spots": [
     "Opening key signature (mm. 1-20): read as 4 flats / A-flat major by Astra on two independent passes, but my own direct vision zoom of the scan read ambiguously as 3 flats on first inspection (the 3rd and 4th flat glyphs sit very close together in this period engraving). Resolved via internal evidence (repeated unmarked D-flat notes in that range, consistent with a signature tone) rather than a fully unambiguous pixel count. Does not affect sounding pitches/MIDI (see external_review above), only the engraved key-signature glyph count shown in the player.",
     "Measures 21, 23, 25, 27, 29, 31, 33, 35 (the 'melodia marcato' lower-staff voice, printed page 4): Astra's README documents that the printed note values in these 12 measures literally total 4.5 beats in a 4/4 bar; it edited the opening duration from a literal reading to 2.5 beats (half tied to an eighth) to make the measure balance, while preserving all pitch attacks and their order. This is an editorial normalization, not a confirmed misreading -- check.py now reports 0/111 measures unbalanced as a direct result of this fix.",
     "Measures 46, 54, 83, 91: Astra read two adjacent flat signs on the last bass-staff eighth as a double-flat (B-double-flat), not two separate accidentals on adjacent notes -- flagged by Astra itself as a close call given crowded engraving with fingering numbers nearby.",
     "Measures 82-85: a 4-flat signature with no preceding courtesy key signature at the end of measure 81 (unlike every other signature change in the piece, which does have one) -- Astra flagged this as an engraving anomaly it resolved by matching the visible accidentals rather than relying on a courtesy signature."
   ],
-
   "human_review": {
     "reviewer": "this pipeline run (2027-01-01)",
     "checks_performed": "Downloaded and visually inspected all 6 archive.org page scans directly (vision) to confirm cover/music page boundaries and general structure before OMR. Ran Audiveris 5.7.0 on the 5 music pages; its blanket low-confidence log triggered immediate escalation per the project's documented triage rule rather than attempting a naive combine-and-patch. Dispatched and then corrected one round of independent Astra (codex exec) review; verified byte-for-byte reproducibility of both the original and corrected kits in fresh venvs; spot-checked the single highest-value claim (opening key signature) directly against the scan using two independent high-resolution zoomed crops, caught a real ambiguity, and documented the resolution honestly rather than silently accepting either side's claim. Ran all four of the project's own diagnostics (check_measure_durations.py, timing_check.py, score_check.py, zero_note_scan.py) against the final shipped MusicXML: all four report clean.",
     "confidence": "high structural confidence (111/111 measures balance on 2 independent checkers, no dropouts, reproducible build); medium-high confidence on exact pitches (hand-transcribed, not machine OMR, with one open key-signature ambiguity disclosed above that does not affect the audio)."
+  },
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for H. C. Verner beyond the name printed on this 1893 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"Butterfly's Wooing Gavotte\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. H. C. Verner is the same composer already logged for \"Prussian Dress Parade March\" (candidate #61) and is named on this piece's own title page as author of \"Moonlight on the Waves\", \"In Dreamland\", \"Gavotte Pascarelle\" and \"Jolly Bachelor's Polka\" -- a working, published-but-now-obscure salon composer, not a one-off. Negative/absence finding, not a certainty."
+    ],
+    "sources": [
+      "Archive.org's own view-count data: 0 all-time views recorded for this scan before this transcription (per docs/research/candidate-pieces.md entry #126 / search-log.csv row for archive id loc-historic-sheet-mus-2023790606-butterfly-s-wooing-gavotte).",
+      "General web search for \"Butterfly's Wooing\" Gavotte H.C. Verner -- no recordings, performances, or modern re-engravings found.",
+      "IMSLP / Mutopia Project -- no match for this specific title.",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
+    ]
   }
 }

@@ -5,25 +5,27 @@
   "publication_year": 1880,
   "instrumentation": "piano solo",
   "form": "Introduction - Allegretto (Quickstep, Eb major) - Trio (sharp key) - reprise (flat keys) - Fine",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023835681-mountain-echo-quickstep",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023835681-mountain-echo-quickstep",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
-    "pages_used": ["002.jpg", "003.jpg", "004.jpg", "005.jpg"],
+    "pages_used": [
+      "002.jpg",
+      "003.jpg",
+      "004.jpg",
+      "005.jpg"
+    ],
     "pages_excluded": [
       "001.jpg -- title page only (illustrated vignette of two figures looking at mountains, publisher list, copyright stamp). No music. Used instead to generate cover-thumb.jpg."
     ],
     "page_scans": "NOT stored in this repo (gitignored, 2.6-3.0MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023835681-mountain-echo-quickstep/003.jpg . A local working copy was kept outside git at interpretations/mountain-echo-quickstep/scans/ while transcribing. Note: the item has only 5 page scans total (001-005), not 6 as originally logged in candidate-pieces.md -- that page-count note has been corrected."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1880,
     "confirmation": "Printed directly on page 001.jpg (title page): copyright stamp dated 'MAR 25 1880' and 'Copyright 1880 by J. Church & Co.' also printed under the title on page 002.jpg. Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions; see the LOC collection statement.'",
     "confidence": "high -- both the piece's own printed copyright notice/stamp and the hosting institution's rights statement agree on 1880 publication, decades before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data for this item: 0 all-time views before this transcription.",
@@ -33,7 +35,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific 1880 piano piece. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -46,14 +47,12 @@
     "key_signature_noise": "Audiveris's own per-part key-signature detections are noisy and frequently self-contradictory within a single page (e.g. page 003 part 0 reports -5, -2, -3, 0, 4, 2 sharps/flats across 6 different measure ranges on one page). Two points directly confirmed against the real scan image by this project (not just inferred from OMR output): page 002 measure 1 = 3 flats (Eb major), and page 005 measure 1 (local) = 4 flats (Ab major). All other key-signature boundaries in the shipped transcription are Audiveris's own best cross-page-agreement reading, NOT independently scan-confirmed -- see known_uncertain_spots below.",
     "page_005_split_parts": "Page 005 exported 4 parts (2 treble + 2 bass) instead of 2 -- the familiar 'real-content part pair plus a second, mostly-rest dummy part pair' pattern seen on prior pieces (Argus Galop, Devil's Blast Galop). Handled the same way: per-measure role assignment picks whichever candidate has more real (non-rest, non-blob) content."
   },
-
   "external_review_attempt_2027_01_01": {
     "tool": "codex exec (model gpt-6.3-astra), invoked locally per docs/pipeline-guide.md section 5 / the forgotten-staves-astra-review-merge skill, given this piece's blanket Audiveris failure pattern above",
     "prompt_summary": "Asked Astra to independently determine the real key structure from the scans, restore the dropped measure-1 treble notes, and produce a rebuildable out/ package (corrected MusicXML + MIDI + README + changes.csv + run.py), matching the shape used successfully on Argus/Circus/Climax/Devil's Blast Galop.",
     "outcome": "REJECTED -- not merged. Two independent problems: (1) Astra reported it could not write to this (read-only-to-it) workspace and could not populate a local out/ directory; its 'deliverables' were links to external chatgpt.com/space pages that are not accessible from this environment, so there was nothing reproducible to rebuild or hash-verify, violating this project's 'never merge on trust' rule before even reaching a content check. (2) Its single concrete, checkable headline claim -- that the piece's opening and closing sections are in Db major (5 flats), not Eb major -- was spot-checked directly against the real scan image (vision, zoomed crop of the measure-1 key signature, see the omr.key_signature_noise note above) and found WRONG: the scan unambiguously shows 3 flat symbols at the very start, not 5. Because the one falsifiable claim failed verification and no other output was reproducible, this review was discarded entirely rather than partially merged. The OMR-derived transcription below is this project's own best-effort reading, not an Astra-reviewed one.",
     "lesson_for_this_project": "An Astra/codex invocation can itself fail to produce a usable, rebuildable package (sandbox/workspace permission limits meant it could only describe a fix via an unreachable external link, not produce one) -- always confirm real files landed in the expected out/ path before trusting ANY of the review's other claims, even ones that sound confident and specific."
   },
-
   "human_review": {
     "reviewer": "this pipeline run",
     "method": "Combined the 4 per-page MusicXML exports with music21 (ocr/combine-musicxml-mountain-echo-quickstep.py), using the established per-measure treble/bass role assignment by mean pitch (not by Audiveris's self-reported part id/clef) and page005's real-content-vs-dummy-pair disambiguation. Directly vision-inspected the real scan at full zoom for: the opening key/time signature (confirmed 3 flats, 2/4), the page 005 opening key signature (confirmed 4 flats), and the very first measure's content (confirmed Audiveris dropped 2 real treble notes there, leaving only a rest in the OMR export). Attempted and then REJECTED an external Astra/codex review (see external_review_attempt_2027_01_01) after spot-checking its central claim against the scan and finding it wrong. Ran check_measure_durations.py, timing_check.py, and score_check.py; all three are documented honestly below rather than patched over.",
@@ -75,6 +74,19 @@
       "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
       "Not every one of the 163 measures was individually hand-verified note-by-note against the scan -- verification effort concentrated on the two key-signature anchor points, the confirmed measure-1 dropout, and running all three automated diagnostics (duration-balance, timing, score_check) honestly rather than selectively.",
       "An Astra/codex external review was attempted and explicitly rejected after failing its own spot-check (see external_review_attempt_2027_01_01) -- this piece has NOT had the benefit of a successful external review pass that several other shipped pieces in this catalog have had."
+    ]
+  },
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for J. A. Buxton beyond the name printed on this 1880 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"Mountain Echo Quickstep\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific 1880 piano piece. Negative/absence finding, not a certainty."
+    ],
+    "sources": [
+      "Archive.org's own view-count data for this item: 0 all-time views before this transcription.",
+      "IMSLP (no page found for 'Mountain Echo Quickstep' / J. A. Buxton)",
+      "Mutopia Project (no match)",
+      "General web/YouTube search for 'Mountain Echo Quickstep' J.A. Buxton -- no recordings, performances, or modern re-engravings found. Not to be confused with the unrelated, already-logged 'Mountain Echo Galop' (1872, Harry C. Felker, candidate #16 in candidate-pieces.md) -- a different piece, different composer, different year, both independently obscure.",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
     ]
   }
 }

@@ -5,25 +5,27 @@
   "publication_year": 1872,
   "instrumentation": "piano solo (labeled \"PIANO.\" on the first system)",
   "form": "Introduction (4 measures) then a continuous Galop built from several ~16-measure strains, each closing with a backward repeat sign and 1st/2nd alternate endings, ending Fine. No Trio, D.C., D.S., or Coda heading appears anywhere on the 3 music pages -- confirmed by direct visual scan of every system, not assumed. Key 1 sharp (G major) throughout the Introduction and most of the Galop, with internal strains moving to C major (no sharps) and back. Time signature 2/4 throughout, confirmed on both staves of measure 1. Built-in 'ECHO.' performance markings (a loud phrase immediately echoed at reduced dynamic) appear 11 times in the printed score -- an unusually demonstrative feature for this genre, the reason this candidate was picked.",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023816435-mountain-echo-galop",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023816435-mountain-echo-galop",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
-    "pages_used": ["002.jpg", "003.jpg", "004.jpg"],
-    "pages_excluded": ["001.jpg (cover/title page, no music)"],
+    "pages_used": [
+      "002.jpg",
+      "003.jpg",
+      "004.jpg"
+    ],
+    "pages_excluded": [
+      "001.jpg (cover/title page, no music)"
+    ],
     "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023816435-mountain-echo-galop/002.jpg . A local working copy was kept outside git at interpretations/mountain-echo-galop/scans/ while transcribing. Note: candidate-pieces.md row 16 states 5 pages, but the archive.org item itself only hosts 4 numbered page images (001-004); 001 is the cover/title page and 002-004 are the 3 printed music pages (pp.3-5 of the sheet) -- candidate-pieces.md's page count has been corrected to 4 below."
   },
-
   "not_to_be_confused_with": "This is a DIFFERENT piece from the already-published 'Mountain Echo Quickstep' (interpretations/mountain-echo-quickstep/, 1880, J. A. Buxton, John Church & Co., Cincinnati) -- same generic title theme, unrelated composer/publisher/year/music. Shipped here under a clearly distinct slug (mountain-echo-galop) with its own directory, catalog entry, and player page; no files of either piece were touched by the other's pipeline run.",
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1872,
     "confirmation": "Printed directly below the music on page 002.jpg (p.3 of the sheet): \"Entered according to Act of Congress, A.D. 1872, by J.E.Winner, in the Office of the Librarian of Congress, at Washington.\" Archive.org/LOC hosts this collection under its own \"no known copyright restrictions\" rights statement.",
     "confidence": "high -- printed copyright notice and the hosting institution's rights statement agree, 57 years before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data for this item: 0 all-time views before this transcription (per docs/research/candidate-pieces.md row 16 and search-log.csv).",
@@ -31,7 +33,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -41,7 +42,6 @@
     "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
     "result": "UNRELIABLE on 2 of the 3 music pages -- see escalation below. Audiveris's own log reported: page 002 relatively clean (2 'no recognized header clef' staff warnings, only 2 isolated 'Time inconsistency' warnings at measures 18 and 37, no blanket failure); page 003 logged 'No target duration for measures' WARN on EVERY one of its 5 systems (42 measures total); page 004 logged the same blanket 'No target duration for measures' WARN on every one of its 5 systems (45 measures total)."
   },
-
   "escalation": {
     "trigger": "Blanket Audiveris low-confidence/duration warnings on every system of 2 of the 3 music pages (003, 004) -- matches this project's documented triage signal for 'escalate, don't patch measure by measure' (docs/pipeline-guide.md section 5).",
     "method": "Full independent manual re-transcription via the local codex exec CLI (model gpt-6.3-astra, 'Astra'), run with -s workspace-write so it wrote real local files directly into interpretations/mountain-echo-galop/out/ (promoted here to external-review/) rather than returning an unreachable chatgpt.com link. Astra was given all 3 real page scan images (002.jpg-004.jpg) plus Audiveris's raw per-page .mxl exports for cross-check reference only, and asked to read the scans directly (no OMR) and deliver a rebuildable kit (run.py + requirements.txt + README.md) producing a combined MusicXML + expanded-repeat MIDI.",
@@ -56,7 +56,6 @@
       "The archive.org item hosts only 4 page images (1 cover + 3 music pages); candidate-pieces.md's original 5-page estimate for this candidate was not independently re-verified against a second source (e.g. HathiTrust's separately-catalogued 1875 printing) -- it is treated here as simply wrong about the page count for the scanned item actually used, not investigated further."
     ]
   },
-
   "human_review": {
     "reviewer": "this pipeline run, relying on one local independent AI review pass (Astra/codex exec) for the actual note-by-note transcription of all 3 music pages, per the escalation block above",
     "method": "See 'escalation' above for the full account -- Audiveris's own OMR output was usable only as a rough cross-check for page 002 and was not usable at all as the basis for pages 003-004 (unlike most pieces in this project) and was discarded in favor of Astra's from-scratch scan reading after independent verification of its rebuild-reproducibility, its single highest-value disclosed claim (the repeat barline), and this project's own automated QA checks.",
@@ -74,6 +73,17 @@
       "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
       "Full measure-by-measure note-by-note hand verification was not performed beyond the checks described in the escalation block -- see known_uncertain_spots above for the specific list of lower-confidence readings carried forward from the reviewer's own disclosure.",
       "ocr/count.py's geometric bar-counter was not run on this piece's scans -- the repeat-barline spot-check and Audiveris's own (for page 002) / Astra's own (for 003-004) system/measure segmentation were relied on instead."
+    ]
+  },
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for Harry C. Felker beyond the name printed on this 1872 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"Mountain Echo Galop\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Negative/absence finding, not a certainty."
+    ],
+    "sources": [
+      "Archive.org's own view-count data for this item: 0 all-time views before this transcription (per docs/research/candidate-pieces.md row 16 and search-log.csv).",
+      "General web search for 'Mountain Echo Galop' + 'Harry C. Felker' -- only LOC/HathiTrust catalog records found (HathiTrust separately catalogs an alternate 1875 printing); no recordings, performances, IMSLP listing, or modern re-engraving found anywhere.",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
     ]
   }
 }

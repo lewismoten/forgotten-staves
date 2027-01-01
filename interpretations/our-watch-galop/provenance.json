@@ -5,25 +5,27 @@
   "publication_year": 1871,
   "instrumentation": "piano solo",
   "form": "Introduction - Galop - Legato (modulating) section - \"PAR EXCELLENCE\" (Lingard's \"Par Excellence\", introduced per the title page subtitle)",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023814941-our-watch-galop",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023814941-our-watch-galop",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
-    "pages_used": ["002.jpg", "003.jpg", "004.jpg", "005.jpg"],
+    "pages_used": [
+      "002.jpg",
+      "003.jpg",
+      "004.jpg",
+      "005.jpg"
+    ],
     "pages_excluded": [
       "001.jpg -- ornate cover/title page (pocket-watch engraving, dedication to Alfred Chesebrough), no music."
     ],
     "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023814941-our-watch-galop/003.jpg"
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1871,
     "confirmation": "Printed directly on page 002.jpg: 'Entered according to Act of Congress in the year 1871 by Whittemore, Swan & Stephens, in the Office of the Librarian of Congress at Washington.' Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions.'",
     "confidence": "high"
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data: 0 all-time views before this transcription.",
@@ -31,7 +33,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -40,7 +41,6 @@
     "output_format": "MusicXML (.mxl), one file per page plus a movement split on page 002 (002.mvt1.mxl = Introduction, 002.mvt2.mxl = Galop opening)",
     "blanket_low_confidence": "Audiveris logged 'MeasureFixer | SystemN No target duration for measures local IDs [...], please check time signatures' for EVERY system of EVERY one of the 20 systems across pages 003-005, plus an explicit 'Time inconsistency' warning on page 005 local measure 25 and several IllegalStateException errors during its own rhythm-reload step on page 005 (PartBarline with no proper StaffBarline). This matches this project's own documented triage signal for an unreliable whole-piece OMR read, not a backlog of individually patchable measures (see docs/pipeline-guide.md section 5)."
   },
-
   "external_review_2027_01_01": {
     "requested": "Full independent manual re-transcription from the real scans via local Astra (codex exec, model gpt-6.3-astra, -s workspace-write), per the project's standing escalation policy (blanket low-confidence warnings on every page + 36.6% duration-check flagged fraction, both above this project's own escalation thresholds).",
     "delivered": "A complete, well-documented, rebuildable kit (run.py + requirements.txt + README.md + provenance.json + SHA256SUMS) claiming 104 written measures, detailed measure-by-measure editorial notes, and a confidently-stated central claim that the key signature changes to FOUR flats (Ab major) at combined measure 37.",
@@ -48,7 +48,6 @@
     "outcome": "REJECTED. Per this project's own established precedent (mountain-echo-quickstep, 2027-01-01: an Astra review whose central key-signature claim failed a scan spot-check was rejected outright), this submission's reconstructed measure numbering and downstream editorial claims are built on a wrong key-signature premise and were not merged. The kit is retained at interpretations/our-watch-galop/external-review/astra-rejected-out/ for reference, alongside interpretations/our-watch-galop/external-review/REJECTED.md.",
     "lesson_for_this_project": "A rebuild that reproduces byte-identical output, and a well-organized kit with extensive measure-by-measure prose, are NOT substitutes for the scan spot-check step -- a reproducible kit can still be built on a wrong foundational reading. Always do the key-signature-against-the-real-scan check FIRST, before trusting any of a review's downstream measure-numbering claims."
   },
-
   "human_review": {
     "reviewer": "this pipeline run",
     "method": "Combined the 5 per-page/movement Audiveris exports with music21 (ocr/combine-musicxml-our-watch-galop.py), assigning treble/bass roles per measure by mean pitch (not Audiveris's self-reported part id/clef), since pages 004-005 each carry 2 extra 'Voice'-id dummy parts. Ran check_measure_durations.py, timing_check.py, score_check.py, and zero_note_scan.py. Vision-confirmed the time signature (2/4, not the 3/4 Audiveris misread) and the Eb-major (3 flats, NOT 4 -- see external_review section above) key signature at the 'Legato' section directly against the scan.",
@@ -71,6 +70,17 @@
       "The confirmed multi-measure dropout (combined measures 76-80) and several other flagged measures were NOT manually re-entered by ear or by a from-scratch hand transcription in this pass -- an Astra escalation was attempted instead and its central claim failed verification (see above). A future pass could retry escalation with the correct key-signature fact (3 flats, not 4) stated up front, or attempt a targeted manual hand-transcription of just the worst pages (004-005) following the Daisy Chain Galop precedent (ocr/combine-musicxml-daisy-chain-galop.py).",
       "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
       "Not every measure was individually hand-verified note-by-note against the scan -- verification concentrated on the Introduction (combined measures 1-4), the key-signature transitions, and the measures flagged by the automated checks."
+    ]
+  },
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for Roe Stephens beyond the name printed on this 1871 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"\"Our Watch\" Galop\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence found of any existing transcription, modern engraving, recording, or performance. Negative/absence finding, not a certainty."
+    ],
+    "sources": [
+      "Archive.org's own view-count data: 0 all-time views before this transcription.",
+      "General web search for '\"Our Watch\" Galop' Roe Stephens -- no recordings, performances, or modern re-engravings found (only unrelated noise: watch-repair businesses, horse racing owners named Stephens).",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
     ]
   }
 }

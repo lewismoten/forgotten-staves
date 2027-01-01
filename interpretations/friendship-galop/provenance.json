@@ -5,24 +5,27 @@
   "publication_year": 1877,
   "instrumentation": "piano solo",
   "form": "Galop in 2/4, Allegro, dedicated \"To Miss Louisa Ogden, Elizabeth, N.J.\" INTRODUCTION mm.1-12 (E-flat major, 3 flats) leading into GALOP at the pickup to m.13 (marked with a segno-like sign), through a first strain and a key change to A-flat major (4 flats) around m.31, a written-out return to E-flat strain material around m.48/m.81, a \"2nd Time 8va\" passage from m.97, and a final \"D.C.\" marking with repeat dots after the last 1st/2nd ending (mm.112-113). This transcription's MIDI plays all three LOCAL repeats printed in the score (mm.1-29 -> 13-28 -> 30-46 -> 31-45 -> 47-112 -> 97-111 -> 113) and stops at the final D.C. WITHOUT expanding that outer jump back to the Galop pickup at m.13 -- see human_review.repeat_handling for exactly why and what a literal full performance would add.",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023828949-friendship-galop",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023828949-friendship-galop",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
-    "pages_used": ["002.jpg", "003.jpg", "004.jpg"],
-    "pages_excluded": ["001.jpg (cover/title page, no music -- dedication \"To Miss Louisa Ogden, Elizabeth, N.J.\")"],
+    "pages_used": [
+      "002.jpg",
+      "003.jpg",
+      "004.jpg"
+    ],
+    "pages_excluded": [
+      "001.jpg (cover/title page, no music -- dedication \"To Miss Louisa Ogden, Elizabeth, N.J.\")"
+    ],
     "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023828949-friendship-galop/002.jpg . A local working copy was kept outside git while transcribing. All 3 music-page scans were downscaled (to ~19 megapixels) from their archive.org native resolution before OMR, to fit Audiveris's 20-megapixel image-size limit.",
     "correction_to_candidate_pieces_md": "docs/research/candidate-pieces.md row 21 stated 'Pages: 5'. Archive.org's own item metadata for this identifier lists only 4 scanned images (001.jpg-004.jpg: 1 cover + 3 music pages, printed pages 3/4/5). Corrected in that file at transcription time."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1877,
     "confirmation": "Printed directly on the cover page (001.jpg) below the title block: 'Copyright 1877 by R.L. Apgar', repeated at the foot of the first music page (002.jpg, printed p.3): 'Copyright 1877 by R.L. Apgar.' LOC's own catalog record (cited in docs/research/candidate-pieces.md) independently confirms 1877. Archive.org/LOC hosts this collection under its own 'no known copyright restrictions' rights statement.",
     "confidence": "high -- printed copyright notice on two separate pages plus the hosting institution's rights statement, 52 years before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data for this item: 0 all-time views (per docs/research/candidate-pieces.md row 21 / search-log.csv).",
@@ -30,7 +33,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -40,7 +42,6 @@
     "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
     "result": "UNRELIABLE on this piece -- matches this project's documented triage signal for blanket failure. Page 002 was split by Audiveris into TWO separate 'movements' at the Introduction/Galop internal section break (002.mvt1.mxl, 12 measures; 002.mvt2.mxl, 18 measures) instead of being exported as one continuous sheet. Page 003 logged 'No target duration for measures, please check time signatures' WARN on EVERY one of its 5 systems (local measures 1-9, 10-18, 19-26, 27-35, 36-44), plus several 'Time inconsistency in {...}' warnings inside individual measures (local #17, #19, #23, #27, #29). Page 004 logged the identical blanket 'No target duration for measures' WARN on every one of its 5 systems (local measures 1-9, 10-17, 18-26, 27-34, 35-43)."
   },
-
   "escalation": {
     "trigger": "Blanket Audiveris 'No target duration for measures' warnings on every system of 2 of the 3 music pages (003, 004: 10/10 systems), plus a structurally split page 002 (one page exported as two disconnected movements) -- escalated immediately per docs/pipeline-guide.md section 5's triage rule, without attempting to patch individual measures first.",
     "method": "Full independent manual re-transcription via the local codex exec CLI (model gpt-6.3-astra, 'Astra'), invoked with -s workspace-write so it wrote real local files directly into interpretations/friendship-galop/astra-review/ rather than returning an external chatgpt.com link. Astra was given the 3 real page scan images (002.jpg-004.jpg) and Audiveris's raw per-page exports (for reference only, explicitly told not to use them to supply or correct notes), and asked to read the scans directly (no OMR) and deliver a rebuildable kit (run.py + requirements.txt + README.md) producing a combined MusicXML + MIDI.",
@@ -56,7 +57,6 @@
       "The exact scope of the 'D.C.' jump (return to the Galop pickup at m.13, excluding the Introduction) is Astra's own interpretation of the paired D.C.-plus-segno-like marks; it was corroborated (segno recalled near the Galop pickup, D.C. text confirmed at the end) but not independently re-derived from first principles -- an alternative reading (D.C. = literal return to m.1, including the Introduction) was not separately tested or ruled out."
     ]
   },
-
   "human_review": {
     "reviewer": "this pipeline run, relying on one local independent AI review pass (Astra/codex exec) for the actual note-by-note transcription, per the escalation block above",
     "method": "See 'escalation' above for the full account -- Audiveris's own OMR output was not usable as the basis for this piece's combine step (a page split into two disconnected movements, plus blanket duration-warning failure on the other two pages) and was discarded in favor of Astra's from-scratch scan reading, after independent verification of its rebuild-reproducibility, its single highest-value disclosed structural claim, and this project's own automated QA checks.",
@@ -77,10 +77,20 @@
       "ocr/count.py's geometric bar-counter was not run against these scans (the piece's structural segmentation was cross-checked instead via Astra's own system map against Audiveris's raw per-page system/measure counts, which broadly agreed on system boundaries even where note content was unreliable)."
     ]
   },
-
   "confidence": {
     "overall": "moderate -- structural checks (measure-duration balance, timing/meter coverage, zero-note-measure scan, score_check.py) all pass clean or with fully-explained flags, a byte-identical rebuild was confirmed, and the single most load-bearing claim (measure-1 key signature, and the D.C. jump's target) was independently corroborated against the real scan. This is a from-scratch manual transcription of a piece where OMR failed on 2 of 3 pages and garbled the structure of the third, with several medium-confidence passages honestly disclosed by the transcriber and one structural interpretation (the D.C. jump's exact scope) that was corroborated but not proven beyond doubt.",
     "pitch_and_rhythm": "moderate-high for the majority of the piece; moderate for the specific measures listed in known_uncertain_spots.medium_confidence_passages",
     "structure_and_form": "moderate -- the Introduction/Galop layout, the three local repeat-with-ending pairs, and the key changes are clear and corroborated from the scan, but the exact scope of the final D.C. jump is an interpretation, not expanded in the shipped audio"
+  },
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for R. L. Apgar beyond the name printed on this 1877 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"Friendship Galop\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Negative/absence finding, not a certainty."
+    ],
+    "sources": [
+      "Archive.org's own view-count data for this item: 0 all-time views (per docs/research/candidate-pieces.md row 21 / search-log.csv).",
+      "General web search for 'Friendship Galop' + 'R. L. Apgar' found no recording, performance, or modern re-engraving of this specific piece by this specific composer. A different, much older 1852 'Friendship Galop' by a different composer exists in the same LOC collection -- kept distinct, not confused with this 1877 piece.",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
+    ]
   }
 }

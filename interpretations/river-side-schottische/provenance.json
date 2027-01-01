@@ -5,12 +5,15 @@
   "publication_year": 1870,
   "instrumentation": "piano solo",
   "form": "Strain A (mm.1-8, repeated) - Strain A' \"Scherzando\" (mm.9-16, repeated) - Strain B \"Leggiero\" (mm.17-24, repeated) - Strain B' (mm.25-32, repeated) - Strain C \"Animato\" (mm.33-48, repeated) - Coda \"Poco piano\" (mm.49-56, written out once)",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023812784-river-side-schottische",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023812784-river-side-schottische",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
-    "pages_used": ["003.jpg", "004.jpg", "005.jpg"],
+    "pages_used": [
+      "003.jpg",
+      "004.jpg",
+      "005.jpg"
+    ],
     "pages_excluded": [
       "001.jpg -- the piece's own title page (\"RIVERSIDE SCHOTTISCHE! FOR THE PIANO, BY PHEBE A. LITTLE\"), no music.",
       "002.jpg -- a J.P. Shaw publisher's advertisement page (list of other 'new and beautiful songs'), not music for this piece.",
@@ -19,14 +22,12 @@
     "page_count_correction": "candidate-pieces.md's original research pass logged this item as '7 pages'; the live archive.org item actually has only 6 images (001-006.jpg), of which only 3 (003-005.jpg) are music -- corrected here and in candidate-pieces.md, matching the pattern already seen on several other candidates in this project (Circus Galop, Sounds from the Sea Shore Galop).",
     "page_scans": "NOT stored in this repo (gitignored, 1.4-4.5MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023812784-river-side-schottische/003.jpg . A local working copy was kept outside git while transcribing."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1870,
     "confirmation": "Printed directly on the title page (001.jpg) and repeated at the foot of page 003.jpg: 'Entered according to act of Congress A.D. 1870 by Jos. P. Shaw, in the Clerk's Office of the U.S. District Court for the Northern District of New York.' Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain.'",
     "confidence": "high -- both the piece's own printed copyright notice (repeated twice, on the cover and the first music page) and the hosting institution's rights statement agree on 1870 publication, 59 years before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data for this item: 3 all-time views before this transcription.",
@@ -36,7 +37,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. Negative/absence finding, not a certainty. Phebe A. Little is credited on the cover only as 'Author of Flour City March', another apparently-unrecorded period piece -- no independent trace of the composer beyond this item and that cross-reference."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0 (as already installed in this environment)",
@@ -46,13 +46,11 @@
     "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
     "outcome": "DISCARDED as unreliable for this piece -- see escalation below. Audiveris's own per-page log repeatedly reported 'Time inconsistency' / 'no correct rhythm' / 'Voice ... too long' warnings on pages 004 and 005, and also mis-segmented page 005 into 8 systems where the real printed layout is 5 (a mid-staff clef change, the period's left-hand-to-treble-clef convention for a high passage, was misread as a system break). The combined MusicXML built from the raw Audiveris export (ocr/combine-musicxml-river-side-schottische.py, KEPT IN THE REPO for transparency even though its output was not shipped) flagged 49 of 67 combined measures (73%) as failing a basic 2/4 duration-balance check -- far beyond this project's 'roughly a quarter or more' escalation threshold, and a blanket-failure pattern matching the documented Argus/Climax/Circus/Devil's Blast Galop precedent for 'the underlying OMR read itself is unreliable, not a backlog of patchable measures.'"
   },
-
   "escalation": {
     "trigger": "73% duration-balance flag rate (49/67) on an Audiveris-derived combine, concentrated on pages 004-005; Audiveris's own per-page log showed blanket rhythm-confidence warnings across both of those pages.",
     "method": "Independent re-transcription by 'Astra' (confirmed 2027-01-01 per this project's standing note: this is the LOCAL `codex exec` CLI, model gpt-6.3-astra, not an external tool) reading the 3 real page scans directly -- NO OMR used for the replacement. Invoked via `codex exec --skip-git-repo-check -s workspace-write -` with a prompt asking for a from-scratch visual transcription, real printed-barline counts per system, and explicit encoding of any genuine printed repeat signs. A first attempt (default read-only sandbox) completed its visual analysis and produced correct-looking MIDI/MusicXML content in its own reasoning trace but could not actually write files to disk (it said so itself rather than falsely claiming success) -- re-run with `-s workspace-write`, which did write real files this time.",
     "real_structural_finding": "Astra's bar-by-bar count (16 + 20 + 20 = 56 measures across pages 003/004/005) is SUBSTANTIALLY SHORTER than Audiveris's own measure count (16 + 24 + 26 = 66), because Audiveris had misread several genuine printed REPEAT BARLINES (vision-confirmed directly against the scan at two of Astra's claimed locations -- see verification below) as ordinary barlines / extra measure content, inflating its own measure count and destabilizing its rhythm reconstruction for everything downstream. Astra encoded these as real MusicXML <repeat> elements: backward repeats closing mm.8, 16, 24, 32, 48, with an editorial forward-repeat start added at mm.9 and 17 (the print shows the backward-repeat dots clearly but the matching forward-repeat start is implicit/unmarked at a plain barline, per Astra's own changes.csv -- flagged as editorial, not claimed as directly printed)."
   },
-
   "verification": {
     "method": "Per this project's standing rule, Astra's claims were NOT merged on trust. The single highest-value, most falsifiable claim (repeat barlines existing where Audiveris found none) was checked directly against the real scan image with vision_analyze, at two separate locations, before accepting the new measure/repeat structure.",
     "confirmed": [
@@ -64,7 +62,6 @@
       "Astra's README claims the opening 1-flat signature is cancelled to 0 flats (C major / A minor reading) at measure 9 ('Scherzando. 2d time 8va.'). A tight zoomed crop of the treble clef at this exact system shows NO flat symbol after the clef -- this claim DOES hold up and was kept as shipped."
     ]
   },
-
   "human_review": {
     "reviewer": "this pipeline run",
     "method": "Combined score shipped is Astra's from-scratch visual transcription (interpretations/river-side-schottische/river-side-schottische-combined.musicxml), not the discarded Audiveris combine. Ran this project's own diagnostics against the shipped file after the escalation: ocr/check_measure_durations.py, ocr/timing_check.py, ocr/score_check.py, ocr/zero_note_scan.py.",
@@ -87,6 +84,19 @@
       "Astra's note-by-note pitch content was not independently re-verified measure-by-measure against the scan beyond the two structural (repeat-barline) spot-checks and the one key-signature spot-check documented above -- per this project's 'pick the single highest-value claim' verification standard, not a full from-scratch re-check.",
       "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
       "The exact octave scope of the final m.56 '8va' marking over a rolled chord is Astra's own best-effort reading (applied to only the second of two rolled chords) -- flagged as uncertain in its own changes.csv."
+    ]
+  },
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for Phebe A. Little beyond the name printed on this 1870 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"River-side Schottische\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. Negative/absence finding, not a certainty. Phebe A. Little is credited on the cover only as 'Author of Flour City March', another apparently-unrecorded period piece -- no independent trace of the composer beyond this item and that cross-reference."
+    ],
+    "sources": [
+      "Archive.org's own view-count data for this item: 3 all-time views before this transcription.",
+      "IMSLP (no page found for 'River-side Schottische' / Phebe A. Little)",
+      "Mutopia Project (no match)",
+      "General web search for 'River-side Schottische' Phebe A. Little -- no recordings, performances, or modern re-engravings found.",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
     ]
   }
 }

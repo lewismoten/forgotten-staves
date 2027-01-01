@@ -5,25 +5,26 @@
   "publication_year": 1852,
   "instrumentation": "piano solo",
   "form": "Introduction (mm.1-5) - Polka (mm.6-29, two repeated strains, mm.6-13 and 14-29) - Trio, unsigned/C major (mm.30-53, two repeated strains, mm.30-37 and 38-53) - Coda al Fine (mm.54-87, G major, written out once, ending at the printed 'FINE')",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023805450-magic-polka",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023805450-magic-polka",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
-    "pages_used": ["002.jpg", "003.jpg", "004.jpg"],
+    "pages_used": [
+      "002.jpg",
+      "003.jpg",
+      "004.jpg"
+    ],
     "pages_excluded": [
       "001.jpg -- the title page ('Magic Polka / Composed for the Piano Forte / And Respectfully Dedicated to Miss Cecelia Cunningham / by Henry G. Thunder'), no music. Also carries a handwritten 'Copyright secured April 26th 1852 / Publication deposited same day' note."
     ],
     "page_scans": "NOT stored in this repo (gitignored, 3.2-4.9MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023805450-magic-polka/002.jpg . A local working copy was kept outside git while transcribing. Original scans exceed Audiveris's 20-megapixel input limit (~42MP each) and were downscaled in place (Lanczos resample to fit under 19MP) before OMR -- noted here since the locally-kept working copies are therefore NOT byte-identical to the archive.org originals; re-download from archive.org for a fresh full-resolution copy."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1852,
     "confirmation": "Printed at the foot of the music page (002.jpg, p.3 of the print): 'Entered according to Act of Congress in the year 1852 by H. McCaffrey in the Clerk's Office of the District Court of Maryland.' The cover (001.jpg) also carries a handwritten contemporaneous deposit note. Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain.'",
     "confidence": "high -- the piece's own printed copyright notice, a handwritten contemporaneous deposit annotation, and the hosting institution's rights statement all agree on 1852 publication, 77 years before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data for this item: 3 all-time views before this transcription.",
@@ -33,7 +34,6 @@
     ],
     "conclusion": "No evidence of any existing recording, modern engraving, or performance of this piece. Negative/absence finding, not a certainty. Dedicated 'to Miss Cecelia Cunningham' in ornate period calligraphy on the title page -- no independent trace of the dedicatee was sought."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0 (as already installed in this environment)",
@@ -44,13 +44,11 @@
     "outcome_002": "002.mvt1 (Introduction) and 002.mvt2 (Polka) are Audiveris's clean, unreplaced exports -- every measure in both parts has non-zero note content. Used as-is in the combine script.",
     "outcome_003_004": "003.mvt1 (Trio) and 004.mxl (Coda) DISCARDED as unreliable -- see escalation below. For roughly half of both sections' systems, Audiveris serialized the two simultaneous staves of one printed measure as TWO CONSECUTIVE measures in a single part object (one holding genuine treble-register pitches, the next holding genuine bass-register pitches), while leaving that part's sibling completely empty for the same span -- not a rhythm-confidence issue (each individual 'measure' it produced locally balanced its own arithmetic), but a real, substantial note-content misattribution. Found directly: 003.mvt1 had content ONLY in dummy P3-Staff1/P3-Staff2 parts for its first 4 measures, then this merged-into-consecutive-measures pattern for roughly 20 of its remaining 30 measures; 004.mxl showed the identical pattern in measures 1-20 of 39 (~51%)."
   },
-
   "escalation": {
     "trigger": "Audiveris's raw Trio and Coda exports showed a genuine, substantial (~50-60%) note-content misattribution defect across both sections (see omr.outcome_003_004 above) that this project's own duration-balance checkers would NOT catch on their own, since each individual malformed 'measure' still summed correctly against 2/4 -- the defect is structural (wrong measure count per system from two staves counted as consecutive bars), not a rhythm-confidence shortfall. Per docs/pipeline-guide.md section 5 and this session's explicit standing instruction, this was escalated rather than patched measure-by-measure.",
     "method": "Independent re-transcription by 'Astra' (the LOCAL `codex exec` CLI, model gpt-6.3-astra, not an external service) reading the real page scans (002.jpg used as a reference, 003.jpg and 004.jpg read directly) -- NO OMR used for the Trio/Coda replacement. Invoked via `codex exec -s workspace-write --skip-git-repo-check` with a prompt (interpretations/magic-polka/astra-review/README.md) describing the exact defective measure ranges and asking for a rebuildable kit (run.py + requirements.txt + README). Astra wrote its output to interpretations/magic-polka/astra-review/out/.",
     "real_structural_finding": "Astra's own account (astra-review/out/FINDINGS.md) confirms the root cause directly: 'the export has serialized two simultaneous staves as consecutive five-bar blocks in P2' at the defective systems, with matching system widths corroborating the printed barlines (e.g. 003.mvt1 measures 5 and 10 are both ~220-230 units wide, matching the same physical system). Astra's real printed bar count is 24 for the Trio (not Audiveris's raw 34) and 34 for the Coda (not Audiveris's raw 4+39=43) -- astra-review/out/concordance.csv maps every one of Audiveris's original measure numbers to the corrected bar it actually represents."
   },
-
   "verification": {
     "method": "Per this project's standing rule, Astra's output was NOT merged on trust. Two checks were run before accepting it: (1) a full independent rebuild -- Astra's run.py was copied into a fresh, separate directory and run with a fresh Python venv; its own --check flag reported 'All outputs match', and a SEPARATE sha256sum of the independently-rebuilt Trio.musicxml/Coda.musicxml/concordance.csv against the files delivered in astra-review/out/ matched byte-for-byte; (2) the single highest-value, most falsifiable claim (the Trio carries NO printed key signature, despite the Polka before it and the Coda after it both being in G major/1-sharp) was vision-spot-checked directly against scans/003.jpg -- confirmed: no sharp or flat glyph appears next to either clef at the 'TRIO' brace, matching Astra's claim exactly.",
     "confirmed": [
@@ -62,7 +60,6 @@
       "Astra's own FINDINGS.md flags several specific passages as genuinely uncertain readings (see known_uncertain_spots below) -- these were carried forward honestly, not independently resolved."
     ]
   },
-
   "human_review": {
     "reviewer": "this pipeline run",
     "method": "Combined score (interpretations/magic-polka/magic-polka-combined.musicxml) merges 4 sections: Introduction and Polka from Audiveris's clean raw exports (omr/002.mvt1.mxl, omr/002.mvt2.mxl), Trio and Coda from Astra's independently re-transcribed, verified MusicXML (astra-review/out/Trio.musicxml, Coda.musicxml). Combine script: ocr/combine-musicxml-magic-polka.py (classifies each section's 2 parts as treble/bass by actual average pitch, not part id/clef label, per project convention; renumbers measures sequentially across the whole piece).",
@@ -83,6 +80,19 @@
       "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
       "The 13 remaining duration-check flags in the Introduction/Polka section were not hand-corrected measure-by-measure; they are carried forward honestly as known, Audiveris-originated rhythm uncertainty, matching the 'don't over-claim confidence on genuinely hard passages' guidance in docs/pipeline-guide.md section 4.",
       "Repeats are NOT expanded in the shipped magic-polka.mid (plays the Polka and Trio strains once each, straight through) -- see magic-polka-repeats-expanded.mid for the physically-repeated version."
+    ]
+  },
+  "story": {
+    "paragraphs": [
+      "Henry Gordon Thunder Sr. (1832-1881) was a genuinely well-documented Irish-American church musician -- born and raised in Dublin (his uncle was Henry St. John, 5th Viscount Bolingbroke), he emigrated to the United States and settled first in Baltimore as an organist, supported by the Irish-born priest Patrick E. Moriarty, to whom he was related. By around 1852 he had succeeded B. Carr Cross as organist and choirmaster at St. Augustine Church in Philadelphia, a post he held (with a brief interruption working at Saint Clement's Church, Philadelphia and the Church of St. Stephen the Martyr in Manhattan) until his death in 1881. At St. Augustine he organized the United States premieres of Jan Kalivoda's Mass in A major and Charles Gounod's St. Cecilia Mass, oversaw the installation of a new organ, and composed and arranged a large body of Catholic sacred music. At his death the New York Times wrote that he 'arranged and composed a great deal of music for the Catholic Church service, and stood in the front ranks of the organists and pianists in this country.' He founded his own Philadelphia music academy and was the second of at least four consecutive generations of organists in the Thunder family -- his son Henry Gordon Thunder Jr. (1865-1958) went on to found an orchestra that merged into the Philadelphia Orchestra in 1899.",
+      "'Magic Polka' (1852) dates from right around the time Thunder was establishing himself at St. Augustine Church, and -- unlike the sacred choral/organ music he's actually remembered for -- is a light secular piano piece, a different genre entirely from his documented church career. He is also known to have written at least one other secular piece from this period, the 'Villanova March' (1853) for Villanova University. No recording, performance, or modern discussion of this specific polka was found; it sits alongside the Villanova March as a minor secular sideline from a composer whose real reputation and surviving recognition rest on his sacred-music career."
+    ],
+    "sources": [
+      "Wikipedia: Henry Gordon Thunder Sr. -- full biography, Dublin origins, Baltimore/Philadelphia/Manhattan organist posts, 1853 'Villanova March,' New York Times obituary quote",
+      "American Guild of Organists Founders document (wp.agohq.org) -- corroborating Thunder family musical lineage, son Henry Gordon Thunder Jr.'s later career",
+      "Wikidata entry Q135454966 -- birth/death dates (1832-1881) and occupation confirmation",
+      "Library of Congress catalog record for 'When evening shades are falling,' Thunder, Henry G., A. Fiot, Philadelphia, 1852 -- confirms sacred-choral compositional activity in the exact year 'Magic Polka' was published",
+      "This piece's own provenance.json for the absence-of-reception finding on this specific 1852 polka"
     ]
   }
 }

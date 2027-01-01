@@ -6,36 +6,35 @@
   "collection_context": "The 2nd of five pieces ('The Phonograph No. 2') in Mueller's 'The Phonograph: Five Easy Pieces for Piano' (Lily Polka, Circus Galop, Midnight Polka, Twilight Schottische, Naiad Queen Waltz). This archive.org item mirrors ONLY the Circus Galop movement's own pages (002.jpg-003.jpg) plus the collection's shared cover (001.jpg, for identification/context) and an unrelated Oliver Ditson advertisement page (004.jpg) that happened to be bound at the back -- it is NOT a 6-page scan of the whole 5-piece collection as the pre-transcription research note in candidate-pieces.md assumed. See 'source.pages_used' and 'omr' below for exactly what was OMR'd.",
   "instrumentation": "piano solo",
   "form": "Galop (C major, modulating to G major) - Galop conclusion (Fine) - Trio (F major) - D.C. al Fine",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023830879-circus-galop",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023830879-circus-galop",
     "loc_item_url": "http://www.loc.gov/item/2023830879/",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive by the Hessel Digital Library)",
-    "pages_used": ["002.jpg (Circus Galop, p.1 of the piece -- printed page number '2')", "003.jpg (Circus Galop, p.2 of the piece -- printed page number '3', includes the Trio and the D.C. al Fine)"],
+    "pages_used": [
+      "002.jpg (Circus Galop, p.1 of the piece -- printed page number '2')",
+      "003.jpg (Circus Galop, p.2 of the piece -- printed page number '3', includes the Trio and the D.C. al Fine)"
+    ],
     "pages_not_music": [
       "001.jpg: cover/title page of the parent 5-piece collection ('The Phonograph: Five Easy Pieces for Piano' by Francis Mueller), listing all 5 titles with 'Circus Galop' struck through in an old pencil mark -- included in the archive.org item for identification context only, no music on it.",
       "004.jpg: an unrelated Oliver Ditson & Co. 'Home Musical Library' advertisement/catalog page, bound at the back of this particular scanned pamphlet. Confirmed by direct visual inspection -- not part of Circus Galop, not OMR'd."
     ],
     "page_scans": "NOT stored in this repo (each original page scan is 1.5-2MB, too large to commit at scale) -- linked to source instead, per https://archive.org/download/loc-american-sheet-mus-2023830879-circus-galop/<filename>, e.g. https://archive.org/download/loc-american-sheet-mus-2023830879-circus-galop/002.jpg . A local working copy is kept outside git at interpretations/circus-galop/scans/ (gitignored) for anyone re-running/re-reviewing the OMR."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1878,
     "confirmation": "'Copyright 1878, by Oliver Ditson & Co.' printed directly on the cover scan (001.jpg) and again at the foot of page 002.jpg ('Copyright 1878, by Oliver Ditson & Co.'). Archive.org / LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).'",
     "confidence": "high -- both the piece's own printed copyright notice (appearing twice, on the collection cover and again on the Circus Galop page itself) and the hosting institution's rights statement agree on 1878 publication, decades before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "archive.org view-count API for this item: 0 all-time views recorded at the time candidate-pieces.md was written (2027-01-01).",
-      "General web search for 'Circus Galop' Francis Mueller 1878 Ditson: no recordings, re-engravings, or discussion found. (Distinct from, and not to be confused with, the unrelated famous 20th-century player-piano 'Circus Galop' by Marc-André Hamelin or Julius Fučík's 'Entry of the Gladiators' -- both different pieces by different composers, already noted as a disambiguation risk in candidate-pieces.md.)",
+      "General web search for 'Circus Galop' Francis Mueller 1878 Ditson: no recordings, re-engravings, or discussion found. (Distinct from, and not to be confused with, the unrelated famous 20th-century player-piano 'Circus Galop' by Marc-Andr\u00e9 Hamelin or Julius Fu\u010d\u00edk's 'Entry of the Gladiators' -- both different pieces by different composers, already noted as a disambiguation risk in candidate-pieces.md.)",
       "IMSLP / Mutopia: no page found for 'Francis Mueller' or this specific title."
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Absence/negative finding, not a certainty that no recording has ever existed anywhere -- same honesty caveat as Argus Galop's own obscurity_check."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -45,7 +44,6 @@
     "output_format": "MusicXML (.mxl), one file per input page. Unlike Argus Galop, Audiveris did NOT split either page into multiple internal 'movements' here -- each page produced exactly one Score with one part (2 staves, P1-Staff1/P1-Staff2) -- confirmed directly by parsing both .mxl files with music21 and checking part count/IDs before combining, specifically to rule out the Argus Galop split-movement bug recurring.",
     "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen; the 20M-pixel limit and downscaling workaround is new information for any future piece with similarly high-resolution scans."
   },
-
   "human_review": {
     "reviewer": "this pipeline run (2027-01-01)",
     "method": "Parsed both per-page MusicXML exports (omr/002.mxl, omr/003.mxl) with music21, checked part/staff structure and measure counts (29 measures on page 002, 26 on page 003 = 55 total) against the visible system/measure layout on the scans (confirmed via Audiveris's own per-system measure-count log: page 002 = 5 systems of 6,6,5,6,6 measures = 29; page 003 = 5 systems of 5,6,5,5,6 raw measures, reduced to 26 after barline correction). Combined the two pages into one continuous score with ocr/combine-musicxml-circus-galop.py (see that file's module docstring for the full key-signature normalization reasoning). Verified the combined MIDI's first note-on event is at tick 0 in BOTH melodic tracks by writing a raw VLQ/MIDI-event parser from scratch (not using mido/music21's own claims) and reading circus-galop.mid's bytes directly -- track 1 (treble): first note_on at tick 0, 406 note-on events total; track 2 (bass): first note_on at tick 0, 608 note-on events total. This is the same rigor standard used to catch and verify Argus Galop's lead-in bug.",
@@ -69,7 +67,6 @@
       "Dynamics, articulation marks (staccato dots, accents), and fingering numbers visible on the scan (e.g. '1', '2', '4' finger markings, '+' thumb-under markings) were not carried into the MusicXML/MIDI -- Audiveris's own output did not preserve them as structured MusicXML elements in a way the combine script propagates, and this was not separately investigated or added by hand."
     ]
   },
-
   "spot_check_2027_01_01": {
     "method": "Direct visual comparison: loaded scans/002.jpg (the first music page) with a vision model, zoomed into the first system (combined-score measures 1-5, the page's top staff group, both treble and bass staves), and read note register/shape, rhythm grouping (beamed pairs vs single notes), and chord density by eye. Compared that reading against the programmatically-extracted note list from circus-galop-combined.musicxml for the same measures (music21 .pitches/.quarterLength dump).",
     "measures_checked": "Page 002, first system only (combined-score measures 1-5 of 55 total) -- NOT the full piece. Bass register/chord-density pattern was corroborated from the same zoomed image; exact letter-by-letter bass pitch naming was not independently re-derived with full confidence at the available scan resolution.",
@@ -84,7 +81,6 @@
     ],
     "confidence": "Medium for the checked measures' rhythmic shape, chordal texture, and approximate register (directly confirmed by eye against the scan). Lower confidence on exact letter-for-letter pitch identification within that shape -- this spot check is honest about that limit rather than rounding up to a pitch-perfect claim. Covers only measures 1-5 of 55; not a claim that the rest of the piece is correct."
   },
-
   "confidence": {
     "structure_and_form": "high -- measure counts per system (29 on page 002, 26 on page 003) match Audiveris's own per-system log, which in turn matches the visible 5-systems-per-page layout on both scans; the 'Fine' / 'Trio' / 'D.C. al Fine' structural markings are visible on the scan and the combined score's section boundaries align with them.",
     "key_signature_and_modulation": "medium-low -- two real, documented normalization judgment calls were made (see known_uncertain_spots above) where Audiveris's own per-staff exports disagreed or were simply missing a header; both were resolved by a reasoned but not fully certain choice.",
@@ -92,14 +88,12 @@
     "pitches_dense_passages_and_rhythm": "medium-low -- Audiveris's own logged 'Time inconsistency' and 'No target duration' warnings (listed in known_uncertain_spots) cover a substantial fraction of both pages' measures; none of these flagged passages were independently hand-verified against the scans beyond the structural check.",
     "overall": "A genuine, reviewed, best-effort OMR transcription with clearly flagged uncertain regions -- not a guess presented as fact, and not a claim of note-perfect accuracy. Two real key-signature judgment calls and Audiveris's own substantial rhythm-confidence warnings on both pages mean this transcription likely has more uncertain passages than Argus Galop's first pass, proportionally, given it's a shorter piece reviewed in less depth. Treat the 'known_uncertain_spots' above as the parts most likely to contain a wrong note or wrong key if something in playback sounds off."
   },
-
   "files": {
     "circus-galop.mid": "Combined, reviewed MIDI export of both music pages, 2 parts (right hand / left hand), 2/4 time, starting in C major and modulating to G major then F major (Trio) per the key-signature normalizations above, tempo 120bpm (not printed on the original -- no tempo marking appears on the scan; chosen as a reasonable galop tempo, same convention as Argus Galop). Plays through once, start to finish (Galop through Trio), does NOT expand the printed D.C. al Fine repeat. Duration ~71 seconds at this tempo.",
     "circus-galop-combined.musicxml": "The single continuous MusicXML document for the whole piece (55 measures, 2 parts: treble/bass), produced by ocr/combine-musicxml-circus-galop.py from the 2 per-page omr/*.mxl exports. This is the source circus-galop.mid is derived from, and what the web player's OSMD-based renderer displays.",
     "omr/002.mxl, omr/003.mxl": "Audiveris's own raw per-page MusicXML exports (one file per scanned page, no movement-splitting occurred this time), saved so the pipeline is reproducible -- re-running ocr/combine-musicxml-circus-galop.py against these files (after re-installing Audiveris 5.7.0, downscaling scans/002.jpg and scans/003.jpg below 20M pixels, and re-running OMR) reproduces circus-galop-combined.musicxml and circus-galop.mid exactly.",
     "notes.md": "Prose version of this provenance record plus anything about the piece itself."
   },
-
   "external_review_replacement_2027_01_01": {
     "what_happened": "Lewis supplied Circus-Galop-Complete.zip, a complete independent transcription produced by ChatGPT (Astra 6.3), NOT using OMR at all -- third piece reviewed this way after Argus Galop and Climax Galop. Same methodology: visual reading of the 2 scan pages into a compact note-entry DSL, converted to MusicXML (lxml, schema-validated), MIDI (mido), rendered PDF, with a dependency-free 'score_check.py' and 'page_check.py' validating timing, key consistency, voice spans and per-system measure counts against a hand-authored plan.json.",
     "why_adopted": "Independently spot-verified before merging: ran the reviewer's page_check.py against the piece's plan and confirmed it reproduces, from the raw Audiveris exports themselves (not a new claim), that page 002's system 3 has only 5 measures where the plan says 6 should be printed -- i.e. a genuinely missing measure in the OLD transcription's structure, not just a pitch disagreement. Cropped and vision-inspected that exact system on the real scan (scans/002.jpg) and confirmed it visually: a mid-system key-signature change (a sharp appearing at a double barline) at exactly the location the reviewer's notes describe ('the sharp at the double bar before 17 belongs to both staves'). Also independently re-ran both of this project's own duration checks against the new file: 0 of 56 measures now flag (was 32 of 55) -- both the count AND the total measure count changed (55 -> 56), consistent with a real missing-measure fix, not just a rebalancing of the same 55. Ran the reviewer's full rebuild kit from a fresh venv (20 included unit tests across test_score_check.py and test_review.py, all passed) and confirmed it reproduces the documented before/after diagnostic counts.",
@@ -108,6 +102,17 @@
     "explicitly_not_verified": "Only the page-2-system-3 missing-measure claim and the aggregate duration-check pass/fail were independently checked before merging. The reviewer's own notes flag several passages explicitly as editorial judgment calls, not certainties: the shared-stem/hidden-rest interpretation of the sustained bass half-notes in measures 17-31 and 41-55 ('if judged a slur, remove the paired tie'), the exact repeat/D.C. al Fine scope (no printed backward-repeat dots were found at Fine; the reviewer inferred the Trio's start at measure 41 as the repeat point), and the bass tie at measures 55-56 ('this is my reading of the low arc'). None of these specific passages were independently re-verified by this project before merging; they are inherited open questions, explicitly disclosed rather than silently accepted.",
     "cross_piece_pattern_note": "This is the third piece (after Argus Galop and Climax Galop) where blanket Audiveris low-confidence/time-inconsistency warnings across every page turned out to correspond to a real, structurally significant defect (a dropped measure and missing accidental; a missing key signature; now a genuinely missing measure) that this project's own duration-balance check could only indirectly hint at via a large flagged fraction, not pinpoint the exact structural cause. The reviewer's own page_check.py/per-system-measure-count approach caught this specific defect class (a missing measure within a system) in a way this project's prior checks did not -- worth adding a similar per-system measure-count cross-check against the raw OMR system-count log as a standing, Astra-independent tool for future pieces."
   },
-
-  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (Francis Mueller, 1878) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, the key-signature normalization judgment calls above) are original work by this project, released MIT."
+  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (Francis Mueller, 1878) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, the key-signature normalization judgment calls above) are original work by this project, released MIT.",
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for Francis Mueller beyond the name printed on this 1878 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"Circus Galop\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Absence/negative finding, not a certainty that no recording has ever existed anywhere -- same honesty caveat as Argus Galop's own obscurity_check."
+    ],
+    "sources": [
+      "archive.org view-count API for this item: 0 all-time views recorded at the time candidate-pieces.md was written (2027-01-01).",
+      "General web search for 'Circus Galop' Francis Mueller 1878 Ditson: no recordings, re-engravings, or discussion found. (Distinct from, and not to be confused with, the unrelated famous 20th-century player-piano 'Circus Galop' by Marc-Andr\u00e9 Hamelin or Julius Fu\u010d\u00edk's 'Entry of the Gladiators' -- both different pieces by different composers, already noted as a disambiguation risk in candidate-pieces.md.)",
+      "IMSLP / Mutopia: no page found for 'Francis Mueller' or this specific title.",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
+    ]
+  }
 }

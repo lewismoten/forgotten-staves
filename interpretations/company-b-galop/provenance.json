@@ -5,23 +5,24 @@
   "publication_year": 1881,
   "instrumentation": "piano solo",
   "form": "Introduction (Adagio) - Vivace galop with a 1st/2nd-ending repeat (3 flats, E-flat major) - second strain with its own 1st/2nd-ending repeat (4 flats, A-flat major) - final strain with a 1st/2nd-ending repeat (5 flats, D-flat major, provisional reading) - D.S. al Coda - Coda - \"Fin de Galop\".",
-
   "source": {
     "archive_org_identifier": "loc-american-sheet-mus-2023842204-company-b-galop",
     "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023842204-company-b-galop",
     "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive by the Hessel Digital Library)",
-    "pages_used": ["002.jpg", "003.jpg", "004.jpg"],
+    "pages_used": [
+      "002.jpg",
+      "003.jpg",
+      "004.jpg"
+    ],
     "page_count_correction": "docs/research/candidate-pieces.md row #24 and search-log.csv both list this item as '5 pages'. Re-checked directly against archive.org's own /metadata endpoint for this identifier: the item has only 001.jpg (cover), 002.jpg, 003.jpg, 004.jpg -- no 005.jpg exists (confirmed a 005.jpg request 404s). This is a genuinely 4-page scan (cover photo on p.1, music on printed pp.3-5 as 002/003/004.jpg), not 5. Both research documents should be corrected to '4 pages' in a follow-up pass.",
     "page_scans": "NOT stored in this repo (gitignored). A local working copy was kept outside git at interpretations/company-b-galop/scans/ while transcribing; link to https://archive.org/download/loc-american-sheet-mus-2023842204-company-b-galop/00N.jpg instead."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1881,
     "confirmation": "Printed directly on the cover (001.jpg): 'Copyright 1881 by Jno. P. Dougherty'. Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930).' Two independent confirmations, 48 years before the 1929 cutoff.",
     "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data for this item: 0 all-time views before this transcription.",
@@ -30,7 +31,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. A self-published, small-town (Chester, PA) composer rather than a major NY/Boston house -- consistent with the project's genuine-obscurity preference."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -38,7 +38,6 @@
     "invocation": "Audiveris -batch -export -output omr -- scans/resized/002.jpg scans/resized/003.jpg scans/resized/004.jpg (all 3 pages resized to ~19M pixels first; Audiveris's 20-megapixel hard limit rejected the native ~24M-pixel LOC scan resolution outright)",
     "result": "Audiveris failed badly on all 3 music pages. Page 004 failed outright at the SCALE step -- zero staff lines detected, zero export, book flagged invalid. Pages 002 and 003 both logged BLANKET 'No target duration for measures' warnings across EVERY system (all 4 systems on page 002, all 5 on page 003 -- 21 of 21 systems combined), Audiveris's own standing signal (per docs/pipeline-guide.md section 5) that the OMR read itself is unreliable for the whole piece, not a backlog of individually patchable measures. Per that triage rule, this piece was escalated to full manual re-transcription immediately rather than hand-patched. The raw per-page Audiveris .mxl exports for 002/003 were not kept in this repo (both were blanket-unreliable and page 004 produced no export at all); the failure signatures above are the retained record."
   },
-
   "external_review_replacement_2027_01_01": {
     "reviewer": "Astra (local codex exec CLI, model gpt-6.3-astra) -- confirmed to be a local tool directly invocable via `terminal`, not an external/third-party service.",
     "method": "Full from-scratch manual transcription, reading scans/002.jpg, scans/003.jpg, scans/004.jpg directly -- no OMR input used at all (Audiveris had produced nothing usable). Astra worked in its own workspace-write sandbox, iteratively cropping and zooming into the scans, writing a hand-entered note/rhythm source (external-review/astra-2027-01-01/score.py) plus a generator+validator (run.py) that builds the MusicXML, checks every voice/tie/duration against the entered data, expands the piece's simple repeat brackets via a deep-copy music21 expandRepeats() call, and writes both a straight-through and a repeats-expanded MIDI, then reads both MIDI files back byte-for-byte and checks note on/off pairing and timing.",
@@ -48,14 +47,12 @@
     "midi_disclosure": "Per Astra's own README: NEITHER shipped MIDI file performs the D.S. jump. company-b-galop.mid (88 measures, ~86s) plays measures 1-88 straight through once, including both printed 1st/2nd endings in sequence, reaching the Coda exactly once without looping back. company-b-galop-repeats-expanded.mid (125 measures, ~115s) additionally expands the piece's three simple <repeat> barline pairs (at measures 15, 34, 64) via music21's expandRepeats() on a separate deep copy -- this does NOT execute the D.S. al Coda text direction (music21 does not auto-expand text-based dal-segno jumps), which remains undone in both files. This mirrors the documented, standing limitation in docs/pipeline-guide.md for D.C./D.S. markings across this whole project.",
     "confidence_disclosure": "external-review/astra-2027-01-01/confidence.csv rates all 88 measures high/medium/low; 12 measures are rated low, all of them on page 004/measures 67-88 (the most severely blurred page of the three) -- specifically the inner pitches of the offbeat bass chords in 67-71, the exact tremolo stroke count in 74-75, and the hand-crossing figures and final cadence voicing in 83-84 and 87-88. These are disclosed by Astra itself as passages where 'a materially different musical reading remains plausible,' not resolved with more confidence than actually exists."
   },
-
   "diagnostics": {
     "check_measure_durations.py": "All 88 measures (both staves) balance against their own 2/4 time signature. OK, no flags.",
     "timing_check.py": "88/88 staff-measures report 'full' (matches declared meter exactly). See diagnostics/timing-check.csv.",
     "score_check.py": "1 review-level flag: implicit_repeat_start at measure 79 (the D.S. return point -- see d_s_spot_check above). repeat_forward=3, repeat_backward=4, ending_start=6, ending_stop=6. See diagnostics/score-check-report.json, score-check-rows.csv, score-check-issues.csv.",
     "zero_note_measure_scan": "Flags measures 1, 14, 80, 81, 82, 88 as zero-note in one staff -- every one is a documented printed rest (see reproducibility_check above for detail), not a dropout. See diagnostics/zero-note-scan.txt."
   },
-
   "not_done": [
     "count.py (the geometric bar-counting cross-check) was not run on this piece -- Audiveris produced no usable per-system segment data to cross-check against (page 004 produced zero output, and pages 002/003's blanket-unreliable exports were not kept), so there is no OMR-derived system-break count to compare. The system/measure boundaries used in provenance and the player come entirely from Astra's own manual reading, disclosed in its README's measures-by-system table.",
     "The 5th-flat (D-flat major) key signature claim at measure 64 was not independently re-verified against the scan by this project -- Astra itself flags it as provisional/faint, and that disclosure is carried forward rather than resolved.",
@@ -63,5 +60,17 @@
     "Of the 88 measures, only the key-signature boundaries (measures 1, 34) and the repeat/D.S. structure were independently vision-spot-checked by this project directly. The remaining measures, especially the 12 low-confidence measures on page 004, rely on Astra's own disclosed per-measure confidence (confidence.csv) plus this project's independent duration/timing/zero-note/score_check re-runs, not a second independent note-by-note vision pass by this project.",
     "No independent cross-check against a second OMR tool (e.g. homr) was performed.",
     "docs/research/candidate-pieces.md row #24 and search-log.csv still say '5 pages' for this item -- should be corrected to 4 in a follow-up pass (see source.page_count_correction above)."
-  ]
+  ],
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for Jno. P. Dougherty beyond the name printed on this 1881 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"Company B. Galop\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence found of any existing transcription, modern engraving, recording, or performance of this piece. A self-published, small-town (Chester, PA) composer rather than a major NY/Boston house -- consistent with the project's genuine-obscurity preference."
+    ],
+    "sources": [
+      "Archive.org's own view-count data for this item: 0 all-time views before this transcription.",
+      "General web search for 'Company B Galop' Jno. P. Dougherty -- no recordings, performances, or modern re-engravings found; only LOC/getarchive public-domain-image reuse listings of the cover photo itself.",
+      "IMSLP / Mutopia Project -- no match for this title or composer.",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
+    ]
+  }
 }

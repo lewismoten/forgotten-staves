@@ -5,12 +5,19 @@
   "publication_year": 1893,
   "instrumentation": "piano solo, labeled \"PIANO.\" on the first system (p.3)",
   "form": "Continuous 6/8 two-step march, 203 written measures. Opens with a one-eighth-note pickup (m.1) under \"Tempo di Promenade\", restates meter at \"Tempo di Marcia Allegro\" from p.4 (m.18). A forward repeat sign precedes m. 82 (top of p.6/printed page 6) with a first/second-ending bracket pair at mm. 108-117 (ending 1 spans mm. 108-113, ending 2 begins at m. 114). Ends \"Fine\" at the final bar (m. 203, a short 1.5ql bar). No Trio, D.C., D.S., or Coda heading anywhere -- confirmed by direct visual scan of every system. Key signature 3 flats (confirmed p.3, m.1, both staves) throughout; time signature 6/8 throughout.",
-
   "source": {
     "archive_org_identifier": "loc-historic-sheet-mus-2023789189-the-dragoons-march",
     "archive_org_url": "https://archive.org/details/loc-historic-sheet-mus-2023789189-the-dragoons-march",
     "collection": "Library of Congress (Music Division), mirrored by the Hessel Digital Library",
-    "pages_used": ["0002.jpg", "0003.jpg", "0004.jpg", "0005.jpg", "0006.jpg", "0007.jpg", "0008.jpg"],
+    "pages_used": [
+      "0002.jpg",
+      "0003.jpg",
+      "0004.jpg",
+      "0005.jpg",
+      "0006.jpg",
+      "0007.jpg",
+      "0008.jpg"
+    ],
     "pages_excluded": [
       "0001.jpg (engraved cover/title page for \"Two Marches for the Pianoforte\", no music)",
       "0009.jpg (back-cover publisher ad for an unrelated title, \"Two Grand Waltzes\" by Ivan di Lenski, no music for this piece)"
@@ -18,14 +25,12 @@
     "page_scans": "NOT stored in this repo (gitignored) -- linked to the source above instead. A local working copy was kept outside git at interpretations/dragoons-march/scans/ while transcribing.",
     "note_on_candidate_row": "docs/research/candidate-pieces.md row #128 (catalog candidate-pieces.md row 73 in the project's numbered candidate table) correctly identifies this as item #1 of 2 in the \"Two Marches for the Pianoforte\" cover -- this archive.org scan only contains The Dragoons March; The Yale March (the cover's item #2) is not present in this scan and is out of scope here."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1893,
     "confirmation": "Printed directly below the music on p.3 (scans/0002.jpg) and again on every subsequent music page: \"Copyright 1893 by Wm. A. Pond & Co.\" Archive.org/LOC hosts this collection (Hessel Digital Library mirror of the Library of Congress Music Division) under its own statement: \"Items dated 1800-1922 in this collection are in the public domain by copyright term... No known copyright restrictions.\"",
     "confidence": "high -- printed copyright notice and the hosting institution's rights statement agree, 36 years before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data for this item: 0 all-time views before this transcription (per docs/research/candidate-pieces.md row #128).",
@@ -33,7 +38,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0 (installed at /opt/audiveris)",
@@ -43,7 +47,6 @@
     "result": "Mixed. Pages 0002/0003 (printed pp.3-4) were relatively clean (0 'No target duration' warnings). Pages 0004-0008 (printed pp.5-9) ALL logged blanket 'No target duration for measures' WARN across every system (5-6 warnings per page), and pages 0004/0005 additionally split their multi-voice passages into duplicate dummy 'Voice' parts (every measure had real notes in exactly one of the main-staff part or the Voice part, never both -- the combine script merges these per measure by note presence, not by part id).",
     "combine_script": "ocr/combine-dragoons-march.py (kept alongside the per-page omr/*.mxl exports in this directory) -- merges the 4-part pages down to 2 parts per-measure by real-note presence, strips any pure-rest bookkeeping Voice sub-streams, concatenates all 7 pages' measures in printed order, and inserts the 3-flat key signature + 6/8 time signature on measure 1 of both parts. Produced a first-draft combined MusicXML with 55 of 203 measures (27%) failing check_measure_durations.py -- this crossed the project's documented escalation threshold (roughly a quarter or more flagged, combined with blanket Audiveris warnings on most pages)."
   },
-
   "escalation": {
     "trigger": "Audiveris logged blanket 'No target duration for measures' warnings on 5 of 7 pages (0004-0008), and the first-draft combine script's output had 55 of 203 measures (27%) failing check_measure_durations.py, plus 5 measures flagged by zero_note_scan.py as a hand silent between two non-silent neighbors. Matches docs/pipeline-guide.md section 5's 'escalate, don't patch measure by measure' triage signal.",
     "method": "Full independent manual re-transcription via the local codex exec CLI (model gpt-6.3-astra, 'Astra'), run with -s workspace-write so it wrote real local files directly into interpretations/dragoons-march/out/ (promoted here into external-review/). Astra was given the real page scan images, the first-draft combined MusicXML, and the exact flagged-measure lists from check_measure_durations.py/zero_note_scan.py/score_check.py, and asked to read the scans directly (walking all 38 systems, entering both staves into a plain-text reading.txt) and deliver a rebuildable kit (run.py + requirements.txt + README.md) producing a corrected MusicXML plus straight-through and repeat-expanded MIDI.",
@@ -58,7 +61,6 @@
       "The exact editorial tempo curve (q=120 opening, slowing to 102/85 at mm.16-17, 156 at m.18, accelerating to 172 at m.198) and the specific sustained-pitch choices on the curved bass figures of p.6 (disclosed explicitly in Astra's README 'Editorial choices' section) are carried forward as documented editorial judgment calls, not independently re-derived."
     ]
   },
-
   "human_review": {
     "reviewer": "this pipeline run, relying on one local independent AI review pass (Astra/codex exec) for the measure-by-measure correction of the first-draft Audiveris-derived combine, per the escalation block above",
     "method": "See 'escalation' above for the full account.",
@@ -77,6 +79,20 @@
       "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
       "ocr/count.py's geometric bar-counter was not run on this piece's scans -- Astra's own full 38-system manual read (documented in external-review/reading.txt) was relied on instead for measure/system segmentation.",
       "The editorial tempo curve and bass-figure tie choices (see known_uncertain_spots) were not independently re-derived by a second method."
+    ]
+  },
+  "story": {
+    "paragraphs": [
+      "This piece's printed arranger credit, 'Geo. Lowell Tracy,' refers to George Lowell Tracy (1855-1921), a genuinely notable figure in American musical-theater history, best known as Sir Arthur Sullivan's hand-picked American arranger. Born in Lynn, Massachusetts to musically inclined parents (his father an amateur composer/flautist, his mother a church pianist), Tracy was directing orchestras as a paid conductor by age ten. In 1883, shortly after his wedding, Sullivan personally summoned Tracy to London to prepare piano arrangements of the Gilbert & Sullivan operettas 'Princess Ida' and 'The Mikado' and to help secure their American copyrights -- a two-year stay Tracy later credited as the defining experience of his creative life. Back in America he toured for three seasons arranging and conducting music for the famous pantomime troupe the Hanlon Brothers, directed musical performances for Boston's First Corps of Cadets, founded a conservatory and choral society in Lewiston-Auburn, Maine, and spent his last seven years teaching music therapeutically to residents of the Massachusetts School of the Feeble-Minded -- a program he personally considered one of the four crowning achievements of his career. He was, in the words of a contemporary Boston newspaper, considered 'the most versatile composer in America,' and became a professor of music and Director of Musical Clubs at Boston College the year before his 1921 death.",
+      "The composer credited on this piece, Charles S. Hill, was not identified beyond the name printed on the sheet music -- no biographical information was found for a 'Charles S. Hill' active as a march composer in this period, and this is an honest absence finding, not a claim that none exists; it is a common enough name that a specific, confidently-matched identity could not be established from the searches performed. 'Dragoons March' (1893) therefore sits in an interesting asymmetry: the arranger is a well-documented, genuinely accomplished American musician at a high point of his career (eight years after his Sullivan collaboration, newly established as a sought-after Boston arranger), while the original composer of the march itself remains unidentified. No recording or discussion of this specific march, under either name, was found."
+    ],
+    "sources": [
+      "Library of Congress blog 'In The Muse' (blogs.loc.gov/music/2020/08/gilbert-sullivans-american-ally) -- full Tracy biography, the 1883 Sullivan summons to London, Hanlon Brothers tour, Massachusetts School for the Feeble-Minded program, contemporary press quotes",
+      "LOC finding aid for the George L. Tracy Collection of Music Manuscripts (hdl.loc.gov/loc.music/eadmus.mu015005) -- corroborating biographical note, birth/death dates and locations",
+      "Traditional Tune Archive (tunearch.org/wiki/Biography:G.L._Tracy) -- Tracy's work for Elias Howe & Co., contribution to Ryan's Mammoth Collection (1883), copyright-infringement suit over his Gilbert & Sullivan piano arrangements",
+      "hymntime.com biography of George Lowell Tracy -- first-person interview quotes on his self-described four 'crowning achievements'",
+      "General web search for 'Charles S. Hill' composer march 1893 -- no confident biographical match found; absence finding, not a certainty",
+      "This piece's own provenance.json for the absence-of-reception finding on this specific 1893 march"
     ]
   }
 }

@@ -5,7 +5,6 @@
   "publication_year": 1891,
   "instrumentation": "piano solo",
   "form": "No. 4 (\"Mazurka. Poland.\") of Wald's 10-piece anthology \"Dances of the Nations\" -- Introduction (Maestoso, common time, mm.1-8, B minor/2 sharps) - Tempo di Mazurka A section (3/4, mm.9-56, 2 sharps) - B section (mm.57-88, 5 sharps, Grazioso/poco piu animato) - C section (mm.89-124, 4 flats, a tempo) - written-out return of the Introduction/Tempo di Mazurka material (mm.125-178, back to 2 sharps) building to a Presto climax and a fermata-capped final cadence in D major at m.178. No repeat barlines, numbered endings, D.C./D.S./segno/Fine markings anywhere in the piece -- it plays once, straight through.",
-
   "source": {
     "archive_org_identifier": "loc-historic-sheet-mus-2023790629-mazurka-op-58",
     "archive_org_url": "https://archive.org/details/loc-historic-sheet-mus-2023790629-mazurka-op-58",
@@ -21,14 +20,12 @@
     ],
     "page_scans": "NOT stored in this repo (gitignored, ~2MB/page) -- linked to source instead, e.g. https://archive.org/download/loc-historic-sheet-mus-2023790629-mazurka-op-58/musihas-100003699.0003.jpg . A local working copy is kept outside git at interpretations/mazurka-op-58/scans/ for anyone re-running/re-reviewing the OMR."
   },
-
   "public_domain_basis": {
     "rule": "US pre-1929 publication bright-line rule",
     "publication_year": 1891,
     "confirmation": "Printed directly on the music page itself (page 3, foot of the first system): 'Copyright, 1891, by The John Church Co.' Archive.org/LOC's own rights statement for this collection: 'Items dated 1800-1922 in this collection are in the public domain by copyright term. No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).'",
     "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1891 publication, decades before the 1929 cutoff."
   },
-
   "obscurity_check": {
     "searched": [
       "Archive.org's own view-count data: 0 all-time views recorded for this scan before this transcription (per docs/research/candidate-pieces.md entry #64).",
@@ -37,7 +34,6 @@
     ],
     "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Part of a didactic anthology (each of the 10 dances subtitled with its supposed country of origin) -- an unusual conceptual framing distinct from the single-dance anthologies already in this project's catalog. Negative/absence finding, not a certainty."
   },
-
   "omr": {
     "tool": "Audiveris",
     "version": "5.7.0",
@@ -46,7 +42,6 @@
     "output_format": "MusicXML (.mxl), one file per page",
     "blanket_low_confidence": "Audiveris logged 'MeasureFixer | SystemN No target duration for measures local IDs [...], please check time signatures' warnings on EVERY system of 8 of the piece's 9 music pages (0004 through 0011) -- only page 0003 (the opening Introduction page) came back without this warning. This matches this project's documented 'blanket failure across nearly every page -> re-transcribe the whole piece, don't patch individual measures' triage signal (docs/pipeline-guide.md section 5), so no music21 combine of the raw OMR output was attempted; the piece was escalated to independent re-transcription immediately."
   },
-
   "external_review_2027_01_01": {
     "requested": "Full independent manual re-transcription from the real scans via local Astra (codex exec, model gpt-6.3-astra, -s workspace-write), per the project's standing escalation policy -- no OMR output was given to Astra or used in the final file.",
     "delivered": "A complete, well-documented, rebuildable kit (run.py + score.txt + measures.csv + requirements.txt (none needed, stdlib-only) + README.md + validation.txt) claiming all 178 measures across 43 systems on all 9 pages re-entered by hand from the scans, with 4 key-signature regions (2 sharps mm.1-56, 5 sharps mm.57-88, 4 flats mm.89-124, 2 sharps mm.125-178) and no repeat/D.C./D.S./segno/Fine markings anywhere.",
@@ -58,7 +53,6 @@
     "outcome": "ACCEPTED and merged as the shipped transcription. This is the piece's only transcription attempt -- no OMR-derived combine was ever produced or shipped for this piece.",
     "kept_for_reference": "interpretations/mazurka-op-58/external-review/astra-2027-01-01/ (README.md, measures.csv, score.txt, run.py, requirements.txt, validation.txt, key-signature-check.pdf [Astra's own rendered evidence of all 4 key-signature regions], SHA256SUMS)."
   },
-
   "human_review": {
     "reviewer": "this pipeline run",
     "method": "Audiveris OMR showed blanket low-rhythm-confidence warnings on 8 of 9 pages, triggering immediate escalation with no OMR-based combine attempted. Requested and received an independent manual re-transcription from local Astra (see external_review_2027_01_01 above); its first-reported key signature was cross-checked against the real scan via a vision crop, which initially (and wrongly) appeared to contradict Astra's claim -- a second, tighter crop resolved the discrepancy in Astra's favor. Ran this project's own duration/timing/zero-note/score checks against the delivered file and spot-checked 4 of its 6 zero-note flags directly against the scans.",
@@ -75,6 +69,18 @@
       "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
       "A full measure-by-measure vision comparison of every one of the 178 measures against the scan was not performed by this pipeline run -- verification relied on Astra's own documented measure-by-measure method plus this run's own spot-checks of the single highest-value claim (key signature) and several of the zero-note-scan flags, plus the automated duration/timing/score checks.",
       "ocr/count.py (geometric bar-counting) was not run against this piece's scans -- Astra's own delivered system map (measures.csv / validation.txt, 'consecutive numbering and manually counted system lengths') was used instead and not independently cross-checked with count.py."
+    ]
+  },
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for Franz Wald beyond the name printed on this 1891 piece's own sheet music. This project searched general web sources, IMSLP, and the Mutopia Project for the composer's name and for this specific title (\"Mazurka, Op. 58 (\"Poland\")\"), and found no Wikipedia page, no other securely identified works, no obituary, and no biographical dictionary entry for this individual. This is an honest absence finding -- genuinely minor, functional commercial sheet music from a composer who left no further public trace that this project could locate, not a claim that no such record exists anywhere.",
+      "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Part of a didactic anthology (each of the 10 dances subtitled with its supposed country of origin) -- an unusual conceptual framing distinct from the single-dance anthologies already in this project's catalog. Negative/absence finding, not a certainty."
+    ],
+    "sources": [
+      "Archive.org's own view-count data: 0 all-time views recorded for this scan before this transcription (per docs/research/candidate-pieces.md entry #64).",
+      "General web search for 'Mazurka, Op. 58' Franz Wald \"Dances of the Nations\" -- no recordings, performances, or modern re-engravings found; only unrelated Chopin/Szymanowska/Scharwenka mazurka discography surfaced.",
+      "IMSLP / Mutopia Project -- no match for this specific title or opus number.",
+      "General web search for the composer's name alone (biography, obituary, other works) -- no results found beyond this piece's own scanned sheet music and catalog/finding-aid records."
     ]
   }
 }
