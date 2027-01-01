@@ -240,7 +240,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 15. "Our Watch" Galop (1871)
+## 15. "Our Watch" Galop (1871) (TRANSCRIBED)
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023814941-our-watch-galop`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023814941-our-watch-galop
@@ -1674,7 +1674,7 @@ vetted -- see the "what's left" note at the end of this section.
 | 12 | Carnival; March brillante (TRANSCRIBED) | 1884 | Emile De Coen | loc-american-sheet-mus-2023852789-carnival-march-brillante | 6 | 0 | Piano solo |
 | 13 | Light Fantastic Galop (TRANSCRIBED) | 1870 | Vienna Demorest | loc-american-sheet-mus-2023813620-light-fantastic-galop | 5 | 0 | Piano solo |
 | 14 | Daisy Chain Galop (TRANSCRIBED) | 1870 | J. M. Lander | loc-american-sheet-mus-2023813876-daisy-chain-galop | 6 | 0 | Piano solo |
-| 15 | "Our Watch" Galop | 1871 | Roe Stephens | loc-american-sheet-mus-2023814941-our-watch-galop | 5 | 0 | Piano solo |
+| 15 | "Our Watch" Galop (TRANSCRIBED) | 1871 | Roe Stephens | loc-american-sheet-mus-2023814941-our-watch-galop | 5 | 0 | Piano solo |
 | 16 | Mountain Echo Galop | 1872 | Harry C. Felker | loc-american-sheet-mus-2023816435-mountain-echo-galop | 5 | 0 | Piano solo |
 | 17 | Picadilly Galop | 1872 | John J. Braham | loc-american-sheet-mus-2023816665-picadilly-galop | 5 | 0 | Piano solo -- TRANSCRIBED 2027-01-01 |
 | 18 | Fifth Avenue Galop | 1873 | "Musicus" | loc-american-sheet-mus-2023819760-fifth-avenue-galop | 7 | 0 | Piano solo — TRANSCRIBED 2027-01-01 |

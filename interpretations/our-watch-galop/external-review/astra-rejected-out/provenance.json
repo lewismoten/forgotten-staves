@@ -1,0 +1,92 @@
+{
+  "title": "“Our Watch” Galop",
+  "composer": "Roe Stephens",
+  "publication_year": 1871,
+  "publisher": "Whittemore, Swan & Stephens, Detroit",
+  "instrumentation": "piano solo",
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023814941-our-watch-galop",
+    "pages_used": [
+      "002.jpg",
+      "003.jpg",
+      "004.jpg",
+      "005.jpg"
+    ],
+    "sha256": {
+      "002.jpg": "779a249e9e840efd9f2c02325bda29b4393cc34e57a921e81a9f6efcb76df507",
+      "003.jpg": "e84a805aaf7168dcfb5885a83a4d26629791ea587b1595d48ab59a2fc48822be",
+      "004.jpg": "7664d5f00aeed92afca24c1ef3ba09a004fc0320979d0517e1910fdf777f2fd8",
+      "005.jpg": "d9d89b9204195bd04416541afb589a6c626138eb8c189c42dbd16068117019a6"
+    }
+  },
+  "method": "Visual reading of all systems. Old export bar numbers, widths and breaks used for cross-reference only.",
+  "measures_per_system": {
+    "002": [
+      4,
+      5,
+      6,
+      5
+    ],
+    "003": [
+      5,
+      6,
+      5,
+      6,
+      5
+    ],
+    "004": [
+      5,
+      6,
+      5,
+      5,
+      6
+    ],
+    "005": [
+      7,
+      7,
+      6,
+      5,
+      5
+    ]
+  },
+  "meter": "2/4",
+  "key_fifths_by_measure": {
+    "1": 0,
+    "37": -4,
+    "73": 0
+  },
+  "form": "1–4 Introduction, 5–36 Galop, 37–68 Legato, 69–72 transition, 73–88 no sharps or flats, 89–104 Par Excellence twice.",
+  "midi": {
+    "quarter_bpm_editorial": 132,
+    "ppq": 480,
+    "played_bars": 120,
+    "note_ons": 1356,
+    "repeat": [
+      89,
+      104
+    ]
+  },
+  "validation": {
+    "written_bars": 104,
+    "staff_bars_balanced": 208,
+    "xml_events_match_entry": true,
+    "midi_attacks_match_expanded_xml": true
+  },
+  "known_uncertain_spots": {
+    "16": "Weak or absent flag on beat two. Eighth as at 32, followed by the visible eighth rest.",
+    "43–44, 49–50, 59–60, 65–66": "Small inner or lower heads played. Their optional status is unclear.",
+    "69–72": "Crowded accidentals, especially the D natural, E natural and G sharp at 72. See README.",
+    "75, 79, 83, 97–99": "Wedge articulation and crowded ledger-line chords. The sharp at the end of 99 is incomplete."
+  },
+  "confidence": {
+    "structure_and_form": "High. Counted printed bars and repeat dots on every system.",
+    "key_signature_and_modulation": "High for four flats at 37 and cancellation at 73. A minor colors the return before C major.",
+    "pitches_simple_passages": "High. Direct reading with comparison of repeated material.",
+    "pitches_dense_passages_and_rhythm": "High for the meter and flagged rhythms, medium for some inner pitches and accidentals.",
+    "overall": "Medium-high. Full visual transcription by one reader. Timing and serialization checks cannot establish every pitch or articulation."
+  },
+  "output_sha256": {
+    "our-watch-galop.musicxml": "fe5c680b9c7be2883413fef194aad6fcb35cf40a63a90a6c218dc71c9d0558d5",
+    "transcription.mid": "1711148eb1eaded359ba2d317c581571a74e4b33dcc6758669a3698147265138"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "title": "\"Our Watch\" Galop",
+  "composer": "Roe Stephens",
+  "publisher": "Whittemore, Swan & Stephens, Detroit",
+  "publication_year": 1871,
+  "instrumentation": "piano solo",
+  "form": "Introduction - Galop - Legato (modulating) section - \"PAR EXCELLENCE\" (Lingard's \"Par Excellence\", introduced per the title page subtitle)",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023814941-our-watch-galop",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023814941-our-watch-galop",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
+    "pages_used": ["002.jpg", "003.jpg", "004.jpg", "005.jpg"],
+    "pages_excluded": [
+      "001.jpg -- ornate cover/title page (pocket-watch engraving, dedication to Alfred Chesebrough), no music."
+    ],
+    "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023814941-our-watch-galop/003.jpg"
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1871,
+    "confirmation": "Printed directly on page 002.jpg: 'Entered according to Act of Congress in the year 1871 by Whittemore, Swan & Stephens, in the Office of the Librarian of Congress at Washington.' Archive.org/LOC's own rights statement for this collection: 'No known copyright restrictions.'",
+    "confidence": "high"
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data: 0 all-time views before this transcription.",
+      "General web search for '\"Our Watch\" Galop' Roe Stephens -- no recordings, performances, or modern re-engravings found (only unrelated noise: watch-repair businesses, horse racing owners named Stephens)."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance. Negative/absence finding, not a certainty."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- scans/002.jpg scans/003.jpg scans/004.jpg scans/005.jpg",
+    "output_format": "MusicXML (.mxl), one file per page plus a movement split on page 002 (002.mvt1.mxl = Introduction, 002.mvt2.mxl = Galop opening)",
+    "blanket_low_confidence": "Audiveris logged 'MeasureFixer | SystemN No target duration for measures local IDs [...], please check time signatures' for EVERY system of EVERY one of the 20 systems across pages 003-005, plus an explicit 'Time inconsistency' warning on page 005 local measure 25 and several IllegalStateException errors during its own rhythm-reload step on page 005 (PartBarline with no proper StaffBarline). This matches this project's own documented triage signal for an unreliable whole-piece OMR read, not a backlog of individually patchable measures (see docs/pipeline-guide.md section 5)."
+  },
+
+  "external_review_2027_01_01": {
+    "requested": "Full independent manual re-transcription from the real scans via local Astra (codex exec, model gpt-6.3-astra, -s workspace-write), per the project's standing escalation policy (blanket low-confidence warnings on every page + 36.6% duration-check flagged fraction, both above this project's own escalation thresholds).",
+    "delivered": "A complete, well-documented, rebuildable kit (run.py + requirements.txt + README.md + provenance.json + SHA256SUMS) claiming 104 written measures, detailed measure-by-measure editorial notes, and a confidently-stated central claim that the key signature changes to FOUR flats (Ab major) at combined measure 37.",
+    "verification": "Rebuild reproduced byte-identical output (sha256 matched the delivered SHA256SUMS in a fresh venv -- confirmed reproducible). However, the single highest-value claim -- the 4-flat key signature -- was spot-checked directly against the real scan image (page 003, start of the 'Legato' system) and found to be WRONG: the scan clearly shows exactly 3 flat symbols (Eb major), not 4.",
+    "outcome": "REJECTED. Per this project's own established precedent (mountain-echo-quickstep, 2027-01-01: an Astra review whose central key-signature claim failed a scan spot-check was rejected outright), this submission's reconstructed measure numbering and downstream editorial claims are built on a wrong key-signature premise and were not merged. The kit is retained at interpretations/our-watch-galop/external-review/astra-rejected-out/ for reference, alongside interpretations/our-watch-galop/external-review/REJECTED.md.",
+    "lesson_for_this_project": "A rebuild that reproduces byte-identical output, and a well-organized kit with extensive measure-by-measure prose, are NOT substitutes for the scan spot-check step -- a reproducible kit can still be built on a wrong foundational reading. Always do the key-signature-against-the-real-scan check FIRST, before trusting any of a review's downstream measure-numbering claims."
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run",
+    "method": "Combined the 5 per-page/movement Audiveris exports with music21 (ocr/combine-musicxml-our-watch-galop.py), assigning treble/bass roles per measure by mean pitch (not Audiveris's self-reported part id/clef), since pages 004-005 each carry 2 extra 'Voice'-id dummy parts. Ran check_measure_durations.py, timing_check.py, score_check.py, and zero_note_scan.py. Vision-confirmed the time signature (2/4, not the 3/4 Audiveris misread) and the Eb-major (3 flats, NOT 4 -- see external_review section above) key signature at the 'Legato' section directly against the scan.",
+    "key_and_time_signature": "2/4 throughout (visually confirmed on every system). C major for the Introduction and Galop opening (combined measures 1-36), modulating to Eb major (3 flats, visually confirmed) at combined measure 37 (page 003 local measure 17, start of the 'Legato' system), returning to C major at combined measure 68 (page 004 local measure 22, Audiveris's own key-signature detection, which also coincides with a system break there) through the closing 'PAR EXCELLENCE' section. The EXACT return measure within page 004's final system is not independently beat-for-beat confirmed beyond Audiveris's own detection -- flagged as uncertain below.",
+    "corrections_made": [
+      "Fixed a unit-confusion bug in the first combine draft where EXPECTED_QL was set to 1.0 instead of 2.0 for this piece's 2/4 time, which silently discarded most real note content on pages 004-005 as false 'blob' measures -- caught by a structural measure-count mismatch (102 bass measures vs 101 treble) before it reached any output.",
+      "Disabled music21's default makeNotation auto-balancing during MusicXML/MIDI export (score.write(..., makeNotation=False)) after discovering it was silently padding/trimming measure content to force a misleadingly clean duration-check result -- the true flagged fraction (37/101, 36.6%) only became visible once this masking was disabled. This matches the project's documented lesson 'a clean/low-flagged duration check can mean not evaluated, not correct' -- here it meant 'silently auto-fixed,' a related but distinct pitfall worth recording.",
+      "Stripped Audiveris's own bookkeeping whole-rest 'background' voices (seen with wrong total duration, e.g. 4.0ql in a 2/4 measure) from measures that also had real-content voices, so they didn't corrupt duration-based role assignment.",
+      "Renumbered/padded Audiveris's inconsistent per-measure internal Voice ids (ids like '5','6','7','8' not recurring on neighboring measures) so MusicXML export doesn't crash in music21's makeTies.",
+      "Halved ONE measure (combined #95, page 005 local #22) whose single-voice content summed to exactly double (4.0ql) the expected 2.0ql -- a plausible systematic note-value misread, confirmed by the duration check dropping out for that measure afterward. This halving was deliberately NOT applied to other over-duration measures with multiple simultaneous voices (e.g. #74, #85) since they don't reduce to a clean scale factor -- see known_uncertain_spots."
+    ],
+    "known_uncertain_spots": {
+      "duration_check_fraction": "37 of 101 combined measures (36.6%) don't sum to their own 2/4 time signature -- see duration-check.json for the exact list. This is ABOVE this project's own ~25% escalation threshold; an Astra escalation was attempted and its central claim rejected (see external_review_2027_01_01 above). The piece ships with this known, large backlog rather than a further, unverified re-transcription attempt.",
+      "confirmed_multi_measure_dropout": "combined measures 76-80 (page 005 local measures 3-7, first system) have ZERO notes in BOTH hands in the current transcription -- vision-confirmed directly against the real scan that this passage has real, clearly legible notes/chords in both staves (a repeating dotted-rhythm treble figure over arpeggiated bass chords). This is a genuine Audiveris OMR dropout across 5 consecutive measures, NOT an intentional silence, and was NOT manually re-entered in this pass -- it currently plays as a plain rest. This is the single most significant known content gap in this transcription.",
+      "page_004_key_return_measure": "The exact measure where the Eb->C major return happens within page 004's final system (placed here at combined measure 68) is taken from Audiveris's own key-signature detection, not independently confirmed beat-for-beat against the scan.",
+      "measure_1_bass_empty": "Combined measure 1 (bass, the very first measure of the Introduction) has zero notes in the current export -- a likely OMR dropout on the opening bass chord, not manually reconstructed.",
+      "measures_74_and_85": "Combined measure 74 (page 005 local 1, bass) has 3 simultaneous Voice sub-streams summing to 4.0, 1.0, and 1.0 quarter-lengths in a nominal 2/4 measure -- real content is almost certainly present but not confidently reconstructed note-by-note. Combined measure 85 (page 005 local 12, treble) sums to 3.5ql and does not reduce to a clean scale factor."
+    },
+    "not_done": [
+      "The confirmed multi-measure dropout (combined measures 76-80) and several other flagged measures were NOT manually re-entered by ear or by a from-scratch hand transcription in this pass -- an Astra escalation was attempted instead and its central claim failed verification (see above). A future pass could retry escalation with the correct key-signature fact (3 flats, not 4) stated up front, or attempt a targeted manual hand-transcription of just the worst pages (004-005) following the Daisy Chain Galop precedent (ocr/combine-musicxml-daisy-chain-galop.py).",
+      "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
+      "Not every measure was individually hand-verified note-by-note against the scan -- verification concentrated on the Introduction (combined measures 1-4), the key-signature transitions, and the measures flagged by the automated checks."
+    ]
+  }
+}

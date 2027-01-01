@@ -1,0 +1,53 @@
+
+=== interpretations/our-watch-galop/our-watch-galop-combined.musicxml ===
+  Piano (treble): 25 measure(s) DON'T sum to their time signature:
+    measure 1: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 2: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 3: expected 2.000ql, got 3.000ql (+1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 4: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 5: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 8: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 11: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 14: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 24: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 45: expected 2.000ql, got 2.250ql (+0.250ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 49: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 56: expected 2.000ql, got 1.625ql (-0.375ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 63: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 69: expected 2.000ql, got 1.750ql (-0.250ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 74: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 75: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 81: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 85: expected 2.000ql, got 3.500ql (+1.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 88: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 89: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 90: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 91: expected 2.000ql, got 1.750ql (-0.250ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 93: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 97: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 98: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+  Piano (bass): 22 measure(s) DON'T sum to their time signature:
+    measure 2: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 3: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 5: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 14: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 18: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 35: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 36: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 67: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 68: expected 2.000ql, got 3.000ql (+1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 70: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 74: expected 2.000ql, got 4.000ql (+2.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 81: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 83: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 84: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 87: expected 2.000ql, got 3.000ql (+1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 88: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 89: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 90: expected 2.000ql, got 1.500ql (-0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 91: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 92: expected 2.000ql, got 2.500ql (+0.500ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 94: expected 2.000ql, got 1.000ql (-1.000ql) -- likely a dropped/extra note, wrong duration, or missing rest
+    measure 101: expected 2.000ql, got 2.250ql (+0.250ql) -- likely a dropped/extra note, wrong duration, or missing rest
+
+Some measures don't balance -- treat each flagged measure as a priority spot-check against the real scan, not a confirmed error (a dropped note + an equal-duration phantom note would cancel out and NOT be caught by this check).
