@@ -57,7 +57,14 @@
     "not_done": [
       "The final page ends 'Galop D.C.' (Da Capo - repeat the Galop section from the beginning). This transcription plays through once, start to finish, in the order the pages appear; it does NOT expand the Da Capo repeat. A musically complete performance would replay the Galop section after reaching this marking.",
       "No independent cross-check against a second OMR tool or a human transcription from scratch was performed."
-    ]
+    ],
+    "known_defect_confirmed_2027_01_01": {
+      "what": "transcription.mid has a spurious ~6 second (6-measure at 2/4, 120bpm) silent lead-in before the first note in BOTH parts (treble first note-on at tick 120960 of 10080-division, i.e. 12 quarter notes = 6 measures of rest; bass first note-on one measure later). Verified by parsing the raw MIDI file's track/event bytes directly, not by trusting the player or any prior claim.",
+      "why_this_is_wrong": "The source scan (002.jpg, the 'Introduction' system) starts with an actual note on beat 1 -- no rests at all, confirmed by direct visual inspection of the scan. The piece should start sounding immediately, not after 6 silent seconds.",
+      "likely_cause": "This page's OMR output was split by Audiveris into two separate per-page movements ('Introduction' and 'Galop', per the `omr` section above) and combined afterward with music21; the combine step most likely introduced a spurious leading offset/rest for one or both parts. The exact combine script was not saved in this repo (run in a throwaway location by the original pipeline pass), so this has not yet been root-caused down to the exact line, only confirmed as a real, present defect in the shipped transcription.mid.",
+      "status": "NOT YET FIXED as of this note. transcription.mid as committed still has this defect. Re-running the OMR export + combine step (this time saving the combine script into ocr/ so it's reproducible) is the needed fix.",
+      "confidence": "high -- this is a direct byte-level read of the MIDI file compared against a direct visual read of the scan, not a guess."
+    }
   },
 
   "confidence": {

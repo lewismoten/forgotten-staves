@@ -53,6 +53,14 @@ const CLEFS = {
   bass: { referenceDiatonicIndex: 3 * 7 + 3 /* F3 on line 2 of 5 (top-down) */, referenceY: 250 },
 };
 
+// Middle line of each staff (stem direction flips here, standard engraving
+// convention: notes below the middle line point the stem up, notes above
+// point it down).
+const MIDDLE_LINE_DIATONIC = {
+  treble: 4 * 7 + 6, // B4
+  bass: 3 * 7 + 1, // D3
+};
+
 function noteY(diatonicIndex, clefName) {
   const clef = CLEFS[clefName];
   return clef.referenceY - (diatonicIndex - clef.referenceDiatonicIndex) * STEP;
@@ -139,6 +147,18 @@ class ScoreRenderer {
           const glyphId = accidental === 'sharp' ? 'accidentalSharp' : 'accidentalNatural';
           out += this.glyphMarkup(glyphId, x - 40, y - 62, 0.5);
         }
+        // Stem: a plain vertical line (no beaming/flags yet -- see the file
+        // header), direction following the standard convention of flipping
+        // at the staff's middle line, since a stem-less notehead reads as
+        // visibly abnormal compared to real engraving (this was the exact
+        // complaint that prompted adding stems at all).
+        const stemUp = diatonicIndex < MIDDLE_LINE_DIATONIC[clefName];
+        const stemLength = STAFF_SPACE * 3.2;
+        const stemX = x + (stemUp ? 95 : -95);
+        const stemY1 = y;
+        const stemY2 = y + (stemUp ? -stemLength : stemLength);
+        out += `<line x1="${stemX.toFixed(1)}" y1="${stemY1.toFixed(1)}" x2="${stemX.toFixed(1)}" y2="${stemY2.toFixed(1)}" stroke="#111" stroke-width="10"/>`;
+
         out += `<g class="note" data-start="${n.start.toFixed(3)}" data-end="${n.end.toFixed(3)}">`;
         out += this.glyphMarkup('noteheadBlack', x, y - 63, 0.5);
         out += '</g>';
