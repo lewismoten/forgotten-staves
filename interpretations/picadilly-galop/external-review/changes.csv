@@ -1,0 +1,12 @@
+source,measure,staff,old_value,new_value,reason
+002.mvt1.mxl,1,RH,G3 C3+C4 G2 A2 A3,E4+E5 F#4+F#5 G#4+G#5 A4+A5 A#4+A#5,"Treble clef, octave heads and triplet 3 visible in the first system"
+002.mvt1.mxl,3,LH,G#3+B3 F#3+G#3+B3,E3+G#3+B3 Fn3+G#3+B3,Lower head on beat one and natural on beat two
+002.mvt2.mxl,5,RH,D5 E5 F5 G5,D#5 E5 F#5 G#5,Local sharp on D and three-sharp signature
+002.mvt2.mxl,12,RH,A#5 B5 C#6 B5 G#5 G#5 F#5 E5,A#5 B5 C#6 B5 A5 G#5 F#5 E5,Natural on the first ledger line after B
+002.mvt2.mxl,17,LH,F#2+D#3 D#3 F#3+A3 F#3+A3+C#4,D#3 F#3+A3+C4 D#3 F#3+A3+C4,Alternating bass and chords with C natural
+003.jpg,21-53,both,OMR excluded without reading note data,"Manual entry, systems 1-6",No target duration throughout page 003
+004.mxl,54,LH,A3+A4 D3,A3+A4 B3+B4,Both eighths are octaves ascending one staff step
+004.mxl,56,LH,A2+A3 A1 B1+B2,A2+A3 A1+A2 B1+B2,The first low eighth has an upper head in the first space
+004.mxl,74,RH,G5+D6,F#5+D6 R,"Lower head on top line, quarter rest before D.C."
+004.mxl,75,RH,F#5,F#4+F#5 G#4+G#5 A#4+A#5 B4+B5,Four dotted-pair octave attacks after the heavy bar
+005.jpg,82-108,both,OMR excluded without reading note data,"Manual entry, systems 1-5",No target duration throughout page 005

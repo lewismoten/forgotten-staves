@@ -270,7 +270,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 17. Picadilly Galop (1872)
+## 17. Picadilly Galop (1872) -- TRANSCRIBED 2027-01-01
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023816665-picadilly-galop`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023816665-picadilly-galop
@@ -278,7 +278,8 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 - **Publisher/Year:** Boston, White & Goullaud, 1872
 - **PD status:** Unambiguous.
 - **Instrumentation:** Piano solo (confirmed on p.2, headed "Arr. by John Braham")
-- **Pages:** 6
+- **Pages:** 5 (corrected 2027-01-01 -- the real archive.org item has only
+  001-005.jpg per its own /metadata/ listing, not 6 as originally logged here)
 - **Scan quality:** Clean, ornate title lettering ("To Fred Foster").
 - **Obscurity:** 0 all-time views. Web search found only his later Broadway/H.M.S.-Pinafore biography, nothing on this piece.
 - **Why interesting:** Composer is the same John J. Braham who went on to conduct the first American production of *H.M.S. Pinafore* (Boston, 1878) and worked closely with the D'Oyly Carte organization -- a "known theatrical name, unknown early piece" case.
@@ -1674,7 +1675,7 @@ vetted -- see the "what's left" note at the end of this section.
 | 14 | Daisy Chain Galop (TRANSCRIBED) | 1870 | J. M. Lander | loc-american-sheet-mus-2023813876-daisy-chain-galop | 6 | 0 | Piano solo |
 | 15 | "Our Watch" Galop | 1871 | Roe Stephens | loc-american-sheet-mus-2023814941-our-watch-galop | 5 | 0 | Piano solo |
 | 16 | Mountain Echo Galop | 1872 | Harry C. Felker | loc-american-sheet-mus-2023816435-mountain-echo-galop | 5 | 0 | Piano solo |
-| 17 | Picadilly Galop | 1872 | John J. Braham | loc-american-sheet-mus-2023816665-picadilly-galop | 6 | 0 | Piano solo |
+| 17 | Picadilly Galop | 1872 | John J. Braham | loc-american-sheet-mus-2023816665-picadilly-galop | 5 | 0 | Piano solo -- TRANSCRIBED 2027-01-01 |
 | 18 | Fifth Avenue Galop | 1873 | "Musicus" | loc-american-sheet-mus-2023819760-fifth-avenue-galop | 7 | 0 | Piano solo |
 | 19 | Winchester Storm March Galop | 1875 | Chas. D. Pape | loc-american-sheet-mus-2023822773-winchester-storm-march-galop | 6 | 0 | Piano solo |
 | 20 | Belles of the Kitchen Galop (Brilliant) | 1876 | J. S. Knight | loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop | 5 | 0 | Piano solo |

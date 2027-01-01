@@ -1,0 +1,78 @@
+{
+  "title": "Picadilly Galop",
+  "composer": "John J. Braham",
+  "publisher": "Boston, White & Goullaud, 86 Tremont St. (also listed: Wm. A. Pond & Co., N.Y.; W.H. Boner & Co., Phila.), plate 139",
+  "publication_year": 1872,
+  "dedication": "To Fred Foster",
+  "instrumentation": "piano solo (cover reads 'Arr. by John Braham', p.2 reads 'Arr.: by JOHN BRAHAM')",
+  "form": "Introduction (A major, 2/4) - Galop with 1st/2nd-ending repeat - Trio (D major, 2/4) - D.C. (not taken in this transcription, see below) - written-out Coda - Fine. 108 written measures.",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023816665-picadilly-galop",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023816665-picadilly-galop",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
+    "pages_used": ["002.jpg (Introduction + Galop opening)", "003.jpg (Galop continuation + 1st/2nd-ending repeat)", "004.jpg (Trio + D.C. mark + start of written-out Coda)", "005.jpg (Coda continuation + Fine)"],
+    "pages_excluded": ["001.jpg (cover/title page, no music)"],
+    "page_scans": "NOT stored in this repo (gitignored per interpretations/*/scans/) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023816665-picadilly-galop/002.jpg",
+    "note_on_candidate_pieces_md": "docs/research/candidate-pieces.md row 17 stated 6 pages; the real archive.org item has only 5 files (001-005.jpg, confirmed via the item's /metadata/ listing) -- corrected in that file as part of this pass."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1872,
+    "confirmation": "Printed directly below the title-page imprint on 001.jpg: 'Entered according to act of Congress in the year 1872 by White & Goullaud in the office of the Librarian of Congress at Washington.' Archive.org/LOC hosts this collection under its own 'no known copyright restrictions' rights statement.",
+    "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1872 publication, 57 years before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data for this item: 0 all-time views (per docs/research/candidate-pieces.md row 17 / search-log.csv).",
+      "General web search for 'Picadilly Galop' + 'John J. Braham' / 'John Braham' 1872 -- found only his later Broadway/H.M.S. Pinafore biography (he conducted the first American production, Boston 1878, and worked with D'Oyly Carte); nothing on this specific piece."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Negative/absence finding, not a certainty."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- scans/002.jpg scans/003.jpg scans/004.jpg scans/005.jpg",
+    "output_format": "MusicXML, per-page exports saved at interpretations/picadilly-galop/omr/00{2,3,4,5}.mxl (002 was further split by Audiveris into mvt1/mvt2 at the Introduction/Galop internal break)",
+    "result": "UNRELIABLE on 2 of the 4 music pages. Page 002: clean (only a minor 'Staff#3 no recognized header clef' notice). Page 003: Audiveris logged BLANKET 'No target duration for measures, please check time signatures' WARN on EVERY one of its 6 systems (35 measures total). Page 004: clean apart from the same minor clef notice and a non-fatal fermata-export NullPointerException (cosmetic export bug, fermata glyph not attached to a note in the .mxl). Page 005: Audiveris logged the same BLANKET 'No target duration' WARN on EVERY one of its 5 systems (27 measures total) plus explicit 'Time inconsistency' conflicts in measures 18-20."
+  },
+
+  "escalation": {
+    "trigger": "Blanket Audiveris 'No target duration for measures' warnings on every system of 2 of the 4 music pages (003 and 005 -- roughly half the piece by measure count) -- matches this project's documented triage signal for 'escalate, don't patch measure by measure' (docs/pipeline-guide.md section 5).",
+    "reviewer": "Local codex exec CLI (model gpt-6.3-astra, 'Astra'), invoked directly with -s workspace-write (per this project's standing practice) so it wrote real local files to interpretations/picadilly-galop/out/ rather than an external chatgpt.com link.",
+    "method": "Full manual visual reading of all 4 scanned pages directly (not the flawed OMR output for 003/005; the clean 002/004 OMR exports were used only as a cross-check and independently re-verified against the scans too), validated programmatically with music21 (key/time signatures, measure-duration sums, pitch plausibility, tie/voice-span checks) and delivered as a rebuildable kit: run.py (full hand-entered note data + MusicXML/MIDI generator), requirements.txt (music21, mido), README.md (editorial record citing measure numbers), changes.csv (OMR-vs-manual-reading discrepancies for pages 002/004, and explicit exclusion records for pages 003/005).",
+    "independent_verification_performed": [
+      "Rebuilt the kit from scratch in a brand-new venv (python3 -m venv, pip install -r requirements.txt, python3 run.py) and confirmed the regenerated picadilly-galop-combined.musicxml and transcription.mid are sha256-IDENTICAL to Astra's originally delivered files -- proves the kit is genuinely reproducible, not a one-off trusted result.",
+      "Spot-checked the highest-value claim directly against the real scan image (vision, not Astra's own description): cropped measure 1 of scans/002.jpg and confirmed the treble clef carries exactly 3 sharps and the time signature is 2/4 -- matching both the delivered MusicXML's key (A major, 3 sharps) and Astra's README claim ('Major keys have 3, 4, 3 and 2 sharps at 1, 21, 38 and 54').",
+      "Re-ran this project's own ocr/check_measure_durations.py, ocr/timing_check.py, ocr/score_check.py, and ocr/zero_note_scan.py against the delivered MusicXML. Results: 3 of 108 measures flagged by the duration-balance check (measures 53, 54, 91 -- all documented by Astra as intentional complementary short-bar pairs at section boundaries, the Galop-to-Trio page turn and the repeat-ending heavy barline); timing_check.py reports 105 'full' + 3 'implicit short' (same 3 measures), 0 'unknown meter', 0 'over'; score_check.py reports {'short': 3, 'early_voice': 6} -- no tie-continuity, key-consistency, or duplicate-chord-pitch issues; zero_note_scan.py flags measures 58, 82, 90 as zero-notes-in-one-staff, all three explained in Astra's own editorial notes as printed rests (m.82 'the rest at 82 occupies the full treble bar only', m.90 'the RH numeral over a rest means one bar of rest against a moving bass') -- m.58 (the segno figure at the Trio's internal repeat point) was not independently re-confirmed against the scan beyond Astra's own note that it is a reading cue, not a dropout."
+    ],
+    "not_independently_reproduced": [
+      "Full measure-by-measure, note-by-note hand verification of all 108 measures beyond measure 1's key/time signature and the structural/duration checks above -- a dense 1872 engraving with several disclosed-ambiguous passages (see known_uncertain_spots), and the review time available for this pass did not cover an exhaustive note-by-note re-read.",
+      "The zero-note measure 58 flag (Trio system 1, at the printed segno figure) -- Astra's own README treats it as a reading-cue rest, consistent with the surrounding passage, but this was not independently re-cropped and vision-confirmed against the scan."
+    ]
+  },
+
+  "human_review": {
+    "reviewer": "This pipeline run, 2027-01-01, relying on one local independent AI review pass (Astra/codex exec) for the actual note-by-note transcription of all 4 pages, per the escalation block above.",
+    "key_and_time_signature": "A major (3 sharps) for the Introduction/Galop (mm. 1-20), 4 sharps for the repeated Galop strain (mm. 21-37, momentarily touching E major/B major colour per Astra's chromatic reading), back to 3 sharps for the A-major reprise (mm. 38-53), D major (2 sharps) for the Trio and Coda (mm. 54-108). Time signature 2/4 throughout. Independently vision-confirmed: measure 1's 3-sharp key signature and 2/4 time signature on scans/002.jpg.",
+    "dc_interpretation": "The printed D.C. mark at measure 74 is NOT taken in this transcription -- the piece is transcribed and played in literal page order (Introduction - Galop w/ repeat - Trio - the written-out Coda material that follows the D.C. mark on the same page/continues onto page 005 - Fine), per docs/pipeline-guide.md's guidance to decide explicitly and document the choice rather than attempt a full D.C.-al-Coda expansion. The genuine printed <repeat> barline within the Galop section (mm. 21-36/37, 1st/2nd endings) IS expanded for the MIDI audio only (music21 expandRepeats() on a deep copy; the shipped MusicXML itself is left un-expanded so the repeat signs render normally).",
+    "known_uncertain_spots": {
+      "short_measures_53_54_91": "Flagged by the duration-balance check but documented by Astra as intentional complementary short-bar pairs: the Galop's closing single quarter-chord (m.53) pairs with the Trio's opening two eighths after the page turn and new 2-sharp signature (m.54); the repeat's 2nd-ending single quarter-chord (m.91) stands alone in the literal linear reading but would complement an earlier segno return if the D.C. jump were taken (which it is not here). Not independently re-confirmed against the scan beyond the structural check.",
+      "ambiguous_pitch_readings_mm_55_63_98": "Astra's README explicitly flags three literal readings left as-is rather than regularized: m.55 end (lower head appears to stay on A4 under B5 in the left hand, despite a parallel B-octave -- 'B4 would make parallel octaves'); m.63 end (only the upper B carries a sharp, giving B4 + B#5 rather than a fully sharped octave); m.98 (low A#2 marked but the answering A3 is not, where matching the A#3 of m.97 is 'another plausible reading'). None of these were independently overturned or confirmed against the scan in this pass.",
+      "zero_note_measure_58": "zero_note_scan.py flags one staff of measure 58 (Trio, at a printed segno figure) as silent between non-silent neighbors -- Astra's notes treat this as a reading-cue rest consistent with the passage, not independently re-cropped/vision-confirmed here.",
+      "tempo_and_dynamics": "The print carries no metronome marking. Astra's MIDI uses an editorial quarter=132 tempo and hand-assigned velocities from the printed f/p/ff dynamics -- neither is a printed certainty."
+    },
+    "corrections_made": [
+      "N/A in the usual 'patch the OMR' sense -- pages 003 and 005 (roughly half the piece) were transcribed from scratch by Astra's manual scan reading rather than patched from Audiveris's unusable output; pages 002 and 004's clean OMR exports were cross-checked against the scan and several corrections were made where Astra's reading differed (see external-review/changes.csv for the itemized list, e.g. m.1 triplet-figure pitches, m.3 tied/natural correction, m.74 D.C.-bar rest insertion)."
+    ],
+    "not_done": [
+      "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
+      "The D.C. al Coda jump itself was not implemented/expanded -- documented above as an explicit editorial choice, not an oversight.",
+      "Full measure-by-measure note-by-note hand verification was not performed beyond the checks described in the escalation block -- see known_uncertain_spots for the specific list of lower-confidence readings carried forward from Astra's own disclosure."
+    ]
+  }
+}
