@@ -1,0 +1,86 @@
+{
+  "title": "Belles of the Kitchen Galop (Brilliant)",
+  "composer": "J. S. Knight",
+  "publisher": "New York, C. H. Ditson & Co., plate 29259",
+  "publication_year": 1876,
+  "instrumentation": "piano solo",
+  "form": "Galop Brilliant in 2/4, Allegro vivace. Opening Galop strain mm.1-56 (key: G major, 1 sharp) with a forward repeat before m.21 and a backward repeat after m.36, and an asterisk \"go to Coda\" cue placed at m.35; a TRIO section mm.57-114 (key: C major, printed natural signs cancel the sharp) with a 1st/2nd ending (mm.111-112 / 113-114) and its own backward repeat; and a CODA mm.115-121 reached via the matching asterisk cue, marked \"ff con fuoco\" then \"accellerando\" with a final fermata. No printed key signature appears at the Coda system itself (confirmed directly against the scan) -- see human_review.known_uncertain_spots for how that was handled. This transcription plays straight through in printed page order (mm.1-121, both 1st and 2nd Trio endings sounded in succession) rather than expanding the printed repeat/D.C. convention -- see human_review below.",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music (mirrored to Internet Archive)",
+    "pages_used": ["002.jpg", "003.jpg", "004.jpg", "005.jpg"],
+    "pages_excluded": ["001.jpg (cover/title page, no music -- dedicated \"To the Vokes Family\")"],
+    "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop/002.jpg . A local working copy was kept outside git while transcribing. All 4 music-page scans were downscaled (to ~19 megapixels) from their archive.org native resolution before OMR, to fit Audiveris's 20-megapixel image-size limit."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1876,
+    "confirmation": "Cover page reads 'New York, Published by C.H. Ditson & Co., 711 Broadway' with no copyright-extension stamp beyond the period accession stamp ('Received to the Music Department, MAY 1 6 1900' -- a later library accession date, not a copyright date). LOC's own catalog record (cited in docs/research/candidate-pieces.md) independently confirms 1876 publication. Archive.org/LOC hosts this collection under its own 'no known copyright restrictions' rights statement.",
+    "confidence": "high -- LOC catalog date plus the hosting institution's rights statement, 53 years before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "Archive.org's own view-count data for this item: 0 all-time views (per docs/research/candidate-pieces.md row 20 / search-log.csv).",
+      "General web search for 'Belles of the Kitchen Galop' + 'J. S. Knight' found background on the source play ('Belles of the Kitchen', an 1873 comedy starring the Vokes Family of performers) and tune-archive notes about the broader 'Belles of the Kitchen' dance-piece fad, but no recording, performance, or modern re-engraving of this specific piece by this specific composer."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Negative/absence finding, not a certainty."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr_raw -- 002.jpg 003.jpg 004.jpg 005.jpg (all 4 pages downscaled to ~19 megapixels first, to fit Audiveris's 20-megapixel limit)",
+    "output_format": "MusicXML, one file per page, saved at interpretations/belles-of-the-kitchen-galop/omr/00{2,3,4,5}.musicxml (plus the raw .mxl containers Audiveris also wrote)",
+    "see_also": "docs/research/omr-tool-choice.md for why Audiveris was chosen",
+    "result": "UNRELIABLE on ALL 4 music pages -- matches this project's documented triage signal for blanket failure, not a patchable backlog. Audiveris's own log reported 'No target duration for measures, please check time signatures' WARN on EVERY system of every page (27 systems total across pages 002-005; see diagnostics/astra_triage.log for the full grep), plus numerous 'Time inconsistency' warnings inside individual measures, several 'no recognized header clef' staff warnings, and one page (005) threw a NullPointerException inside its own rhythm-reconstruction step and an IllegalStateException on reload ('PartBarline with no proper StaffBarline'). This is a stronger and more uniform failure signature than any previously-escalated piece in this project's history."
+  },
+
+  "escalation": {
+    "trigger": "Blanket Audiveris 'No target duration for measures' warnings on every system of every page (4/4 pages, 27/27 systems) plus internal exceptions on page 005 -- immediately escalated per docs/pipeline-guide.md section 5's triage rule, without attempting to patch individual measures first.",
+    "method": "Full independent manual re-transcription via the local codex exec CLI (model gpt-6.3-astra, 'Astra'), invoked with -s workspace-write so it wrote real local files directly into interpretations/belles-of-the-kitchen-galop/astra-review/out/ rather than returning an external chatgpt.com link. Astra was given the 4 real page scan images (002.jpg-005.jpg), the raw Audiveris per-page exports (for reference only), and the grep of blanket OMR warnings, and asked to read the scans directly (no OMR) and deliver a rebuildable kit (run.py + requirements.txt + README.md + changes-or-notes.csv) producing a combined MusicXML + MIDI with explicit, programmatically-validated measure durations.",
+    "verification_performed": [
+      "Rebuilt the kit from scratch in a fresh venv (python3 -m venv /tmp/rebuild_test, pip install -r requirements.txt [stdlib-only, zero third-party deps], python3 run.py) and confirmed the regenerated belles-of-the-kitchen-galop-combined.musicxml, transcription.mid, and validation.csv are BYTE-IDENTICAL (sha256) to the files Astra originally wrote -- proves the kit is genuinely reproducible.",
+      "Spot-checked the single highest-value, most falsifiable claim directly against the real scan image: Astra's README states the Coda system (bottom of page 005) 'has no new printed signature' and that it editorially restored G major (1 sharp) there rather than reading it literally as F natural. Cropped the start of the Coda system at full resolution and vision-inspected it directly: CONFIRMED -- no key-signature sharps/flats appear after either clef at the Coda, matching Astra's stated premise exactly; individual sharp accidentals are instead written explicitly on specific notes in that system.",
+      "Independently vision-confirmed measure 1's key/time signature directly against the scan before Astra ran (1 sharp / G major, 2/4, 'Allegro vivace') and cross-checked it against what music21 reports for measure 1 of the delivered file: matches exactly.",
+      "Ran this project's own automated checks against the delivered combined MusicXML: ocr/check_measure_durations.py (0 of 121 measures flagged, all balance against 2/4 -- duration-check.json), ocr/timing_check.py (every part+measure reports 'full', i.e. matches its declared meter, no 'unknown meter' gaps -- diagnostics/timing-check.csv), ocr/score_check.py (only one 'info'-severity flag: measure 114 is rest_only in both hands -- this is the explicitly documented full-measure rest immediately before the Trio's 2nd ending, not a dropout -- diagnostics/score_check/), and ocr/zero_note_scan.py (flags measures 36 and 112 as zero-note in the bass alone and 114 as zero-note in both hands -- all three are Astra's own explicitly documented whole-rest measures at repeat/ending boundaries, diagnostics/zero-note-scan.txt).",
+      "Ran ocr/count.py's geometric bar-counter against the raw scans cross-checked against the raw Audiveris per-page declared system breaks (NOT against Astra's hand count, which count.py has no direct way to ingest): found ONE discrepancy, page 002 system 5 (geometrically 7 bars vs the OMR export's declared 6) -- see diagnostics/counts/. This system is exactly where Astra's table places the piece's forward-repeat sign (\"Forward repeat before 21\"), a thick double-barline-with-dots that a naive geometric line detector is a plausible candidate to miscount as an extra segment. A direct high-resolution vision re-crop of this system was inconclusive (the beamed sixteenth-note groupings make a clean independent bar recount difficult at this zoom), so this is carried forward honestly as an UNRESOLVED open question rather than settled either way -- see known_uncertain_spots below."
+    ],
+    "not_independently_verified": [
+      "Full measure-by-measure note-by-note verification was NOT performed beyond the structural checks above, the Coda-key-signature spot-check, and the page-002-system-5 bar-count investigation. Astra's own changes-or-notes.csv discloses a substantial list of medium-confidence readings (crowded bass seconds, grace-note pitches, which Trio statements carry an explicit G-sharp, exact extent of the 8va doubling in the Coda) -- carried forward honestly below rather than independently re-confirmed.",
+      "The page-002-system-5 bar-count discrepancy (7 geometric vs 6 in Astra's transcription) was not resolved either way -- see known_uncertain_spots."
+    ]
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run, relying on one local independent AI review pass (Astra/codex exec) for the actual note-by-note transcription, per the escalation block above",
+    "method": "See 'escalation' above for the full account -- Audiveris's own OMR output was not usable as the basis for this piece's combine step (blanket failure on all 4 pages) and was discarded in favor of Astra's from-scratch scan reading after independent verification of its rebuild-reproducibility, its own highest-value disclosed premise (the blank Coda key signature), and this project's own automated QA checks.",
+    "key_and_time_signature": "G major (1 sharp) for the Galop, mm. 1-56; C major (natural signs cancel the sharp) for the Trio, mm. 57-114; editorially restored G major (1 sharp) for the Coda, mm. 115-121, even though the Coda system itself prints no key signature at all (independently vision-confirmed -- see escalation.verification_performed). Time signature 2/4 throughout, tempo 'Allegro vivace' (no printed metronome mark; Astra chose a performance tempo of quarter=144 with an accelerando to 166 at the Coda and a broadening to 96 for the final fermata bar -- this tempo choice is editorial/performance interpretation, not read off the page).",
+    "known_uncertain_spots": {
+      "page_002_system_5_bar_count": "ocr/count.py's geometric bar-counter found 7 bars in page 002's final system vs. 6 in both Audiveris's own raw per-page declared system breaks AND Astra's hand-transcribed measures 21-26. This system contains the piece's forward-repeat sign (a thick double-barline with dots) right at its start, a plausible cause for a geometric line-detector to over-count by one. A direct high-resolution vision re-crop of this system was attempted and was inconclusive -- the dense beamed sixteenth-note writing made an independent bar recount unreliable at available zoom. NOT resolved either way; flagged as the single most likely spot for a missing/extra measure in the shipped transcription, on page 002 specifically.",
+      "coda_key_signature_restoration": "The Coda system (mm. 115-121) prints no key signature at all (confirmed directly against the scan). Astra editorially restored G major there (supplying F-sharp at the ends of mm. 116 and 118) based on musical judgment (the starred cue departs from and the Coda closes in G), rather than reading it literally as a blank signature implying F natural. This is a documented editorial judgment call, not a literal transcription of what's printed -- a plausible alternative reading (literal F natural) was not independently tested or ruled out.",
+      "trio_go_to_coda_routing": "No explicit printed 'D.C.' instruction was found at the end of the Trio's 2nd ending (mm. 113-114); Astra left the precise intended return/routing point unresolved and this transcription plays straight through in printed page order rather than attempting to reconstruct or expand the implied D.C./go-to-Coda repeat structure. See 'form' above and the next field for exactly what was chosen instead.",
+      "medium_confidence_passages": "Astra's own changes-or-notes.csv (carried into diagnostics/astra-review/out/changes-or-notes.csv) lists measure-by-measure confidence for every passage it read; the medium-confidence items are: mm.17-20/23-24 (closely spaced bass seconds, high ledger lines), mm.25-28/33-36 (tiny grace heads, wide leaps, bass voicings, exact placement of the repeat-cue asterisk), mm.51-56 (high octaves, doubled D-sharp in m.53), mm.58/66-67/74/81-83/98/106 (which Trio statements carry an explicit printed G-sharp vs. none), mm.88-95/112 (grace pitches/accidentals, slur across the page turn), mm.107-108 (heavy ink, displaced ledger heads in the bass), and mm.115-119 (extent/direction of octave doubling in the Coda, discussed above)."
+    },
+    "repeat_handling": "The printed score has a forward/backward repeat in the Galop (before m.21 / after m.36) with an asterisk cue to skip to the Coda on the repeat pass, plus the Trio's own backward repeat with a 1st/2nd ending (mm.111-112 / 113-114), and no explicit D.C. text was found resolving exactly how the Trio connects back to a second Galop pass before the Coda (see known_uncertain_spots.trio_go_to_coda_routing). Given this unresolved routing, this transcription deliberately plays a SINGLE straight-through pass in printed page order: mm.1-56 (Galop, not repeated), mm.57-114 (Trio, both 1st and 2nd endings sounded in succession, not alternated on a repeat), mm.115-121 (Coda). This is the simpler, honestly-documented choice per docs/pipeline-guide.md section 4 ('either is fine, just say which') -- it does NOT reproduce the printed repeat convention literally and a listener following the physical sheet music will hear less repetition than the page implies, plus will hear the 2nd ending directly after the 1st rather than only on an actual repeat pass.",
+    "corrections_made": [
+      "N/A for this piece -- the combine step used Astra's from-scratch transcription directly rather than patching Audiveris's OMR output, since the raw OMR read was not usable as a starting point (blanket failure on every page, see escalation above)."
+    ],
+    "not_done": [
+      "No independent cross-check against a second OMR tool (e.g. homr) was performed for this piece.",
+      "Full measure-by-measure note-by-note hand verification was not performed beyond the checks described in the escalation block -- see known_uncertain_spots above for the specific list of lower-confidence readings carried forward from Astra's own disclosure.",
+      "The page-002-system-5 bar-count discrepancy flagged by ocr/count.py was not resolved -- see known_uncertain_spots.page_002_system_5_bar_count.",
+      "The printed repeat/D.C./go-to-Coda structure was not expanded or reconstructed -- this transcription plays a single straight-through pass only; see repeat_handling above."
+    ]
+  },
+
+  "confidence": {
+    "overall": "moderate -- structural checks (measure-duration balance, timing/meter coverage, zero-note-measure scan, score_check.py) all pass clean or with fully-explained flags, a byte-identical rebuild was confirmed, and the single most load-bearing claim (blank Coda key signature) was independently vision-confirmed against the real scan. However, this is a from-scratch manual transcription of a piece where OMR failed completely, with several medium-confidence passages honestly disclosed by the transcriber and one unresolved structural question (page 002 system 5's bar count) that a vision recount could not settle.",
+    "pitch_and_rhythm": "moderate-high for the majority of the piece; moderate for the specific measures listed in known_uncertain_spots.medium_confidence_passages",
+    "structure_and_form": "moderate -- the Galop/Trio/Coda layout and the existence of the repeat/ending/asterisk cues is clear from the scan, but the exact D.C./go-to-Coda routing implied by those cues was not resolved (see repeat_handling), and the page-002-system-5 bar count is an open question"
+  }
+}

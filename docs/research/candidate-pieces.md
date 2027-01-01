@@ -317,7 +317,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 20. Belles of the Kitchen Galop (Brilliant) (1876)
+## 20. Belles of the Kitchen Galop (Brilliant) (1876) -- TRANSCRIBED
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop
@@ -1679,7 +1679,7 @@ vetted -- see the "what's left" note at the end of this section.
 | 17 | Picadilly Galop | 1872 | John J. Braham | loc-american-sheet-mus-2023816665-picadilly-galop | 5 | 0 | Piano solo -- TRANSCRIBED 2027-01-01 |
 | 18 | Fifth Avenue Galop | 1873 | "Musicus" | loc-american-sheet-mus-2023819760-fifth-avenue-galop | 7 | 0 | Piano solo — TRANSCRIBED 2027-01-01 |
 | 19 | Winchester Storm March Galop (TRANSCRIBED) | 1875 | Chas. D. Pape | loc-american-sheet-mus-2023822773-winchester-storm-march-galop | 4 | 0 | Piano solo |
-| 20 | Belles of the Kitchen Galop (Brilliant) | 1876 | J. S. Knight | loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop | 5 | 0 | Piano solo |
+| 20 | Belles of the Kitchen Galop (Brilliant) (TRANSCRIBED) | 1876 | J. S. Knight | loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop | 5 | 0 | Piano solo |
 | 21 | Friendship Galop | 1877 | R. L. Apgar | loc-american-sheet-mus-2023828949-friendship-galop | 5 | 0 | Piano solo |
 | 22 | Devil's Blast Galop | 1880 | H. B. Hart | loc-american-sheet-mus-2023836585-devil-s-blast-galop | 6 | 0 | Piano solo |
 | 23 | Vim Galop | 1881 | W. F. Sudds | loc-american-sheet-mus-2023840097-vim-galop | 5 | 0 | Piano solo |
