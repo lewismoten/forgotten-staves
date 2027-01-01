@@ -71,9 +71,8 @@ def static_card_html(piece):
           <div class="desc">{piece.get('description', '')}</div>
           <div class="meta-row">{duration_prefix}Transcription: <span class="{status_class}">{piece['transcription_status']}</span></div>
           <div class="links-row">
-            <a href="{piece['player_url']}">\u25b6 Play</a>
-            <a href="{piece['source_url']}" target="_blank" rel="noopener">Source: {piece['source_name']} \u2197</a>
-            <a href="interpretations/{piece['slug']}/provenance.json">Provenance</a>
+            <button type="button" class="play-toggle" data-slug="{piece['slug']}">\u25b6 Play</button>
+            <a href="{piece['player_url']}">Details \u2192</a>
           </div>
         </div>
       </div>"""
