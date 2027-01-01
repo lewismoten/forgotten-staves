@@ -1110,8 +1110,76 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 | 63 | Gen. Sherman's Funeral March (Bennett) (flag: weaker on-scan date legibility) | 1891 | H. J. Bennett | loc-civil-war-sheet-mu-2023782023-gen-sherman-s-funeral-march | 4 | 0 | Piano solo |
 | 64 | Mazurka, Op. 58 ("Poland") | 1891 | Franz Wald | loc-historic-sheet-mus-2023790629-mazurka-op-58 | 13 | 0 | Piano solo |
 | 65 | Alma Schottische Militaire (flag: cover lists 5 editions) | 1891 | Charles A. Ware | loc-historic-sheet-mus-2023790659-alma-schottische-militaire | 6 | 0 | Piano solo |
+| 66 | Grand Commencement March | 1892 | Fr. Agthe | loc-historic-sheet-mus-2023788140-grand-commencement-march | ? | 0 | Piano solo |
+| 67 | Bijou Waltz-Quadrille | 1892 | Frank V. Beggs | loc-historic-sheet-mus-2023788284-bijou-waltz-quadrille | ? | 0 | Piano solo |
+| 68 | Tu-te Tu-te Polka (flag: dedicated to a mandolin club, scan itself is plain piano) | 1892 | S. P. Lachutar | loc-historic-sheet-mus-2023788980-tu-te-tu-te-polka | ? | 0 | Piano solo |
+| 69 | 1000 Island Souvenir March (A Popular 2-Step) (flag: no on-scan copyright year) | 1893 | Frank Stuebgen | loc-historic-sheet-mus-2023790444-1000-island-souvenir-march | ? | 0 | Piano solo |
+| 70 | Lady Windermere Waltzes (flag: no on-scan copyright year) | 1893 | "Joker Lewis" | loc-historic-sheet-mus-2023789454-lady-windermere-waltzes | ? | 0 | Piano solo |
+| 71 | "The Evening Star" March | 1893 | F. Fanciulli | loc-historic-sheet-mus-2023788986-the-evening-star-march | ? | 0 | Piano solo |
+| 72 | Butterfly's Wooing Gavotte | 1893 | H. C. Verner | loc-historic-sheet-mus-2023790606-butterfly-s-wooing-gavotte | ? | 0 | Piano solo |
+| 73 | The Dragoons March (from "Two Marches for the Pianoforte") | 1893 | Charles Shill (arr. Geo. Lowell Tracy) | loc-historic-sheet-mus-2023789189-the-dragoons-march | ? | 0 | Piano solo |
+| 74 | The Old Belfry Chimes Nocturne (flag: weak copyright-line legibility) | 1893 | H. C. Verner | loc-historic-sheet-mus-2023790608-the-old-belfry-chimes-nocturne | ? | 0 | Piano solo |
+| 75 | Sounds From the Stars Nocturne (flag: isolated from a 4-piece compilation scan) | 1893 | J. Walker | loc-historic-sheet-mus-2023790638-sounds-from-the-stars-nocturne | ? | 0 | Piano solo |
+| 76 | The White City Wedding March | 1894 | Newton Fitz | loc-historic-sheet-mus-2023789013-the-white-city-wedding-march | ? | 0 | Piano solo |
+| 77 | "The March of the Dragons" (flag: archive.org year field says 1894, scan says 1896) | 1896 | Charles R. Stickney | loc-historic-sheet-mus-2023790381-the-march-of-the-fragons | ? | 0 | Piano solo |
+| 78 | Sweet Dreamland Gavotte | 1894 | Chas. J. Richter | loc-historic-sheet-mus-2023790090-sweet-dreamland-gavotte | ? | 0 | Piano solo |
+| 79 | The College March (Two Step for Piano) | 1895 | E. Park Dudley | loc-historic-sheet-mus-2023788921-college-march | ? | 0 | Piano solo |
+| 80 | The Evening Leader March and Two-Step | 1895 | Geo. L. Atwater, Jr. | loc-historic-sheet-mus-2023788186-the-evening-leader-march | ? | 0 | Piano solo |
+| 81 | Fort Griswold March (Two-Step) (flag: no on-scan copyright year) | 1895 | Fred C. Wight | loc-historic-sheet-mus-2023790831-the-fort-griswold-march | ? | 0 | Piano solo |
+| 82 | The Roof Garden Two-Step (flag: no on-scan copyright year) | 1895 | Charles Quinn | loc-historic-sheet-mus-2023790021-the-roof-garden-two-step | ? | 0 | Piano solo |
+| 83 | Arethusa Two-Step March (flag: no on-scan copyright year; cover confirms "Piano Solo" edition) | 1895 | Frank N. Mandeville | loc-historic-sheet-mus-2023789603-arethusa-march | ? | 0 | Piano solo |
+| 84 | Bloomer Brigade March, or Two Step for Pianoforte (flag: no on-scan copyright year) | 1895 | F. A. Sedgwick | loc-historic-sheet-mus-2023790299-bloomer-brigade-march | ? | 0 | Piano solo |
+| 85 | Over the Fence Is Out Waltz | 1896 | Horace R. Basler | loc-baseball-sheet-mus-2017570173-over-the-fence-is-out-waltz | ? | 0 | Piano solo |
+| 86 | Fregoli Waltz | 1896 | Guglielmo Ricci | loc-historic-sheet-mus-2023790055-fregoli-waltz | ? | 0 | Piano solo |
+| 87 | National Unity March (Dedicated to the Blue and the Gray) (flag: no on-scan copyright year) | 1896 | Launce Knight | loc-historic-sheet-mus-2023789328-national-unity-march | ? | 0 | Piano solo |
+| 88 | Temple Cup March | 1896 | M. Johnson | loc-baseball-sheet-mus-2016571610-temple-cup-march | ? | 0 | Piano solo |
+| 89 | The New Commander March for Pianoforte (flag: no legible numeric copyright year) | 1896 | Geo. H. Hayes | loc-historic-sheet-mus-2023789114-the-new-commander-march | ? | 0 | Piano solo |
+| 90 | The Mora March (flag: no on-scan copyright year) | 1896 | Charles Miller | loc-historic-sheet-mus-2023789784-the-mora-march | ? | 0 | Piano solo |
+| 91 | Western League March | 1896 | John Lipman | loc-baseball-sheet-mus-2017570169-western-league-march | ? | 0 | Piano solo |
+| 92 | Valse Hungarienne ("The Fischer Lied Waltz") (flag: no on-scan copyright year) | 1896 | Stocks Hammond, Mus. Doc. | loc-historic-sheet-mus-2023789087-fischerlied-waltz | ? | 0 | Piano solo |
+| 93 | Washington Monument March, Two-Step | 1897 | F. P. Ulrich | loc-historic-sheet-mus-2023790571-washington-monument-march | ? | 0 | Piano solo |
+| 94 | The Winning Side March and Two Step (flag: no on-scan copyright year) | 1897 | Carrie H. Pratt | loc-historic-sheet-mus-2023789999-the-winning-side-march-and-two-step | ? | 0 | Piano solo |
+| 95 | Bouquet Waltz, Op. 8 No. 2 (from "Three Little Piano Pieces") | 1897 | Le Orth | loc-historic-sheet-mus-2023789923-bouquet-waltz-op-8-no-2 | ? | 0 | Piano solo |
+| 96 | Munyon's Grand March (flag: no legible numeric copyright year) | 1897 | Bart. E. Grady | loc-historic-sheet-mus-2023788409-munyon-s-grand-march | ? | 0 | Piano solo |
+| 97 | Fitzhugh Lee's March for Pianoforte (flag: no on-scan copyright year) | 1898 | E. H. Bailey | loc-historic-sheet-mus-2023788209-fitzhugh-lee-s-march | ? | 0 | Piano solo |
+| 98 | Admiral Sampson's Victory March | 1898 | Geo. Maywood | loc-historic-sheet-mus-2023789676-admiral-sampson-s-victory-march | ? | 0 | Piano solo |
+| 99 | Manila Quickstep (flag: Bromo-Seltzer advertising giveaway publication) | 1899 | Carl Stauffer | loc-historic-sheet-mus-2023790365-the-manila-quickstep | ? | 0 | Piano solo |
+| 100 | Lewis and Clark Exposition March (flag: likely bundles more than one piece, needs isolation) | 1905 | F. A. Young | loc-historic-sheet-mus-2023790910-lewis-and-clark-exposition-march | ? | 0 | Piano solo |
 
-**65 verified candidates** (plus Arion's Carnival March, The Target Galop, Crown of Roses Waltz, and Menuet Lyrique Op.37 No.1 rejected/flagged as caution cases, and 40+ further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, recording-exists, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1852-1891 systematic sweep).
+**100 verified candidates** (plus Arion's Carnival March, The Target Galop, Crown of Roses Waltz, Menuet Lyrique Op.37 No.1, Jadassohn's Fandango und Menuett, and Bryan's Democratic Success March rejected/flagged as caution cases, plus 45+ further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, recording-exists, sensitive-content, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1852-1905 systematic sweep).
+
+### 2027-01-01 addition (#66-100): 1892-1905 sweep, "year + sheet music" broad search continued
+
+Continuing the same `advancedsearch.php?q=<year>+sheet+music` technique for
+every year 1892 through 1905 (the next unswept range after 1891). A broad
+query per year, filtered to `loc-*`-prefixed items whose own `year` field
+matched and whose title hit an instrumental-genre keyword, returned 67 raw
+hits across the 14 years (supply visibly thinning from ~8-11 hits/year in
+the early 1890s down to 1-4 hits/year by 1900-1905, confirming the prior
+pass's prediction that the `loc-historic-sheet-mus-*`/`loc-civil-war-sheet-mu-*`
+collections taper off after 1900). 65 of the 67 were downloaded (cover +
+one music page each, composited and vision-checked); 49 were actually
+opened and judged this pass, yielding 35 new candidates (#66-100) and 7
+explicit rejections/bypasses logged in `search-log.csv` (a vocal guitar
+arrangement mis-keyworded as instrumental, a reprint of John Field's
+famous already-widely-recorded Nocturnes, a Jadassohn piece by a composer
+with real modern commercial recordings, a Sousa four-hands "Primo" part
+(plus Sousa's general fame), two items with minstrel-show content ties
+bypassed on sensitivity grounds independent of their PD/instrumentation
+status, a band-only arrangement with no piano-solo edition, and an
+ambiguous multi-composer compilation cover that couldn't be attributed
+from the sampled pages). The remaining ~18 raw hits not yet opened (mostly
+thin single-digit-per-year tails in 1900-1905) are the residue still open
+for a future pass. New finds worth calling out: three genuine **baseball
+history** pieces (#85 Over the Fence Is Out Waltz, #88 Temple Cup March,
+#91 Western League March, all from LOC's own "Baseball Americana"
+collection and all confirmed zero-recording obscure); two Spanish-American
+War naval/military pieces (#97 Fitzhugh Lee's March, #98 Admiral Sampson's
+Victory March); and #99 Manila Quickstep, an unusual advertising giveaway
+distributed free inside an Emerson Drug Co. "Bromo-Seltzer" promotional
+songbook rather than sold commercially. Detailed per-piece notes (exact
+printed copyright text seen, PD/instrumentation caveats, flag reasoning)
+are recorded in each row's `search-log.csv` entry, not duplicated here.
 
 ### 2027-01-01 addition (#39-57): "year + sheet music" broad-search sweep, 1889-1890 complete
 
@@ -1143,4 +1211,6 @@ reason Clicquot Galop (#4) is flagged -- see its write-up above.
 
 **Circus galop (1878, Francis Mueller)** remains the standing top recommendation from the original pass — it is the single most on-theme title available (an actual period piece literally called "Circus Galop," not a modern-era piece of the same name), the scan is clean and high-contrast, the edition is unambiguously public domain, and it currently has zero recorded archive.org views, meaning essentially nobody has looked at this specific digitization since it went up. It keeps Forgotten Staves squarely in the same carnival/circus-organ idiom as Argus Galop while being a different composer and publisher, so it won't feel repetitive. The only wrinkle is that the scanned print bundles five short pieces together — the transcription pass will need to isolate the "Circus Galop" movement's page range from the other four (Lily Polka, Midnight Polka, Twilight Schottische, Naiad Queen Waltz), all of which could become quick follow-on candidates from the very same scan.
 
-**New top pick from this year-by-year sweep: Devil's Blast Galop (1880, H. B. Hart, #22).** It is a clean, fully-confirmed piano solo (unlike several compilation/duet traps found alongside it), unambiguously public domain, zero views, completely unfound anywhere on the web, and -- unlike most of the other candidates here, which are generic dance-title galops -- it has a genuinely striking, on-brand cover illustration (a devil blowing a trumpet) that fits the project's carnival/circus-adjacent aesthetic even better than some of the literal "circus"/"carnival" titles already logged. It is also a single, self-contained piece (no bundled multi-piece isolation needed, unlike Circus Galop), making it a faster, lower-friction next transcription if the project wants a quick win before tackling the bundled Circus Galop set.
+**New top pick from the 1892-1905 sweep: the three baseball pieces (#85 Over the Fence Is Out Waltz, #88 Temple Cup March, #91 Western League March).** All three are clean, single, self-contained piano solos (no bundling/isolation needed), all carry explicit on-scan copyright years, all are confirmed zero-recording obscure, and all come from LOC's own "Baseball Americana" collection -- a genre the project hasn't touched yet, distinct from the circus/carnival/galop idiom of prior picks, and a good occasion to start threading a light "historical curio" angle (early baseball rules/leagues) alongside the dance-music focus.
+
+**Prior top pick from the 1870-1891 sweep: Devil's Blast Galop (1880, H. B. Hart, #22).** It is a clean, fully-confirmed piano solo (unlike several compilation/duet traps found alongside it), unambiguously public domain, zero views, completely unfound anywhere on the web, and -- unlike most of the other candidates here, which are generic dance-title galops -- it has a genuinely striking, on-brand cover illustration (a devil blowing a trumpet) that fits the project's carnival/circus-adjacent aesthetic even better than some of the literal "circus"/"carnival" titles already logged. It is also a single, self-contained piece (no bundled multi-piece isolation needed, unlike Circus Galop), making it a faster, lower-friction next transcription if the project wants a quick win before tackling the bundled Circus Galop set.
