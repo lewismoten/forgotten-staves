@@ -62,6 +62,10 @@ standard already established in the Barrelwright project.
 
 ## Structure
 
+- `docs/pipeline-guide.md` — **start here if you're running this
+  pipeline** (finding candidates, transcribing, verifying accuracy,
+  improving a bad transcription, publishing). Written for an AI agent or
+  a human picking up the work without a person re-explaining it each time.
 - `docs/` — research, architecture decisions, progress tracking (same
   honesty conventions as the Barrelwright project: done/design-only/
   unverified, called out plainly, not blurred together).
