@@ -262,6 +262,18 @@ function buildCursorTimestamps() {
 }
 
 function play() {
+  // Guard against overlapping playback: if Play is clicked again while a
+  // previous playback is still running (e.g. a piece hasn't finished, or
+  // a double-click), stop() the old scheduledVoices FIRST. Previously this
+  // just overwrote the scheduledVoices reference, orphaning the old
+  // oscillators -- they kept sounding with no way back to them, so the
+  // Stop button could only ever silence the LATEST playback, not earlier
+  // overlapping ones. That's what "the stop button isn't working" looks
+  // like from the outside: press Stop, some audio keeps playing anyway.
+  if (scheduledVoices) {
+    stop();
+  }
+
   if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
   if (audioCtx.state === 'suspended') audioCtx.resume();
 
@@ -282,6 +294,27 @@ function play() {
 // ever steps forward with cursor.next() -- matches how this page plays
 // (no seeking/scrubbing controls), and OSMD's cursor itself has no
 // direct seek.
+//
+// BUG FIX (2027-01-01): cursorTimestamps comes from walking OSMD's cursor
+// over the DISPLAYED MusicXML, which is NOT repeat-expanded. transcription.mid
+// (the audio) now IS repeat-expanded for pieces whose printed repeat this
+// project plays back in full (Devil's Blast Galop as of this fix; likely
+// others -- check each piece's provenance.json). That means parsedSong's
+// audio duration is longer than what the cursor's own timestamps cover.
+// Once cursorIndex reaches the last entry, the loop below simply had
+// nothing left to advance to -- so the cursor just sat there, fully
+// visible, at the last note it knew about, for the entire repeated tail,
+// while the audio kept playing underneath it. Reported symptom: "once it
+// reaches the end, the green highlight just stays there while the music
+// continues to play." This isn't a corruption, just a stale highlight with
+// nothing more to point at -- fixed by hiding the cursor once elapsed time
+// clearly passes the score's own last known position (with a small buffer
+// for the last displayed note's own ring-out), rather than leaving a
+// highlight sitting on a note that finished playing seconds/measures ago.
+// This does NOT make the cursor track the repeat itself -- that would need
+// cursorTimestamps built from the expanded structure, a separate, bigger
+// fix -- it just stops the highlight from looking stuck/broken in the
+// meantime.
 function updateCursorForElapsed(elapsedSeconds) {
   if (!osmd || !cursorTimestamps.length || cursorIndex < 0) return;
   const elapsedWholeNotes = elapsedSeconds / OSMD_SECONDS_PER_WHOLE_NOTE;
@@ -291,6 +324,15 @@ function updateCursorForElapsed(elapsedSeconds) {
   ) {
     osmd.cursor.next();
     cursorIndex += 1;
+  }
+  const lastKnownWholeNotes = cursorTimestamps[cursorTimestamps.length - 1];
+  const CURSOR_TAIL_BUFFER_WHOLE_NOTES = 1; // let the final displayed note ring out before hiding
+  if (
+    cursorIndex === cursorTimestamps.length - 1 &&
+    elapsedWholeNotes > lastKnownWholeNotes + CURSOR_TAIL_BUFFER_WHOLE_NOTES
+  ) {
+    osmd.cursor.hide();
+    cursorIndex = -1; // stop re-checking this branch every frame for the rest of playback
   }
 }
 
@@ -302,6 +344,13 @@ function tick() {
   } else {
     setStatus('Finished.');
     if (osmd) osmd.cursor.hide();
+    // Playback reached its natural end -- the oscillators have already
+    // stopped themselves (scheduled via source.stop(stopTime) at schedule
+    // time), so there's nothing left for stop() to silence. Clear the
+    // reference so a later play() doesn't call stop() on already-finished
+    // AudioBufferSourceNodes (calling .stop() twice on the same node
+    // throws InvalidStateError).
+    scheduledVoices = null;
   }
 }
 
@@ -311,8 +360,19 @@ function stop() {
   if (scheduledVoices) {
     const now = audioCtx.currentTime;
     for (const voice of scheduledVoices) {
-      if (voice.source) voice.source.stop(now);
+      // A voice whose stopTime has already passed (or whose source was
+      // already stopped some other way) will throw InvalidStateError on a
+      // second .stop() call -- guard each one individually so one already-
+      // finished voice can't prevent the rest from being silenced.
+      if (voice.source) {
+        try {
+          voice.source.stop(now);
+        } catch (err) {
+          // Already stopped; nothing to do.
+        }
+      }
     }
+    scheduledVoices = null;
   }
   if (rafHandle) cancelAnimationFrame(rafHandle);
   if (osmd) {
