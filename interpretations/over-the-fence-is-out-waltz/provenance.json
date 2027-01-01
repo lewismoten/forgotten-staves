@@ -1,0 +1,74 @@
+{
+  "title": "Over the Fence Is Out Waltz",
+  "composer": "Horace R. Basler",
+  "publisher": "H. R. Basler, 18 Sixth St.",
+  "publication_year": 1896,
+  "instrumentation": "piano solo",
+  "form": "Waltz, 3/4, B-flat major throughout, with 1st/2nd endings",
+  "source": {
+    "archive_org_identifier": "loc-baseball-sheet-mus-2017570173-over-the-fence-is-out-waltz",
+    "archive_org_url": "https://archive.org/details/loc-baseball-sheet-mus-2017570173-over-the-fence-is-out-waltz",
+    "collection": "Library of Congress, Baseball Americana (mirrored to Internet Archive)",
+    "pages_used": ["0003.jpg", "0004.jpg", "0005.jpg"],
+    "pages_excluded": [
+      "0001.jpg (cover)",
+      "0002.jpg (unrelated publisher ad for 'Dance of the Harvesters' Polka, another Basler piece)",
+      "0006.jpg (unrelated publisher ad for 'Parlor Waltz' by Wm. J. Smith)"
+    ],
+    "page_scans": "NOT stored in this repo (gitignored) -- linked to source instead, e.g. https://archive.org/download/loc-baseball-sheet-mus-2017570173-over-the-fence-is-out-waltz/musbaseball-100076.0003.jpg"
+  },
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1896,
+    "confirmation": "\"Copyright, 1896, by H.R. Basler\" printed on p.3 and on the cover (both scans/0001.jpg and 0003.jpg), plus an 1899 LOC Copyright Office receipt stamp on the cover. LOC/archive.org's own rights statement for the Baseball Americana collection covers pre-1930 published works as public domain.",
+    "confidence": "high"
+  },
+  "obscurity_check": {
+    "searched": [
+      "IMSLP (no match)",
+      "Mutopia Project (no match)",
+      "General web search for \"Over the Fence Is Out Waltz\" Basler (no recording, re-engraving, or performance found)",
+      "archive.org view-count API (0 views)"
+    ],
+    "conclusion": "No evidence of any existing transcription, recording, or modern performance. An absence finding, not a certainty."
+  },
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "invocation": "Audiveris -batch -export -output omr -- scans/0003.jpg scans/0004.jpg scans/0005.jpg (scans downsampled ~15% first to fit Audiveris's 20-megapixel-per-image limit)",
+    "result": "All 3 music pages exported without blanket per-system warnings (unlike Temple Cup March, shipped alongside this piece this same session, which did need escalation). However, Audiveris hallucinated inconsistent, non-printed mid-piece key-signature drift across the 3 pages (flats count wandering between -1/-2/-3 page to page) that direct vision inspection does not support.",
+    "combine_script": "ocr/combine-musicxml-over-the-fence-is-out-waltz.py -- strips Audiveris's per-measure KeySignature/Clef/TimeSignature elements and reinserts a single scan-verified constant value (2 flats, B-flat major; 3/4 time) for the whole piece. Also strips Repeat-type barline markers before MIDI export (music21's expandRepeats() raised an ExpanderException on the reassembled repeat/volta structure across 3 independently-parsed pages), so the shipped MIDI plays straight through once rather than expanding the printed 1st/2nd-ending repeat."
+  },
+  "external_review_2027_01_01": {
+    "what_happened": "A local AI reviewer (Astra, via codex exec) was asked for a full independent transcription, since this project's own check_measure_durations.py flagged 27 of 93 measures (29%, all bass-staff) plus 9 treble and 5 bass zero-note-measure flags on the plain-OMR combine -- a real, substantial backlog.",
+    "claim_made": "Astra's delivered kit claimed a real, printed key-signature modulation: B-flat major (m.1-27) -> F major (m.28-43) -> B-flat major (m.44-59) -> E-flat major (m.60-79) -> B-flat major (m.80-95), and reported 0 duration imbalances with that reading.",
+    "verification_attempt": "Rebuilt the kit in a fresh venv -- regenerated files hashed byte-for-byte identical to the delivery (reproducible). Then spot-checked the single highest-value claim (the modulation scheme) directly against the real scan: zoomed crops of the key-signature area at the start of every system on all 3 pages (scans/0003.jpg, 0004.jpg, 0005.jpg) show a CONSTANT 2 flats on every single system, with no 1-flat or 3-flat signature anywhere on any page.",
+    "disposition": "REJECTED. The claimed key modulation does not match what is actually printed on the scan -- same failure class already documented in this project for mountain-echo-quickstep ('Astra review attempted and REJECTED... central key-signature claim failed scan spot-check'). Astra's kit was not merged. This piece ships as the plain Audiveris-OMR-derived transcription (constant B-flat major, per this project's own combine script above) instead, with its known duration-imbalance backlog disclosed honestly rather than silently accepting an unverified 'clean' result.",
+    "note": "This is the OPPOSITE disposition from Temple Cup March, shipped the same session: that piece's Astra kit's key-modulation claim WAS independently confirmed against its own scan. Both were checked with the same rigor; they came out differently, which is the point of actually spot-checking every claim rather than trusting either source by default."
+  },
+  "confidence": {
+    "structure_and_form": "high -- 3/4 time, constant B-flat major key signature, and the 1st/2nd-ending repeat structure are all directly vision-confirmed against the scan on every system of all 3 pages.",
+    "pitches_and_rhythm": "medium-low -- this is an as-shipped plain Audiveris OMR transcription. check_measure_durations.py flags 27 of 93 measures (29%, concentrated entirely in the bass staff) as not summing to 3/4; zero_note_scan.py flags 9 treble and 5 bass measures as fully empty next to non-empty neighbors. These were NOT individually hand-corrected in this pass -- disclosed as a known, real backlog rather than patched measure-by-measure or silently left unexamined.",
+    "overall": "Ships with known issues. The external AI review path was attempted and its central claim was caught failing a direct scan spot-check before it could be merged -- the safer, more honest outcome than either skipping verification or hand-waving the rejection."
+  },
+  "files": {
+    "over-the-fence-is-out-waltz.mid": "Combined MIDI, 2 piano tracks (treble/bass), 3/4 time, B-flat major throughout, tempo 144bpm (not printed on the scan -- editorial choice). Plays straight through once (repeat barlines stripped before MIDI export, see omr.combine_script above) -- does NOT expand the printed 1st/2nd-ending repeat.",
+    "over-the-fence-is-out-waltz-combined.musicxml": "The single continuous MusicXML document for the whole piece (93 measures, 2 parts: treble/bass), produced by ocr/combine-musicxml-over-the-fence-is-out-waltz.py from the 3 per-page omr/*.mxl exports.",
+    "omr/*.mxl": "Audiveris's own raw per-page MusicXML exports, kept for reproducibility.",
+    "external-review/": "Astra's rejected kit, kept for the record even though not merged -- see external_review_2027_01_01 above for why.",
+    "notes.md": "Prose version of this provenance record plus anything about the piece itself."
+  },
+  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (Horace R. Basler, 1896) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, the above corrections) are original work by this project, released MIT.",
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for Horace R. Basler beyond what is printed on his own sheet music (he was also a music publisher, engraver, and printer at 18 Sixth St. -- his imprint appears on the same scan's advertisement pages for his other pieces, 'Dance of the Harvesters' Polka and 'Veterans' Joy' Grand March).",
+      "Titled after an early baseball scoring rule (a ball hit over the outfield fence counted as an out rather than a home run under some 1880s-90s park ground rules), from LOC's own 'Baseball Americana' collection.",
+      "No evidence found of any existing recording, transcription, or modern performance. Zero archive.org views."
+    ],
+    "sources": [
+      "IMSLP (no match)",
+      "Mutopia Project (no match)",
+      "General web search for \"Over the Fence Is Out Waltz\" H.R. Basler (no results beyond this piece's own catalog/finding-aid records)"
+    ]
+  }
+}

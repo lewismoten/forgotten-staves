@@ -585,5 +585,20 @@
     "known_issues": "2027-01-01: Audiveris logged blanket low-rhythm-confidence warnings ('No target duration for measures') across every system of 1 of the piece's 3 pages, split that page into two spurious 'movements' at the Trio break, and misread the key signature on every page (1 sharp where the scan shows 2, never detecting the Trio's real 1-sharp signature). An independent AI review (local Astra via codex exec) was requested; its FIRST attempt's key/time-signature claim (G major cut time -> C major common time) was checked directly against the scan and found wrong, so it was rejected outright (same failure class as 'Our Watch' Galop). A corrected second attempt (D major mm.1-39 -> G major mm.40-78, common time throughout) was independently reproduced byte-for-byte in a fresh venv and spot-checked against the scan a second time before being accepted. Post-merge: check_measure_durations.py 0/78 flagged, timing_check.py 78/78 'full', score_check.py flags 2 tie-continuity items at the Trio's voice-renumbering boundary (documented, not an error). zero_note_scan.py flags measure 61 (both hands silent at a 2nd-ending bar) -- plausibly an intentional short rest but NOT independently re-verified against the scan; a few minor articulation/rhythm judgment calls (measures 20, 50, 73, 76) are also disclosed but not fully resolved -- see provenance.json.",
     "player_url": "player/nestor-march.html",
     "cover_thumbnail": "interpretations/nestor-march/cover-thumb.jpg"
+  },
+  {
+    "slug": "over-the-fence-is-out-waltz",
+    "title": "Over the Fence Is Out Waltz",
+    "composer": "Horace R. Basler",
+    "year": 1896,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress \u2014 Baseball Americana (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-baseball-sheet-mus-2017570173-over-the-fence-is-out-waltz",
+    "duration_seconds": 88.75,
+    "description": "A 3/4 waltz titled after an early baseball scoring rule (a ball hit over the outfield fence counted as an out, not a home run, under some 1880s-90s park ground rules), from LOC's Baseball Americana collection. No existing transcription, recording, or modern edition was found.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "2027-01-01: Audiveris OMR ran cleanly (no blanket per-system warnings) but check_measure_durations.py flags 27 of 93 measures (29%, concentrated in the bass staff) as duration-imbalanced. An Astra (local AI) re-transcription was attempted and rebuilt byte-for-byte identical, but its central claim (a 5-section key-signature modulation) failed a direct scan spot-check -- the scan shows a constant 2-flat (B-flat major) key signature on every system of all 3 pages -- so it was rejected, not merged. Ships as the plain OMR transcription with a correctly scan-verified constant key signature but its 29% duration-imbalance backlog undiagnosed. The printed 1st/2nd-ending repeat is not expanded in the shipped MIDI (plays straight through once).",
+    "player_url": "player/over-the-fence-is-out-waltz.html",
+    "cover_thumbnail": "interpretations/over-the-fence-is-out-waltz/cover-thumb.jpg"
   }
 ]

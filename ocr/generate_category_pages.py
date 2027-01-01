@@ -227,6 +227,7 @@ CATEGORIES = {
 # piece so a future maintainer can see why it landed where it did, not just
 # that it did).
 PIECE_CATEGORY = {
+    "over-the-fence-is-out-waltz": ("waltz", None),
     "argus-galop": ("galop", None),
     "circus-galop": ("galop", None),
     "climax-galop": ("galop", None),
