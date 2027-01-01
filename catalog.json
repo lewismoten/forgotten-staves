@@ -418,5 +418,20 @@
     "known_issues": "2027-01-01: Audiveris read page 1 cleanly but logged blanket 'No target duration for measures' warnings on every one of page 2's 5 systems and split that page into a garbled 4-part structure — this project's standing signal to escalate rather than patch measure by measure. The whole piece was independently re-transcribed by a local AI review (codex exec / 'Astra'), verified by an independent byte-identical kit rebuild and a scan spot-check of its claimed key-signature change (1 sharp to 2 sharps at measure 9, confirmed). This project's own automated checks (duration balance, timing/meter coverage, zero-note dropout, general consistency) all ran clean: 0 of 40 measures flagged. Several slur endpoints, one articulation choice, and a few crowded bass chords remain genuine visual judgment calls the reviewer itself flagged as less certain — see provenance.json's known_uncertain_spots. The piece's two printed D.C. (Da Capo) markings are not executed as repeats; the transcription plays the 40 written measures straight through once.",
     "player_url": "player/night-spirit-polka.html",
     "cover_thumbnail": "interpretations/night-spirit-polka/cover-thumb.jpg"
+  },
+  {
+    "slug": "friendship-galop",
+    "title": "Friendship Galop",
+    "composer": "R. L. Apgar",
+    "year": 1877,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress — Music for the Nation: American Sheet Music (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2023828949-friendship-galop",
+    "duration_seconds": 141.6,
+    "description": "An 1877 piano galop (Allegro, 2/4) by R. L. Apgar, dedicated 'To Miss Louisa Ogden, Elizabeth, N.J.' and published by Wm. A. Pond & Co. An Introduction in E-flat major leads into the Galop proper, which modulates to A-flat major and back, closes with a '2nd Time 8va' passage, and ends with a 'D.C.' marking. 0 all-time archive.org views and no evidence of any existing recording or modern edition — a different, older 1852 'Friendship Galop' by another composer exists in the same LOC collection and is not to be confused with this one.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "2027-01-01: Audiveris's OMR was unreliable on this piece -- it split the Introduction/Galop page into two disconnected 'movements' instead of one continuous sheet, and logged blanket 'No target duration for measures' warnings on every system of both remaining pages (10/10 systems) -- so it was escalated immediately to a full independent manual re-transcription (local codex exec / 'Astra') rather than patched measure by measure. The replacement kit was independently rebuilt from scratch and confirmed sha256-identical to Astra's delivered output. The highest-value claims (measure-1's 3-flat key signature, and the final D.C. marking's structural target near the Galop's own pickup at m.13) were independently checked against the real scan. This project's own checks ran mostly clean: only 6 of 113 measures flagged by check_measure_durations.py (5.3%), all explicitly documented by the reviewer as intentional printed short bars at section/repeat boundaries; zero_note_scan.py's two flags (measures 13, 64) are the bass staff's explicit printed rests during those same short pickup bars, not dropouts. Not resolved: the exact scope of the final D.C. jump (interpreted as returning to the Galop's pickup at m.13, not to the very start of the piece) is an editorial interpretation, corroborated but not proven beyond doubt — the shipped MIDI plays all three LOCAL repeats printed in the score but does NOT expand this outer D.C. jump, so a listener following the literal page would hear the Galop section twice in total, which this transcription does not reproduce. Several medium-confidence passages (crowded chord voicings, natural-vs-sharp judgment calls, the unbracketed '2nd Time 8va' scope) are disclosed in provenance.json.",
+    "player_url": "player/friendship-galop.html",
+    "cover_thumbnail": "interpretations/friendship-galop/cover-thumb.jpg"
   }
 ]

@@ -332,7 +332,7 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 
 ---
 
-## 21. Friendship Galop (1877)
+## 21. Friendship Galop (1877) -- TRANSCRIBED 2027-01-01
 
 - **Archive.org ID:** `loc-american-sheet-mus-2023828949-friendship-galop`
 - **URL:** https://archive.org/details/loc-american-sheet-mus-2023828949-friendship-galop
@@ -340,10 +340,11 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 - **Publisher/Year:** New York, for sale by Wm. A. Pond & Co., copyright 1877 by R. L. Apgar (confirmed by LOC catalog and on cover)
 - **PD status:** Unambiguous.
 - **Instrumentation:** Piano solo -- cover explicitly reads "FOR PIANO by R.L. Apgar."
-- **Pages:** 5
+- **Pages:** 4 (1 cover + 3 music pages, printed pages 3/4/5) -- corrected 2027-01-01; archive.org's own item metadata for this identifier lists only 001.jpg-004.jpg, not 5 pages as originally logged here.
 - **Scan quality:** Clean, ornate lettering, dedicated "To Miss Louisa Ogden, Elizabeth, N.J."
 - **Obscurity:** 0 all-time views. Web search found no recordings/discussion.
 - **Why interesting / caution:** A *different, much older* 1852 "Friendship Galop" also exists in the same LOC collection under a different composer -- keep the two separated in any future citation.
+- **Transcription note (2027-01-01):** Audiveris OMR was unreliable -- it split the Introduction/Galop page into two disconnected movements, and logged blanket "No target duration for measures" warnings on every system of the other two pages. Escalated immediately to an independent AI review (local codex exec / Astra) rather than patched; see `interpretations/friendship-galop/provenance.json`.
 
 ---
 
@@ -2116,7 +2117,7 @@ This continuation fetched 1896 and 1897's `search_archive_by_year_fielded.py`-fi
 | 18 | Fifth Avenue Galop | 1873 | "Musicus" | loc-american-sheet-mus-2023819760-fifth-avenue-galop | 7 | 0 | Piano solo — TRANSCRIBED 2027-01-01 |
 | 19 | Winchester Storm March Galop (TRANSCRIBED) | 1875 | Chas. D. Pape | loc-american-sheet-mus-2023822773-winchester-storm-march-galop | 4 | 0 | Piano solo |
 | 20 | Belles of the Kitchen Galop (Brilliant) (TRANSCRIBED) | 1876 | J. S. Knight | loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop | 5 | 0 | Piano solo |
-| 21 | Friendship Galop | 1877 | R. L. Apgar | loc-american-sheet-mus-2023828949-friendship-galop | 5 | 0 | Piano solo |
+| 21 | Friendship Galop (TRANSCRIBED) | 1877 | R. L. Apgar | loc-american-sheet-mus-2023828949-friendship-galop | 4 | 0 | Piano solo |
 | 22 | Devil's Blast Galop | 1880 | H. B. Hart | loc-american-sheet-mus-2023836585-devil-s-blast-galop | 6 | 0 | Piano solo |
 | 23 | Vim Galop | 1881 | W. F. Sudds | loc-american-sheet-mus-2023840097-vim-galop | 5 | 0 | Piano solo |
 | 24 | Company B. Galop | 1881 | Jno. P. Dougherty | loc-american-sheet-mus-2023842204-company-b-galop | 5 | 0 | Piano solo |

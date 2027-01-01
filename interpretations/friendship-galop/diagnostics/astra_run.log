@@ -1,0 +1,2811 @@
+Reading additional input from stdin...
+OpenAI Codex v0.170.0
+--------
+workdir: /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+model: gpt-6.3-astra
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: high
+reasoning summaries: none
+session id: 01a2d11a-5406-7a80-8b39-b6ee27998a4c
+--------
+user
+# Astra review request: Friendship Galop (R. L. Apgar, 1877)
+
+Forgotten Staves project. Piano solo, 3 music pages (the archive.org item's
+page 001.jpg is a cover/title page with no music — dedication "To Miss
+Louisa Ogden, Elizabeth, N.J.", "Copyright 1877 by R.L. Apgar", published
+New York, for sale by Wm. A. Pond & Co.). The 3 music pages are the printed
+pages numbered 3, 4, 5 at the top/bottom of each page (plate number 0356).
+
+Audiveris OMR (after downscaling each page to ~19 megapixels to fit its
+20-megapixel limit) produced UNRELIABLE results on this piece:
+
+- Page 002.jpg (printed p.3): Audiveris split this single page into TWO
+  separate "movements" at an internal section break (Introduction ends,
+  Galop begins) — exported as 002.mvt1.mxl (12 measures) and 002.mvt2.mxl
+  (18 measures) instead of one continuous sheet. This project's own
+  pipeline guide flags this exact failure mode (splitting one page into
+  multiple movements, which can duplicate/drop a system if concatenated
+  naively) as something to root-cause, not patch around.
+- Page 003.jpg (printed p.4): Audiveris logged "No target duration for
+  measures" WARN on EVERY system (5 of 5: systems covering local measures
+  1-9, 10-18, 19-26, 27-35, 36-44), plus several "Time inconsistency"
+  warnings (e.g. measures local #17, #19, #23, #27, #29).
+- Page 004.jpg (printed p.5): same blanket failure — "No target duration
+  for measures" WARN on every one of 5 systems (local measures 1-9,
+  10-17, 18-26, 27-34, 35-43).
+
+This matches this project's own documented triage signal ("blanket
+low-rhythm-confidence/duration failures across every page = escalate,
+don't patch measure by measure").
+
+## What's attached
+
+- scans/002.jpg, scans/003.jpg, scans/004.jpg — the real page scans
+  (page 001.jpg, the cover, is not attached — no music on it).
+- omr/002.mvt1.musicxml, omr/002.mvt2.musicxml, omr/003.musicxml,
+  omr/004.musicxml — Audiveris's own raw per-page exports, for reference
+  only (known unreliable per above).
+
+## What's needed
+
+A full independent, from-the-scan (NOT OMR) re-transcription of all three
+music pages as ONE continuous piano solo (2 staves: treble + bass),
+covering page 002 -> 003 -> 004 in order, preserving:
+
+- The real key signature (vision pass found 3 flats, i.e. Eb major, on
+  page 002's opening system — please confirm/correct independently on
+  every system across all 3 pages; key changes in galops of this era are
+  common, don't assume it's constant without checking).
+- Time signature 2/4 (vision-confirmed on page 002's first system,
+  marked "Allegro.").
+- The printed structure: "INTRODUCTION" (labelled, page 002 top) leading
+  into "GALOP." (labelled, page 002 partway down). Repeat barlines with
+  1st/2nd endings appear at the bottom of page 002 AND at the bottom of
+  page 003 (both show "1." / "2." bracket markings over the final two
+  bars of their last system). Page 004 (printed p.5) ends with a final
+  "1."/"2." bracket pair followed by "D.C." text with a segno-like/repeat
+  dots mark — please read this final marking carefully and state exactly
+  what it says and where in the piece it indicates returning to (Da Capo
+  = return to the very beginning, i.e. the Introduction, unless the mark
+  indicates otherwise — read it directly off the scan, don't assume).
+- Dynamics/articulation markings you can read confidently (f, p, accents,
+  "dolce", "8va" octave markings — page 004 has an "8va" marking with a
+  dashed bracket, and page 005 has "2nd Time 8va" over one system).
+
+## Deliverable shape (same as prior reviews for this project)
+
+A rebuildable kit: `run.py` + `requirements.txt` + `README.md` explaining
+every editorial choice, producing a combined MusicXML + MIDI, written to
+real local files in this same directory (this environment's workspace is
+writable — please write files directly here, not to an external/hosted
+link). Please also state explicitly anything you were NOT confident about
+(measure-by-measure, if possible) so it can be spot-checked and flagged
+honestly rather than presented as note-perfect. Please also state plainly
+whether your delivered MIDI plays the D.C. repeat back to the
+Introduction (full "as the audience would hear it" performance) or plays
+straight through once without expanding the D.C. — either is fine, just
+state which explicitly.
+
+Write all deliverables into the 'astra-review/' subdirectory of the current working directory. The scans are at scans/002.jpg, scans/003.jpg, scans/004.jpg and the Audiveris reference exports are at omr/002.mvt1.musicxml, omr/002.mvt2.musicxml, omr/003.musicxml, omr/004.musicxml, both relative to the current working directory.
+codex
+I’ll read the scans system by system, map the repeats and key changes, then build and check the MusicXML and MIDI in `astra-review/`. I’ll keep the Audiveris exports out of the transcription.
+exec
+/bin/bash -lc "ls -la; identify scans/*; which convert musescore mscore; python -m pip list | grep -Ei 'music|midi|mido|Pillow|verovio|lxml'; mkdir -p astra-review; for i in 2 3 4; do convert scans/00"'$i.jpg -resize 1550x /tmp/p$i.jpg; done' in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ exited 127 in 6ms:
+total 24
+drwxrwxr-x 10 ai ai 4096 Jan  1 11:54 .
+drwxrwxr-x 30 ai ai 4096 Jan  1 11:42 ..
+dr-xr-xr-x  2 ai ai   40 Jan  1 11:54 .agents
+dr-xr-xr-x  2 ai ai   40 Jan  1 11:54 .aws
+dr-xr-xr-x  2 ai ai   40 Jan  1 11:54 .codex
+dr-xr-xr-x  2 ai ai   40 Jan  1 11:54 .git
+drwxrwxr-x  2 ai ai 4096 Jan  1 11:54 astra-review
+drwxrwxr-x  2 ai ai 4096 Jan  1 11:54 diagnostics
+drwxrwxr-x  2 ai ai 4096 Jan  1 11:54 omr
+drwxrwxr-x  2 ai ai 4096 Jan  1 11:42 scans
+/bin/bash: line 1: identify: command not found
+/home/ai/.hermes/installs/c9ec854ca7aa9a0a/environments/82465682292d4761b199ed1895e847b2/venv/bin/python: No module named pip
+/bin/bash: line 1: convert: command not found
+/bin/bash: line 1: convert: command not found
+/bin/bash: line 1: convert: command not found
+
+exec
+/bin/bash -lc 'ls -lh scans; ls astra-review; which uv ffmpeg; python -c "import PIL"; /usr/bin/python3 -c "import PIL"; ls /usr/include/*jpeg*; ls /tmp; which gcc; ls /usr/bin|grep -E "jpeg|png|vips|gm$"' in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 320ms:
+total 5.1M
+-rw-rw-r-- 1 ai ai 1.8M Jan  1 11:42 001.jpg
+-rw-rw-r-- 1 ai ai 1.1M Jan  1 11:44 002.jpg
+-rw-rw-r-- 1 ai ai 1.2M Jan  1 11:44 003.jpg
+-rw-rw-r-- 1 ai ai 1.2M Jan  1 11:44 004.jpg
+/home/ai/.local/bin/uv
+/usr/bin/ffmpeg
+/usr/include/nvjpeg.h
++~JF10409764348473814263.tmp
++~JF10837807810033070617.tmp
++~JF11477942783380661105.tmp
++~JF17334890154487466768.tmp
++~JF4953369279069914125.tmp
++~JF7005155200663369686.tmp
++~JF7067009497627773619.tmp
++~JF7563425929107665560.tmp
++~JF9776002875532782853.tmp
+002_check.jpg
+003_sys1_full.jpg
+003_sys1_m1.jpg
+004_check.jpg
+004_sys2.jpg
+005_final_left.jpg
+005_final_right.jpg
+1893-all.json
+1a.png
+1b.png
+2VvHKrNkZGCqqM8imP2bG
+2a.png
+2b.png
+31.png
+32.png
+33.png
+34.png
+3a.png
+3b.png
+41.png
+42.png
+43.png
+44.png
+45.png
+4a.png
+4b.png
+4si52SMma4p4JBwkRfiib
+51.png
+52.png
+53.png
+54.png
+55.png
+5a.png
+5b.png
+6a.png
+6b.png
+AbstractClassifier-10391417706269772908.tmp
+AbstractClassifier-107023131325559082.tmp
+AbstractClassifier-11424393584789993046.tmp
+AbstractClassifier-11912815193071121277.tmp
+AbstractClassifier-16581430298829470638.tmp
+AbstractClassifier-4200045443204837241.tmp
+AbstractClassifier-7932248331127003994.tmp
+AbstractClassifier-8047743568889573974.tmp
+AbstractClassifier-9226894819967447657.tmp
+Af7_oJBgkrpDcFcNPElVM
+Circus-Galop-For-Astra.zip
+Devils-Blast-Galop-For-Astra.zip
+Fame-Quickstep-For-Astra.zip
+Sounds-from-the-Sea-Shore-Galop-For-Astra.zip
+TEoFbKDo9pSeyhzcrUKHy
+YfgcGOSRr7OSvVhmjSQP5
+ZI0XSMiS67SEnSWFhvggd
+__pycache__
+a.json
+ac0101
+ac0101-an.mjs
+ac0101-dup.mjs
+ac0101-join.mjs
+ac0101-ref.sha
+ach1231
+ach1231-vite.log
+achieveexe-wrap-review.png
+achieveexe-wrap-review.ts
+achthr-0101-build.log
+advrev-probe
+airwaves-audit.lI3eLi
+airwaves-check
+all.log
+app.js.bak
+arch-map.json
+argus
+argus-review-duration-check.json
+astra-verify-venv
+astra_clicquot.log
+astra_prompt.txt
+astra_run.log
+astra_verify_venv
+au0101
+audiveris.deb
+audjar
+audsley.txt
+auto_verify
+automobiles_check
+autopilot-verify
+av-debug-res
+av004_full.log
+avio_repos.txt
+avioweave_watch_prompt.txt
+avioweave_watch_prompt2.txt
+axes.py
+b.json
+back_view.mjs
+backup_ts.txt
+balloon-map.json
+barrel-pyserver.log
+base.html
+bass12.png
+batch-0101.log
+batch-0101.txt
+before_hashes.txt
+belles-generated-pycache
+belles-independent.py
+belles-schema
+belles.sha
+bo.log
+boat-fresh
+bp.json
+branchname.txt
+bs-api.md
+bs-check
+build-0101.log
+bunting.glb
+bus_preview.png
+bwpage-01.png
+bwpage-02.png
+bwpage-03.png
+bwpage-04.png
+bwpage-05.png
+bwpage-06.png
+bwpage-07.png
+bwpage-08.png
+bwpage-09.png
+bwpage-10.png
+bwpage-11.png
+bwpage-12.png
+bwpage-13.png
+bwpage-14.png
+bwpage-15.png
+bwpage-16.png
+bwpage-17.png
+bwpage-18.png
+bwpage-19.png
+bwpage-20.png
+bwpage-21.png
+bwpage-22.png
+bwpage-23.png
+bwpage-24.png
+bwpage-25.png
+bwpage-26.png
+bwpage-27.png
+bwpage-28.png
+bwpage-29.png
+bwpage-30.png
+bwpage-31.png
+bwpage-32.png
+bwpage-33.png
+bwpage-34.png
+bwpage-35.png
+bwpage-36.png
+bwpage-37.png
+bwpage-38.png
+bwpage-39.png
+bwpage-40.png
+bwpage-41.png
+bwpage-42.png
+bwpage-43.png
+bwpage-44.png
+bwpage-45.png
+bwpage-46.png
+bwpage-47.png
+bwpage-48.png
+bwpage-49.png
+bwpage-50.png
+bwpage-51.png
+bwpage-52.png
+bwpage-53.png
+bwpage-54.png
+bwpage-55.png
+bwpage-56.png
+bwpage-57.png
+bwpage-58.png
+bwpage-59.png
+bwpage-60.png
+bwpage-61.png
+bwpage-62.png
+bwpage-63.png
+bwpage-64.png
+bwpage-65.png
+bwpage-66.png
+bwpage-67.png
+bwpage-68.png
+bwpage-69.png
+bwpage-70.png
+bwpage-71.png
+bwpage12-12.png
+bwtext.txt
+c.png
+cardboard-net-test
+carn-verify
+carnival-audit
+carnival-check
+carnival-live-index
+carnival-review-python-cache-2
+carnival-verify
+carnival-verify-23185
+carnival_check
+carnival_scorecheck
+carnival_verify
+carousel-upgrade
+carousel_committed.png
+cat.json
+catalog.json
+cavecheck
+cbg_view
+cdparts-1440-dark.png
+cdparts-1440-light.png
+cdparts-390-dark.png
+cdparts-390-light.png
+cdparts-preview-build
+cdparts-probe.cjs
+cei0101
+cei0101-build.log
+cem-fresh
+cem-server.log
+cem-server2.log
+check-vce.py
+check25.py
+check29.py
+check29b.py
+check512.png
+check768.png
+check_madge_schema.py
+check_river.py
+check_win.py
+checkleak.mjs
+chk_airwaves
+chk_autopilot
+chk_bounded-cache
+chk_buildings
+chk_caverns
+chk_cemeteries
+chk_dialogue
+chk_fields
+chk_foundation
+chk_growth
+chk_heavy-equipment
+chk_interiors
+chk_mazes
+chk_menagerie
+chk_midi-editor
+chk_midi-forge
+chk_midi-player
+chk_minds
+chk_parks
+chk_pathfinding
+chk_pets
+chk_plants
+chk_quests
+chk_railroad
+chk_rigging
+chk_road-work
+chk_signs
+chk_sim
+chk_sound-forge
+chk_sounds
+chk_trees
+chk_typeface
+chk_water
+chk_weather
+chk_wildlife
+circus-duration-new.json
+circus-package
+circus-review
+circus-timing-new.csv
+ciwt-build.log
+ciwt-pack.log
+claude-1000
+climax-duration-new.json
+climax-meta.json
+climax-timing-new.csv
+clone.log
+clonelog_boating-school
+clonelog_driving-school
+clonelog_emergency-services-school
+clonelog_ground-school
+clonelog_radio-school
+clonelog_transit-school
+coda_crop.jpg
+coda_crop2.jpg
+codex-bwrap-synthetic-mount-targets-1000
+codex-daemon-1000
+codex-logs
+codex_airwaves_task.md
+codex_automobiles_task.md
+codex_carnival_task.md
+codex_caverns_task.md
+codex_garden_task.md
+codex_kwm.log
+codex_madge.log
+codex_mazes_task.md
+codex_midiforge_task.md
+codex_soundforge_task.md
+colors1280.webp
+colors640.webp
+comp_map.json
+comp_render
+compress-art.py
+contact-sheet.png
+corn-map.json
+covered-0101.txt
+covered-names-0101.txt
+covers
+cr0101
+crop.py
+crop_003_sys1.png
+crop_003_sys2.png
+crop_003_sys3.png
+crop_004_m5.png
+crop_004_sys3.png
+crop_005_ending_zoom.png
+crop_005_last_system.png
+crop_005_sys2.png
+crop_m2_last.png
+crop_m3.png
+crop_m4.png
+crop_m4_full.png
+cs0101
+cs1202
+cv-check
+cv.js
+cw_duration.txt
+cw_scorecheck.json
+cw_timing.txt
+d1DwFdKKn7-Ux4CzAqZx2
+d2.png
+d3.png
+d31.png
+d32.png
+d33.png
+d34.png
+d4.png
+d43.png
+d44.png
+d45.png
+d5.png
+d51.png
+d52.png
+d53.png
+d55.png
+d6.png
+daisy-meta.json
+dbg-duration-new.json
+dbg-review
+dbg-review-sys2-zoom.png
+dbg-scorecheck-new
+dbg-timing-new.csv
+dbgtest
+dc.json
+dc2.txt
+dc3.txt
+dcheck.txt
+dcheck2.json
+dcman
+dcman-rebuild.fm0jOf
+dcman.png
+debug.mjs
+debug_label.mjs
+debug_ps.mjs
+debug_typing.mjs
+debug_typing2.mjs
+debug_waypost.mjs
+demo-brieftemplate-adoption-1231.task.txt
+demo-brieftemplate-adoption-1231.txt
+demo.full.js
+demo.js.bak
+demo.orig.js
+demo.testA.js
+depslic0101-crop.png
+depslicense2-0101-format.log
+depslicense2-0101-lint.log
+depslicense2-0101-types.log
+depslicense2-0101-vitest.log
+designadvice-0101-browser.log
+designadvice-0101-build.log
+designadvice-0101-changed-tests.log
+designadvice-0101-cli
+designadvice-0101-cli-eslint.mjs
+designadvice-0101-cli-fixture.ts
+designadvice-0101-cli.log
+designadvice-0101-eslint.log
+designadvice-0101-files.sh
+designadvice-0101-final-browser.log
+designadvice-0101-final-eslint.log
+designadvice-0101-final-types.log
+designadvice-0101-finished-eslint.log
+designadvice-0101-finished-types.log
+designadvice-0101-format-last.log
+designadvice-0101-format.log
+designadvice-0101-hold.ts
+designadvice-0101-hurt-tests.log
+designadvice-0101-kit-eslint.log
+designadvice-0101-lint-verified.log
+designadvice-0101-map-browser.log
+designadvice-0101-map-probe.mjs
+designadvice-0101-probe.mjs
+designadvice-0101-regression.log
+designadvice-0101-release.log
+designadvice-0101-suite.log
+designadvice-0101-types-verified.log
+designadvice-0101-types.log
+designadvice-0101-vitest.log
+designadvice-0101-walk-upload.log
+designadvice-files.txt
+detail1.png
+detail2.png
+detail3.png
+detail4.png
+detailrss.py
+dialogue-check
+diffs_all.txt
+dlg0101
+docs_server.log
+docscroll-0101
+docscroll-0101-dist
+dots.py
+ds-api.md
+ds-check
+dur.txt
+editor-fixture-usbRQm
+editorial_vs_saved.diff
+edp_m28_system3.jpg
+edp_m28_zoom.jpg
+edp_m28_zoom2.jpg
+edp_m28_zoom3.jpg
+edp_rebuild
+egg_art_before.png
+engravekw.py
+err_boating-school.txt
+err_driving-school.txt
+err_emergency-services-school.txt
+err_ground-school.txt
+err_radio-school.txt
+err_transit-school.txt
+es.log
+ess-check
+extract004
+fag_live.html
+fag_rebuild
+fag_verify_venv
+favicon.ico
+fig-pipe-anatomy-preview.png
+figures
+figv3
+fileext-recheck-format.log
+fileext-recheck-hits.txt
+fileext-recheck-lint.log
+fileext-recheck-typecheck.log
+fileext-recheck-vitest.log
+fileext-ui-literals.txt
+find_blobs.py
+first-build
+flaky0101
+focusprobe-0101.json
+fooddogs-map.json
+forge-audit
+forge-check.cjs
+forge-live
+forge-local
+forge-server.log
+forge360.png
+forge900.png
+fq_crops
+fs-server.log
+fs_venv
+fs_verify
+fsg-orig
+fsg-rebuild-out
+fsg-review
+fsg-server.log
+fsg-ties-after.csv
+fsg-ties-before.csv
+fsg-triage-after
+fsg-triage-before
+fsg-triage-before-full
+fsg-verify-after
+fsg-verify-after-dur.json
+fsg-verify-before
+fsg-verify-before-dur.json
+fw-boating.log
+fw.log
+gClef.svg
+gal
+gamemaker-housekeeping-1231.m85mFTRx
+gamemaker-npmaudit-0101-original
+garden-auck.log
+garden-baseline.cjs
+garden-browser.log
+garden-browser2.log
+garden-candidate.log
+garden-candidate.mjs
+garden-candidate2.log
+garden-deploy.log
+garden-final.log
+garden-header
+garden-http.log
+garden-live.log
+garden-production.log
+garden-production.mjs
+garden-shot.cjs
+garden-tz.log
+garden-vce.pdf
+garden-vce.txt
+garden-visual.cjs
+garden1280.png
+garden375.png
+gcm_p2.jpg
+ged-math.pdf
+ged-math.pdf.gz
+ged-math.txt
+gen_test
+gen_test_laser
+gh-social-preview.png
+gm-1231-depslicense-format.log
+gm-1231-depslicense-lint.log
+gm-1231-depslicense-npm
+gm-1231-depslicense-tsc.log
+gm-bridge-FYV4mn
+gm-bridge-PfeGUG
+gm-bridge-YjSmUL
+gm-bridge-cbEW5Q
+gm-bridge-iyngYd
+gm-bridge-xSaNSe
+gm-ce0101.Lm6m
+gm-ce0101.path
+gm-lazyload-0101-dist
+gm-lazyload-0101-trace
+gm-lazyload-0101.log
+gm-mcp-test-k5XEME
+gm-roundtrip-0101.SGzY6Dfn
+gms1231
+gms1231-build.log
+golfcart-map.json
+grid.py
+grounds_small.png
+grounds_small2.png
+gs-check
+heavy-test-0TXrnF
+heavy-test-0uukxR
+heavy-test-2dXkth
+heavy-test-3944pV
+heavy-test-3OePpO
+heavy-test-4N82dx
+heavy-test-733fXV
+heavy-test-8F8HDc
+heavy-test-APvbqy
+heavy-test-B8MLvO
+heavy-test-BhFYtq
+heavy-test-DJkXAT
+heavy-test-FGRpda
+heavy-test-FoXXrf
+heavy-test-Fp9Hk8
+heavy-test-G6yYh7
+heavy-test-Gjno7t
+heavy-test-I0kqSk
+heavy-test-IZu3f9
+heavy-test-L0bOSO
+heavy-test-L82jOh
+heavy-test-LMQC6r
+heavy-test-LQ9XuQ
+heavy-test-MNNWb7
+heavy-test-MkaVk0
+heavy-test-N4ra4O
+heavy-test-OmAFAA
+heavy-test-PeDhuW
+heavy-test-QDw2Em
+heavy-test-S6SuGH
+heavy-test-SKhib8
+heavy-test-TKtd5L
+heavy-test-TROdAL
+heavy-test-UU5sQe
+heavy-test-VeMY9M
+heavy-test-VzM5iz
+heavy-test-XUbRod
+heavy-test-YHVXum
+heavy-test-YfWWWV
+heavy-test-YkSPsM
+heavy-test-YurxOW
+heavy-test-Z44exF
+heavy-test-Zuf4ea
+heavy-test-aKVhNY
+heavy-test-abO59r
+heavy-test-bCiEV1
+heavy-test-c2zL4n
+heavy-test-c8vVLn
+heavy-test-dj9n0h
+heavy-test-dnimeO
+heavy-test-dt9Xtn
+heavy-test-eO8JU1
+heavy-test-ecIDLI
+heavy-test-fUIfDs
+heavy-test-g5a029
+heavy-test-hhj2lU
+heavy-test-iouDY0
+heavy-test-j0AXhF
+heavy-test-jbzvDx
+heavy-test-jcC6bf
+heavy-test-juPGFw
+heavy-test-k0FVpL
+heavy-test-klYBIX
+heavy-test-kltfbp
+heavy-test-knJcqa
+heavy-test-mgwj2H
+heavy-test-mxMipL
+heavy-test-o0ytbP
+heavy-test-oBNIUu
+heavy-test-orcMfK
+heavy-test-pINOMW
+heavy-test-q56HP9
+heavy-test-qlSwup
+heavy-test-r9Q3OP
+heavy-test-t37KMV
+heavy-test-taEQbU
+heavy-test-uVPP3e
+heavy-test-utVhCu
+heavy-test-vRx7rW
+heavy-test-wfwawj
+heavy-test-xoijtT
+heavy-test-yNNCh9
+heavy-test-yaROOD
+heavy-test-z572gE
+hessel.json
+hewitt_read
+hlq.bak
+homr004.log
+homr005.log
+housekeeping-nightlyfix-format.log
+housekeeping-nightlyfix-lint.log
+housekeeping-nightlyfix-release.log
+housekeeping-nightlyfix-smoke
+housekeeping-nightlyfix-smoke.log
+housekeeping-nightlyfix-smoke.py
+housekeeping-nightlyfix-tests-final.log
+housekeeping-nightlyfix-tests.log
+housekeeping-nightlyfix-typecheck.log
+housekeeping-nightlyfix-vitest.log
+hov.diff
+hoveralt0101
+hsperfdata_ai
+hsperfdata_root
+http_climax.log
+http_server.log
+httpd.log
+httpserver.log
+icon_docs.svg
+imp0101v2-vite.log
+imp0102
+imp0102-build.log
+index.diff.txt
+index.orig.html
+info96.pkl
+initial.png
+inp560-build.log
+inp560-dir
+inp560-runs.log
+inspect_merge.py
+inspect_p3.py
+installation
+investigate-map.json
+investigate-map2.json
+investigate-map3.json
+item.html
+k0.png
+k1.png
+k2.png
+k3.png
+k4.png
+k5.png
+keywest-verify.wZSUg9Hq
+kw-compare.py
+kw-original.musicxml
+kw-preflight
+kw1.png
+kw1.svg
+kwdetail0.png
+kwdetail1.png
+kwpre
+laser-test
+lewis-renders
+lewis-renders2
+lewis-renders3
+lewis-renders4
+lewis-renders5
+lewis-renders6
+lewis-renders7
+lewis-renders8
+line1.png
+line2.png
+line3.png
+line4.png
+line5.png
+line6.png
+live-balloon.webp
+live-carousel.webp
+live-check.png
+live-waypost.webp
+live-waypost2.png
+live-waypost2.webp
+live_catalog.json
+live_mob.js
+logback-12253343164908136393.xml
+logback-12315972364317656512.xml
+logback-15388222743823126272.xml
+logback-18333241720880898815.xml
+logback-18441594380920923234.xml
+logback-2991719956984061824.xml
+logback-3070204999861642888.xml
+logback-7517840907307786492.xml
+logback-9453072098696688914.xml
+logback-9536738646747242187.xml
+logged_ids.txt
+logged_ids2.txt
+login_page.html
+look.py
+lowdisk_633.py
+lv.log
+m0101a.txt
+m11.png
+m15.png
+m7d_short.txt
+madge-music21.py
+madge-report
+madge_log.txt
+magic-polka-http.log
+magic-polka-http2.log
+main_catalog.json
+make_art.py
+map1.json
+map2.json
+map3.json
+mapgeo-0101
+materials-demo.css
+materials-index.html
+maze-again-corn.png
+maze-again-dark.png
+maze-again-front-royal-display.png
+maze-again-front-royal.png
+maze-again-glass-enclosed-display.png
+maze-again-glass-enclosed.png
+maze-again-hay.png
+maze-again-hedge.png
+maze-again-light-up-party.png
+maze-again-map.png
+maze-again-portable-carnival.png
+maze-again-skyline-caverns.png
+maze-again-straight-mirror.png
+maze-again.log
+maze-check-corn.png
+maze-check-dark.png
+maze-check-front-royal-display.png
+maze-check-front-royal.png
+maze-check-glass-enclosed-display.png
+maze-check-glass-enclosed.png
+maze-check-hay.png
+maze-check-hedge.png
+maze-check-light-up-party.png
+maze-check-map.png
+maze-check-portable-carnival.png
+maze-check-skyline-caverns.png
+maze-check-straight-mirror.png
+maze-check.cjs
+maze-check.log
+maze-demo.py
+maze-gen.py
+maze-local.log
+maze-serve.log
+maze-serve2.log
+mazes-browser.cjs
+mazes-deploy.js
+mazes-live-first.png
+mazes-live-front-royal.png
+mazes-live-glass-enclosed.png
+mazes-live-light-up-party.png
+mazes-live-overhead.png
+mazes-live-portable-carnival.png
+mazes-live-skyline-caverns.png
+mazes-live-straight-mirror.png
+mazes-live-walk.png
+mazes-local-first.png
+mazes-local-front-royal.png
+mazes-local-glass-enclosed.png
+mazes-local-light-up-party.png
+mazes-local-overhead.png
+mazes-local-portable-carnival.png
+mazes-local-skyline-caverns.png
+mazes-local-straight-mirror.png
+mazes-local-walk.png
+mazesheaders
+md_1896.txt
+measure.mjs
+measured_frag.txt
+melright-instruction-manual.pdf
+melright.html
+menagerie-shots
+menagerie_check
+merges7.txt
+merges7d.txt
+merges7d_short.txt
+merges7d_sorted.txt
+merges_short.txt
+meta.json
+midway-check
+minds-check
+minds-verify
+mm-openapi.yaml
+mmcards.json
+mmcards.jsonl
+mmresp.json
+mmtext.cjs
+model_ids.txt
+more1.png
+more2.png
+more3.png
+more4.png
+mp_check
+mrlines.txt
+multiview-out
+multiview.mjs
+music-symbols
+music21
+mw-expansion-peek
+mxl002
+mxl_002.mvt1
+mxl_002.mvt2
+mxl_003
+mxl_004
+mxl_005
+mxl_extract
+mxl_review.py
+mycommit_catalog.json
+n1.png
+n2.png
+new-layout-core.js
+night_read
+nightly-old-test.py
+nightly-old.py
+nightly-retention-1231-changed.log
+nightly-retention-1231-lint.log
+nightly-retention-1231-tests.log
+nightly-retention-fixtures-1231.log
+nightly-retention-fixtures-1231.py
+nightly.py.orig
+nightly_fixed.py
+nightly_orig.py
+nightly_test.py.new
+nightly_test_check.py
+nightly_test_old.py
+noctave_page.html
+node-compile-cache
+node_modules
+noteheadBlack.svg
+npm-survey
+npmci.log
+olr0101
+omrinspect
+organ-print-room-agent
+organbooks.json
+organs-v13-check
+orig_hashes.txt
+ours2.json
+ours_catalog.json
+ours_catalog_conflict.txt
+ovr0101
+ovr0101-build.log
+ovr0101-dist
+ovr0101-games.log
+ovr0101-preview.log
+owg_rebuild
+p002_sys1.jpg
+p002_sys2.jpg
+p002_sys3.jpg
+p002_sys4.jpg
+p002_tsig.jpg
+p002_tsig2.jpg
+p005_sys12.jpg
+p005_sys2.jpg
+p2.png
+p3.png
+p4.png
+p5.png
+p6.png
+package-lock.json
+package.json
+packageprovenance-0101
+packageprovenance-0101-npmls.json
+packageprovenance-0101-packs.json
+page2_sys5.jpg
+page2_sys5_left.jpg
+page2_sys5_right.jpg
+pathfinding-check
+pc-project.ts
+pcprobe0101
+pf-server.log
+pg-a.log
+pg-b.log
+pg-hashes
+pg-rebuild
+pg-run.cpython-314.pyc
+pg-score-prelim
+pg-ties.csv
+pg-verify-venv
+pg.png
+pg3.png
+pg4.png
+pg5.png
+pg_audit.py
+pg_audit.txt
+pg_audit2.txt
+pgcache
+pgvenv
+pkg-inspect
+plan.md
+prd1231
+prd1231-vite.log
+prd1231-vite.pid
+pres0101.lst
+preview-upload.json
+prior-slow-0101.txt
+probe.mjs
+probe_8d77.py
+profiles.py
+ps-choose.png
+ps-intro.png
+pw.log
+pwinstall
+pyserver.log
+pyserver2.log
+pyserver3.log
+pyserver4.log
+pyserver5.log
+pyserver6.log
+pyserver7.log
+queue.bak
+ra2.txt
+ra9.txt
+range1.txt
+rc-after-1.json
+rc-after-2.json
+rc-after-3.json
+rc-before-1.json
+rc-before-2.json
+rc-before-3.json
+rcp.fixed.ts
+readme_vs_editorial.diff
+readscan.py
+rebuild-check
+rebuild_dir
+rebuild_test
+recent_merges.txt
+recent_short.txt
+regCardPanel.ts.orig
+register.glb
+regress-map.json
+remaining-map.json
+render-out
+render-out2
+render_out
+render_win.py
+reomr002
+reomr003
+reomr004
+rep0101
+replaydemos-brief.txt
+reqs.txt
+rev1231e
+review.py
+reviewed_all.txt
+reviewed_short.txt
+reviewed_sorted.txt
+reviewed_sorted2.txt
+reviewed_u.txt
+river_notes.py
+river_score.py
+rm2.txt
+rm9.txt
+road-work-live-shots
+road-work-shots
+rr-build.log
+rr-replays.log
+run.json
+run_copy.py
+s2.png
+s21.png
+s22.png
+s23.png
+s24.png
+s25.png
+s3.png
+s31.png
+s32.png
+s33.png
+s34.png
+s35.png
+s4.png
+s41.png
+s42.png
+s43.png
+s44.png
+s45.png
+s5.png
+s6.png
+samebytes-1Qtmta
+samebytes-1fSOBi
+samebytes-6vLmVw
+samebytes-8o7gtf
+samebytes-QRMJzd
+samebytes-bohVdy
+samebytes-bvaSqg
+samebytes-d5dOfH
+samebytes-gP7Wbz
+samebytes-jiK8N6
+samebytes-nny3F6
+samebytes-oH2e4H
+sc-argus
+scan-read.png
+school-check
+school-check-boating-school
+school-check-driving-school
+school-check-emergency-services-school
+school-check-ground-school
+school-check-radio-school
+school-check-transit-school
+school_boating-school
+school_driving-school
+school_emergency-services-school
+school_ground-school
+school_radio-school
+school_transit-school
+schools-check
+score-check-magic
+score_check_out.txt
+scorecheck.txt
+scrape1.json
+serve.log
+sf-comfy-rcv6abgr
+sf-comfy-vd7rxc80
+sheetmusic.json
+shipped-once.mid
+shipped-repeats.mid
+shipped.musicxml
+shots
+show.png
+showrss.py
+shuttle-http.log
+signs-http.log
+signs-social-check.png
+signs-verify
+sitemap1231
+sitemap1231-ci.log
+sitemap1231-vite.log
+slow0101
+slowfiles-0101.txt
+slowtestsreview3-archive-after-1.json
+slowtestsreview3-archive-after-2.json
+slowtestsreview3-archive-after-3.json
+slowtestsreview3-archive-after-4.json
+slowtestsreview3-archive-after-5.json
+slowtestsreview3-archive-before-1.json
+slowtestsreview3-archive-before-2.json
+slowtestsreview3-archive-before-3.json
+slowtestsreview3-archive-before-4.json
+slowtestsreview3-archive-before-5.json
+slowtestsreview3-reviewed.json
+snap-private-tmp
+social-preview-check.png
+social-preview-check2.png
+social-preview-check3.png
+sr-boating-school
+sr-driving-school
+sr-emergency-services-school
+sr-ground-school
+sr-radio-school
+sr-transit-school
+staff-treble.svg
+stamp-dialog-probe.cjs
+staves
+sweep-1892-1895
+sweep-1896-1905
+sweep-1906-1915
+sweep-final
+sweep-test
+sweep-test2
+sweep-test3
+sweep-test4
+sweep-test5
+sweep-test6
+sweep-test7
+sweep2
+sweep96
+sys003_1.jpg
+sys003_2.jpg
+sys003_3.jpg
+sys003_4.jpg
+sys003_5.jpg
+systemd-private-81f5e1854ee941dfa5323ec87408586a-ModemManager.service-dYcW2e
+systemd-private-81f5e1854ee941dfa5323ec87408586a-chrony.service-IjUG2A
+systemd-private-81f5e1854ee941dfa5323ec87408586a-forgejo.service-UiJ9RL
+systemd-private-81f5e1854ee941dfa5323ec87408586a-fwupd.service-9ZK050
+systemd-private-81f5e1854ee941dfa5323ec87408586a-middle-manager.service-6H0QeY
+systemd-private-81f5e1854ee941dfa5323ec87408586a-polkit.service-5BEhYE
+systemd-private-81f5e1854ee941dfa5323ec87408586a-portal-php.service-sqs9GA
+systemd-private-81f5e1854ee941dfa5323ec87408586a-rig-studio.service-4SrbEl
+systemd-private-81f5e1854ee941dfa5323ec87408586a-sites-php.service-jmdt6g
+systemd-private-81f5e1854ee941dfa5323ec87408586a-systemd-logind.service-OEyK8s
+systemd-private-81f5e1854ee941dfa5323ec87408586a-upower.service-O1TcWF
+t054.json
+t11.png
+t_owg
+tabs1231
+tabs1231-build.log
+tabs1231-sweep.log
+tc-0101.log
+test-buildings-clone
+test.musicxml
+test.webp
+test002.jpg
+test_autocorrelate.mjs
+test_plain.mid
+test_register.glb
+theirs_catalog.json
+ticket-booth-check
+timing-argus-galop.csv
+timing-circus-galop.csv
+timing-climax-galop.csv
+timing-climax2.csv
+timing-devils-blast-galop.csv
+timing-fame-quickstep.csv
+timing.txt
+tmp.BzvvqwEhX0
+torchinductor_ai
+tourcheck-VJ7bWm
+tournewui-1231-ci.log
+tournewui-1231-tour.log
+tournewui-1231-tsc.log
+trc0101
+trimsession-1231-baseline.json
+trimsession-1231-format.log
+trimsession-1231-lint.log
+trimsession-1231-typecheck.log
+trimsession-1231-vitest.log
+trio16.png
+trio3.png
+trio6.png
+ts-check
+ts.log
+typing-debug.png
+typing-debug2.png
+uncovered-0101.txt
+unreviewed-0101.txt
+unreviewed.txt
+unzip.log
+unzip2.log
+unzip3.log
+unzip4.log
+unzip5.log
+unzip6.log
+unzip7.log
+unzipv3.log
+update-trad.py
+v-boat
+v-boating
+v-carnival
+v-carnival-final
+v-carnival2
+v-carnival3
+v-credentials
+v-dialogue
+v-draft
+v-drive
+v-driving
+v-emergency-services-school
+v-final2
+v-ground-school
+v-midiplayer
+v-midiplayer2
+v-minds
+v-pathfinding
+v-public-school
+v-public-school2
+v-radio-school
+v-shuttle
+v-signs
+v-terrain
+v-transit-school
+v-weather
+v.png
+v1
+v10
+v11
+v12
+v13
+v14
+v15
+v16
+v17
+v18
+v19
+v2
+v20
+v21
+v22
+v22b
+v23
+v24
+v25
+v26
+v27
+v28
+v3
+v3-bellows.png
+v3-pipe-anatomy.png
+v4
+v5
+v6
+v7
+v8
+v9
+vdoe-k8.pdf
+vdoe-k8.txt
+vdoe-math-sol.pdf
+venv
+verify-carnival
+verify-carnival-2
+verify-carnival2
+verify-carnival3
+verify-carousel-live
+verify-draft
+verify-final-clone
+verify-lewis-fixes
+verify-nightly-Ze8p
+verify-sfss
+verify_grounds.cjs
+verify_grounds2.cjs
+viewer_server.log
+vis0101
+vis0101-vite.log
+vt-4vGu79
+vt-7Pbd4L
+vt-DcT4VR
+vt-DzgPDQ
+vt-Iftarw
+vt-Rto8rw
+vt-U2r3hH
+vt-kuC9jb
+vt-olb1VD
+vt-sFvxFG
+vt-uv10mp
+vt-wNTklu
+watch-check-first27
+watch-final-preflight27
+watch-preview27.xml
+watch-rebuild.lGXgow
+watch-xsd27.py
+watchread27.png
+watercraft_publish
+waypost_art.png
+wb-0102.txt
+wb-1230.txt
+wb0102
+wcps-hs.pdf
+wcps-hs.txt
+wcps-ms.pdf
+wcps-ms.txt
+weather-http.log
+weather-http2.log
+win.png
+win1.png
+win1.svg
+win2.png
+win2.svg
+win3.png
+win3.svg
+win_pre.xml
+winch_kit_copy
+winch_kit_venv
+winhead.png
+wl-server.log
+wl-shots
+x
+xkc-gap.txt
+y1889.json
+y93.json
+/usr/bin/gcc
+dvips
+dvisvgm
+
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+import importlib.util
+for i in range(2,5):
+ im=Image.open('scans/00%d.jpg'%i);print(im.size); im.thumbnail((1460,2200));im.save('/tmp/fg%d.jpg'%i,quality=92)
+for m in ('music21','mido','lxml','verovio'):print(m,importlib.util.find_spec(m))
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 737ms:
+(3769, 5040)
+(3801, 4997)
+(3755, 5059)
+music21 None
+mido None
+lxml None
+verovio None
+
+exec
+/bin/bash -lc "cat >/tmp/fgcrop.py <<'PY'
+from PIL import Image
+for n,rows in enumerate([[363,615,850,1100,1350,1590],[300,568,835,1100,1350,1610],[300,580,855,1120,1375,1650]],2):
+ im=Image.open('scans/00%d.jpg'%n);k=im.width/1460
+ for j,(a,b) in enumerate(zip(rows,rows[1:]),1):
+  im.crop(tuple(round(z*k) for z in (225,a,1230,b+7))).save('/tmp/fg%d%d.jpg'%(n,j),quality=97)
+PY
+python /tmp/fgcrop.py; uv pip list | head -50; ls /tmp/music21; find /tmp /usr/share -name musicxml.xsd 2>/dev/null|head" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 2612ms:
+error: Could not acquire lock
+  cause: Could not create temporary file
+  cause: Read-only file system (os error 30) at path "/home/ai/.cache/uv/.tmpbG93g8"
+/tmp/pg-verify-venv/lib/python3.14/site-packages/music21/musicxml/musicxml.xsd
+/tmp/hewitt_read/musicxml.xsd
+/tmp/fs_venv/lib/python3.14/site-packages/music21/musicxml/musicxml.xsd
+/tmp/fs_verify/interpretations/sounds-from-the-sea-shore-galop/external-review/source-scripts/musicxml.xsd
+/tmp/fs_verify/interpretations/fame-quickstep/external-review/source-scripts/musicxml.xsd
+/tmp/fs_verify/interpretations/devils-blast-galop/external-review/source-scripts/musicxml.xsd
+/tmp/fs_verify/interpretations/climax-galop/external-review/source-scripts/musicxml.xsd
+/tmp/fs_verify/interpretations/circus-galop/external-review/source-scripts/musicxml.xsd
+/tmp/fs_verify/interpretations/argus-galop/external-review/source-scripts/musicxml.xsd
+/tmp/fsg-review/extracted/Sounds/musicxml.xsd
+
+codex
+The scans show a matching segno above the Galop pickup and after the final “D.C.” I’ll preserve both and explain why I read the return as the Galop pickup. I also found the second pair of endings on printed page 4’s second system, with three more systems below it.
+exec
+/bin/bash -lc "ls -l /tmp/pg-verify-venv/bin/python*; ls /tmp/pg-verify-venv/lib/python*/site-packages | grep -Ei 'verovio|mido|lxml|music21'; ls /tmp/hewitt_read/*xsd; head -30 /tmp/hewitt_read/musicxml.xsd; which xmllint; ls /usr/bin|grep -E 'muse|lily|timidity'; git status --short; python -V; UV_CACHE_DIR=/tmp/fg-uv uv pip list |head -50" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 833ms:
+lrwxrwxrwx 1 ai ai 10 Jan  1 11:20 /tmp/pg-verify-venv/bin/python -> python3.14
+lrwxrwxrwx 1 ai ai 10 Jan  1 11:20 /tmp/pg-verify-venv/bin/python3 -> python3.14
+lrwxrwxrwx 1 ai ai 70 Jan  1 11:20 /tmp/pg-verify-venv/bin/python3.14 -> /home/ai/.hermes/tools/python-3.14.9+20261021-linux-x64/bin/python3.14
+mido
+mido-1.3.3.dist-info
+music21
+music21-10.5.3.dist-info
+/tmp/hewitt_read/musicxml.xsd
+/tmp/hewitt_read/opus.xsd
+/tmp/hewitt_read/xlink.xsd
+/tmp/hewitt_read/xml.xsd
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink" elementFormDefault="qualified" attributeFormDefault="unqualified">
+	<xs:annotation>
+		<xs:documentation>MusicXML W3C XML schema (XSD)
+
+Version 4.0
+
+Copyright © 2004-2021 the Contributors to the MusicXML Specification, published by the W3C Music Notation Community Group under the W3C Community Final Specification Agreement (FSA):
+
+	https://www.w3.org/community/about/agreements/final/
+
+A human-readable summary is available:
+
+	https://www.w3.org/community/about/agreements/fsa-deed/
+
+This is the W3C XML Schema (XSD) version of the MusicXML 4.0 format. Validation is tightened by moving MusicXML definitions from comments into schema data types and definitions. Character entities and other entity usages that are not supported in W3C XML Schema have been removed. The features of W3C XML Schema make it easier to define variations of the MusicXML format, either via extension or restriction.
+
+This file defines the MusicXML 4.0 XSD, including the score-partwise and score-timewise document elements.
+
+The XML catalog at catalog.xml supports validating against a local copy of this XSD rather than the networked version. Software often has trouble using system IDs due to factors such as restrictions on network access, or resources having moved from the original specified location. To validate with the MusicXML XSD, use a schema URI of "http://www.musicxml.org/xsd/musicxml.xsd".</xs:documentation>
+	</xs:annotation>
+
+	<xs:annotation>
+		<xs:documentation>The MusicXML 4.0 DTD has no namespace, so for compatibility the MusicXML 4.0 XSD has no namespace either. Those who need to import the MusicXML XSD into another schema are advised to create a new version that uses "http://www.musicxml.org/xsd/MusicXML" as the namespace.</xs:documentation>
+	</xs:annotation>
+<!--	<xs:import namespace="http://www.w3.org/XML/1998/namespace" schemaLocation="http://www.musicxml.org/xsd/xml.xsd"/>-->
+<!--	<xs:import namespace="http://www.w3.org/1999/xlink" schemaLocation="http://www.musicxml.org/xsd/xlink.xsd"/>-->
+	<xs:import namespace="http://www.w3.org/XML/1998/namespace" schemaLocation="xml.xsd"/>
+	<xs:import namespace="http://www.w3.org/1999/xlink" schemaLocation="xlink.xsd"/>
+
+?? ../../astra_friendship_run.log
+?? ./
+Python 3.14.9
+Using Python 3.13.15 environment at: /home/ai/.local/share/uv/python/cpython-3.13.15-linux-x86_64-gnu
+Package Version
+------- -------
+pip     26.2.1
+
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg21.jpg').crop((1400,265,1975,525))
+im.resize((1150,520)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 149ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg32.jpg').crop((1590,355,1915,555))
+im.resize((650,400)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 152ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg41.jpg').crop((1350,344,1670,574))
+im.resize((640,460)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 66ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg25.jpg').crop((220,120,655,510))
+im.resize((870,780)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 40ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg45.jpg').crop((1830,125,2520,645))
+im.resize((1380,1040)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 133ms:
+exec
+/bin/bash -lc 'ls /usr/lib/*/libxml2*; ls /tmp/*/lib/python*/site-packages -d |while read p; do [ -d "$p/lxml" ] && echo "$p"; [ -d "$p/verovio" ] && echo "verovio $p"; done; grep -A9 '"'complexType name=\"octave-shift\"' /tmp/hewitt_read/musicxml.xsd; ls -la astra-review" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 49ms:
+/usr/lib/x86_64-linux-gnu/libxml2.so.16
+/usr/lib/x86_64-linux-gnu/libxml2.so.16.1.2
+	<xs:complexType name="octave-shift">
+		<xs:annotation>
+			<xs:documentation>The octave shift type indicates where notes are shifted up or down from their true pitched values because of printing difficulty. Thus a treble clef line noted with 8va will be indicated with an octave-shift down from the pitch data indicated in the notes. A size of 8 indicates one octave; a size of 15 indicates two octaves.</xs:documentation>
+		</xs:annotation>
+		<xs:attribute name="type" type="up-down-stop-continue" use="required"/>
+		<xs:attribute name="number" type="number-level"/>
+		<xs:attribute name="size" type="xs:positiveInteger" default="8"/>
+		<xs:attributeGroup ref="dashed-formatting"/>
+		<xs:attributeGroup ref="print-style"/>
+		<xs:attributeGroup ref="optional-unique-id"/>
+total 8
+drwxrwxr-x  2 ai ai 4096 Jan  1 11:54 .
+drwxrwxr-x 10 ai ai 4096 Jan  1 11:56 ..
+
+codex
+I’ve mapped all 15 systems. The music alternates between three flats and four flats, and two short bars on printed page 4 fit together across a key change. I’ll keep those bars separate in the score and check that each staff has the same duration at every barline.
+exec
+/bin/bash -lc "cat > astra-review/requirements.txt <<'EOF'
+# Python 3.10 or newer. The rebuild uses only the Python standard library.
+EOF
+cat > astra-review/run.py <<'PY'
+\"\"\"Friendship Galop, R. L. Apgar (1877), plate 0356. Rebuild beside this file.\"\"\"
+from dataclasses import dataclass
+from pathlib import Path
+import re
+import struct
+import xml.etree.ElementTree as ET
+
+OUT = Path(__file__).resolve().parent
+TITLE = \"Friendship Galop\"
+COMPOSER = \"R. L. Apgar\"
+SYSTEMS = (1, 7, 13, 19, 25, 31, 40, 48, 56, 64, 73, 81, 89, 97, 105)
+KEYS = {1: -3, 31: -4, 48: -3, 64: -4, 81: -3, 97: -4}
+DYNAMICS = {1: \"f\", 3: \"p\", 5: \"f\", 7: \"p\", 9: \"f\"}
+FIRST = (29, 46, 112)
+SECOND = (30, 47, 113)
+STARTS = (13, 31, 97)
+SHORT = {13: 2, 29: 6, 63: 6, 64: 2, 113: 6}  # sixteenths
+OTTAVAS = {67: 68, 75: 78}
+BPM = 132
+
+# Each token is one attack. Juxtaposed pitches form a chord. Staff pitches
+# take their key signature unless marked n (natural), b (flat) or #.
+# Default eighth, s sixteenth, j dotted eighth, q quarter, d dotted quarter,
+# t double-dotted quarter. "'^ marcato, ~ arpeggiate, r rest, | break beam.
+bars = {}
+
+
+def bar(number, rh, lh):
+    assert number == len(bars) + 1, number
+    bars[number] = rh, lh
+
+
+def repeat_bar(number, source, rh=None, lh=None):
+    """Same notation seen again in print, with local variants supplied."""
+    r, l = bars[source]
+    bar(number, rh or r, lh or l)
+
+
+def octaves(notes):
+    # Lower note of each octave, optionally preceded by ''^ and followed by duration.
+    def expand(match):
+        name, n = match.groups()
+        return f"{name}{n}{name}{int(n)+1}"
+    return re.sub(r"([A-G])('"\\d)\", expand, notes)
+
+
+# 002, printed page 3. Introduction.
+bar(1, \"B3B4q B3B4q\", \"B1B2q B1B2q\")
+bar(2, \"B3B4d r\", \"B1B2d r\")
+bar(3, \"B4B5q B4B5q\", \"B3F4A4q B3E4G4q\")
+bar(4, \"B4B5d r\", \"B3D4F4d r\")
+repeat_bar(5, 1)
+repeat_bar(6, 2)
+
+bar(7, \"B4B5 r B4B5 r\", \"B3G4 r A3F4 r\")
+bar(8, \"B4B5d E4G4B4\", \"G3E4d G2G3\")
+bar(9, \"E4A4C5d E4A4C5\", \"A2A3d A2A3\")
+bar(10, \"F4A4B4D5d F4A4B4D5\", \"B2B3d B2B3\")
+bar(11, \"~E4G4B4E5q ~E4G4B4E5q\", \"E3 B2 G2 B2\")
+bar(12, \"~E4G4B4E5q r\", \"E2E3q r\")
+
+# Galop, sign over the separate eighth-note upbeat.
+dominant = \"B1B2 F3A3B3D4 F3A3B3D4 \"
+tonic = \"E2E3 E3G3B3 E3G3B3 \"
+bar(13, \"B4\", \"r\")
+bar(14, \"F4A4 D5 | F4A4 D5\", dominant + \"F3A3B3D4\")
+bar(15, \"F4A4d A4C5s A4C5s\", dominant + \"r\")
+bar(16, \"A4C5 G4B4 G4B4j G4E5s\", tonic + \"E3G3B3\")
+bar(17, \"G4G5q r B4\", tonic + \"r\")
+repeat_bar(18, 14)
+
+repeat_bar(19, 15, rh=\"F4A4q r A4C5s A4C5s\")
+repeat_bar(20, 16, rh=\"A4C5 G4B4 F#4An4 G4B4\")
+repeat_bar(21, 17, rh=\"E4G4d B4\")
+repeat_bar(22, 14, lh=\"B2 D3 F3 B3\")
+repeat_bar(23, 15, lh=\"B2 D3 F3 r\")
+repeat_bar(24, 20, lh=\"E3 G3 An3 B3\")
+
+bar(25, octaves(\"G4t G4s\"), \"E3 G3B3E4 G3B3E4 G3B3E4\")
+bar(26, octaves(\"G4q A4j G4s\"), \"G2 B2E3 | G2 B2E3\")
+bar(27, octaves(\"G4 F4 B4q\"), \"A2 C3F3 | A2 C3F3\")
+bar(28, octaves(\"B4 A4 G4 F4\"), \"B2 F3A3 | B2 F3A3\")
+bar(29, octaves(\"E4d\"), \"E3 B2 E2\")
+bar(30, octaves(\"E4q r E4\"), \"E3 B2 E2 r\")
+
+# 003, printed page 4. Four flats. Carets are on the upper staff only.
+ab = \"A2A3 E3A3C4 \"
+eb = \"E3 G3B3D4 \"
+cadence = \"A2A3 E2E3 A1A2 r\"
+bar(31, octaves(\""'^C5 r ''^C5 r"), ab + "E3 E3A3C4")
+repeat_bar(32, 31, rh=octaves("''^C5d C5"))
+bar(33, octaves("C5 ''^F5q C5"), ab + "E3A3C4 r")
+bar(34, octaves("''^E5 ''^D5 r D5"), "E2E3 E3G3B3D4 E3G3B3D4 r")
+bar(35, octaves("''^D5 r ''^D5 r"), eb * 2)
+repeat_bar(36, 35, rh=octaves("''^D5d D5"))
+bar(37, octaves("D5 ''^G5q D5"), eb + "G3B3D4 r")
+repeat_bar(38, 33, rh=octaves("''^F5 E5 r E5"))
+repeat_bar(39, 31)
+
+repeat_bar(40, 32, lh=bars[33][1])
+repeat_bar(41, 33)
+repeat_bar(42, 34)
+bar(43, octaves("''^G5q ''^G5j F5s"), eb * 2)
+repeat_bar(44, 37, rh=octaves("F5 E5 D5j C5s"))
+bar(45, octaves("C5 B4 | F4 G4"), "E3 E3G3B3D4 E3 G3B3D4")
+bar(46, octaves("A4d A4"), cadence)
+bar(47, "A4A5q r B4", cadence)
+
+# Return to three flats. These 16 bars are printed out in full.
+for n in range(48, 59):
+    repeat_bar(n, n - 34)
+repeat_bar(59, 25, rh=octaves("G4d G4"), lh="E3 G3B3E4 G3B3E4 r")
+for n in range(60, 63):
+    repeat_bar(n, n - 34)
+bar(63, "E4E5q r", "E3 B2 E2")
+
+# Four flats again. The octave lines cover treble only. Data here and
+# below are at the printed staff positions, before applying the shift.
+bar(64, "C5E5", "r")
+bar(65, "C5A5C6 r C5A5C6 r", ab + "| " + ab)
+bar(66, "C5A5C6d C5E5", ab + "E3A3C4 r")
+bar(67, "A4C5 B4D5 Bn4Dn5 C5E5", ab + "E3A3C4 E3A3C4")
+bar(68, "E5G5 r D5F5 r", eb * 2)
+bar(69, "G5B5 r G5B5 r", eb * 2)
+bar(70, "G5B5d A5C6", eb + "G3B3D4 G3B3D4")
+bar(71, "G5B5 F5A5 E5G5 D5F5", eb * 2)
+bar(72, "D5F5 r C5E5 r", ab + "| " + ab)
+
+# 004, printed page 5.
+repeat_bar(73, 65, lh=bars[67][1])
+repeat_bar(74, 66)
+repeat_bar(75, 67)
+repeat_bar(76, 68)
+bar(77, octaves("E4 r A4 r"), eb + "E3 A3C4E4")
+bar(78, octaves("C4 F4 E4 r"), ab + "E3A3C4 E3A3C4")
+bar(79, octaves("E4 G4 | D5 G4"), eb * 2)
+repeat_bar(80, 47)
+
+for n in range(81, 89):
+    repeat_bar(n, n - 67)
+
+repeat_bar(89, 14)
+repeat_bar(90, 19, lh="B2 D3 F3 r")
+repeat_bar(91, 24)
+repeat_bar(92, 59, lh="E3 G3B3E4 E3 G3B3E4")
+repeat_bar(93, 26)
+repeat_bar(94, 27, rh=octaves("G4 F4 B4 r"))
+repeat_bar(95, 28, lh="B2 F3A3 B2 F3A3")
+repeat_bar(96, 30, rh="E4E5q r C5E5")
+
+# Dolce. '"'2nd Time 8va' is conditional, with no dashed extension.
+bar(97, \"C5E5 C5E5 Bn4Dn5 C5E5\", ab + \"E3A3C4 E3A3C4\")
+bar(98, \"Db5F5 C5E5 r C5E5\", ab + \"E3A3C4 r\")
+bar(99, \"C5E5 B4D5 An4C5 B4D5\", eb + \"G3B3D4 G3B3D4\")
+bar(100, \"E4q r C5E5\", eb + \"G3B3D4 r\")
+repeat_bar(101, 99)
+repeat_bar(102, 100)
+repeat_bar(103, 97, rh=\"D5F5 C5E5 Bn4Dn5 C5E5\")
+repeat_bar(104, 98, rh=\"A4C5q r C5E5\")
+
+for n in range(105, 110):
+    repeat_bar(n, n - 8)
+repeat_bar(110, 100, rh=\"E4q r E4E5\")
+bar(111, octaves(\"G4 E4 D4 B3\"), \"E2E3q E2E3q\")
+bar(112, \"A3A4d C5E5\", \"A1A2d r\")
+bar(113, \"A3A4q r\", \"A1A2q r\")
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 0ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg22.jpg').crop((2220,90,2585,555))
+im.resize((730,930)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 135ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg34.jpg').crop((470,50,815,495))
+im.resize((690,890)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 144ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg23.jpg').crop((710,60,1105,608))
+im.resize((790,1096)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 168ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg35.jpg').crop((911,120,1173,320))
+im.resize((524,400)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 199ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg44.jpg').crop((260,121,1100,286))
+im.resize((1680,330)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 125ms:
+exec
+/bin/bash -lc "sed -i 's/SHORT = {13/SHORT = {12: 6, 13/;s/for n in range(48, 59):/for n in range(48, 57):/; /repeat_bar(59, 25/i repeat_bar(57, 19, lh=\"B2 D3 F3 r\")\\nrepeat_bar(58, 24)' astra-review/run.py
+grep -A20 'complexType name=\"direction-type\"' /tmp/hewitt_read/musicxml.xsd |head -25; grep -A22 'complexType name=\"barline\"' /tmp/hewitt_read/musicxml.xsd|head -25; ls /tmp/pg-verify-venv/bin/ |head" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 35ms:
+	<xs:complexType name="direction-type">
+		<xs:annotation>
+			<xs:documentation>Textual direction types may have more than 1 component due to multiple fonts. The dynamics element may also be used in the notations element. Attribute groups related to print suggestions apply to the individual direction-type, not to the overall direction.</xs:documentation>
+		</xs:annotation>
+		<xs:choice>
+			<xs:element name="rehearsal" type="formatted-text-id" maxOccurs="unbounded">
+				<xs:annotation>
+					<xs:documentation>The rehearsal element specifies letters, numbers, and section names that are notated in the score for reference during rehearsal. The enclosure is square if not specified. The language is Italian ("it") if not specified. Left justification is used if not specified.</xs:documentation>
+				</xs:annotation>
+			</xs:element>
+			<xs:element name="segno" type="segno" maxOccurs="unbounded"/>
+			<xs:element name="coda" type="coda" maxOccurs="unbounded"/>
+			<xs:choice maxOccurs="unbounded">
+				<xs:element name="words" type="formatted-text-id">
+					<xs:annotation>
+						<xs:documentation>The words element specifies a standard text direction. The enclosure is none if not specified. The language is Italian ("it") if not specified. Left justification is used if not specified.</xs:documentation>
+					</xs:annotation>
+				</xs:element>
+				<xs:element name="symbol" type="formatted-symbol-id">
+					<xs:annotation>
+						<xs:documentation>The symbol element specifies a musical symbol using a canonical SMuFL glyph name. It is used when an occasional musical symbol is interspersed into text. It should not be used in place of semantic markup, such as metronome marks that mix text and symbols. Left justification is used if not specified. Enclosure is none if not specified.</xs:documentation>
+	<xs:complexType name="barline">
+		<xs:annotation>
+			<xs:documentation>If a barline is other than a normal single barline, it should be represented by a barline type that describes it. This includes information about repeats and multiple endings, as well as line style. Barline data is on the same level as the other musical data in a score - a child of a measure in a partwise score, or a part in a timewise score. This allows for barlines within measures, as in dotted barlines that subdivide measures in complex meters. The two fermata elements allow for fermatas on both sides of the barline (the lower one inverted).
+
+Barlines have a location attribute to make it easier to process barlines independently of the other musical data in a score. It is often easier to set up measures separately from entering notes. The location attribute must match where the barline element occurs within the rest of the musical data in the score. If location is left, it should be the first element in the measure, aside from the print, bookmark, and link elements. If location is right, it should be the last element, again with the possible exception of the print, bookmark, and link elements. If no location is specified, the right barline is the default. The segno, coda, and divisions attributes work the same way as in the sound element. They are used for playback when barline elements contain segno or coda child elements.</xs:documentation>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="bar-style" type="bar-style-color" minOccurs="0"/>
+			<xs:group ref="editorial"/>
+			<xs:element name="wavy-line" type="wavy-line" minOccurs="0"/>
+			<xs:element name="segno" type="segno" minOccurs="0"/>
+			<xs:element name="coda" type="coda" minOccurs="0"/>
+			<xs:element name="fermata" type="fermata" minOccurs="0" maxOccurs="2"/>
+			<xs:element name="ending" type="ending" minOccurs="0"/>
+			<xs:element name="repeat" type="repeat" minOccurs="0"/>
+		</xs:sequence>
+		<xs:attribute name="location" type="right-left-middle" default="right"/>
+		<xs:attribute name="segno" type="xs:token"/>
+		<xs:attribute name="coda" type="xs:token"/>
+		<xs:attribute name="divisions" type="divisions"/>
+		<xs:attributeGroup ref="optional-unique-id"/>
+	</xs:complexType>
+
+Activate.ps1
+activate
+activate.csh
+activate.fish
+chardetect
+fonttools
+mido-connect
+mido-play
+mido-ports
+mido-serve
+
+exec
+/bin/bash -lc "cat >>astra-review/run.py <<'PY'
+
+
+# Shared, validated event representation. One voice per staff.
+RHYTHM = {
+    \"s\": (1, \"16th\", 0), \"\": (2, \"eighth\", 0), \"j\": (3, \"eighth\", 1),
+    \"q\": (4, \"quarter\", 0), \"d\": (6, \"quarter\", 1), \"t\": (7, \"quarter\", 2),
+}
+ACCIDENTALS = {\"n\": (0, \"natural\"), \"#\": (1, \"sharp\"), \"b\": (-1, \"flat\")}
+SEMITONES = dict(C=0, D=2, E=4, F=5, G=7, A=9, B=11)
+
+
+@dataclass(frozen=True)
+class Pitch:
+    step: str
+    octave: int
+    alter: int
+    sign: str
+
+    def midi(self):
+        return (self.octave + 1) * 12 + SEMITONES[self.step] + self.alter
+
+
+@dataclass
+class Event:
+    pitches: list
+    duration: int
+    kind: str
+    dots: int
+    mark: str
+    beams: tuple = ()
+
+
+def set_beams(group):
+    if len(group) < 2:
+        return
+    for i, event in enumerate(group):
+        edge = \"begin\" if not i else \"end\" if i == len(group) - 1 else \"continue\"
+        event.beams = (edge,)
+        if event.duration == 1:
+            left = i > 0 and group[i - 1].duration == 1
+            right = i + 1 < len(group) and group[i + 1].duration == 1
+            second = (\"continue\" if left and right else \"end\" if left else
+                      \"begin\" if right else \"backward hook\")
+            event.beams += (second,)
+
+
+def parse(n, staff, line):
+    fifths = KEYS[max(k for k in KEYS if k <= n)]
+    shift = int(staff == 1 and any(a <= n <= b for a, b in OTTAVAS.items()))
+    result, group = [], []
+    state = {}
+    for token in line.split() + [\"|\"]:
+        if token == \"|\":
+            set_beams(group)
+            group = []
+            continue
+        match = re.fullmatch(r\"([~"'^]?)(r|(?:[A-G][nb#]?'"\\d)+)([sjqdt]?)\", token)
+        if not match:
+            raise ValueError((n, token))
+        mark, chord, rhythm = match.groups()
+        pitches = []
+        for step, sign, octnum in re.findall(r\"([A-G])([nb#]?)(\\d)\", chord):
+            octave = int(octnum) + shift
+            default = -int(step in \"BEAD\"[:-fifths])
+            if sign:
+                state[step, octave] = ACCIDENTALS[sign][0]
+            alter = state.get((step, octave), default)
+            pitches.append(Pitch(step, octave, alter, sign))
+        keys = [p.midi() for p in pitches]
+        assert sorted(set(keys)) == keys and all(21 <= k <= 108 for k in keys)
+        event = Event(pitches, *RHYTHM[rhythm], mark)
+        result.append(event)
+        if pitches and event.duration <= 3:
+            group.append(event)
+        else:
+            set_beams(group)
+            group = []
+    length = sum(e.duration for e in result)
+    if length "'!= SHORT.get(n, 8):
+        raise ValueError(f"m.{n} staff {staff}, {length} sixteenths in {line}")
+    return result
+
+
+def el(parent, tag, value=None, **attrs):
+    child = ET.SubElement(parent, tag, {k.replace("_", "-"): str(v) for k, v in attrs.items()})
+    if value is not None:
+        child.text = str(value)
+    return child
+
+
+def barlines(m, n, side):
+    number = "1" if n in FIRST else "2" if n in SECOND else None
+    if side == "left":
+        if n in STARTS:
+            bl = el(m, "barline", location=side)
+            el(bl, "bar-style", "heavy-light")
+            el(bl, "repeat", direction="forward")
+        elif number:
+            el(el(m, "barline", location=side), "ending", number=number, type="start")
+    elif number or n in (12, 63, 80, 96):
+        bl = el(m, "barline", location=side)
+        heavy = n in FIRST or n in (12, 113)
+        el(bl, "bar-style", "light-heavy" if heavy else "light-light")
+        if n == 29:
+            el(bl, "fermata", type="upright")
+        if number:
+            el(bl, "ending", number=number, type="stop")
+        if n in FIRST:
+            el(bl, "repeat", direction="backward", times=2)
+
+
+def attributes(m, n):
+    if n not in KEYS and n != 13:
+        return
+    a = el(m, "attributes")
+    if n == 1:
+        el(a, "divisions", 4)
+    if n in KEYS:
+        key = el(a, "key")
+        el(key, "fifths", KEYS[n])
+        el(key, "mode", "major")
+    if n in (1, 13):
+        time = el(a, "time")
+        el(time, "beats", 2)
+        el(time, "beat-type", 4)
+    if n == 1:
+        el(a, "staves", 2)
+        el(a, "part-symbol", "brace")
+        for staff, sign, line in [(1, "G", 2), (2, "F", 4)]:
+            clef = el(a, "clef", number=staff)
+            el(clef, "sign", sign)
+            el(clef, "line", line)
+
+
+def direction(m, kind, text=None, placement="above", staff=1, **attrs):
+    d = el(m, "direction", placement=placement)
+    item = el(el(d, "direction-type"), kind, text, **attrs)
+    el(d, "staff", staff)
+    return d, item
+
+
+def directions(m, n):
+    if n in (1, 13):
+        direction(m, "words", "INTRODUCTION." if n == 1 else "GALOP.",
+                  font_weight="bold", font_size=13)
+    if n == 1:
+        d, _ = direction(m, "words", "Allegro.", font_weight="bold")
+        el(d, "sound", tempo=BPM)
+    if n == 13:
+        d, _ = direction(m, "segno")
+        el(d, "sound", segno="galop")
+    if n in DYNAMICS:
+        _, dynamic = direction(m, "dynamics", placement="below")
+        el(dynamic, DYNAMICS[n])
+    if n in OTTAVAS:
+        direction(m, "octave-shift", type="down", size=8, number=1)
+    if n == 97:
+        direction(m, "words", "2nd Time 8va", font_weight="bold")
+        direction(m, "words", "dolce.", placement="below", font_style="italic")
+    if n == 113:
+        # A reference to the earlier sign, not another target or an automatic jump.
+        direction(m, "words", "D.C. 𝄋", staff=2, font_weight="bold")
+
+
+def write_event(m, event, staff):
+    for i, pitch in enumerate(event.pitches or [None]):
+        note = el(m, "note")
+        if i:
+            el(note, "chord")
+        if pitch is None:
+            el(note, "rest")
+        else:
+            p = el(note, "pitch")
+            el(p, "step", pitch.step)
+            if pitch.alter or pitch.sign:
+                el(p, "alter", pitch.alter)
+            el(p, "octave", pitch.octave)
+        el(note, "duration", event.duration)
+        el(note, "voice", staff)
+        el(note, "type", event.kind)
+        for _ in range(event.dots):
+            el(note, "dot")
+        if pitch and pitch.sign:
+            el(note, "accidental", ACCIDENTALS[pitch.sign][1])
+        el(note, "staff", staff)
+        if not i:
+            for level, beam in enumerate(event.beams, 1):
+                el(note, "beam", beam, number=level)
+        if event.mark == "''^" and not i:
+            el(el(el(note, "notations"), "articulations"), "strong-accent",
+               type="up", placement="above")
+        if event.mark == "~":
+            el(el(note, "notations"), "arpeggiate", number=1)
+
+
+def musicxml(score):
+    root = ET.Element("score-partwise", version="4.0")
+    el(el(root, "work"), "work-title", TITLE)
+    el(root, "movement-title", TITLE)
+    ident = el(root, "identification")
+    el(ident, "creator", COMPOSER, type="composer")
+    el(ident, "rights", "Copyright 1877 by R. L. Apgar")
+    el(ident, "source", "Plate 0356, printed pp. 3–5")
+    part = el(el(root, "part-list"), "score-part", id="P1")
+    el(part, "part-name", "Piano")
+    el(el(part, "score-instrument", id="P1-I1"), "instrument-name", "Piano")
+    instrument = el(part, "midi-instrument", id="P1-I1")
+    el(instrument, "midi-channel", 1)
+    el(instrument, "midi-program", 1)
+    piano = el(root, "part", id="P1")
+    for n, (rh, lh) in score.items():
+        m = el(piano, "measure", number=n)
+        if n in SHORT:
+            m.set("implicit", "yes")
+        if n in (31, 73):
+            el(m, "print", new_page="yes")
+        elif n in SYSTEMS and n != 1:
+            el(m, "print", new_system="yes")
+        barlines(m, n, "left")
+        attributes(m, n)
+        directions(m, n)
+        for event in rh:
+            write_event(m, event, 1)
+        if n in OTTAVAS.values():
+            direction(m, "octave-shift", type="stop", size=8, number=1)
+        el(el(m, "backup"), "duration", SHORT.get(n, 8))
+        for event in lh:
+            write_event(m, event, 2)
+        barlines(m, n, "right")
+    ET.indent(root, space="  ")
+    header = ('"'<?xml version=\"1.0\" encoding=\"UTF-8\"?>\\n'
+              '<"'!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" '"'
+              '\"http://www.musicxml.org/dtds/partwise.dtd\">\\n')
+    return (header + ET.tostring(root, encoding=\"unicode\") + \"\\n\").encode()
+PY
+python -B - <<'PY'
+import sys
+sys.path.insert(0,'astra-review')
+import run as r
+for n,pair in r.bars.items():
+ for s,line in enumerate(pair,1): r.parse(n,s,line)
+print(len(r.bars))
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 52ms:
+113
+
+codex
+The first duration check passed for all 113 numbered measures, including the pickups and short endings. I’ll now build the MIDI with all three local repeats and the second-pass octave change, stopping at the printed D.C. I’ll also check the exported files with independent readers.
+exec
+/bin/bash -lc "cat >> astra-review/run.py <<'PY'
+
+
+# Standard MIDI File type 1. Track 0 carries the map, tracks 1 and 2 the hands.
+PPQ = 480
+UNIT = PPQ // 4
+
+
+def vlq(value):
+    assert value >= 0
+    data = [value & 127]
+    while value > 127:
+        value >>= 7
+        data.insert(0, 128 | (value & 127))
+    return bytes(data)
+
+
+def meta(kind, data):
+    return bytes([255, kind]) + vlq(len(data)) + data
+
+
+def track(events, end):
+    payload = bytearray()
+    last = 0
+    for tick, priority, message in sorted(events):
+        payload.extend(vlq(tick - last))
+        payload.extend(message)
+        last = tick
+    payload.extend(vlq(end - last) + meta(47, b\"\"))
+    return b\"MTrk\" + struct.pack(\">I\", len(payload)) + payload
+
+
+def route():
+    \"\"\"(source measure, second pass). Do not act on the final D.C.\"\"\"
+    current = 1
+    for start, first, second in zip(STARTS, FIRST, SECOND):
+        for n in range(current, first + 1):
+            yield n, False
+        for n in range(start, first):
+            yield n, True
+        yield second, True
+        current = second + 1
+
+
+def midi(score):
+    tempo = round(60_000_000 / BPM)
+    conductor = [(0, 0, meta(3, TITLE.encode())), (0, 1, meta(81, tempo.to_bytes(3, \"big\"))),
+                 (0, 1, meta(88, bytes([2, 2, 24, 8])))]
+    hands = [[(0, 0, meta(3, name)), (0, 1, bytes([192 + ch, 0]))]
+             for ch, name in enumerate((b\"Piano RH\", b\"Piano LH\"))]
+    tick = 0
+    for n, again in route():
+        if n in KEYS:
+            conductor.append((tick, 1, meta(89, struct.pack(\"bb\", KEYS[n], 0))))
+        label = {1: \"Introduction\", 13: \"Galop (segno)\", 97: \"Dolce\",
+                 113: \"D.C. (end of MIDI)\"}.get(n, \"\")
+        marker = f\"m.{n}\" + (\" pass 2\" if again else \"\") + (\" \" + label if label else \"\")
+        conductor.append((tick, 2, meta(6, marker.encode())))
+        if n in DYNAMICS:
+            velocity = {\"p\": 53, \"f\": 88}[DYNAMICS[n]]
+        if n in (13, 97):
+            velocity = 76 if n == 13 else 62
+        length = SHORT.get(n, 8) * UNIT
+        for ch, events in enumerate(score[n]):
+            start = tick
+            shift = 12 if ch == 0 and again and n >= 97 else 0
+            for event in events:
+                duration = event.duration * UNIT
+                loud = velocity - 13 * ch + (11 if event.mark == \""'^" else 0)
+                gate = 94 if n <= 12 or n >= 97 else 86
+                for i, p in enumerate(event.pitches):
+                    key = p.midi() + shift
+                    assert 21 <= key <= 108
+                    roll = 22 * i if event.mark == "~" else 0
+                    on = bytes([144 + ch, key, loud])
+                    off = bytes([128 + ch, key, 0])
+                    hands[ch].append((start + roll, 3, on))
+                    hands[ch].append((start + duration * gate // 100, 2, off))
+                start += duration
+            assert start == tick + length
+        tick += length
+    assert tick == 317 * PPQ
+    return (b"MThd" + struct.pack(">IHHH", 6, 1, 3, PPQ)
+            + b"".join(track(t, tick) for t in [conductor, *hands]))
+
+
+def check_xml(data):
+    """Read back both XML voices, including chord followers and rests."""
+    measures = ET.fromstring(data).findall("part/measure")
+    assert len(measures) == 113
+    for n, m in enumerate(measures, 1):
+        assert int(m.get("number")) == n
+        expected = SHORT.get(n, 8)
+        assert int(m.findtext("backup/duration")) == expected
+        for staff in ("1", "2"):
+            total = sum(int(note.findtext("duration")) for note in m.findall("note")
+                        if note.findtext("staff") == staff and note.find("chord") is None)
+            assert total == expected, (n, staff, total)
+    assert len(ET.fromstring(data).findall(".//repeat")) == 6
+
+
+def main():
+    score = {n: [parse(n, staff, line) for staff, line in enumerate(pair, 1)]
+             for n, pair in bars.items()}
+    xml = musicxml(score)
+    check_xml(xml)
+    performance = midi(score)
+    for suffix, data in [("musicxml", xml), ("mid", performance)]:
+        path = OUT / ("friendship-galop." + suffix)
+        path.write_bytes(data)
+        print(f"{path.name}  {len(data):,} bytes")
+    print("113 measures, 2 staves. MIDI includes all local repeats, stops at D.C.")
+
+
+if __name__ == "__main__":
+    main()
+PY
+python astra-review/run.py
+cat >/tmp/fgvalidate.py <<'"'PY'
+from ctypes import *
+lib=CDLL('libxml2.so.16')
+def f(name,types,result,*args):
+ fn=getattr(lib,name)
+ fn.argtypes=types;fn.restype=result
+ return fn(*args)
+p,s,i=c_void_p,c_char_p,c_int
+ctx=f('xmlSchemaNewParserCtxt',[s],p,b'/tmp/hewitt_read/musicxml.xsd')
+schema=f('xmlSchemaParse',[p],p,ctx);assert schema
+check=f('xmlSchemaNewValidCtxt',[p],p,schema)
+result=f('xmlSchemaValidateFile',[p,s,i],i,check,b'astra-review/friendship-galop.musicxml',2048)
+print('Schema validation',result)
+assert result==0
+PY
+python /tmp/fgvalidate.py
+HOME=/tmp/fgtest /tmp/pg-verify-venv/bin/python -B - <<'PY'
+import music21 as m, mido
+s=m.converter.parse('astra-review/friendship-galop.musicxml',forceSource=True)
+for p in s.parts:
+ print(p, len(p.getElementsByClass(m.stream.Measure)),p.duration.quarterLength)
+ print([(x.number, x.duration.quarterLength) for x in p.getElementsByClass(m.stream.Measure) if x.duration.quarterLength"'!=2])
+for n in [66,67,68,69,75,78,79]:
+ print(n,s.parts[0].measure(n).notes[0])
+mid=mido.MidiFile('"'astra-review/friendship-galop.mid')
+print(mid.length,[len(t) for t in mid.tracks])
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ exited 1 in 745ms:
+Traceback (most recent call last):
+  File "/home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop/astra-review/run.py", line 517, in <module>
+    main()
+    ~~~~^^
+  File "/home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop/astra-review/run.py", line 508, in main
+    performance = midi(score)
+  File "/home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop/astra-review/run.py", line 483, in midi
+    assert tick == 317 * PPQ
+           ^^^^^^^^^^^^^^^^^
+AssertionError
+I/O warning : failed to load "astra-review/friendship-galop.musicxml": No such file or directory
+Schema validation -1
+Traceback (most recent call last):
+  File "/tmp/fgvalidate.py", line 13, in <module>
+    assert result==0
+           ^^^^^^^^^
+AssertionError
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "/tmp/pg-verify-venv/lib/python3.14/site-packages/music21/converter/__init__.py", line 1416, in parse
+    raise FileNotFoundError(f'Cannot find file in {str(value)}')
+FileNotFoundError: Cannot find file in astra-review/friendship-galop.musicxml
+
+exec
+/bin/bash -lc "sed -i 's/317 \\* PPQ/623 * PPQ \\/\\/ 2/' astra-review/run.py
+python astra-review/run.py; python /tmp/fgvalidate.py
+cat >/tmp/fgcheck.py <<'PY'
+import music21 as m, mido
+s=m.converter.parse('astra-review/friendship-galop.musicxml',forceSource=True)
+for p in s.parts:
+ print(p, len(p.getElementsByClass(m.stream.Measure)),p.duration.quarterLength)
+ print([(x.number, x.duration.quarterLength) for x in p.getElementsByClass(m.stream.Measure) if x.duration.quarterLength"'!=2])
+for n in [66,67,68,69,75,78,79]:
+ print(n,s.parts[0].measure(n).notes[0])
+mid=mido.MidiFile('"'astra-review/friendship-galop.mid')
+print(mid.length,[len(t) for t in mid.tracks])
+try:
+ rs=s.expandRepeats()
+ print(len(rs.parts[0].getElementsByClass(m.stream.Measure)),rs.duration.quarterLength)
+except Exception as e: print(e)
+PY
+HOME=/tmp/fgtest /tmp/pg-verify-venv/bin/python -B /tmp/fgcheck.py" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 1750ms:
+friendship-galop.musicxml  429,219 bytes
+friendship-galop.mid  19,961 bytes
+113 measures, 2 staves. MIDI includes all local repeats, stops at D.C.
+Schema validation 0
+<music21.stream.PartStaff P1-Staff1> 113 221.0
+[(12, 1.5), (13, 0.5), (29, 1.5), (63, 1.5), (64, 0.5), (113, 1.5)]
+<music21.stream.PartStaff P1-Staff2> 113 221.0
+[(12, 1.5), (13, 0.5), (29, 1.5), (63, 1.5), (64, 0.5), (113, 1.5)]
+66 <music21.chord.Chord C5 A-5 C6>
+67 <music21.chord.Chord A-5 C6>
+68 <music21.chord.Chord E-6 G6>
+69 <music21.chord.Chord G5 B-5>
+75 <music21.chord.Chord A-5 C6>
+78 <music21.chord.Chord C5 C6>
+79 <music21.chord.Chord E-4 E-5>
+141.5907675 [171, 1757, 2463]
+159 311.5
+
+exec
+/bin/bash -lc "python -B - <<'PY'
+import sys
+sys.path.insert(0,'astra-review')
+import run as r
+for n,(rh,lh) in r.bars.items():
+ print(f'{n:3}',rh.ljust(30),lh)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 93ms:
+  1 B3B4q B3B4q                    B1B2q B1B2q
+  2 B3B4d r                        B1B2d r
+  3 B4B5q B4B5q                    B3F4A4q B3E4G4q
+  4 B4B5d r                        B3D4F4d r
+  5 B3B4q B3B4q                    B1B2q B1B2q
+  6 B3B4d r                        B1B2d r
+  7 B4B5 r B4B5 r                  B3G4 r A3F4 r
+  8 B4B5d E4G4B4                   G3E4d G2G3
+  9 E4A4C5d E4A4C5                 A2A3d A2A3
+ 10 F4A4B4D5d F4A4B4D5             B2B3d B2B3
+ 11 ~E4G4B4E5q ~E4G4B4E5q          E3 B2 G2 B2
+ 12 ~E4G4B4E5q r                   E2E3q r
+ 13 B4                             r
+ 14 F4A4 D5 | F4A4 D5              B1B2 F3A3B3D4 F3A3B3D4 F3A3B3D4
+ 15 F4A4d A4C5s A4C5s              B1B2 F3A3B3D4 F3A3B3D4 r
+ 16 A4C5 G4B4 G4B4j G4E5s          E2E3 E3G3B3 E3G3B3 E3G3B3
+ 17 G4G5q r B4                     E2E3 E3G3B3 E3G3B3 r
+ 18 F4A4 D5 | F4A4 D5              B1B2 F3A3B3D4 F3A3B3D4 F3A3B3D4
+ 19 F4A4q r A4C5s A4C5s            B1B2 F3A3B3D4 F3A3B3D4 r
+ 20 A4C5 G4B4 F#4An4 G4B4          E2E3 E3G3B3 E3G3B3 E3G3B3
+ 21 E4G4d B4                       E2E3 E3G3B3 E3G3B3 r
+ 22 F4A4 D5 | F4A4 D5              B2 D3 F3 B3
+ 23 F4A4d A4C5s A4C5s              B2 D3 F3 r
+ 24 A4C5 G4B4 F#4An4 G4B4          E3 G3 An3 B3
+ 25 G4G5t G4G5s                    E3 G3B3E4 G3B3E4 G3B3E4
+ 26 G4G5q A4A5j G4G5s              G2 B2E3 | G2 B2E3
+ 27 G4G5 F4F5 B4B5q                A2 C3F3 | A2 C3F3
+ 28 B4B5 A4A5 G4G5 F4F5            B2 F3A3 | B2 F3A3
+ 29 E4E5d                          E3 B2 E2
+ 30 E4E5q r E4E5                   E3 B2 E2 r
+ 31 ^C5C6 r ^C5C6 r                A2A3 E3A3C4 E3 E3A3C4
+ 32 ^C5C6d C5C6                    A2A3 E3A3C4 E3 E3A3C4
+ 33 C5C6 ^F5F6q C5C6               A2A3 E3A3C4 E3A3C4 r
+ 34 ^E5E6 ^D5D6 r D5D6             E2E3 E3G3B3D4 E3G3B3D4 r
+ 35 ^D5D6 r ^D5D6 r                E3 G3B3D4 E3 G3B3D4 
+ 36 ^D5D6d D5D6                    E3 G3B3D4 E3 G3B3D4 
+ 37 D5D6 ^G5G6q D5D6               E3 G3B3D4 G3B3D4 r
+ 38 ^F5F6 E5E6 r E5E6              A2A3 E3A3C4 E3A3C4 r
+ 39 ^C5C6 r ^C5C6 r                A2A3 E3A3C4 E3 E3A3C4
+ 40 ^C5C6d C5C6                    A2A3 E3A3C4 E3A3C4 r
+ 41 C5C6 ^F5F6q C5C6               A2A3 E3A3C4 E3A3C4 r
+ 42 ^E5E6 ^D5D6 r D5D6             E2E3 E3G3B3D4 E3G3B3D4 r
+ 43 ^G5G6q ^G5G6j F5F6s            E3 G3B3D4 E3 G3B3D4 
+ 44 F5F6 E5E6 D5D6j C5C6s          E3 G3B3D4 G3B3D4 r
+ 45 C5C6 B4B5 | F4F5 G4G5          E3 E3G3B3D4 E3 G3B3D4
+ 46 A4A5d A4A5                     A2A3 E2E3 A1A2 r
+ 47 A4A5q r B4                     A2A3 E2E3 A1A2 r
+ 48 F4A4 D5 | F4A4 D5              B1B2 F3A3B3D4 F3A3B3D4 F3A3B3D4
+ 49 F4A4d A4C5s A4C5s              B1B2 F3A3B3D4 F3A3B3D4 r
+ 50 A4C5 G4B4 G4B4j G4E5s          E2E3 E3G3B3 E3G3B3 E3G3B3
+ 51 G4G5q r B4                     E2E3 E3G3B3 E3G3B3 r
+ 52 F4A4 D5 | F4A4 D5              B1B2 F3A3B3D4 F3A3B3D4 F3A3B3D4
+ 53 F4A4q r A4C5s A4C5s            B1B2 F3A3B3D4 F3A3B3D4 r
+ 54 A4C5 G4B4 F#4An4 G4B4          E2E3 E3G3B3 E3G3B3 E3G3B3
+ 55 E4G4d B4                       E2E3 E3G3B3 E3G3B3 r
+ 56 F4A4 D5 | F4A4 D5              B2 D3 F3 B3
+ 57 F4A4q r A4C5s A4C5s            B2 D3 F3 r
+ 58 A4C5 G4B4 F#4An4 G4B4          E3 G3 An3 B3
+ 59 G4G5d G4G5                     E3 G3B3E4 G3B3E4 r
+ 60 G4G5q A4A5j G4G5s              G2 B2E3 | G2 B2E3
+ 61 G4G5 F4F5 B4B5q                A2 C3F3 | A2 C3F3
+ 62 B4B5 A4A5 G4G5 F4F5            B2 F3A3 | B2 F3A3
+ 63 E4E5q r                        E3 B2 E2
+ 64 C5E5                           r
+ 65 C5A5C6 r C5A5C6 r              A2A3 E3A3C4 | A2A3 E3A3C4 
+ 66 C5A5C6d C5E5                   A2A3 E3A3C4 E3A3C4 r
+ 67 A4C5 B4D5 Bn4Dn5 C5E5          A2A3 E3A3C4 E3A3C4 E3A3C4
+ 68 E5G5 r D5F5 r                  E3 G3B3D4 E3 G3B3D4 
+ 69 G5B5 r G5B5 r                  E3 G3B3D4 E3 G3B3D4 
+ 70 G5B5d A5C6                     E3 G3B3D4 G3B3D4 G3B3D4
+ 71 G5B5 F5A5 E5G5 D5F5            E3 G3B3D4 E3 G3B3D4 
+ 72 D5F5 r C5E5 r                  A2A3 E3A3C4 | A2A3 E3A3C4 
+ 73 C5A5C6 r C5A5C6 r              A2A3 E3A3C4 E3A3C4 E3A3C4
+ 74 C5A5C6d C5E5                   A2A3 E3A3C4 E3A3C4 r
+ 75 A4C5 B4D5 Bn4Dn5 C5E5          A2A3 E3A3C4 E3A3C4 E3A3C4
+ 76 E5G5 r D5F5 r                  E3 G3B3D4 E3 G3B3D4 
+ 77 E4E5 r A4A5 r                  E3 G3B3D4 E3 A3C4E4
+ 78 C4C5 F4F5 E4E5 r               A2A3 E3A3C4 E3A3C4 E3A3C4
+ 79 E4E5 G4G5 | D5D6 G4G5          E3 G3B3D4 E3 G3B3D4 
+ 80 A4A5q r B4                     A2A3 E2E3 A1A2 r
+ 81 F4A4 D5 | F4A4 D5              B1B2 F3A3B3D4 F3A3B3D4 F3A3B3D4
+ 82 F4A4d A4C5s A4C5s              B1B2 F3A3B3D4 F3A3B3D4 r
+ 83 A4C5 G4B4 G4B4j G4E5s          E2E3 E3G3B3 E3G3B3 E3G3B3
+ 84 G4G5q r B4                     E2E3 E3G3B3 E3G3B3 r
+ 85 F4A4 D5 | F4A4 D5              B1B2 F3A3B3D4 F3A3B3D4 F3A3B3D4
+ 86 F4A4q r A4C5s A4C5s            B1B2 F3A3B3D4 F3A3B3D4 r
+ 87 A4C5 G4B4 F#4An4 G4B4          E2E3 E3G3B3 E3G3B3 E3G3B3
+ 88 E4G4d B4                       E2E3 E3G3B3 E3G3B3 r
+ 89 F4A4 D5 | F4A4 D5              B1B2 F3A3B3D4 F3A3B3D4 F3A3B3D4
+ 90 F4A4q r A4C5s A4C5s            B2 D3 F3 r
+ 91 A4C5 G4B4 F#4An4 G4B4          E3 G3 An3 B3
+ 92 G4G5d G4G5                     E3 G3B3E4 E3 G3B3E4
+ 93 G4G5q A4A5j G4G5s              G2 B2E3 | G2 B2E3
+ 94 G4G5 F4F5 B4B5 r               A2 C3F3 | A2 C3F3
+ 95 B4B5 A4A5 G4G5 F4F5            B2 F3A3 B2 F3A3
+ 96 E4E5q r C5E5                   E3 B2 E2 r
+ 97 C5E5 C5E5 Bn4Dn5 C5E5          A2A3 E3A3C4 E3A3C4 E3A3C4
+ 98 Db5F5 C5E5 r C5E5              A2A3 E3A3C4 E3A3C4 r
+ 99 C5E5 B4D5 An4C5 B4D5           E3 G3B3D4 G3B3D4 G3B3D4
+100 E4q r C5E5                     E3 G3B3D4 G3B3D4 r
+101 C5E5 B4D5 An4C5 B4D5           E3 G3B3D4 G3B3D4 G3B3D4
+102 E4q r C5E5                     E3 G3B3D4 G3B3D4 r
+103 D5F5 C5E5 Bn4Dn5 C5E5          A2A3 E3A3C4 E3A3C4 E3A3C4
+104 A4C5q r C5E5                   A2A3 E3A3C4 E3A3C4 r
+105 C5E5 C5E5 Bn4Dn5 C5E5          A2A3 E3A3C4 E3A3C4 E3A3C4
+106 Db5F5 C5E5 r C5E5              A2A3 E3A3C4 E3A3C4 r
+107 C5E5 B4D5 An4C5 B4D5           E3 G3B3D4 G3B3D4 G3B3D4
+108 E4q r C5E5                     E3 G3B3D4 G3B3D4 r
+109 C5E5 B4D5 An4C5 B4D5           E3 G3B3D4 G3B3D4 G3B3D4
+110 E4q r E4E5                     E3 G3B3D4 G3B3D4 r
+111 G4G5 E4E5 D4D5 B3B4            E2E3q E2E3q
+112 A3A4d C5E5                     A1A2d r
+113 A3A4q r                        A1A2q r
+
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg22.jpg').crop((230,30,1810,555))
+im.resize((1738,578)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 207ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg25.jpg').crop((680,83,1760,530))
+im.resize((1404,581)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 169ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg31.jpg').crop((920,30,2180,560))
+im.resize((1386,583)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 92ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg35.jpg').crop((1190,65,2520,555))
+im.resize((1463,539)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 238ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg41.jpg').crop((1350,25,2410,517))
+im.resize((1272,590)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 297ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg24.jpg').crop((1740,85,2560,540))
+im.resize((984,546)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 45ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg32.jpg').crop((770,5,1869,570))
+im.resize((1374,706)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 56ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg43.jpg').crop((1020,15,2410,525))
+im.resize((1557,571)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 15ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg45.jpg').crop((240,0,1900,530))
+im.resize((1660,530)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 14ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg32.jpg').crop((785,0,1051,365))
+im.resize((798,1095)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 128ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg31.jpg').crop((220,0,1340,525))
+im.resize((1456,683)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 139ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg31.jpg').crop((1340,0,2560,575))
+im.resize((1464,690)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 185ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg32.jpg').crop((230,0,808,546))
+im.resize((838,792)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 240ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg33.jpg').crop((200,0,1100,515))
+im.resize((1170,670)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 169ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+im=Image.open('/tmp/fg42.jpg').crop((1100,0,2237,567))
+im.resize((1308,652)).save('/tmp/fgz.jpg', quality=98)
+PY" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 199ms:
+exec
+/bin/bash -lc "sed -i 's/repeat_bar(42, 34)/repeat_bar(42, 34, rh=octaves(\""'^E5 ''^D5q D5"))/'"' astra-review/run.py
+python astra-review/run.py; python /tmp/fgvalidate.py
+cat >> /tmp/fgcheck.py <<'PY'
+from collections import Counter
+for hand in (0,1):
+ expected=Counter()
+ for idx,bar in enumerate(rs.parts[hand].getElementsByClass(m.stream.Measure),1):
+  for note in bar.flatten().notes:
+   for i,pitch in enumerate(note.pitches):
+    offset=(bar.offset+note.offset)*480
+    if bar.offset in [20,22] and not hand: offset+=22*i
+    expected[(int(offset),pitch.midi+12*(hand==0 and idx>=144))]+=1
+ actual=Counter()
+ live=set()
+ tick=0
+ for msg in mid.tracks[hand+1]:
+  tick+=msg.time
+  if msg.type=='note_on':
+   assert msg.note not in live
+   live.add(msg.note)
+   actual[tick,msg.note]+=1
+  if msg.type=='note_off':
+   live.remove(msg.note)
+ assert not live and tick==311.5*480
+ print('hand',hand,'notes',actual.total(),'missing',list((expected-actual).items())[:10], 'extra',list((actual-expected).items())[:10])
+ assert actual==expected
+PY
+HOME=/tmp/fgtest /tmp/pg-verify-venv/bin/python -B /tmp/fgcheck.py" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 1838ms:
+friendship-galop.musicxml  428,994 bytes
+friendship-galop.mid  19,959 bytes
+113 measures, 2 staves. MIDI includes all local repeats, stops at D.C.
+Schema validation 0
+<music21.stream.PartStaff P1-Staff1> 113 221.0
+[(12, 1.5), (13, 0.5), (29, 1.5), (63, 1.5), (64, 0.5), (113, 1.5)]
+<music21.stream.PartStaff P1-Staff2> 113 221.0
+[(12, 1.5), (13, 0.5), (29, 1.5), (63, 1.5), (64, 0.5), (113, 1.5)]
+66 <music21.chord.Chord C5 A-5 C6>
+67 <music21.chord.Chord A-5 C6>
+68 <music21.chord.Chord E-6 G6>
+69 <music21.chord.Chord G5 B-5>
+75 <music21.chord.Chord A-5 C6>
+78 <music21.chord.Chord C5 C6>
+79 <music21.chord.Chord E-4 E-5>
+141.5907675 [171, 1757, 2463]
+159 311.5
+hand 0 notes 877 missing [] extra []
+hand 1 notes 1230 missing [] extra []
+
+codex
+The MusicXML passed schema validation. I also expanded its repeats independently and compared all 2,107 MIDI note attacks against it. The pitches and start times matched after accounting for the rolled chords and second-pass octave change. A second scan pass caught a rhythm difference in m. 42, which I’ve corrected.
+exec
+/bin/bash -lc "cat > astra-review/README.md <<'EOF'
+# Friendship Galop
+
+R. L. Apgar · 1877 · plate 0356 · piano solo
+
+This is a manual reading of the two staves in "'`scans/002.jpg`, `003.jpg` and
+`004.jpg`, in that order. I read all 15 systems from the scans, using enlarged
+details for ledger lines, accidentals, rhythm and navigation. I did not use
+the Audiveris files to supply or correct notes. The title, composer and
+copyright line come from printed page 3. The music starts there.
+
+**The MIDI takes all three local repeats and stops at “D.C. 𝄋”. It does
+not jump back to the Introduction or the Galop.** At the editorial tempo of
+132 quarter notes per minute it runs about 2 minutes 22 seconds.
+
+## Rebuild
+
+From the project directory, run
+
+```sh
+python3 astra-review/run.py
+```
+
+Python 3.10 or newer is sufficient. No installation, network, OMR, scans or
+other input files are needed to rebuild. The script replaces the following
+two files beside itself.
+
+- [friendship-galop.musicxml](friendship-galop.musicxml) is a single MusicXML
+  4.0 piano part with treble and bass staves, written repeats and endings.
+- [friendship-galop.mid](friendship-galop.mid) is a type 1 MIDI with a tempo
+  and marker track plus separate right and left hand piano tracks. Markers
+  refer to the source measure numbers below.
+
+To edit the transcription, change the numbered calls near the top of
+[run.py](run.py) and rebuild. The pitch letters there use the current key.
+For example, `B4` in the opening key sounds B♭4. A chord is written from low
+to high in a single token. The comment above `bars` explains durations.
+`repeat_bar` copies a verified parallel bar into another **written** measure,
+with overrides for differences in the print. The MIDI itinerary is separate.
+
+## System map
+
+The numbering is editorial and counts each delimited fragment, pickup and
+alternative ending separately. Use the XML measure numbers or MIDI markers
+if a notation program renumbers implicit measures. I checked both key
+signatures on each system. The flats are B, E, A, then D for the fourth.
+The major key names reflect the cadences. The meter stays in 2/4, printed
+at both the Introduction and the Galop.
+
+| Scan | Printed page | System | Measures | Signature | Reading |
+|---|---|---|---|---|---|
+| 002 | 3 | 1 | 1–6 | 3 flats · E♭ | INTRODUCTION. Allegro. |
+| 002 | 3 | 2 | 7–12 | 3 flats · E♭ | Rolled chords, short close |
+| 002 | 3 | 3 | 13–18 | 3 flats · E♭ | GALOP. Segno over upbeat |
+| 002 | 3 | 4 | 19–24 | 3 flats · E♭ | Chromatic thirds |
+| 002 | 3 | 5 | 25–30 | 3 flats · E♭ | Endings 29 and 30, then four flats announced |
+| 003 | 4 | 1 | 31–39 | 4 flats · A♭ | Accented octaves |
+| 003 | 4 | 2 | 40–47 | 4 flats · A♭ | Endings 46 and 47, D♭ cancelled at the turn |
+| 003 | 4 | 3 | 48–55 | 3 flats · E♭ | First written return of Galop material |
+| 003 | 4 | 4 | 56–63 | 3 flats · E♭ | Short close, then four flats announced |
+| 003 | 4 | 5 | 64–72 | 4 flats · A♭ | Upbeat, then 8va over 67–68 |
+| 004 | 5 | 1 | 73–80 | 4 flats · A♭ | 8va over 75–78, D♭ cancelled at the turn |
+| 004 | 5 | 2 | 81–88 | 3 flats · E♭ | Second written return |
+| 004 | 5 | 3 | 89–96 | 3 flats · E♭ | Four flats announced after 96 |
+| 004 | 5 | 4 | 97–104 | 4 flats · A♭ | Repeat dots, “2nd Time 8va”, “dolce.” |
+| 004 | 5 | 5 | 105–113 | 4 flats · A♭ | Endings 112 and 113, D.C. and sign |
+
+The second pair of endings is on **system 2 of printed page 4**. The last
+system of that page has an octave line. The key reminders after double bars
+belong to the following music. The XML states each change once, on its first
+sounding measure. The reader controls courtesy signatures and cancellation
+glyphs. Page and system breaks are encoded as layout requests. The section
+names are above the staff in place of the print'"'s labels beside the brace.
+
+## Jumps, endings and short bars
+
+The last direction, between the staves in the second ending of printed
+page 5, reads **D.C. 𝄋**. The last glyph is a crossed S shaped like the
+sign directly over the B♭4 eighth-note pickup at **m. 13**, printed page 3,
+system 3. The repeat dots are on the preceding barline at the end of m. 112.
+There is no sign at m. 1. I read the combined instruction as returning to
+the head of the **Galop**, including its pickup. This is an interpretation
+of the paired signs. The literal letters are D.C., and the print supplies
+neither “al Segno” nor “al Fine” in words. The fermata over the repeat
+barline after m. 29 is a plausible stopping point on a return. I found no
+explicit Fine, so I retained the fermata without assigning it a playback
+stop. The XML identifies the m. 13 segno and keeps the final instruction as
+display text, with no automatic global jump.
+
+| Start | First ending | Second ending | Basis for the local return |
+|---|---|---|---|
+| 13 | 29 | 30 | Segno and pickup at the start of the Galop. Forward repeat added editorially. |
+| 31 | 46 | 47 | New four-flat strain following the double bar. Forward repeat added editorially. |
+| 97 | 112 | 113 | Printed opening dots on both staves and the second-time instruction. |
+
+The MIDI plays **1–29 → 13–28 → 30–46 → 31–45 → 47–112 → 97–111 → 113**.
+The first two start points are inferred because I see no corresponding
+opening dots there. The closing repeats and all six single-bar brackets
+are visible. Both written-out returns in E♭ remain in the score.
+
+The two staves agree on all six short measures. I used actual durations
+and marked them implicit in MusicXML, without padding or changing the meter.
+
+- **12 and 13** give three eighths plus one eighth across the section break.
+  This join is why the two labels belong to one continuous score.
+- **29** has three eighths under the fermata barline and leads back to the
+  single eighth of 13. Ending 30 has its own final upbeat.
+- **63 and 64** give three eighths plus one eighth across a double bar,
+  key change and system break.
+- **113** has a quarter and an eighth rest in each hand. A jump to 13 would
+  supply the remaining eighth. The MIDI ends after that printed rest.
+
+## Performance and editorial treatment
+
+- The Introduction has **f, p, f, p, f** at 1, 3, 5, 7 and 9. The three
+  wavy signs in 11–12 are right-hand arpeggios. Carets in 31–43 are
+  strong accents on the indicated attacks. I omitted stray specks where
+  the print does not establish a consistent articulation.
+- The two dashed **8va** lines raise only the right hand, in 67–68 and
+  75–78. The script stores the positions on the page. MusicXML stores the
+  sounding pitches with downward octave shifts for display. MIDI applies
+  the octave once. In both passages the hook falls by the closing rest.
+- **2nd Time 8va** at 97 has no dashed line or explicit end. I kept it as
+  text in the XML. For the MIDI I raise the right hand throughout the
+  second traversal of 97–111 and its ending 113. The pickup at the end
+  of 112 remains in the original register. This scope is editorial.
+- No metronome number is printed. I used 132 throughout, with no pedal,
+  rubato or extra time at the fermata. MIDI right-hand velocities are 88
+  for forte, 53 for piano, 76 from the Galop and 62 from dolce. The left hand
+  is 13 lower. Accents add 11. Notes sound for roughly 94% of their value
+  in the Introduction and dolce and 86% elsewhere. The rolls rise by
+  successive 22-tick offsets at 480 ticks per quarter. These choices affect
+  playback only. The XML carries the tempo as a sound setting.
+
+## Spot checks and uncertainty
+
+These are the places I would check first against the scans. Octave numbers
+use C4 for middle C. Pitch lists here include the signature. The principal
+uncertainties are the direction of the final jump, the scope of the
+conditional octave instruction and the interior notes of dense chords.
+
+| Measures | Reading and reason to check |
+|---|---|
+| 3–4, 7–8 | Closely spaced bass-clef ledger lines. I read B♭3–F4–A♭4 then B♭3–E♭4–G4 in 3 and B♭3–D4–F4 in 4. In 7–8 the high pairs descend B♭3–G4, A♭3–F4, G3–E♭4. |
+| 9–12 | Inner noteheads touch the stems. I read the RH chord in 10 as F4–A♭4–B♭4–D5, resolving to E♭4–G4–B♭4–E♭5. |
+| 14–15, 18–19, 48–49, 52–53, 81–82, 85–86, 89 | The offset heads in the LH dominant chord are crowded. My reading is F3–A♭3–B♭3–D4 over the preceding B♭ bass octave. |
+| 20, 24, 54, 58, 87, 91 | I read the third RH dyad as F♯4–A♮4. The rising LH line in 24, 58 and 91 also has A♮3. |
+| 23, 25, 57, 59, 90, 92 | The parallels differ. In 23 I see a dotted quarter before the two sixteenths. In 57 and 90 there is a quarter and eighth rest. In 25 I read two dots and a sixteenth flag, compared with a dotted quarter and eighth in 59 and 92. The LH also differs in all three. |
+| 29–31, 46–47 | The opening repeat positions described above are inferred. I read the arch with a dot at 29 as a barline fermata. |
+| 34, 42–45 | The accented D♭ octaves in 34 and 42 have different lengths. In 42 the middle octave is a quarter with no following rest. In 45 I read the LH chord on the second eighth with an extra low E♭3, absent on the fourth. |
+| 65–68, 73–76 | I read the wide RH chords in 65–66 and 73–74 as C5–A♭5–C6. In 67 and 75 the paired naturals raise B♭ and D♭ on the third eighth. |
+| 77–79 | I read the last LH chord in 77 as A♭3–C4–E♭4. The RH octaves in 79 are back at staff pitch, with lower notes E♭4, G4, D♭5, G4. |
+| 89, 92, 94 | I retained the bass octave and chords at 89, the alternating LH at 92 and the short B♭ octave followed by a rest at 94. They differ from earlier versions of the phrase. |
+| 97–113 | The paired naturals in 97, 103 and 105 and the explicit D♭ reminders in 98 and 106 are retained. Check the unbracketed octave instruction and final direction as discussed above. |
+
+## Checks performed
+
+The builder checks the rhythm of each hand, the XML durations after
+serialization, repeat counts and the MIDI timeline. I separately validated
+the file against the MusicXML 4.0 schema and opened it in music21. Both
+staves contain 113 measures and 221 quarter-note units before repeats.
+Independent repeat expansion produced 159 measure visits and 311½
+quarter-note units. I read the MIDI with Mido and compared its 877
+right-hand and 1,230 left-hand note attacks with the expanded XML, allowing
+for the rolled onsets and conditional octave. All matched, with no hanging
+notes. Those tests check file consistency. A mistaken reading of the print
+could still be present in both files.
+EOF
+ls -l astra-review
+D="'$(mktemp -d); cp astra-review/run.py astra-review/requirements.txt "$D"; (cd "$D" && python -I run.py); cmp "$D/friendship-galop.mid" astra-review/friendship-galop.mid && cmp "$D/friendship-galop.musicxml" astra-review/friendship-galop.musicxml && echo '"'Clean rebuild matches'; git status --short -- astra-review/" in /home/ai/dev/fs-worktrees/friendship-galop/interpretations/friendship-galop
+ succeeded in 462ms:
+total 476
+-rw-rw-r-- 1 ai ai  10644 Jan  1 12:01 README.md
+-rw-rw-r-- 1 ai ai  19959 Jan  1 12:00 friendship-galop.mid
+-rw-rw-r-- 1 ai ai 428994 Jan  1 12:00 friendship-galop.musicxml
+-rw-rw-r-- 1 ai ai     75 Jan  1 11:57 requirements.txt
+-rw-rw-r-- 1 ai ai  18244 Jan  1 12:00 run.py
+friendship-galop.musicxml  428,994 bytes
+friendship-galop.mid  19,959 bytes
+113 measures, 2 staves. MIDI includes all local repeats, stops at D.C.
+Clean rebuild matches
+?? astra-review/
+
+codex
+Completed the independent transcription from all three scans, without using the Audiveris exports.
+
+### Deliverables
+
+All five files are in `astra-review/`.
+
+- [MusicXML score](astra-review/friendship-galop.musicxml)
+- [MIDI performance](astra-review/friendship-galop.mid)
+- [run.py](astra-review/run.py)
+- [requirements.txt](astra-review/requirements.txt)
+- [README and editorial review](astra-review/README.md)
+
+### Findings
+
+- **113 numbered measures**, including pickups and alternative endings, across 15 systems.
+- **2/4 throughout**, alternating between E♭ major and A♭ major.
+- Three sets of repeat endings preserved.
+- The final marking reads **D.C. 𝄋**. The matching segno appears above the Galop pickup at measure 13. I interpret the return as starting there, excluding the Introduction.
+
+**The MIDI plays all three local repeats, including the second-time octave instruction, and stops at the final D.C. without expanding that jump.** Its duration is approximately 2:22.
+
+The MusicXML passed schema validation. All 2,107 MIDI note attacks matched the independently expanded score after accounting for performance choices. A clean rebuild reproduced both files byte-for-byte.
+
+The README documents the remaining uncertainties measure by measure, particularly dense chord voicings, inferred repeat starts, and the scope of the second-time octave instruction. I would treat this as a reviewed transcription requiring targeted spot-checks before declaring it note-perfect.
+tokens used
+131,260
+Completed the independent transcription from all three scans, without using the Audiveris exports.
+
+### Deliverables
+
+All five files are in `astra-review/`.
+
+- [MusicXML score](astra-review/friendship-galop.musicxml)
+- [MIDI performance](astra-review/friendship-galop.mid)
+- [run.py](astra-review/run.py)
+- [requirements.txt](astra-review/requirements.txt)
+- [README and editorial review](astra-review/README.md)
+
+### Findings
+
+- **113 numbered measures**, including pickups and alternative endings, across 15 systems.
+- **2/4 throughout**, alternating between E♭ major and A♭ major.
+- Three sets of repeat endings preserved.
+- The final marking reads **D.C. 𝄋**. The matching segno appears above the Galop pickup at measure 13. I interpret the return as starting there, excluding the Introduction.
+
+**The MIDI plays all three local repeats, including the second-time octave instruction, and stops at the final D.C. without expanding that jump.** Its duration is approximately 2:22.
+
+The MusicXML passed schema validation. All 2,107 MIDI note attacks matched the independently expanded score after accounting for performance choices. A clean rebuild reproduced both files byte-for-byte.
+
+The README documents the remaining uncertainties measure by measure, particularly dense chord voicings, inferred repeat starts, and the scope of the second-time octave instruction. I would treat this as a reviewed transcription requiring targeted spot-checks before declaring it note-perfect.

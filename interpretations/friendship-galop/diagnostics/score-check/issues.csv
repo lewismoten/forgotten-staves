@@ -1,0 +1,19 @@
+severity,code,number,part,detail
+info,short,12,P1,3/2 < 2
+review,early_voice,12,P1,"('1', '1') ends at 3/2 of 2"
+review,early_voice,12,P1,"('2', '2') ends at 3/2 of 2"
+info,short,13,P1,1/2 < 2
+review,early_voice,13,P1,"('1', '1') ends at 1/2 of 2"
+review,early_voice,13,P1,"('2', '2') ends at 1/2 of 2"
+info,short,29,P1,3/2 < 2
+review,early_voice,29,P1,"('1', '1') ends at 3/2 of 2"
+review,early_voice,29,P1,"('2', '2') ends at 3/2 of 2"
+info,short,63,P1,3/2 < 2
+review,early_voice,63,P1,"('1', '1') ends at 3/2 of 2"
+review,early_voice,63,P1,"('2', '2') ends at 3/2 of 2"
+info,short,64,P1,1/2 < 2
+review,early_voice,64,P1,"('1', '1') ends at 1/2 of 2"
+review,early_voice,64,P1,"('2', '2') ends at 1/2 of 2"
+info,short,113,P1,3/2 < 2
+review,early_voice,113,P1,"('1', '1') ends at 3/2 of 2"
+review,early_voice,113,P1,"('2', '2') ends at 3/2 of 2"
