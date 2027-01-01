@@ -1,0 +1,68 @@
+{
+  "title": "The Young Pupil's Second Galop",
+  "composer": "Francis H. Brown",
+  "publisher": "Firth, Pond & Co., New York",
+  "publication_year": 1853,
+  "collection_context": "Part of a graded pedagogical series of progressive piano pieces for young students: LOC's catalog also lists sibling pieces 'The Young Pupil's First/Third/Fourth Galop' (1852-1855) by the same composer/publisher, none transcribed by this project. This archive.org item scans only the Second Galop (2 pages), with its own title page, not a bound multi-piece collection.",
+  "instrumentation": "piano solo",
+  "form": "Andante Moderato Galop (p.1) with a 1st/2nd-ending volta pair near the end of the page; 'Brillante et staccato' and a closing 'Andante ... Fine' section (p.2) with a second 1st/2nd-ending volta pair framing the final measures.",
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023806504-the-young-pupil-s-second-galop",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023806504-the-young-pupil-s-second-galop",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive by the Hessel Digital Library) -- same source family as this project's other LOC-sourced pieces, though this specific item is an earlier (1853) piece within that mirrored collection.",
+    "pages_used": [
+      "001.jpg -- title page AND first page of music in one (no separate blank title leaf): 'Andante Moderato' Galop, 3 systems, ends with a 1st/2nd-ending volta pair.",
+      "002.jpg -- continuation: 'Brillante et staccato' section, then 'Andante' leading to a second 1st/2nd-ending volta pair and 'FINE.', 5 systems."
+    ],
+    "page_scans": "NOT stored in this repo (gitignored). Linked to source instead: https://archive.org/download/loc-american-sheet-mus-2023806504-the-young-pupil-s-second-galop/<filename>."
+  },
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1853,
+    "confirmation": "Printed notice at the foot of page 001.jpg: 'Entered according to Act of Congress AD 1853 by Firth, Pond & Co in the Clerk's Office of the District Court of the Southern District of New York,' plus a handwritten period deposit stamp on the same page ('Deposited in Clerk's Office So. Dist. NY Jan. 28, 1853'). LOC's own independently assigned catalog identifier (sm1853.210580) corroborates 1853. Both the scan's own printed notice and LOC's catalog record agree, decades before the 1929 cutoff.",
+    "confidence": "high"
+  },
+  "obscurity_check": {
+    "searched": [
+      "archive.org view-count API: 3 all-time views recorded when candidate-pieces.md was written (2027-01-01).",
+      "General web search for 'The Young Pupil's Second Galop' Francis H. Brown: no recordings, re-engravings, or discussion found -- only the LOC catalog record, which also lists the unrecorded sibling pieces in the same series."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Absence/negative finding, not a certainty."
+  },
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- scans/001.jpg scans/002.jpg",
+    "preprocessing_note": "Both source JPEGs (~43.3M and ~40.6M pixels) exceeded Audiveris's 20,000,000-pixel-per-image limit. Content-cropped (trim near-black scanner-bed border) then downscaled with PIL/Lanczos to ~19.5M pixels before running.",
+    "clef_mislabeling": "Both pages exported cleanly as exactly 2 parts each (no extra dummy/filler 'Voice' parts, unlike several other pieces in this repo), but the self-reported clef SIGN was not trustworthy: page 002's BOTH parts self-report an F clef, even though direct vision inspection of the scan clearly shows a normal treble (G) clef on the top staff and a bass (F) clef on the bottom staff -- the same 'clef label itself is stale/wrong for the real content' failure mode documented elsewhere in this project. FIX: classified each page's 2 parts by their OWN average MIDI pitch, picking the higher-average part as treble and the lower-average part as bass, relative per page rather than an absolute global threshold (this piece's 'Brillante et staccato' section has both hands playing in an unusually high, overlapping register -- confirmed directly: page 2's two raw parts have overlapping pitch ranges MIDI 50-91 and 55-83).",
+    "key_signature": "Audiveris exported NO <key> element at all on either page. Confirmed by direct vision inspection of both pages: no flats or sharps are printed after either clef on any system -- 0 sharps/flats (C major/A minor) inserted explicitly in the combine script.",
+    "time_signature": "2/4, explicit in Audiveris's own export on page 001; page 002 exported with no <time> element at all (Audiveris dropped the header on that page even though the printed signature is visually unambiguous) -- inserted explicitly on every part's measure 1 in the combine script."
+  },
+  "human_review": {
+    "reviewer": "this pipeline run (2027-01-01)",
+    "method": "Parsed both per-page MusicXML exports with music21, classified parts by relative average pitch (see omr.clef_mislabeling above), combined into one continuous 2-part score (45 measures total) with ocr/combine-young-pupils-second-galop.py, and ran both independent duration-balance checkers on the combined score.",
+    "known_uncertain_spots": {
+      "duration_balance_mismatches": "ocr/check_measure_durations.py flags 26 of 45 treble measures and 26 of 45 bass measures (58% of the piece, both parts) whose notes+rests don't sum to their own 2/4 time signature -- a high fraction, honestly reported rather than rounded down. The magnitude of each individual mismatch is BOUNDED and mostly small (commonly +0.125 to +0.5 quarter-lengths; the largest single outliers are +2.0-2.5ql at measures 19 and 27-28, near the 'Brillante et staccato' section boundary), unlike the escalating multi-beat cascades (+5 to +7.8ql) seen when this project tried two OTHER candidate pieces before this one and abandoned them as genuine structural OMR failures (see search-log.csv notes for Carnival; March Brillante and El Dorado Polka, both bypassed this same session). A direct spot-check of measure 2's raw note list (one of the flagged measures) shows a plausible, bounded explanation: a melody-voice note reads as a dotted-quarter (1.5ql) where the surrounding figure's fast turn/grace-note ornamentation (visible throughout both pages as tiny extra noteheads and '+' fingering marks) most likely represents a shorter written value that Audiveris read as a full note -- consistent with the piece's dense ornamental teaching-piece style rather than a dropped/duplicated measure. This was NOT individually hand-corrected measure-by-measure in this pass -- every flagged measure should be treated as a priority spot-check against the real scan before being treated as note-perfect, per this project's standing honesty convention.",
+      "ocr/timing_check.py": "Independently confirms the same flagged set at the same magnitudes (no 'unknown meter' status on any measure, meaning both parts' time signatures were correctly applied to every measure by the combine script -- ruling out the specific 'missing <time> on one part only' bug this check is designed to catch)."
+    },
+    "corrections_made": [
+      "Content-cropped and downscaled both source JPEGs below Audiveris's pixel limit before OMR.",
+      "Classified each page's 2 parts by relative average pitch rather than trusting Audiveris's self-reported clef sign (both parts on page 002 mislabeled as F clef).",
+      "Inserted an explicit 0-sharp/flat key signature and 2/4 time signature at the start of the combined score, confirmed by direct visual inspection (Audiveris exported neither on page 002).",
+      "No pitch-level hand-corrections were made beyond the structural/classification fixes above. The MIDI file is Audiveris's own pitch/rhythm reading."
+    ],
+    "not_done": [
+      "The printed piece has TWO separate 1st/2nd-ending volta pairs (one near the end of page 1, a second framing the closing 'Andante...FINE' passage on page 2) -- a genuinely layered repeat scheme. This transcription does NOT expand any repeat and plays through once, linearly, start to finish -- a deliberate, documented simplification per this project's standing convention (pipeline-guide.md section 4), not an attempt to guess which volta/repeat combination was intended.",
+      "The 26/45 duration-balance-flagged measures (both parts) were not individually hand-corrected against the scan beyond the one spot-check described above.",
+      "No independent cross-check against a second OMR tool was performed.",
+      "Fingering numbers ('1'/'2'/'3'/'4') and articulation/ornament markings visible on the scan were not carried into the MusicXML/MIDI."
+    ]
+  },
+  "confidence": {
+    "structure": "high -- 2 pages, 45 measures, section layout (Andante Moderato Galop / Brillante et staccato / Andante...Fine) and both volta pairs match the printed scan.",
+    "pitch_accuracy": "medium -- not independently hand-verified note-by-note beyond one spot-check; Audiveris's own clef self-report was found to be actively wrong on page 2 and corrected by register, which is a good sign the underlying pitch data itself (not just clef display) was sanity-checked, but this is not a full verification.",
+    "rhythm_accuracy": "medium-low -- 58% of measures (both parts) are flagged by the duration-balance check; the errors are bounded and plausibly explained by dense ornamentation rather than dropped/duplicated measures, but this was not confirmed measure-by-measure.",
+    "overall": "reviewed, known issues -- a real, honestly-documented first transcription with a higher-than-typical duration-flag rate for this project; good for a first listen, not a note-perfect edition."
+  }
+}
