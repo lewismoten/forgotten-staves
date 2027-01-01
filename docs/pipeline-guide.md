@@ -81,10 +81,37 @@ writeup in candidate-pieces.md for strong picks):
   transcription/recording/modern edition. Record what you searched and that
   you found nothing (or what you found) — this is a documented *absence*
   finding, not a certainty (see Argus Galop's `obscurity_check` block).
+  **Archive.org's own view-count for the item is weak evidence on its own**
+  (flagged by the project owner 2027-01-02): a scan can show 0-12 views
+  simply because it was recently digitized/uploaded, independent of whether
+  the MUSIC itself is obscure — a newly-scanned copy of a famous song proves
+  nothing about the song's fame. Treat the view count as one minor signal
+  among several, never the deciding one, and always separately check
+  whether the SONG/TUNE itself (not just this specific scanned arrangement)
+  has a performance/recording history — Arkansas Traveller's own
+  `obscurity_check` already does this correctly (the underlying fiddle tune
+  is a famous American standard; this specific 1851 Iucho piano arrangement
+  of it is what's actually obscure) and is the template to follow. Comrades
+  Waltz's `obscurity_check` does NOT yet do this and needs a follow-up check
+  (composer Felix McGlennon's 1887 song "Comrades" was a genuinely famous
+  Victorian music-hall hit in its vocal form — whether this piano-solo
+  instrumental arrangement of it counts as "obscure" the way the rest of
+  this project's pieces are is an open, not-yet-resolved question; don't
+  claim either answer without checking). When a piece turns out to be based
+  on/derived from a widely-known tune or song, SHIP it anyway if it's
+  otherwise a good fit (the instrumental arrangement, specific edition, or
+  performance history can still be its own obscure story) — just label it
+  honestly on the piece's own page/provenance as "well-known tune, this
+  arrangement obscure" rather than silently implying the whole piece is a
+  forgotten discovery when the melody itself isn't.
 - Prefer carnival/fair/circus-organ-style genre (galops, marches, polkas)
   and well-recognized-feeling old tunes, per the project's actual taste, but
   don't force it — a genuinely interesting obscure piece in another genre is
-  fine too.
+  fine too. Actively balance the catalog's era/demographic coverage too:
+  check candidate-pieces.md's own running tally before choosing a year to
+  sweep — Civil War-era (1861-65) pieces and women composers are both
+  currently underrepresented and worth deliberately seeking out, not just
+  taking whatever the next chronological year turns up.
 
 ## 2. Transcribing (OMR)
 
