@@ -33,6 +33,10 @@ visible rather than hidden).
 """
 import json
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from featured_pieces import FEATURED_CSS, featured_section_html
 
 CATALOG_PATH = "catalog.json"
 OUT_DIR = "category"
@@ -310,7 +314,7 @@ STYLE = """
   .cat-index-list h2 { margin: 0 0 0.3rem; }
   .cat-index-list .count { color: #7a3b2e; font-size: 0.9rem; }
   .repo-links { margin-top: 2.5rem; font-size: 0.85rem; color: #555; border-top: 1px solid #ddd; padding-top: 1rem; }
-"""
+""" + FEATURED_CSS
 
 HEAD_FONT_LINK = (
     '<link rel="preconnect" href="https://fonts.googleapis.com">'
@@ -412,6 +416,7 @@ def generate():
   <h1>Browse by category</h1>
   <p class="tagline">Every piece grouped by its own printed genre — what kind of music it is,
   what to listen for, and where it would have been played or danced.</p>
+  {featured_section_html(catalog, player_href_prefix="../")}
   <ul class="cat-index-list">
     {''.join(index_items)}
   </ul>
