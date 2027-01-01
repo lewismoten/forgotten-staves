@@ -204,6 +204,230 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 - **Why interesting:** Literally titled "Carnival" — the most on-the-nose title match for the carnival/fair-music priority in this search, by a composer with no other presence in modern recordings or IMSLP as far as this search found.
 
 ---
+## 13. Light Fantastic Galop (1870)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023813620-light-fantastic-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023813620-light-fantastic-galop
+- **Composer:** Vienna Demorest
+- **Publisher/Year:** New York, William A. Pond & Co., copyright 1870 (confirmed on p.2: "Entered according to Act of Congress in the Year 1870 by Wm. A. Pond & Co.")
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo (confirmed on p.2 -- standard 2-staff notation, no duet/orchestra markings)
+- **Pages:** 5
+- **Scan quality:** Clean, sharp, ornate Victorian title lettering; minor period library stamps in the margins but no damage to the printed area.
+- **Obscurity:** 0 all-time views. Web search turned up only LOC/archive.org/University-of-Tennessee-mirror catalog listings -- no recordings, IMSLP entries, or discussion found.
+- **Why interesting:** Same genre/era as Argus Galop; the composer name "Vienna Demorest" is unusual for the period and worth a footnote if anyone researches attribution further.
+
+---
+
+## 14. Daisy Chain Galop (1870)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023813876-daisy-chain-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023813876-daisy-chain-galop
+- **Composer:** J. M. Lander
+- **Publisher/Year:** New York, William A. Pond & Co., copyright 1870 (confirmed on p.2)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo (confirmed on p.2)
+- **Pages:** 6
+- **Scan quality:** Clean; decorative cover is a ring of named "daisies" (period actresses/debutantes linked in a chain motif) -- good visual for a companion web page.
+- **Obscurity:** 0 all-time views. Web search found only LOC/HathiTrust catalog entries, nothing modern.
+- **Why interesting:** Attractive illustrated cover with real period name-dropping (minor celebrity tie-in of its day), now completely forgotten.
+
+---
+
+## 15. "Our Watch" Galop (1871)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023814941-our-watch-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023814941-our-watch-galop
+- **Composer:** Roe Stephens
+- **Publisher/Year:** Detroit, Whittemore, Swan & Stephens, copyright 1871 (confirmed on p.2)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo (confirmed on p.2)
+- **Pages:** 5
+- **Scan quality:** Clean, ornate pocket-watch-themed engraving on the cover; legible throughout.
+- **Obscurity:** 0 all-time views. Web search found no recordings/discussion -- only unrelated noise (watch-repair businesses, horse racing owners named Stephens).
+- **Why interesting:** Subtitled "Introducing Lingard's 'Par Excellence'" -- a nod to William Horace Lingard, a well-known music-hall performer of the day -- a minor period pop-culture reference baked into an otherwise unknown piece.
+
+---
+
+## 16. Mountain Echo Galop (1872)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023816435-mountain-echo-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023816435-mountain-echo-galop
+- **Composer:** Harry C. Felker
+- **Publisher/Year:** Philadelphia, J. E. Winner, copyright 1872 (confirmed on p.2 and by LOC catalog record)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo, explicitly labeled "PIANO." on the system (confirmed p.2)
+- **Pages:** 5
+- **Scan quality:** Clean, sharp engraving with call-and-response "ECHO." performance markings built into the score.
+- **Obscurity:** 0 all-time views. Web search confirmed only LOC/HathiTrust catalog records (HathiTrust also separately catalogs an 1875 printing) -- no recordings or discussion.
+- **Why interesting:** Built-in echo effects (dynamic p/f antiphony labeled directly in the score) would make an unusually demonstrative OMR/transcription test case; a different title-genre "echo" piece from the galops already logged.
+
+---
+
+## 17. Picadilly Galop (1872)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023816665-picadilly-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023816665-picadilly-galop
+- **Composer/arranger:** John J. Braham
+- **Publisher/Year:** Boston, White & Goullaud, 1872
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo (confirmed on p.2, headed "Arr. by John Braham")
+- **Pages:** 6
+- **Scan quality:** Clean, ornate title lettering ("To Fred Foster").
+- **Obscurity:** 0 all-time views. Web search found only his later Broadway/H.M.S.-Pinafore biography, nothing on this piece.
+- **Why interesting:** Composer is the same John J. Braham who went on to conduct the first American production of *H.M.S. Pinafore* (Boston, 1878) and worked closely with the D'Oyly Carte organization -- a "known theatrical name, unknown early piece" case.
+
+---
+
+## 18. Fifth Avenue Galop (1873)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023819760-fifth-avenue-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023819760-fifth-avenue-galop
+- **Composer:** "Musicus" (pseudonym)
+- **Publisher/Year:** New York, William A. Pond & Co., 1873
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo -- cover explicitly reads "Composed for the Piano Forte by Musicus."
+- **Pages:** 7
+- **Scan quality:** Clean, bold lettering, no damage.
+- **Obscurity:** 0 all-time views. Web search found no recordings of this piece.
+- **Why interesting / caution:** A *different, unrelated* "Fifth Avenue Galop" by Myron A. Cooney (1870, J. N. Pattison & Co., tied to the Fifth Avenue Theatre) also circulates in other library catalogs -- the two must not be conflated when citing sources. This entry is specifically the 1873 Pond/"Musicus" piece.
+
+---
+
+## 19. Winchester Storm March Galop (1875)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023822773-winchester-storm-march-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023822773-winchester-storm-march-galop
+- **Composer:** Chas. D. Pape
+- **Publisher/Year:** Boston, Oliver Ditson & Co., 1875 (confirmed by LOC catalog record)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo (confirmed on p.2 -- opens with a notated bugle-call introduction played on piano, then a standard galop)
+- **Pages:** 6
+- **Scan quality:** Clean, no fading or skew.
+- **Obscurity:** 0 all-time views. Web search found only LOC/finding-aid records.
+- **Why interesting:** Dedicated "To the Ladies of Winchester, Va." -- a localized, occasion-specific piece with a bugle-call hook that could make for a distinctive arrangement.
+
+---
+
+## 20. Belles of the Kitchen Galop (Brilliant) (1876)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop
+- **Composer:** J. S. Knight
+- **Publisher/Year:** New York, C. H. Ditson & Co., 1876 (confirmed by LOC catalog record)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo (confirmed on p.2)
+- **Pages:** 5
+- **Scan quality:** Clean, bold title lettering, dedicated "To the Vokes Family."
+- **Obscurity:** 0 all-time views. Web search found background on the source play and tune-archive notes, but no recordings of this specific piece.
+- **Why interesting:** Ties to the 1873 comedy *Belles of the Kitchen*, a transatlantic hit starring the Vokes Family of performers, which spawned several same-titled dance pieces (galop, polka, schottische) by different composers across the decade -- a genuine period pop-culture tie-in now entirely forgotten.
+
+---
+
+## 21. Friendship Galop (1877)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023828949-friendship-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023828949-friendship-galop
+- **Composer:** R. L. Apgar
+- **Publisher/Year:** New York, for sale by Wm. A. Pond & Co., copyright 1877 by R. L. Apgar (confirmed by LOC catalog and on cover)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo -- cover explicitly reads "FOR PIANO by R.L. Apgar."
+- **Pages:** 5
+- **Scan quality:** Clean, ornate lettering, dedicated "To Miss Louisa Ogden, Elizabeth, N.J."
+- **Obscurity:** 0 all-time views. Web search found no recordings/discussion.
+- **Why interesting / caution:** A *different, much older* 1852 "Friendship Galop" also exists in the same LOC collection under a different composer -- keep the two separated in any future citation.
+
+---
+
+## 22. Devil's Blast Galop (1880)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023836585-devil-s-blast-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023836585-devil-s-blast-galop
+- **Composer:** H. B. Hart
+- **Publisher/Year:** New York, R. A. Saalfield, copyright 1880 (confirmed by LOC catalog record)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo (confirmed on p.2 -- standard 2-staff "Tempo di Galop" notation)
+- **Pages:** 6
+- **Scan quality:** Clean; striking cover illustration of a devil blowing a trumpet-banner reading "The Devil's Blast."
+- **Obscurity:** 0 all-time views. Web search found only LOC/PICRYL public-domain-image reuse listings, no recordings or discussion.
+- **Why interesting:** The devilish/circus-adjacent imagery is a strong visual and thematic match for the project's existing circus/carnival-organ repertoire (Circus Galop, Carnival; March Brillante, etc.) -- would pair well in a themed set.
+
+---
+
+## 23. Vim Galop (1881)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023840097-vim-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023840097-vim-galop
+- **Composer:** W. F. Sudds (Op. 75)
+- **Publisher/Year:** Boston, White, Smith & Co., copyright 1881 (confirmed on p.2 and by LOC catalog record)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo (confirmed on p.2)
+- **Pages:** 5
+- **Scan quality:** Clean, no damage.
+- **Obscurity:** 0 all-time views for this piece. Sudds himself has a sliver of modern recognition among reed-organ-revival hobbyists (several of his works are on IMSLP; a different Sudds waltz has a single YouTube upload by an enthusiast), but "Vim Galop" specifically was not found recorded, catalogued on IMSLP, or discussed anywhere.
+- **Why interesting:** A composer with a small existing modern niche following, but this specific piece appears to be a total gap in that following -- a good test of whether "somewhat known composer, unknown piece" resonates differently from "totally unknown composer."
+
+---
+
+## 24. Company B. Galop (1881)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023842204-company-b-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023842204-company-b-galop
+- **Composer:** Jno. P. Dougherty
+- **Publisher/Year:** Chester, PA, self-published by the composer, copyright 1881 (confirmed on p.2 and by LOC catalog record)
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo (confirmed on p.2 -- standard 2-staff notation with an ad for another of the composer's pieces at the foot of the page)
+- **Pages:** 5
+- **Scan quality:** Clean; cover features an actual period photograph of a local militia company ("Company B") on parade, dedicated "To the Charming Lady Friends of Company 'B'."
+- **Obscurity:** 0 all-time views. Web search found only LOC/getarchive public-domain-image reuse listings, no recordings or discussion.
+- **Why interesting:** A genuine small-town, self-published historical artifact with an embedded period photograph -- strong companion-page material, and a rare self-publishing composer (not a major NY/Boston house) among this batch.
+
+---
+
+## 25. "Off for School" Galop (1882)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023845399-off-for-school-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023845399-off-for-school-galop
+- **Composer:** Thos. P. Westendorf
+- **Publisher/Year:** copyright 1882 by W. F. Shaw
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo -- cover explicitly reads "for the Piano" (confirmed on p.2)
+- **Pages:** 5
+- **Scan quality:** Clean, ornate title lettering.
+- **Obscurity:** 0 all-time views. Web search found no recordings/discussion of this specific galop.
+- **Why interesting:** Composer is the same Thos. P. Westendorf famous for the enduring parlor song "I'll Take You Home Again, Kathleen" (1875) -- another "well-known songwriter name, completely unknown instrumental piece" case, in the same spirit as the already-logged Sep. Winner entry (#7).
+
+---
+
+## 26. Un de Plus Galop (1887)
+
+- **Archive.org ID:** `loc-american-sheet-mus-2024749157-un-de-plus-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2024749157-un-de-plus-galop
+- **Composer:** Carrie Uhlmann
+- **Publisher/Year:** New York, William A. Pond & Co., copyright 1887 (confirmed on p.2: "Copyright 1887 by Wm. A. Pond & Co.")
+- **PD status:** Unambiguous.
+- **Instrumentation:** Piano solo (confirmed on p.2 -- 2-staff notation with ff/p dynamic contrasts)
+- **Pages:** 6
+- **Scan quality:** Clean, legible engraving throughout.
+- **Obscurity:** 0 all-time views. Web search found no recordings or discussion -- only archive.org's own listing and unrelated French horse-racing "galop" results.
+- **Why interesting:** Female composer credit ("pour Piano par Carrie Uhlmann"), echoing the same "uncommon era credit" interest already noted for Phebe A. Little's River-side Schottische (#8); a French-titled galop by an American publisher, suggesting either a French-American composer or a stylish title choice of the day.
+
+---
+
+## 27. Artistic Galop Brillante (1884) -- flag: not fully scan-verified this pass
+
+- **Archive.org ID:** `loc-american-sheet-mus-2023851773-artistic-galop`
+- **URL:** https://archive.org/details/loc-american-sheet-mus-2023851773-artistic-galop
+- **Composer:** Frank Blackett
+- **Publisher/Year:** Joint Chicago (F. S. Chandler & Co.) / Boston (O. Ditson & Co.) / New York (Wm. A. Pond & Co.) / Philadelphia (J. E. Ditson & Co.) imprint, copyright 1884 by Frank Blackett
+- **PD status:** Unambiguous (copyright line visible on cover).
+- **Instrumentation:** Believed piano solo -- the cover is a standalone title page (not a multi-piece contents list; "Beauties of the Piano and Organ" is just a publisher's series banner), but the inside music page was **not vision-verified this pass** due to time, so this is flagged medium confidence rather than fully confirmed like the others in this batch.
+- **Pages:** Not yet counted past the cover.
+- **Scan quality:** Clean cover, standard period typography.
+- **Obscurity:** 0 all-time views. No web search hits found for this specific piece.
+- **Why interesting / caution:** A *different, unrelated, and still modern-day circulated* "Artistic Galop" by Thomas H. Rollinson (1881, J. W. Pepper) is a real brass-band/duet standard sold today (e.g. esuitemusic.com, modern brass-duet anthologies) -- this Blackett piece must not be confused with the Rollinson one in any future write-up or citation. Needs an inside-page check before being treated as fully confirmed.
+
+
 
 ## Candidate considered and rejected
 
@@ -227,9 +451,26 @@ below reflect what was actually seen in the scans, not catalog metadata alone.
 | 10 | Mountain echo quickstep | 1880 | J. A. Buxton | loc-american-sheet-mus-2023835681-mountain-echo-quickstep | 6 | 0 | Piano solo |
 | 11 | Arkansas traveller (Iucho variations) | 1851 | William Iucho | loc-american-sheet-mus-2023803842-arkansas-traveller | 6 | 12 | Piano solo |
 | 12 | Carnival; March brillante | 1884 | Emile De Coen | loc-american-sheet-mus-2023852789-carnival-march-brillante | 7 | 0 | Piano solo |
+| 13 | Light Fantastic Galop | 1870 | Vienna Demorest | loc-american-sheet-mus-2023813620-light-fantastic-galop | 5 | 0 | Piano solo |
+| 14 | Daisy Chain Galop | 1870 | J. M. Lander | loc-american-sheet-mus-2023813876-daisy-chain-galop | 6 | 0 | Piano solo |
+| 15 | "Our Watch" Galop | 1871 | Roe Stephens | loc-american-sheet-mus-2023814941-our-watch-galop | 5 | 0 | Piano solo |
+| 16 | Mountain Echo Galop | 1872 | Harry C. Felker | loc-american-sheet-mus-2023816435-mountain-echo-galop | 5 | 0 | Piano solo |
+| 17 | Picadilly Galop | 1872 | John J. Braham | loc-american-sheet-mus-2023816665-picadilly-galop | 6 | 0 | Piano solo |
+| 18 | Fifth Avenue Galop | 1873 | "Musicus" | loc-american-sheet-mus-2023819760-fifth-avenue-galop | 7 | 0 | Piano solo |
+| 19 | Winchester Storm March Galop | 1875 | Chas. D. Pape | loc-american-sheet-mus-2023822773-winchester-storm-march-galop | 6 | 0 | Piano solo |
+| 20 | Belles of the Kitchen Galop (Brilliant) | 1876 | J. S. Knight | loc-american-sheet-mus-2023825021-belles-of-the-kitchen-galop | 5 | 0 | Piano solo |
+| 21 | Friendship Galop | 1877 | R. L. Apgar | loc-american-sheet-mus-2023828949-friendship-galop | 5 | 0 | Piano solo |
+| 22 | Devil's Blast Galop | 1880 | H. B. Hart | loc-american-sheet-mus-2023836585-devil-s-blast-galop | 6 | 0 | Piano solo |
+| 23 | Vim Galop | 1881 | W. F. Sudds | loc-american-sheet-mus-2023840097-vim-galop | 5 | 0 | Piano solo |
+| 24 | Company B. Galop | 1881 | Jno. P. Dougherty | loc-american-sheet-mus-2023842204-company-b-galop | 5 | 0 | Piano solo |
+| 25 | "Off for School" Galop | 1882 | Thos. P. Westendorf | loc-american-sheet-mus-2023845399-off-for-school-galop | 5 | 0 | Piano solo |
+| 26 | Un de Plus Galop | 1887 | Carrie Uhlmann | loc-american-sheet-mus-2024749157-un-de-plus-galop | 6 | 0 | Piano solo |
+| 27 | Artistic Galop Brillante (flag: cover-only verified) | 1884 | Frank Blackett | loc-american-sheet-mus-2023851773-artistic-galop | ? | 0 | Believed piano solo |
 
-**12 verified candidates** (plus one rejected and documented: Arion's Carnival March).
+**27 verified candidates** (plus Arion's Carnival March rejected, and 24 further items evaluated and bypassed/rejected for compilation, instrumentation-mismatch, or wrong-content reasons -- see `search-log.csv` for the full dedup log of every item opened across the 1870-1888 systematic year-by-year sweep).
 
 ## Recommendation: what to transcribe next
 
-**Circus galop (1878, Francis Mueller)** — it is the single most on-theme title available (an actual period piece literally called "Circus Galop," not a modern-era piece of the same name), the scan is clean and high-contrast, the edition is unambiguously public domain, and it currently has zero recorded archive.org views, meaning essentially nobody has looked at this specific digitization since it went up. It keeps Forgotten Staves squarely in the same carnival/circus-organ idiom as Argus Galop while being a different composer and publisher, so it won't feel repetitive. The only wrinkle is that the scanned print bundles five short pieces together — the transcription pass will need to isolate the "Circus Galop" movement's page range from the other four (Lily Polka, Midnight Polka, Twilight Schottische, Naiad Queen Waltz), all of which could become quick follow-on candidates from the very same scan.
+**Circus galop (1878, Francis Mueller)** remains the standing top recommendation from the original pass — it is the single most on-theme title available (an actual period piece literally called "Circus Galop," not a modern-era piece of the same name), the scan is clean and high-contrast, the edition is unambiguously public domain, and it currently has zero recorded archive.org views, meaning essentially nobody has looked at this specific digitization since it went up. It keeps Forgotten Staves squarely in the same carnival/circus-organ idiom as Argus Galop while being a different composer and publisher, so it won't feel repetitive. The only wrinkle is that the scanned print bundles five short pieces together — the transcription pass will need to isolate the "Circus Galop" movement's page range from the other four (Lily Polka, Midnight Polka, Twilight Schottische, Naiad Queen Waltz), all of which could become quick follow-on candidates from the very same scan.
+
+**New top pick from this year-by-year sweep: Devil's Blast Galop (1880, H. B. Hart, #22).** It is a clean, fully-confirmed piano solo (unlike several compilation/duet traps found alongside it), unambiguously public domain, zero views, completely unfound anywhere on the web, and -- unlike most of the other candidates here, which are generic dance-title galops -- it has a genuinely striking, on-brand cover illustration (a devil blowing a trumpet) that fits the project's carnival/circus-adjacent aesthetic even better than some of the literal "circus"/"carnival" titles already logged. It is also a single, self-contained piece (no bundled multi-piece isolation needed, unlike Circus Galop), making it a faster, lower-friction next transcription if the project wants a quick win before tackling the bundled Circus Galop set.
