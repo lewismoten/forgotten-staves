@@ -1,0 +1,2389 @@
+Reading additional input from stdin...
+OpenAI Codex v0.170.0
+--------
+workdir: /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+model: gpt-6.3-astra
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: high
+reasoning summaries: none
+session id: 01a2d2e5-f395-72b2-8149-e2e25519ba75
+--------
+user
+# Astra review request: Over the Fence Is Out Waltz (Horace R. Basler, 1896)
+
+Forgotten Staves project. Audiveris OMR on this 3-page piano solo produced
+a real, substantial duration-balance backlog: this project's own
+`ocr/check_measure_durations.py` flags 27 of 93 combined measures (29%,
+all in the bass staff) as not summing to the declared 3/4 time signature,
+plus 9 zero-note-measure flags in the treble staff and 5 in the bass
+(`ocr/zero_note_scan.py`). Audiveris also hallucinated inconsistent,
+non-printed mid-piece key-signature drift on every page (flats count
+wandering between -1/-2/-3 page to page) that direct vision inspection
+does not support -- the scan shows a CONSTANT 2-flat (B-flat major) key
+signature on every system of all 3 pages, no courtesy changes anywhere.
+
+This matches this project's own documented triage signal for when to
+escalate rather than patch measure-by-measure.
+
+## What's attached
+
+- scans/0003.jpg, scans/0004.jpg, scans/0005.jpg -- the real page scans,
+  in page order (page 0001 is a cover, page 0002 and 0006 are unrelated
+  publisher ad pages for OTHER pieces -- "Dance of the Harvesters" and
+  "Parlor Waltz" respectively -- NOT part of this piece, do not transcribe
+  them).
+- omr/0003.mxl, omr/0004.mxl, omr/0005.mxl -- Audiveris's own raw per-page
+  exports, for reference only (known unreliable per the above).
+- over-the-fence-is-out-waltz-combined.musicxml -- this project's own
+  current best-effort combine of the raw OMR output (the one with the
+  29% duration-imbalance backlog described above) -- for reference only,
+  not to be trusted.
+
+## What's needed
+
+A full independent, from-the-scan (NOT OMR) re-transcription of all three
+music pages as ONE continuous piano solo (2 staves: treble + bass),
+covering these three pages in page order, preserving:
+
+- Key signature: please confirm/correct independently per system whether
+  it really is a constant 2 flats (B-flat major) throughout, or whether
+  there's a real modulation we missed.
+- Time signature 3/4 (a waltz), confirmed printed on page 0003's header;
+  please confirm it is not restated/changed anywhere on pages 0004/0005.
+- Tempo marking, if any is printed (none was seen in our own vision pass,
+  but please check).
+- Any repeat barlines, 1st/2nd endings, D.C./Fine/Segno markings actually
+  printed on the scans -- our own vision pass saw 1st/2nd endings on page
+  0003 (end of its 4th system) and a final thick double bar at the very
+  end of page 0005 (no further D.C./repeat beyond that), but please
+  verify/correct this independently.
+
+## Deliverable shape (same as prior reviews for this project)
+
+A rebuildable kit: `run.py` + `requirements.txt` + `README.md` explaining
+every editorial choice, producing a combined MusicXML + MIDI, written to
+real local files in this same directory (this environment's workspace is
+writable -- please write files directly here, not to an external/hosted
+link). Please also state explicitly anything you were NOT confident about
+(measure-by-measure, if possible) so it can be spot-checked and flagged
+honestly rather than presented as note-perfect.
+
+Work in this exact directory: /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz. Write run.py, requirements.txt, README.md, the combined MusicXML, and a MIDI file directly as real files here, under a subfolder named external-review/. Do not use any external hosted links.
+codex
+I’ll transcribe both staves directly from the three scans, check the key signatures and repeats system by system, then build and verify the MusicXML and MIDI in `external-review/`.
+exec
+/bin/bash -lc "pwd; ls -la; ls -l scans; which convert magick musescore mscore lilypond; python -V; python -m pip list | grep -Ei 'music|mido|lxml|pillow|numpy|verov|midi'; find . -name AGENTS.md" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 0ms:
+/home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+total 228
+drwxrwxr-x  9 ai ai   4096 Jan  1 20:17 .
+drwxrwxr-x 42 ai ai   4096 Jan  1 19:53 ..
+dr-xr-xr-x  2 ai ai     40 Jan  1 20:17 .agents
+dr-xr-xr-x  2 ai ai     40 Jan  1 20:17 .aws
+dr-xr-xr-x  2 ai ai     40 Jan  1 20:17 .codex
+dr-xr-xr-x  2 ai ai     40 Jan  1 20:17 .git
+drwxrwxr-x  2 ai ai   4096 Jan  1 20:12 diagnostics
+drwxrwxr-x  2 ai ai   4096 Jan  1 20:05 omr
+-rw-rw-r--  1 ai ai 204257 Jan  1 20:11 over-the-fence-is-out-waltz-combined.musicxml
+-rw-rw-r--  1 ai ai   5199 Jan  1 20:11 over-the-fence-is-out-waltz.mid
+drwxrwxr-x  2 ai ai   4096 Jan  1 19:53 scans
+total 19796
+-rw-rw-r-- 1 ai ai 3548749 Jan  1 19:53 0001.jpg
+-rw-rw-r-- 1 ai ai 3027898 Jan  1 19:53 0002.jpg
+-rw-rw-r-- 1 ai ai 3529582 Jan  1 20:00 0003.jpg
+-rw-rw-r-- 1 ai ai 3568061 Jan  1 20:00 0004.jpg
+-rw-rw-r-- 1 ai ai 3498377 Jan  1 20:00 0005.jpg
+-rw-rw-r-- 1 ai ai 3082996 Jan  1 19:53 0006.jpg
+/usr/bin/lilypond
+Python 3.14.9
+/home/ai/.hermes/installs/c9ec854ca7aa9a0a/environments/ed52f7c977834605a92433bbdced8246/venv/bin/python: No module named pip
+
+exec
+/bin/bash -lc "which uv; python - <<'PY'
+import importlib.util as u
+for mod in ['mido','music21','numpy','PIL','lxml','verovio','cv2','scipy']:
+ print(mod,u.find_spec(mod))
+PY
+ls -al /tmp | head; ls /usr/share/ | grep -i music; which jpegtran pdftoppm ffmpeg; git status --short" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 707ms:
+/home/ai/.local/bin/uv
+mido None
+music21 None
+numpy ModuleSpec(name='numpy', loader=<_frozen_importlib_external.SourceFileLoader object at 0x75015f2988f0>, origin='/home/ai/.hermes/installs/c9ec854ca7aa9a0a/environments/ed52f7c977834605a92433bbdced8246/venv/lib/python3.14/site-packages/numpy/__init__.py', submodule_search_locations=['/home/ai/.hermes/installs/c9ec854ca7aa9a0a/environments/ed52f7c977834605a92433bbdced8246/venv/lib/python3.14/site-packages/numpy'])
+PIL ModuleSpec(name='PIL', loader=<_frozen_importlib_external.SourceFileLoader object at 0x75015f2988f0>, origin='/home/ai/.hermes/installs/c9ec854ca7aa9a0a/environments/ed52f7c977834605a92433bbdced8246/venv/lib/python3.14/site-packages/PIL/__init__.py', submodule_search_locations=['/home/ai/.hermes/installs/c9ec854ca7aa9a0a/environments/ed52f7c977834605a92433bbdced8246/venv/lib/python3.14/site-packages/PIL'])
+lxml None
+verovio None
+cv2 None
+scipy None
+total 161668
+drwxrwxrwt 89 nobody nogroup     8020 Jan  1 20:17 .
+drwxr-xr-x 20 nobody nogroup     4096 Jul 28 03:47 ..
+drwxrwxrwt  2 nobody nogroup       40 Jan  1 18:03 .ICE-unix
+drwxrwxrwt  2 nobody nogroup       40 Jan  1 18:03 .X11-unix
+drwxrwxrwt  2 nobody nogroup       40 Jan  1 18:03 .XIM-unix
+dr-xr-xr-x  2 ai     ai            40 Jan  1 20:17 .agents
+dr-xr-xr-x  2 ai     ai            40 Jan  1 20:17 .aws
+dr-xr-xr-x  2 ai     ai            40 Jan  1 20:17 .codex
+drwxrwxrwt  2 nobody nogroup       40 Jan  1 18:03 .font-unix
+/usr/bin/pdftoppm
+/usr/bin/ffmpeg
+?? ./
+?? ../../ocr/combine-musicxml-over-the-fence-is-out-waltz.py
+?? ../../score-check/
+
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=1840:390:550:870,scale=iw*1:ih*1' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 339ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=1880:400:500:1290,scale=iw*1:ih*1' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 320ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+for pg in (3,4,5):print(Image.open(f'scans/{pg:04}.jpg').size)
+PY" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 50ms:
+(3902, 4869)
+(3908, 4861)
+(3908, 4861)
+
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=1322:548:1948:1186,scale=iw*1.1661807580174928:ih*1.1661807580174928' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 518ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=1296:536:680:1784,scale=iw*1.1661807580174928:ih*1.1661807580174928' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 406ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=1344:510:1920:1784,scale=iw*1.0568513119533527:ih*1.0568513119533527' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 424ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=2566:508:688:2368,scale=iw*0.7434402332361516:ih*0.7434402332361516' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 443ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=2566:590:686:2922,scale=iw*0.7725947521865889:ih*0.7725947521865889' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 425ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=2566:536:686:3526,scale=iw*0.7725947521865889:ih*0.7725947521865889' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 635ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=782:488:2470:3548,scale=iw*1.4577259475218658:ih*1.4577259475218658' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 569ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0004.jpg -vf 'crop=2580:552:672:714,scale=iw*0.7507288629737608:ih*0.7507288629737608' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 434ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0004.jpg -vf 'crop=2580:508:672:1440,scale=iw*0.7507288629737608:ih*0.7507288629737608' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 393ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0004.jpg -vf 'crop=2580:508:672:2112,scale=iw*0.7507288629737608:ih*0.7507288629737608' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 351ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0004.jpg -vf 'crop=2580:578:672:2786,scale=iw*0.7507288629737608:ih*0.7507288629737608' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 312ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0004.jpg -vf 'crop=2580:560:672:3444,scale=iw*0.7507288629737608:ih*0.7507288629737608' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 442ms:
+codex
+The scans show four key changes. The piece starts in B-flat major, moves to F major on page 0003, returns to B-flat and then moves to E-flat on page 0004, and returns to B-flat on page 0005. I also found a second set of numbered endings on page 0005. I’ll document the exact measures and how I interpret the repeat.
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0005.jpg -vf 'crop=2606:592:672:658,scale=iw*0.7507288629737608:ih*0.7507288629737608' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 347ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0005.jpg -vf 'crop=2606:576:672:1318,scale=iw*0.7507288629737608:ih*0.7507288629737608' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 411ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0005.jpg -vf 'crop=2606:596:672:1990,scale=iw*0.7507288629737608:ih*0.7507288629737608' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 217ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0005.jpg -vf 'crop=2606:540:672:2724,scale=iw*0.7507288629737608:ih*0.7507288629737608' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 439ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0005.jpg -vf 'crop=2606:586:672:3416,scale=iw*0.7507288629737608:ih*0.7507288629737608' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 568ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0005.jpg -vf 'crop=1224:538:2044:1344,scale=iw*1.2390670553935859:ih*1.2390670553935859' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 546ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0005.jpg -vf 'crop=1618:212:1646:2346,scale=iw*1.202623906705539:ih*1.202623906705539' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 315ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=1234:520:754:1178,scale=iw*1.1661807580174928:ih*1.1661807580174928' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 389ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=878:522:1716:3526,scale=iw*1.3119533527696792:ih*1.3119533527696792' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 317ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=958:536:2278:2964,scale=iw*1.3119533527696792:ih*1.3119533527696792' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 370ms:
+exec
+/bin/bash -lc "which musicxml2ly; ls /usr/bin | grep -iE 'midi|music|xml|lypond|timidity|fluidsynth'; find /usr /opt /home/ai/.cache -iname 'musicxml.xsd' -o -iname 'music21' -o -iname 'verovio' -o -iname 'mido' 2>/dev/null | head -50; ls -a .." in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 9652ms:
+/usr/bin/musicxml2ly
+dh_installxmlcatalogs
+fluidsynth
+iptables-xml
+lilymidi
+lilypond
+lilypond-book
+lilypond-invoke-editor
+midi2ly
+musicxml2ly
+xml2pmx
+.
+..
+README.md
+argus-galop
+arkansas-traveller-iucho-variations
+belles-of-the-kitchen-galop
+bijou-waltz-quadrille
+butterflys-wooing-gavotte
+carnival-march-brillante
+chilperic-galop
+circus-galop
+clicquot-galop
+climax-galop
+company-b-galop
+comrades-waltz
+daisy-chain-galop
+devils-blast-galop
+dragoons-march
+el-dorado-polka
+evening-star-march
+fame-quickstep
+fifth-avenue-galop
+friendship-galop
+gramercy-park-polka
+key-west-march
+light-fantastic-galop
+madges-polka
+magic-polka
+mazurka-op-58
+mountain-echo-galop
+mountain-echo-quickstep
+nestor-march
+night-spirit-polka
+off-for-school-galop
+our-watch-galop
+over-the-fence-is-out-waltz
+picadilly-galop
+river-side-schottische
+sounds-from-the-sea-shore-galop
+vim-galop
+winchester-storm-march-galop
+young-pupils-second-galop
+zachary-taylors-grand-march-polka
+
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0004.jpg -vf 'crop=1216:554:2030:3444,scale=iw*1.2390670553935859:ih*1.2390670553935859' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 551ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0005.jpg -vf 'crop=1372:558:702:1350,scale=iw*1.1661807580174928:ih*1.1661807580174928' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 530ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=1276:238:1976:2044,scale=iw*1.3848396501457725:ih*1.3848396501457725' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 373ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=1248:234:2004:2634,scale=iw*1.3119533527696792:ih*1.3119533527696792' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 403ms:
+exec
+/bin/bash -lc "cat ../README.md | head -80; ls -al ../../score-check/ | head; ls -a /tmp | grep -Ei 'music|mido|midi|verov|xml' | head -50; which python3; /usr/bin/python3 -c 'import lxml' " in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ exited 1 in 239ms:
+# Source scans: not stored in this repo
+
+Original page scans (e.g. `interpretations/<piece>/scans/*.jpg`) are
+**not committed to git** — a single piece's scans run 5-10MB+ (individual
+pages are commonly 1.5-2MB each), and this repo is meant to grow to many
+pieces. `interpretations/*/scans/` is gitignored.
+
+Instead, each piece's `provenance.json` records the exact archive.org
+identifier and direct per-page download URLs (e.g.
+`https://archive.org/download/<identifier>/<page>.jpg`), so anyone can
+re-fetch the original scans to re-run or re-review the OMR.
+
+If you're actively working on a piece, keep a local working copy of its
+scans at `interpretations/<piece>/scans/` (matches the path scripts/docs
+already reference) — it just won't be tracked by git.
+total 112
+drwxrwxr-x 2 ai ai  4096 Jan  1 20:12 .
+drwxrwxr-x 8 ai ai  4096 Jan  1 20:12 ..
+-rw-rw-r-- 1 ai ai 14394 Jan  1 20:12 issues.csv
+-rw-rw-r-- 1 ai ai 77024 Jan  1 20:12 report.json
+-rw-rw-r-- 1 ai ai 10538 Jan  1 20:12 rows.csv
+catalog_midi_scan.json
+verify_music_2.png
+verify_music_4.png
+verify_music_7.png
+/home/ai/.hermes/installs/c9ec854ca7aa9a0a/environments/ed52f7c977834605a92433bbdced8246/venv/bin/python3
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import lxml
+ModuleNotFoundError: No module named 'lxml'
+
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=1578:560:714:2942,scale=iw*1.0276967930029153:ih*1.0276967930029153' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 604ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=1164:480:744:3554,scale=iw*1.202623906705539:ih*1.202623906705539' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 703ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0004.jpg -vf 'crop=1308:566:1948:694,scale=iw*1.064139941690962:ih*1.064139941690962' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 387ms:
+exec
+/bin/bash -lc "mkdir -p external-review; ls ../../ocr | grep -E 'duration|zero'; head -100 ../../ocr/check_measure_durations.py; head -75 ../../ocr/zero_note_scan.py" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 25ms:
+check_measure_durations.py
+zero_note_detail.py
+zero_note_scan.py
+#!/usr/bin/env python3
+"""
+Flag measures whose actual note+rest duration doesn't add up to what the
+measure's own time signature says it should hold.
+
+Lewis's idea: use the printed time signature as a built-in checksum. Every
+measure in 2/4 must sum to exactly 2 quarter-notes of content (notes +
+rests, chord notes don't double-count); every measure in 3/4 to 3, etc. An
+OMR tool that dropped a note, added a phantom one, or misread a duration
+will almost always throw that sum off -- so mismatches are a strong,
+free signal for "go look at this measure by eye," without reading a single
+note ourselves first. This doesn't catch every error (a tool could drop one
+note AND add a same-duration phantom note and still balance), but it's a
+real, automatic first pass that needs no ground truth and costs nothing to
+run on every MusicXML this project produces.
+
+This is exactly the condition Audiveris's own "Time inconsistency" log
+warnings already flag -- but only a piece's *own* provenance.json captures
+those today, at export time. This script re-derives the same signal
+directly from the shipped score, so it runs on ANY combined MusicXML,
+regardless of which OMR tool produced it or whether its own log survived.
+
+Usage:
+    python3 ocr/check_measure_durations.py <path-to-musicxml> [<path-to-musicxml> ...]
+
+Exit code is nonzero if any mismatch is found (so it can gate a pipeline
+step), but it always prints every mismatch it finds rather than stopping
+at the first one.
+"""
+
+import sys
+
+import music21 as m21
+
+
+def expected_measure_length(time_sig):
+    """Quarter-note length a measure in this time signature should total."""
+    return time_sig.barDuration.quarterLength
+
+
+def check_part(part, part_label, path):
+    mismatches = []
+    current_time_sig = None
+    for measure in part.getElementsByClass("Measure"):
+        ts_list = measure.getElementsByClass("TimeSignature")
+        if ts_list:
+            current_time_sig = ts_list[0]
+        if current_time_sig is None:
+            # No time signature seen yet on this part -- can't judge this
+            # measure's expected length, so skip it rather than guess.
+            continue
+
+        expected = expected_measure_length(current_time_sig)
+
+        # Sum actual content: each top-level note/rest counts once; chord
+        # notes stacked on one note event don't add extra duration; any
+        # <backup>/<forward>-style multi-voice overlap in music21 shows up
+        # as separate Voice streams, which we sum and take the MAX of,
+        # since simultaneous voices should each independently fill the bar.
+        voices = list(measure.voices)
+        if voices:
+            voice_totals = []
+            for v in voices:
+                total = sum(
+                    n.quarterLength for n in v.notesAndRests
+                )
+                voice_totals.append(total)
+            actual = max(voice_totals) if voice_totals else 0
+        else:
+            actual = sum(
+                n.quarterLength for n in measure.notesAndRests
+            )
+
+        # Allow a tiny float-rounding tolerance, not a real musical one.
+        if abs(actual - expected) > 1e-6:
+            mismatches.append(
+                {
+                    "measure": measure.number,
+                    "expected_quarter_length": float(expected),
+                    "actual_quarter_length": float(actual),
+                    "diff": float(actual - expected),
+                }
+            )
+    return mismatches
+
+
+def check_file(path):
+    print(f"\n=== {path} ===")
+    score = m21.converter.parse(path)
+    any_found = False
+    flagged_measures = set()
+    for part in score.parts:
+        label = part.partName or part.id
+        mismatches = check_part(part, label, path)
+        if not mismatches:
+            print(f"  {label}: all measures balance against their time signature. OK.")
+            continue
+        any_found = True
+        print(f"  {label}: {len(mismatches)} measure(s) DON'T sum to their time signature:")
+        for m in mismatches:
+#!/usr/bin/env python3
+"""Flag measures where one hand's note count drops to zero while the
+measures immediately before and after (in that same staff) are non-empty.
+See the pipeline guide / forgotten-staves-omr-pipeline skill: this is a
+free, cheap check that catches Audiveris's worst failure mode (whole
+measure dropouts), separate from the duration-balance check.
+
+Usage: python3 ocr/zero_note_scan.py <musicxml>
+"""
+import sys
+import music21 as m21
+
+
+def main():
+    path = sys.argv[1]
+    s = m21.converter.parse(path)
+    any_flagged = False
+    for p in s.parts:
+        name = p.partName or p.id
+        counts = {}
+        for meas in p.getElementsByClass("Measure"):
+            voices = list(meas.voices)
+            if voices:
+                notes = []
+                for v in voices:
+                    notes.extend(v.notesAndRests)
+            else:
+                notes = list(meas.notesAndRests)
+            n_notes = sum(1 for n in notes if n.isNote or n.isChord)
+            counts[meas.number] = n_notes
+        nums = sorted(counts)
+        print(f"=== {name} ===")
+        for i, n in enumerate(nums):
+            if counts[n] == 0:
+                prev_n = counts[nums[i - 1]] if i > 0 else None
+                next_n = counts[nums[i + 1]] if i < len(nums) - 1 else None
+                flag = (prev_n is not None and prev_n > 0) and (next_n is not None and next_n > 0)
+                marker = "  <<< FLAG (dropout candidate)" if flag else ""
+                print(f"  measure {n}: ZERO notes (prev={prev_n}, next={next_n}){marker}")
+                if flag:
+                    any_flagged = True
+    if not any_flagged:
+        print("\nNo zero-note-measure dropout candidates found.")
+
+
+if __name__ == "__main__":
+    main()
+
+exec
+/bin/bash -lc "ls -a ../../; ls /opt; ls -a ~ | head -80; uv cache dir; find /home/ai/dev /home/ai/.local /tmp -path '*/site-packages/music21' 2>/dev/null | head" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+exec
+/bin/bash -lc 'ls ~/.venvs; find ~/.venvs -name music21 -o -name mido -o -name musicxml.xsd; cat ../../requirements.txt | head -50' in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 197ms:
+forgotten-staves
+fs-pdf
+/home/ai/.venvs/forgotten-staves/lib/python3.14/site-packages/music21
+/home/ai/.venvs/forgotten-staves/lib/python3.14/site-packages/music21/musicxml/musicxml.xsd
+/home/ai/.venvs/forgotten-staves/lib/python3.14/site-packages/mido
+/home/ai/.venvs/fs-pdf/lib/python3.14/site-packages/music21
+/home/ai/.venvs/fs-pdf/lib/python3.14/site-packages/music21/musicxml/musicxml.xsd
+# Python dependencies for ocr/ scripts (and player-adjacent tooling that
+# touches MusicXML/MIDI directly on the Python side).
+#
+# Setup:
+#   python3 -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# music21: MusicXML/MIDI parsing and writing (combine-*.py, check_measure_
+#   durations.py, dump_notes.py, diff_notes.py, dump_measure.py,
+#   zero_note_scan.py, zero_note_detail.py, fix-dropouts-climax-galop.py).
+# numpy + pillow: count.py's geometric bar-counting (reads scan pixels
+#   directly, no OCR). pillow also used by make_cover_thumbnails.py.
+# mido: lightweight MIDI inspection/length-checking in ad-hoc verification
+#   (not required by any committed script directly, but used routinely
+#   enough during review work that it's worth pinning here too).
+#
+# score_check.py, page_check.py, review.py, timing_check.py, and count.py's
+# CLI wrapper are deliberately stdlib-only (argparse/xml.etree/csv/json) --
+# no extra dependency needed to run those.
+music21==10.5.3
+numpy==2.5.5
+Pillow==13.0.0
+mido==1.3.3
+
+exec
+/bin/bash -lc "~/.venvs/forgotten-staves/bin/python - <<'PY'
+import music21,mido,importlib.util
+print(music21.__version__,mido.version)
+print(importlib.util.find_spec('lxml'))
+PY
+ls ~/.venvs/forgotten-staves/lib/python3.14/site-packages/music21/musicxml; head -25 ~/.venvs/forgotten-staves/lib/python3.14/site-packages/music21/musicxml/musicxml.xsd" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 750ms:
+10.5.3 <module 'mido.version' from '/home/ai/.venvs/forgotten-staves/lib/python3.14/site-packages/mido/version.py'>
+None
+__init__.py
+__pycache__
+archiveTools.py
+helpers.py
+lilypondTestSuite
+m21ToXml.py
+musicxml.xsd
+partStaffExporter.py
+testChordOffset.xml
+testFiles.py
+testMxl.mxl
+testNC.xml
+testPrimitive.py
+testTab.xml
+testTrillOnOneNote.xml
+test_m21ToXml.py
+test_xmlToM21.py
+xmlObjects.py
+xmlSoundParser.py
+xmlToM21.py
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink" elementFormDefault="qualified" attributeFormDefault="unqualified">
+
+	<!--<xs:schema targetNamespace="http://www.musicxml.org/xsd/MusicXML"
+	elementFormDefault="qualified" attributeFormDefault="unqualified"
+	xmlns="http://www.musicxml.org/xsd/MusicXML">-->
+
+	<xs:annotation>
+		<xs:documentation>MusicXML™ W3C XML schema
+
+Version 2.0 Strict Beta 1 - 6 June 2008
+
+Copyright © 2004-2008 Recordare LLC.
+http://www.recordare.com/
+
+This MusicXML™ work is being provided by the copyright holder under the MusicXML Document Type Definition Public License Version 2.0, available from:
+
+	http://www.recordare.com/dtds/license.html
+
+This W3C XML Schema is a stricter version of the MusicXML 2.0 language than the DTD definition. Validation is tightened by moving MusicXML definitions from comments into schema data types and definitions. Character entities and other entity usages that are not supported in W3C XML Schema have also been removed. However, the features of W3C XML Schema make it easier to define variations of the MusicXML format, either via extension or restriction.
+
+This file defines the MusicXML 2.0 schema, including the document elements score-partwise and score-timewise.</xs:documentation>
+	</xs:annotation>
+
+	<xs:import namespace="http://www.w3.org/XML/1998/namespace" schemaLocation="http://www.musicxml.org/xsd/xml.xsd"/>
+
+codex
+I counted 95 written measures across 15 systems. The only printed meter is 3/4 at the opening, and I found no tempo marking or D.C., Fine, or segno. The repeat after measure 75 has no matching forward dots, so I’ll use the double bar and E-flat key change at measure 60 as its return point and flag that choice in the README.
+ succeeded in 25560ms:
+.
+..
+.git
+.gitignore
+LICENSE
+README.md
+catalog.json
+category
+docs
+index.html
+interpretations
+ocr
+package-lock.json
+package.json
+player
+requirements.txt
+robots.txt
+score-check
+sitemap.xml
+audiveris
+containerd
+.
+..
+.bash_history
+.bash_history-30271.tmp
+.bash_logout
+.bashrc
+.bashrc.backup
+.basic-memory
+.cache
+.cargo
+.claude
+.claude.json
+.codex
+.config
+.cua-driver
+.docker
+.dotnet
+.duckdb
+.fontconfig
+.forgejo-kaylee-token
+.git-credentials
+.gitconfig
+.gnupg
+.gsutil
+.hermes
+.java
+.javacpp
+.lesshst
+.local
+.music21rc
+.npm
+.npmrc
+.npmrc.bak-1125
+.npmrc.bak.1798771637
+.nuget
+.nv
+.nvm
+.ollama
+.openclaw
+.openclaw-agent-backups
+.openclaw-auth-profile-secrets
+.paddlex
+.pi
+.pki
+.profile
+.pytest_cache
+.rustup
+.ssh
+.templateengine
+.triton
+.venvs
+.wget-hsts
+ComfyUI
+Downloads
+GameMaker-8451-goat-fix
+GameMaker-SandboxEdition
+GameMaker-SandboxEdition-forgejo-ci
+GameMaker-SandboxEdition-wt
+GameMakerWork
+REALISM-AUDIT.md
+__pycache__
+ai
+ai-batch-worker-1080
+ai-batch-worker-3080
+airwaves
+alpr-build
+audiveris-over-the-fence.log
+audiveris-over-the-fence2.log
+audiveris-temple-cup.log
+audiveris-temple-cup2.log
+audiveris-vim-galop.log
+avioweave-automobiles
+avioweave-avioweave
+avioweave-boulders
+avioweave-buildings-work
+avioweave-parks
+avioweave-roadmap-work
+avioweave-watercraft
+avioweave.github.io
+backups
+/home/ai/.cache/uv
+/home/ai/dev/forgotten-staves/.venv_verify/lib/python3.14/site-packages/music21
+/home/ai/.local/lib/python3.14/site-packages/music21
+/tmp/fs_omr_venv/lib/python3.14/site-packages/music21
+
+exec
+/bin/bash -lc "cat > external-review/requirements.txt <<'EOF'
+# Python 3.10+ standard library only. No packages to install.
+EOF
+cat > external-review/run.py <<'PY'
+#"'!/usr/bin/env python3
+"""Horace R. Basler, Over the Fence Is Out. Hand transcription of scans 0003–0005."""
+from dataclasses import dataclass
+from pathlib import Path
+import re
+import struct
+from xml.etree import ElementTree as ET
+
+OUT = Path(__file__).resolve().parent
+BASE = "over-the-fence-is-out-waltz"
+TITLE = "Over the Fence Is Out. — Waltz"
+KEYS = {1: -2, 28: -1, 44: -2, 60: -3, 80: -2}
+SYSTEMS = ((1, 8, 16, 23, 29), (36, 42, 48, 54, 60), (66, 72, 78, 84, 90))
+PPQ = 480
+BPM = 144  # playback only
+# Each group separated by a space is one onset. Commas stack notes.
+# Literal scientific pitches, r = rest. Durations in eighths after / (default 2).
+# /0 is a slashed grace. Prefix > for an accent or . for a staccato.
+# n requests an explicit natural. No key signature is applied to these pitches.
+B = "F3,Bb3,D4"
+C = "G3,C4"
+F = "A3,C4,Eb4"
+V = "G3,Bb3,C4,E4"
+I = "A3,C4,F4"
+E = "G3,Bb3,Eb4"
+D = "Ab3,Bb3,D4"
+CAD = "Bb2,F3,Bb3 r r"
+LOW = "Bb1,Bb2 r r"
+TURN = "D5/0 C5/1 Bn4/1"
+LAST = "Bb4,D5,Bb5"
+
+def w(bass, chord):
+    return f"{bass} {chord} {chord}"
+
+# Scanned page 0003, systems 1 and 2. The last two bass octaves in m.6
+# descend from C-sharp, mirroring the ascent in 5.
+intro = [
+    ("Bb3 C4 D4", "Bb2 C3 D3"),                               # 1
+    ("C4/4 D4", "C3/4 D3"),
+    ("Bb3/4 r", "Bb2/4 r"),
+    (">Bb4/4 r", "Bb3/4 r"),
+    ("G4,Bb4,C#5,G5/6", "En2,En3 G2,G3 Bb2,Bb3"),             # 5
+    ("G4,Bb4,C#5,G5/6", "C#3,C#4 Bb2,Bb3 G2,G3"),
+    ("F4,Bb4,D5 r r", "F2,F3 r r"),
+    ("Eb4,F4,A4,C5/6", "F2,F3/6"),
+    ("D4,F4,Bb4 r r", w("Bb1,Bb2", B)),
+    ("r r F4", w("Bb2", B)),                                 # 10
+]
+
+# The three written B-flat statements have separate measure numbers. The
+# different endings, accent placements and the bass variant are given below.
+theme = [
+    ("F4 D5/3 C5/1", w("Bb2", B)),                            # 11,44,80
+    ("Bb4/4 Bn4", w("D3", B)),
+    ("C5/3 Eb5,G5/1 Eb5,G5", w("Eb3", C)),
+    ("Eb5,G5 Eb5,G5 Eb5,G5", w("Eb3", C)),
+    ("F5,A5 r F5,A5", w("F2,F3", F)),
+    ("Eb5,G5 r Eb5,G5", w("F3", F)),                         # 16,49,85
+    ("D5,F5 r C#5,En5", w("Bb2", B)),
+    ("D5,F5/4 F4", w("Bb2", B)),
+    ("F4 D5/3 C5/1", w("Bb2", B)),
+    ("Bb4/4 Bn4", w("D3", B)),
+    ("C5/3 Eb5,G5/1 Eb5,G5", w("Eb3", C)),                   # 21,54,90
+    ("Eb5,G5 Eb5,G5 Eb5,A5", w("Eb3", C)),
+    ("D5,Bb5 Bb4,F5 F4,D5", w("F2,F3", B)),
+    ("Eb4,C5 F4,D5 Eb4,C5", w("F2,F3", "F3,A3,C4")),
+    ("D4,Bb4 r r", CAD),
+]
+endings = [
+    (LAST + " r F4", LOW),                                    # 26
+    (LAST + " r " + TURN, LOW),                               # 27
+]
+# F major. The first bar is still on system 4 of the first page.
+middle = [
+    ("C5 D5,Bb5 D5,Bb5", "C2,C3 G3,Bb3,C4,En4 " + V),         # 28
+    ("D5,Bb5 D5,Bb5 D5,Bb5", w("E3", V)),
+    ("D5,Bb5 C5,A5/3 Bn4,G#5/1", w("F3", I)),
+    ("C5,A5/4 " + TURN, w("F3", I)),
+    ("C5 Bb4,G5 Bb4,G5", w("E3", V)),
+    ("Bb4,G5 C5,A5 Bb4,G5", w("C3", V)),
+    ("A4,G5 A4,F5/3 A4,D5/1", w("F3", I)),
+    ("A4,C5/4 " + TURN, w("F3", I)),
+    ("C5 D5,Bb5 D5,Bb5", w("C3", V)),                         # 36, page 0004
+    ("D5,Bb5 D5,Bb5 D5,Bb5", w("E3", V)),
+    ("D5,Bb5 C5,A5/3 Bn4,G#5/1", w("F3", I)),
+    ("C5,A5/4 C5,C6", w("F3", I)),
+    ("E5,E6 D5,D6 C5,C6", w("C3", V)),
+    ("Bb4,Bb5 A4,A5 G4,G5", w("E3", V)),
+    ("F4,F5 r r", "F3,A3,C4 r r"),                            # 42
+    (">F4,A4,C5,Eb5/4 F4", ">F3,A3,C4,Eb4/4 r"),
+]
+# E-flat section, beginning on the last system of page 0004.
+trio = [
+    (">Eb4 >F4 >G4", w("Eb3", E)),                            # 60
+    (">F4/4 .G4", w("F3", D)),
+    (">Eb4 r r", w("G3", "Bb3,Eb4")),
+    (">Eb5 r r", w("G3", "Bb3,Eb4,G4")),
+    ("Eb5,C6,Eb6 D5,Bb5,D6/4", w("F3", D)),
+    ("D5,Bb5,D6 C5,Ab5,C6/4", w("Bb2", D)),
+    (".C5,Ab5,C6 >Bb4,G5,Bb5/4", w("Eb2,Eb3", E)),            # 66, page 0005
+    ("G4,Bb4,G5/6", w("Eb3", E)),
+    (".Eb4,Eb5 .F4,F5 .G4,G5", w("Eb3", E)),
+    (">F4,F5/4 .G4,G5", w("F3", D)),
+    (".Eb4,Eb5 r r", w("G3", "Bb3,Eb4")),
+    (">Eb5,Eb6 r r", w("G3", "Bb3,Eb4,G4")),
+    ("D5,D6 F4,F5/4", w("F2,F3", B)),                         # 72, first ending
+    ("F4,D5/4 Eb4,C5", "F2,F3 F3,An3,C4 F3,A3,C4"),
+    ("D4,Bb4 D5 C5", CAD),
+    ("Bb4 Ab4 F4", "F3,Ab3,Bb3,D4/6"),
+    ("D5,D6 Ab5 C5,C6", w("Bb2", D)),                         # 76, second ending
+    ("Bb4,Bb5/4 D5", w("Bb2", D)),
+    ("G4,Bb4,Eb5/3 G4,Bb4,Eb5/1 G4,Bb4,Eb5", w("Eb3", E)),
+    ("G4,Bb4,Eb5 r F4", "Eb2,Eb3 r r"),
+]
+bars = [None] + intro + theme + endings + middle + theme + [
+    (">" + LAST + " r r", ">" + LOW),                         # 59
+] + trio + theme + [(">" + LAST + " r r", LOW)]               # 95
+bars[83] = (bars[83][0], w("F3", C))  # on the line, unlike mm.14 and 47
+SLURS = {12, 20, 45, 53, 81, 89}
+GRACES = {27, 31, 35}
+# (repeat start, start of first ending, start of second, last bar of second)
+REPEATS = [(11, 26, 27, 27), (60, 72, 76, 79)]
+ORDER = [*range(1, 27), *range(11, 26), *range(27, 76),
+         *range(60, 72), *range(76, 96)]
+TYPES = {0: "eighth", 1: "eighth", 2: "quarter", 3: "quarter", 4: "half", 6: "half"}
+
+@dataclass(frozen=True)
+class Event:
+    pitches: tuple[str, ...]
+    length: int
+    mark: str
+
+def parse(line):
+    events = []
+    for token in line.split():
+        group, _, length = token.partition("/")
+        mark = {"." : "staccato", ">": "accent"}.get(group[0], "")
+        if mark:
+            group = group[1:]
+        pitches = () if group == "r" else tuple(group.split(","))
+        events.append(Event(pitches, int(length or 2), mark))
+    if sum(e.length for e in events) != 6 or not any(e.pitches for e in events):
+        raise ValueError(f"Empty or unbalanced staff: {line}")
+    return events
+
+def pitch_info(p):
+    step, sign, octave = re.fullmatch(r"([A-G])([bn#]?)([1-6])", p).groups()
+    return step, {"b": -1, "#": 1}.get(sign, 0), int(octave)
+
+def midi_pitch(p):
+    step, alter, octave = pitch_info(p)
+    return (octave + 1) * 12 + dict(C=0, D=2, E=4, F=5, G=7, A=9, B=11)[step] + alter
+
+def add(parent, tag, value=None, **attrs):
+    child = ET.SubElement(parent, tag, attrs)
+    if value is not None:
+        child.text = str(value)
+    return child
+
+def barline(measure, m, side):
+    style, ending, repeat = None, None, None
+    for start, first, second, last in REPEATS:
+        if side == "left":
+            if m == start:
+                if m == 60:
+                    measure.append(ET.Comment(" Editorial return point at printed double bar "))
+                style, repeat = "heavy-light", "forward"
+            if m in (first, second):
+                ending = ("1" if m == first else "2", "start")
+        elif m == second - 1:
+            style, repeat, ending = "light-heavy", "backward", ("1", "stop")
+        elif m == last:
+            style, ending = "light-light", ("2", "stop")
+    if side == "right":
+        if m in (43, 59):
+            style = "light-light"
+        elif m == 95:
+            style = "light-heavy"
+    if style or ending:
+        line = add(measure, "barline", location=side)
+        if style:
+            add(line, "bar-style", style)
+        if ending:
+            add(line, "ending", number=ending[0], type=ending[1])
+        if repeat:
+            add(line, "repeat", direction=repeat)
+
+def attributes(measure, m):
+    a = add(measure, "attributes")
+    if m == 1:
+        add(a, "divisions", 2)
+    key = add(a, "key")
+    if m in (28, 80):
+        add(key, "cancel", KEYS[m] - 1, location="right")
+    add(key, "fifths", KEYS[m])
+    add(key, "mode", "major")
+    if m == 1:
+        ts = add(a, "time")
+        add(ts, "beats", 3)
+        add(ts, "beat-type", 4)
+        add(a, "staves", 2)
+        for staff, sign, lineno in [("1", "G", 2), ("2", "F", 4)]:
+            clef = add(a, "clef", number=staff)
+            add(clef, "sign", sign)
+            add(clef, "line", lineno)
+
+def direction(measure, m, stop=False):
+    d = add(measure, "direction", placement="below")
+    dt = add(d, "direction-type")
+    if m in (1, 9):
+        add(add(dt, "dynamics"), "f" if m == 1 else "p")
+    else:
+        add(dt, "wedge", type="stop" if stop else "crescendo", number="1")
+    add(d, "staff", 1)
+
+def notations(note, m, i, ev, tie, lead):
+    slurs = []
+    if lead and m in SLURS:
+        slurs.append(("1", "start" if i == 0 else "stop", "above"))
+    if lead and m in GRACES:
+        # Grace to C below, grace through B-natural above.
+        if ev.length == 0:
+            slurs.extend([("1", "start", "above"), ("2", "start", "below")])
+        elif ev.length == 1:
+            slurs.append(("2" if ev.pitches == ("C5",) else "1", "stop", None))
+    if tie or slurs or (lead and ev.mark):
+        n = add(note, "notations")
+        if tie:
+            add(n, "tied", type=tie)
+        for number, kind, position in slurs:
+            s = add(n, "slur", number=number, type=kind)
+            if kind == "start":
+                s.set("placement", position)
+        if lead and ev.mark:
+            art = add(add(n, "articulations"), ev.mark)
+            if m == 59:
+                art.set("placement", "below" if note.findtext("staff") == "1" else "above")
+
+def staff_notes(measure, m, staff, events):
+    fifths = KEYS[max(k for k in KEYS if k <= m)]
+    previous = {}
+    for i, ev in enumerate(events):
+        tie = {5: "start", 6: "stop"}.get(m) if staff == 1 else None
+        for j, pitch in enumerate(ev.pitches or [None]):
+            n = add(measure, "note")
+            if ev.length == 0:
+                add(n, "grace", slash="yes")
+            if j:
+                add(n, "chord")
+            if pitch:
+                step, alter, octave = pitch_info(pitch)
+                p = add(n, "pitch")
+                add(p, "step", step)
+                if alter:
+                    add(p, "alter", alter)
+                add(p, "octave", octave)
+            else:
+                add(n, "rest")
+            if ev.length:
+                add(n, "duration", ev.length)
+            if tie:
+                add(n, "tie", type=tie)
+            add(n, "voice", staff)
+            add(n, "type", TYPES[ev.length])
+            if ev.length in (3, 6):
+                add(n, "dot")
+            if pitch:
+                baseline = -1 if step in "BEA"[:abs(fifths)] else 0
+                if alter != previous.get((step, octave), baseline) or "n" in pitch:
+                    add(n, "accidental", {-1: "flat", 0: "natural", 1: "sharp"}[alter])
+                previous[step, octave] = alter
+                if not ev.length:
+                    add(n, "stem", "up")
+            add(n, "staff", staff)
+            if m in GRACES and staff == 1 and ev.length == 1 and not j:
+                add(n, "beam", "begin" if ev.pitches == ("C5",) else "end", number="1")
+            notations(n, m, i, ev, tie, j == 0)
+
+def musicxml(score):
+    root = ET.Element("score-partwise", version="4.0")
+    add(add(root, "work"), "work-title", TITLE)
+    ident = add(root, "identification")
+    add(ident, "creator", "Horace R. Basler", type="composer")
+    add(ident, "rights", "Copyright, 1896, by H. R. BASLER.")
+    add(ident, "source", "1896 piano score, scans 0003.jpg, 0004.jpg, 0005.jpg")
+    sp = add(add(root, "part-list"), "score-part", id="P1")
+    add(sp, "part-name", "Piano", **{"print-object": "no"})
+    add(add(sp, "score-instrument", id="P1-I1"), "instrument-name", "Piano")
+    inst = add(sp, "midi-instrument", id="P1-I1")
+    add(inst, "midi-channel", 1)
+    add(inst, "midi-program", 1)
+    part = add(root, "part", id="P1")
+    for m, hands in score.items():
+        measure = add(part, "measure", number=str(m))
+        for page in SYSTEMS:
+            if m in page and m != 1:
+                add(measure, "print", **{"new-page" if m == page[0] else "new-system": "yes"})
+        barline(measure, m, "left")
+        if m in KEYS:
+            attributes(measure, m)
+        if m in (1, 5, 9):
+            direction(measure, m)
+        staff_notes(measure, m, 1, hands[0])
+        if m == 5:
+            direction(measure, m, stop=True)
+        add(add(measure, "backup"), "duration", 6)
+        staff_notes(measure, m, 2, hands[1])
+        barline(measure, m, "right")
+    ET.indent(root)
+    return (b'"'<?xml version=\"1.0\" encoding=\"UTF-8\"?>\\n'
+            b'<"'!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" '"'
+            b'\"http://www.musicxml.org/dtds/partwise.dtd\">\\n'
+            + ET.tostring(root, encoding=\"utf-8\") + b\"\\n\")
+PY" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 0ms:
+codex
+Both hands are entered, including the grace notes and the tied chord in measures 5–6. I also kept a bass variation in measure 83, where the scan shows F3 instead of the E-flat3 found in the two earlier statements. I’ll now check the generated files against the project’s duration and dropout tests and verify the MIDI repeat order.
+exec
+/bin/bash -lc "cat >> external-review/run.py <<'PY'
+
+def variable(n):
+    \"\"\"Nonnegative Standard MIDI File variable-length quantity.\"\"\"
+    if n < 0:
+        raise ValueError(\"Out-of-order MIDI event\")
+    data = [n & 127]
+    while n >= 128:
+        n >>= 7
+        data.append(128 | (n & 127))
+    return bytes(reversed(data))
+
+def track(name, events):
+    encoded = name.encode(\"ascii\")
+    data = bytearray(b\"\\x00\\xff\\x03\" + variable(len(encoded)) + encoded)
+    prev = 0
+    for tick, message in sorted(events):  # note-offs (0x8_) before note-ons (0x9_)
+        data += variable(tick - prev) + message
+        prev = tick
+    data += variable(len(ORDER) * 3 * PPQ - prev) + b\"\\xff\\x2f\\x00\"
+    return b\"MTrk\" + struct.pack(\">I\", len(data)) + data
+
+def midi(score):
+    conductor = [(0, b\"\\xff\\x51\\x03\" + round(60_000_000 / BPM).to_bytes(3, \"big\")),
+                 (0, b\"\\xff\\x58\\x04\\x03\\x02\\x18\\x08\")]
+    hands = [[(0, bytes([0xC0 + h, 0]))] for h in range(2)]
+    key = None
+    for bar, m in enumerate(ORDER):
+        start = bar * PPQ * 3
+        fifths = KEYS[max(k for k in KEYS if k <= m)]
+        if key "'!= fifths:
+            conductor.append((start, b"'"\\xff\\x59\\x02\" + struct.pack(\"bB\", fifths, 0)))
+            key = fifths
+        for h, events in enumerate(score[m]):
+            tick = start
+            delayed = 0
+            for index, event in enumerate(events):
+                length = event.length * PPQ // 2
+                if event.length == 0:
+                    delayed = PPQ // 8
+                    onset, duration = tick, delayed
+                else:
+                    onset, duration = tick + delayed, length - delayed
+                    delayed = 0
+                    tick += length
+                if event.mark == \"staccato\":
+                    duration //= 2
+                # Tie the entire upper chord for six beats.
+                if h == 0 and m == 6:
+                    continue
+                if h == 0 and m == 5:
+                    duration += 3 * PPQ
+                velocity = (86 if m < 9 else 58) - h * 8
+                if m == 5 and h == 1:
+                    velocity += 6 * index
+                if m == 6 and h == 1:
+                    velocity += 12
+                if event.mark == \"accent\":
+                    velocity += 12
+                for p in event.pitches:
+                    number = midi_pitch(p)
+                    hands[h].append((onset, bytes([0x90 + h, number, velocity])))
+                    hands[h].append((onset + duration, bytes([0x80 + h, number, 0])))
+            if tick "'!= start + 3 * PPQ or delayed:
+                raise ValueError(f"MIDI timing error in {m}, staff {h+1}")
+    return (b"MThd" + struct.pack(">IHHH", 6, 1, 3, PPQ)
+            + track("Over the Fence Is Out - Waltz / Horace R. Basler", conductor)
+            + track("Piano - treble", hands[0]) + track("Piano - bass", hands[1]))
+
+def verify(xml):
+    root = ET.fromstring(xml)
+    measures = root.findall("part/measure")
+    if len(measures) != 95 or len(ORDER) != 122:
+        raise ValueError("Unexpected score length")
+    for m, measure in enumerate(measures, 1):
+        for staff in ("1", "2"):
+            notes = [n for n in measure.findall("note") if n.findtext("staff") == staff]
+            total = sum(int(n.findtext("duration", "0")) for n in notes
+                        if n.find("chord") is None)
+            if total != 6 or not any(n.find("pitch") is not None for n in notes):
+                raise ValueError(f"XML error in {m}, staff {staff}")
+    order, cursor = [], 1
+    for start, first, second, last in REPEATS:
+        order.extend(range(cursor, second))
+        order.extend(range(start, first))
+        order.extend(range(second, last + 1))
+        cursor = last + 1
+    order.extend(range(cursor, len(measures) + 1))
+    if order != ORDER:
+        raise ValueError("Repeat map and MIDI order disagree")
+
+def main():
+    score = {m: (parse(right), parse(left)) for m, (right, left) in enumerate(bars[1:], 1)}
+    xml = musicxml(score)
+    verify(xml)
+    mid = midi(score)
+    (OUT / (BASE + "-combined.musicxml")).write_bytes(xml)
+    (OUT / (BASE + ".mid")).write_bytes(mid)
+    print("95 written bars, 190 balanced nonempty staff measures, 122 played bars.")
+    print(f"MusicXML and MIDI written in {OUT}")
+
+if __name__ == "__main__":
+    main()
+PY
+python external-review/run.py
+export PYTHONDONTWRITEBYTECODE=1
+for test in check_measure_durations zero_note_scan; do ~/.venvs/forgotten-staves/bin/python ../../ocr/$test.py external-review/*musicxml; done
+ls -l external-review/' in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 1215ms:
+95 written bars, 190 balanced nonempty staff measures, 122 played bars.
+MusicXML and MIDI written in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz/external-review
+
+=== external-review/over-the-fence-is-out-waltz-combined.musicxml ===
+  Piano: all measures balance against their time signature. OK.
+  Piano: all measures balance against their time signature. OK.
+
+All checked measures balance against their own time signature.
+=== Piano ===
+=== Piano ===
+
+No zero-note-measure dropout candidates found.
+total 300
+-rw-rw-r-- 1 ai ai 269146 Jan  1 20:21 over-the-fence-is-out-waltz-combined.musicxml
+-rw-rw-r-- 1 ai ai  10830 Jan  1 20:21 over-the-fence-is-out-waltz.mid
+-rw-rw-r-- 1 ai ai     62 Jan  1 20:21 requirements.txt
+-rw-rw-r-- 1 ai ai  16768 Jan  1 20:21 run.py
+
+exec
+/bin/bash -lc "cat > /tmp/basler-check.py <<'PY'
+import music21 as m21
+import mido, pathlib, collections
+root=pathlib.Path(\"external-review\")
+s=m21.converter.parse(next(root.glob('*.musicxml')),forceSource=True)
+print('parsed',len(s.parts),s.highestTime)
+for p in s.parts:
+ print([(k.measureNumber,k.sharps) for k in p.recurse().getElementsByClass('KeySignature')])
+ print([(k.measureNumber,k.direction) for k in p.recurse().getElementsByClass('Repeat')])
+ print([(k.number,[x.number for x in k]) for k in p.recurse().getElementsByClass('RepeatBracket')])
+expanded=s.expandRepeats()
+print(expanded.highestTime)
+mid=mido.MidiFile(next(root.glob('*.mid')))
+print('midi',mid.type,mid.ticks_per_beat,mid.length)
+for t in mid.tracks:
+ print(t.name,len(t),sum(msg.time for msg in t))
+for h,part in enumerate(expanded.parts):
+ expected=collections.Counter()
+ for ix,m in enumerate(part.getElementsByClass('Measure')):
+  for n in m.notes:
+   for p in n.pitches:
+    if n.tie and n.tie.type=='stop':continue
+    expected[ix,p.midi]+=1
+ actual=collections.Counter()
+ active={}
+ now=0
+ for msg in mid.tracks[h+1]:
+  now+=msg.time
+  if msg.type=='note_on':
+   assert msg.note not in active
+   active[msg.note]=now
+   actual[now//1440,msg.note]+=1
+  if msg.type=='note_off':
+   assert active.pop(msg.note)<now
+ assert not active and now==122*1440
+ print(h,len(part.getElementsByClass('Measure')),sum(expected.values()),sum(actual.values()))
+ print('mismatch',list((actual-expected).items())[:15],list((expected-actual).items())[:15])
+ assert expected==actual
+PY
+~/.venvs/forgotten-staves/bin/python /tmp/basler-check.py; ls /opt/audiveris; which java; find /opt/audiveris -iname '*xml*' | head" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 849ms:
+parsed 2 285.0
+[(1, -2), (28, -1), (44, -2), (60, -3), (80, -2)]
+[(11, 'start'), (26, 'end'), (60, 'start'), (75, 'end')]
+[('1', [26]), ('2', [27]), ('1', [72, 75]), ('2', [76, 79])]
+[(1, -2), (28, -1), (44, -2), (60, -3), (80, -2)]
+[(11, 'start'), (26, 'end'), (60, 'start'), (75, 'end')]
+[('1', [26]), ('2', [27]), ('1', [72, 75]), ('2', [76, 79])]
+366.0
+midi 1 480 152.50012199999998
+Over the Fence Is Out - Waltz / Horace R. Basler 9 175680
+Piano - treble 975 175680
+Piano - bass 1523 175680
+0 122 486 486
+mismatch [] []
+1 122 760 760
+mismatch [] []
+bin
+lib
+share
+/usr/bin/java
+/opt/audiveris/lib/runtime/legal/java.xml
+/opt/audiveris/lib/runtime/legal/java.xml/xmlspec.md
+/opt/audiveris/lib/runtime/legal/java.xml/xmlxsd.md
+/opt/audiveris/lib/app/jakarta.xml.bind-api-4.0.2.jar
+/opt/audiveris/lib/app/org/audiveris/omr/score/MusicXML.class
+/opt/audiveris/lib/app/org/audiveris/omr/score/MusicXML$1.class
+/opt/audiveris/lib/app/org/audiveris/omr/util/XmlUtil.class
+/opt/audiveris/lib/app/org/audiveris/omr/util/CustomXMLStreamWriter$Item.class
+/opt/audiveris/lib/app/org/audiveris/omr/util/CustomXMLStreamWriter.class
+/opt/audiveris/lib/audiveris-Audiveris-MimeInfo.xml
+
+exec
+/bin/bash -lc "cat >/tmp/basler-geometry.py <<'PY'
+from PIL import Image
+import numpy as np, runpy
+kit=runpy.run_path('external-review/run.py')
+bars,parse=kit['bars'],kit['parse']
+# X positions marked by hand on displayed pages. Row references are top staff lines at left and right.
+data=[
+(3,1,914,934,1108,1127,
+'813,890,967 1036,1187 1253 1478 1725 1970 2190',
+'812,890,966 1036,1187 1253 1478 1725,1805,1874 1970,2047,2125 2190'),
+(3,8,1342,1363,1535,1555,
+'683 848 1157 1258,1336,1424 1503,1640 1710,1836,1876 1940,2014,2093 2161,2317',
+'678 849,903,965 1023,1091,1149 1258,1336,1410 1495,1567,1647 1710,1787,1866 1934,2014,2094 2163,2238,2317'),
+(3,16,1770,1792,1962,1984,
+'684,840 909,1099 1171,1320 1393,1460,1606 1678,1833 1897,2017,2052 2120,2200,2312',
+'684,760,835 905,990,1085 1161,1240,1314 1377,1460,1568 1662,1751,1824 1898,1970,2054 2116,2202,2307'),
+(3,23,2205,2228,2397,2419,
+'676,776,873 976,1055,1138 1251 1464,1620 1743,1883,1917,1949 2096,2191,2288',
+'675,775,875 976,1055,1138 1250 1464 1743 2096,2191,2288'),
+(3,29,2632,2657,2825,2847,
+'655,722,803 875,948,1044 1113,1255,1287,1317 1391,1450,1542 1612,1708,1806 1872,1951,2040 2116,2232,2271,2302',
+'655,722,803 875,948,1032 1114,1193,1264 1391,1450,1542 1612,1708,1806 1872,1950,2040 2116,2194,2280'),
+(4,36,609,608,802,801,
+'661,758,853 957,1053,1150 1253,1350,1467 1540,1728 1817,1908,2004 2089,2194,2297',
+'661,758,853 957,1053,1150 1253,1350,1467 1540,1632,1728 1817,1908,2004 2089,2194,2297'),
+(4,42,1104,1104,1315,1315,
+'657 905,1075 1236,1349,1447 1520,1708 1776,1910,1992 2094,2185,2287',
+'657 905 1236,1349,1447 1520,1614,1708 1776,1881,1989 2094,2185,2287'),
+(4,48,1594,1594,1787,1787,
+'679,871 975,1166 1276,1467 1578,1734 1839,1932,2039 2131,2291',
+'679,776,871 975,1070,1166 1276,1373,1467 1578,1657,1734 1839,1932,2019 2131,2204,2291'),
+(4,54,2106,2106,2299,2299,
+'674,795,859 971,1071,1173 1273,1372,1472 1572,1670,1768 1861 2135',
+'674,778,877 971,1071,1173 1273,1372,1472 1572,1670,1768 1861 2135'),
+(4,60,2617,2617,2810,2810,
+'693,790,889 987,1193 1286 1554 1799,1895 2087,2182',
+'693,790,889 987,1093,1193 1286,1377,1464 1554,1640,1727 1799,1895,1984 2087,2182,2271'),
+(5,66,578,590,771,783,
+'706,809 1008 1253,1348,1447 1546,1744 1845 2144',
+'706,806,900 1008,1088,1170 1253,1348,1447 1546,1646,1744 1845,1947,2048 2144,2240,2330'),
+(5,72,1058,1070,1251,1263,
+'705,806 1077,1164 1253,1348,1447 1546,1646,1751 1874,1967,2067 2156,2291',
+'705,806,897 1077,1092,1164 1253 1557 1874,1967,2067 2156,2193,2291'),
+(5,78,1557,1570,1750,1763,
+'702,834,895 999,1157 1307,1414,1527 1603,1784 1861,1997,2056 2116,2217,2315',
+'702,798,895 999 1307,1414,1527 1603,1699,1784 1861,1953,2056 2116,2217,2315'),
+(5,84,2048,2063,2241,2256,
+'680,833 974,1137 1253,1456 1544,1706 1806,1915,2024 2109,2300',
+'680,759,833 974,1054,1137 1253,1337,1418 1544,1629,1706 1806,1915,2024 2109,2200,2300'),
+(5,90,2560,2575,2753,2768,
+'685,814,874 972,1070,1166 1265,1363,1460 1563,1660,1760 1845 2120',
+'685,786,874 972,1070,1166 1265,1363,1460 1563,1660,1760 1845 2120')]
+prev=0
+for pg,num,a,b,c,d,r,l in data:
+ if prev"'!=pg:
+  gray=np.asarray(Image.open(f'"'scans/{pg:04}.jpg').convert('L'))
+  sx=gray.shape[1]/(2846 if pg==3 else 2847)
+  prev=pg
+ for h,(first,last,xs) in enumerate([(a,b,r),(c,d,l)]):
+  for m,xx in enumerate(xs.split(),num):
+   events=[e for e in parse(bars[m][h]) if e.pitches]
+   for x,e in zip(map(int,xx.split(',')),events,strict=True):
+    y0=first+(x-525)*(last-first)/1820
+    X=round(x*sx)
+    # find the lines by eye estimate refined with median spacings near this x
+    lines=[]
+    for j in range(5):
+     Y=round((y0+j*19.45)*sx)
+     scores=(gray[Y-8:Y+9,X-85:X+85]<175).sum(axis=1)
+     lines.append(Y-8+np.argmax(scores))
+    step,zero=np.polyfit(np.arange(0,10,2),lines,1)
+    for p in e.pitches:
+     pitch=7*int(p[-1])+'CDEFGAB'.index(p[0])
+     diff=[38,26][h]-pitch
+     Y=round(zero+(step if 12.8<step<14 else 13.32)*diff)
+     # inspect ink density at the exact staff step of each encoded pitch
+     region=gray[Y-7:Y+8,X-30:X+31]<155
+     areas=np.convolve(region.sum(axis=0),np.ones(16),'valid')
+     if areas.max() < (77 if e.length>=4 else 130 if e.length else 40):
+      print(m,h+1,x,p,round(areas.max()),e.length,round(step,2),round(Y/sx))
+PY
+python /tmp/basler-geometry.py" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 568ms:
+64 2 1895 Bb3 115 2 13.3 2800
+71 2 2330 Bb3 91 2 13.25 773
+71 2 2330 Eb4 92 2 13.25 744
+71 2 2330 G4 90 2 13.25 725
+73 1 1077 F4 0 4 13.2 1129
+73 1 1077 D5 41 4 13.2 1081
+73 2 1077 F2 0 2 13.25 1341
+77 2 2193 Ab3 83 2 13.25 1263
+77 2 2193 D4 0 2 13.25 1234
+85 1 974 Eb5 0 2 13.15 2060
+85 1 974 G5 0 2 13.15 2041
+86 1 1456 C#5 90 2 13.25 2083
+86 1 1456 En5 102 2 13.25 2063
+85 2 974 F3 32 2 13.1 2263
+94 1 1845 D4 129 2 13.35 2657
+
+exec
+/bin/bash -lc "sed -i 's/1077,1164/994,1164/;s/1077,1092/994,1092/;s/2156,2193,2291/2156,2210,2291/;s/974,1137/944,1137/;s/974,1054/944,1054/;s/1253,1456/1253,1435/;s/2240,2330/2240,2310/;s/1799,1895,1984/1799,1886,1984/;s/1845 2120/1848 2120/g' /tmp/basler-geometry.py
+python /tmp/basler-geometry.py
+ls ~/.venvs/forgotten-staves/lib/python3.14/site-packages/ | grep -iE 'music|verov|mido'
+ls -al /opt/audiveris/lib/app/ | grep -iE 'music|proxymusic'; git status --short -- external-review/" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 548ms:
+mido
+mido-1.3.3.dist-info
+music21
+music21-10.5.3.dist-info
+-rw-r--r-- 1 nobody nogroup  540450 Sep  6  2025 proxymusic-4.0.3.jar
+?? external-review/
+
+exec
+/bin/bash -lc "python - <<'PY'
+s=open('/tmp/basler-geometry.py').read().split('    for p in e.pitches:')[0]
+open('/tmp/basler-ink.py','w').write(s+'''
+    matched=set()
+    for p in e.pitches:
+     matched.add([38,26][h]-7*int(p[-1])-'CDEFGAB'.index(p[0]))
+    for diff in range(-7,15):
+     if diff in matched:continue
+     Y=round(zero+13.3*diff)
+     region=gray[Y-7:Y+8,X-30:X+31]<155
+     areas=np.convolve(region.sum(axis=0),np.ones(16),'valid')
+     if areas.max() > (119 if e.length>=4 else 165):
+      print(m,h+1,x,diff,int(areas.max()),e.pitches,round(Y/sx))
+''')
+PY
+python /tmp/basler-ink.py | head -90; python - <<'PY'
+import zipfile
+z=zipfile.ZipFile('/opt/audiveris/lib/app/proxymusic-4.0.3.jar')
+print([x for x in z.namelist() if x.endswith(('.xsd','.dtd'))])
+PY" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 597ms:
+1 1 813 10 168 ('Bb3',) 1013
+3 1 1253 10 163 ('Bb3',) 1020
+5 1 1725 5 136 ('G4', 'Bb4', 'C#5', 'G5') 977
+6 1 1970 5 120 ('G4', 'Bb4', 'C#5', 'G5') 980
+7 1 2190 3 182 ('F4', 'Bb4', 'D5') 963
+8 1 683 4 161 ('Eb4', 'F4', 'A4', 'C5') 1381
+13 1 1836 0 191 ('Eb5', 'G5') 1358
+13 1 1876 0 191 ('Eb5', 'G5') 1358
+14 1 1940 0 177 ('Eb5', 'G5') 1359
+14 1 2014 0 191 ('Eb5', 'G5') 1360
+14 1 2093 0 184 ('Eb5', 'G5') 1360
+8 2 678 8 131 ('F2', 'F3') 1613
+9 2 903 -2 170 ('F3', 'Bb3', 'D4') 1519
+9 2 965 -2 179 ('F3', 'Bb3', 'D4') 1520
+10 2 1091 -2 168 ('F3', 'Bb3', 'D4') 1521
+10 2 1149 -2 176 ('F3', 'Bb3', 'D4') 1522
+11 2 1336 -2 168 ('F3', 'Bb3', 'D4') 1525
+11 2 1410 -2 173 ('F3', 'Bb3', 'D4') 1525
+12 2 1647 -2 168 ('F3', 'Bb3', 'D4') 1528
+16 1 684 0 203 ('Eb5', 'G5') 1770
+16 1 840 0 206 ('Eb5', 'G5') 1772
+17 1 909 1 177 ('D5', 'F5') 1783
+17 1 1099 2 195 ('C#5', 'En5') 1795
+18 1 1171 1 148 ('D5', 'F5') 1786
+21 1 2017 0 179 ('Eb5', 'G5') 1788
+21 1 2052 0 192 ('Eb5', 'G5') 1788
+22 1 2120 0 176 ('Eb5', 'G5') 1789
+22 1 2200 0 193 ('Eb5', 'G5') 1790
+17 2 990 -2 189 ('F3', 'Bb3', 'D4') 1947
+18 2 1240 -2 178 ('F3', 'Bb3', 'D4') 1950
+19 2 1460 -2 172 ('F3', 'Bb3', 'D4') 1953
+19 2 1568 -2 175 ('F3', 'Bb3', 'D4') 1955
+20 2 1751 -2 167 ('F3', 'Bb3', 'D4') 1958
+26 1 1464 3 168 ('Bb4', 'D5', 'Bb5') 2244
+27 1 1917 9 209 ('C5',) 2308
+27 1 1949 9 206 ('Bn4',) 2308
+23 2 775 -2 188 ('F3', 'Bb3', 'D4') 2380
+23 2 875 -2 170 ('F3', 'Bb3', 'D4') 2381
+24 2 1055 1 176 ('F3', 'A3', 'C4') 2412
+24 2 1138 -1 170 ('F3', 'A3', 'C4') 2394
+24 2 1138 1 174 ('F3', 'A3', 'C4') 2413
+30 1 1044 -2 170 ('Bn4', 'G#5') 2618
+31 1 1287 9 213 ('C5',) 2727
+31 1 1317 9 215 ('Bn4',) 2728
+34 1 2040 10 170 ('A4', 'D5') 2748
+35 1 2116 4 155 ('A4', 'C5') 2691
+35 1 2271 9 204 ('C5',) 2743
+35 1 2302 9 180 ('Bn4',) 2743
+30 2 948 -1 167 ('A3', 'C4', 'F4') 2820
+30 2 1032 -1 171 ('A3', 'C4', 'F4') 2821
+31 2 1193 -1 172 ('A3', 'C4', 'F4') 2823
+43 1 905 2 133 ('F4', 'A4', 'C5', 'Eb5') 1123
+43 1 905 4 121 ('F4', 'A4', 'C5', 'Eb5') 1143
+43 1 905 6 145 ('F4', 'A4', 'C5', 'Eb5') 1163
+46 1 1910 0 197 ('Eb5', 'G5') 1104
+46 1 1992 0 190 ('Eb5', 'G5') 1104
+47 1 2094 0 194 ('Eb5', 'G5') 1104
+47 1 2185 0 182 ('Eb5', 'G5') 1104
+47 1 2287 0 197 ('Eb5', 'G5') 1103
+43 2 905 -1 125 ('F3', 'A3', 'C4', 'Eb4') 1307
+43 2 905 1 124 ('F3', 'A3', 'C4', 'Eb4') 1327
+45 2 1614 -2 178 ('F3', 'Bb3', 'D4') 1297
+45 2 1708 -2 171 ('F3', 'Bb3', 'D4') 1297
+49 1 975 0 193 ('Eb5', 'G5') 1594
+49 1 1166 0 207 ('Eb5', 'G5') 1595
+50 1 1276 1 179 ('D5', 'F5') 1604
+50 1 1467 2 198 ('C#5', 'En5') 1614
+51 1 1578 1 131 ('D5', 'F5') 1605
+50 2 1373 -2 182 ('F3', 'Bb3', 'D4') 1768
+50 2 1467 -2 177 ('F3', 'Bb3', 'D4') 1768
+51 2 1657 -2 167 ('F3', 'Bb3', 'D4') 1768
+51 2 1734 -2 167 ('F3', 'Bb3', 'D4') 1768
+52 2 1932 -2 182 ('F3', 'Bb3', 'D4') 1767
+52 2 2019 -2 174 ('F3', 'Bb3', 'D4') 1767
+53 2 2204 -2 174 ('F3', 'Bb3', 'D4') 1767
+53 2 2291 -2 189 ('F3', 'Bb3', 'D4') 1767
+54 1 795 0 210 ('Eb5', 'G5') 2105
+54 1 795 6 181 ('Eb5', 'G5') 2164
+54 1 859 0 198 ('Eb5', 'G5') 2105
+55 1 971 0 207 ('Eb5', 'G5') 2105
+55 1 1071 0 202 ('Eb5', 'G5') 2105
+59 1 2135 3 173 ('Bb4', 'D5', 'Bb5') 2135
+56 2 1372 -2 178 ('F3', 'Bb3', 'D4') 2279
+56 2 1472 -2 181 ('F3', 'Bb3', 'D4') 2279
+57 2 1670 1 171 ('F3', 'A3', 'C4') 2309
+57 2 1768 1 176 ('F3', 'A3', 'C4') 2309
+61 1 987 6 127 ('F4',) 2673
+61 1 987 10 123 ('F4',) 2711
+64 1 1799 -5 168 ('Eb5', 'C6', 'Eb6') 2567
+64 1 1895 -4 212 ('D5', 'Bb5', 'D6') 2577
+Traceback (most recent call last):
+  File "/tmp/basler-ink.py", line 81, in <module>
+    print(m,h+1,x,diff,int(areas.max()),e.pitches,round(Y/sx))
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+BrokenPipeError: [Errno 32] Broken pipe
+['META-INF/jaxb/xsd/musicxml.xsd', 'META-INF/jaxb/xsd/opus.xsd']
+
+exec
+/bin/bash -lc "python - <<'PY'
+import zipfile
+z=zipfile.ZipFile('/opt/audiveris/lib/app/proxymusic-4.0.3.jar')
+s=z.read('META-INF/jaxb/xsd/musicxml.xsd').decode()
+print(s[:1750])
+print([x.strip() for x in s.splitlines() if 'xs:import' in x or 'xs:include' in x or 'ref=\"xml:' in x or 'ref=\"xlink:' in x][:22])
+PY
+find /usr/share /opt -iname 'xlink.xsd' -o -iname 'xml.xsd' 2>/dev/null | head
+ls /usr/lib/x86_64-linux-gnu/libxml2*; which javac; python /tmp/basler-ink.py | tail -50" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 1802ms:
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xlink="http://www.w3.org/1999/xlink" elementFormDefault="qualified" attributeFormDefault="unqualified">
+	<xs:annotation>
+		<xs:documentation>MusicXML W3C XML schema (XSD)
+
+Version 4.0
+
+Copyright © 2004-2021 the Contributors to the MusicXML Specification, published by the W3C Music Notation Community Group under the W3C Community Final Specification Agreement (FSA):
+
+	https://www.w3.org/community/about/agreements/final/
+
+A human-readable summary is available:
+
+	https://www.w3.org/community/about/agreements/fsa-deed/
+
+This is the W3C XML Schema (XSD) version of the MusicXML 4.0 format. Validation is tightened by moving MusicXML definitions from comments into schema data types and definitions. Character entities and other entity usages that are not supported in W3C XML Schema have been removed. The features of W3C XML Schema make it easier to define variations of the MusicXML format, either via extension or restriction.
+
+This file defines the MusicXML 4.0 XSD, including the score-partwise and score-timewise document elements.
+
+The XML catalog at catalog.xml supports validating against a local copy of this XSD rather than the networked version. Software often has trouble using system IDs due to factors such as restrictions on network access, or resources having moved from the original specified location. To validate with the MusicXML XSD, use a schema URI of "http://www.musicxml.org/xsd/musicxml.xsd".</xs:documentation>
+	</xs:annotation>
+
+	<xs:annotation>
+		<xs:documentation>The MusicXML 4.0 DTD has no namespace, so for compatibility the MusicXML 4.0 XSD has no namespace either. Those who need to import 
+['<!--\t<xs:import namespace="http://www.w3.org/XML/1998/namespace" schemaLocation="http://www.musicxml.org/xsd/xml.xsd"/>-->', '<!--\t<xs:import namespace="http://www.w3.org/1999/xlink" schemaLocation="http://www.musicxml.org/xsd/xlink.xsd"/>-->', '<xs:import namespace="http://www.w3.org/XML/1998/namespace" schemaLocation="xml.xsd"/>', '<xs:import namespace="http://www.w3.org/1999/xlink" schemaLocation="xlink.xsd"/>', '<xs:attribute ref="xml:lang"/>', '<xs:attribute ref="xml:space"/>', '<xs:attribute ref="xlink:href" use="required"/>', '<xs:attribute ref="xlink:type" fixed="simple"/>', '<xs:attribute ref="xlink:role"/>', '<xs:attribute ref="xlink:title"/>', '<xs:attribute ref="xlink:show" default="replace"/>', '<xs:attribute ref="xlink:actuate" default="onRequest"/>', '<xs:attribute ref="xml:lang"/>', '<xs:attribute ref="xml:lang"/>', '<xs:attribute ref="xml:lang" use="required"/>']
+/usr/lib/x86_64-linux-gnu/libxml2.so.16
+/usr/lib/x86_64-linux-gnu/libxml2.so.16.1.2
+73 2 1164 -1 172 ('F3', 'A3', 'C4') 1246
+73 2 1164 1 174 ('F3', 'A3', 'C4') 1265
+75 2 1557 -2 154 ('F3', 'Ab3', 'Bb3', 'D4') 1239
+76 2 2067 -2 169 ('Ab3', 'Bb3', 'D4') 1244
+77 2 2210 -2 167 ('Ab3', 'Bb3', 'D4') 1244
+78 1 702 5 174 ('G4', 'Bb4', 'Eb5') 1606
+78 1 834 5 171 ('G4', 'Bb4', 'Eb5') 1606
+78 1 834 10 175 ('G4', 'Bb4', 'Eb5') 1654
+78 1 895 5 169 ('G4', 'Bb4', 'Eb5') 1606
+80 1 1527 8 174 ('C5',) 1640
+82 1 1997 0 199 ('Eb5', 'G5') 1566
+82 1 1997 6 175 ('Eb5', 'G5') 1625
+82 1 2056 0 193 ('Eb5', 'G5') 1567
+83 1 2116 0 214 ('Eb5', 'G5') 1568
+83 1 2217 0 204 ('Eb5', 'G5') 1569
+83 1 2315 0 214 ('Eb5', 'G5') 1570
+78 2 798 0 180 ('G3', 'Bb3', 'Eb4') 1751
+78 2 895 0 167 ('G3', 'Bb3', 'Eb4') 1752
+80 2 1414 -2 188 ('F3', 'Bb3', 'D4') 1736
+80 2 1527 -2 168 ('F3', 'Bb3', 'D4') 1737
+81 2 1699 -2 194 ('F3', 'Bb3', 'D4') 1738
+81 2 1784 -2 177 ('F3', 'Bb3', 'D4') 1739
+84 1 680 -1 168 ('F5', 'A5') 2039
+84 1 833 -1 168 ('F5', 'A5') 2041
+85 1 944 0 215 ('Eb5', 'G5') 2051
+85 1 1137 0 210 ('Eb5', 'G5') 2051
+86 1 1253 1 177 ('D5', 'F5') 2062
+86 1 1435 2 204 ('C#5', 'En5') 2073
+87 1 1544 1 157 ('D5', 'F5') 2065
+88 1 2024 8 181 ('C5',) 2137
+85 2 1137 -3 166 ('A3', 'C4', 'Eb4') 2216
+86 2 1337 -2 193 ('F3', 'Bb3', 'D4') 2228
+87 2 1629 -2 197 ('F3', 'Bb3', 'D4') 2229
+87 2 1706 -2 175 ('F3', 'Bb3', 'D4') 2230
+88 2 1915 -2 192 ('F3', 'Bb3', 'D4') 2232
+88 2 2024 -2 173 ('F3', 'Bb3', 'D4') 2234
+89 2 2200 -2 191 ('F3', 'Bb3', 'D4') 2236
+89 2 2300 -2 184 ('F3', 'Bb3', 'D4') 2237
+90 1 814 0 207 ('Eb5', 'G5') 2561
+90 1 814 6 185 ('Eb5', 'G5') 2619
+90 1 874 0 208 ('Eb5', 'G5') 2561
+91 1 972 0 206 ('Eb5', 'G5') 2561
+91 1 1070 0 204 ('Eb5', 'G5') 2562
+95 1 2120 3 186 ('Bb4', 'D5', 'Bb5') 2601
+92 2 1363 -2 190 ('F3', 'Bb3', 'D4') 2741
+92 2 1460 -2 196 ('F3', 'Bb3', 'D4') 2741
+93 2 1660 -1 177 ('F3', 'A3', 'C4') 2754
+93 2 1660 1 190 ('F3', 'A3', 'C4') 2773
+93 2 1760 -1 175 ('F3', 'A3', 'C4') 2755
+93 2 1760 1 185 ('F3', 'A3', 'C4') 2774
+
+exec
+/bin/bash -lc "python - <<'PY'
+import glob,zipfile
+for f in glob.glob('/opt/audiveris/lib/app/*.jar'):
+ try:
+  with zipfile.ZipFile(f) as z:
+   a=[x for x in z.namelist() if x.endswith(('xml.xsd','xlink.xsd','xml.xsd1'))]
+   if a:print(f,a)
+ except:pass
+PY
+ls /usr/bin | grep xml; which gcc; ls /usr/include/libxml*" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ exited 2 in 30ms:
+/opt/audiveris/lib/app/proxymusic-4.0.3.jar ['META-INF/jaxb/xsd/musicxml.xsd']
+dh_installxmlcatalogs
+iptables-xml
+musicxml2ly
+xml2pmx
+/usr/bin/gcc
+ls: cannot access '/usr/include/libxml*': No such file or directory
+
+exec
+/bin/bash -lc "cat >/tmp/basler-schema.py <<'PY'
+from ctypes import CDLL, c_void_p as ptr,c_char_p as string,c_int as num
+from zipfile import ZipFile
+from pathlib import Path
+p=Path('/tmp/basler-xml')
+p.mkdir(exist_ok=True)
+with ZipFile('/opt/audiveris/lib/app/proxymusic-4.0.3.jar') as z:
+ (p/'musicxml.xsd').write_bytes(z.read('META-INF/jaxb/xsd/musicxml.xsd'))
+# No XML language or XLink attributes in score. Declare the names to satisfy the local imports.
+for file,ns,fields in [('xml','http://www.w3.org/XML/1998/namespace','lang space'),('xlink','http://www.w3.org/1999/xlink','href type role title show actuate')]:
+ (p/(file+'.xsd')).write_text(f'<xs:schema xmlns:xs=\"http://www.w3.org/2001/XMLSchema\" targetNamespace=\"{ns}\">'+''.join(f'<xs:attribute name=\"{name}\" type=\"xs:string\"/>' for name in fields.split())+'</xs:schema>')
+lib=CDLL('libxml2.so.16')
+def f(name,result,*args):
+ fn=getattr(lib,'xml'+name)
+ fn.argtypes=args
+ fn.restype=result
+ return fn
+ctx=f('SchemaNewParserCtxt',ptr,string)(bytes(p/'musicxml.xsd'))
+schema=f('SchemaParse',ptr,ptr)(ctx)
+assert schema
+check=f('SchemaNewValidCtxt',ptr,ptr)(schema)
+doc=f('ReadFile',ptr,string,string,num)(bytes(next(Path('external-review').glob('*musicxml'))),None,2048)
+print('XSD return:',f('SchemaValidateDoc',num,ptr,ptr)(check,doc))
+PY
+python /tmp/basler-schema.py; musicxml2ly --output=/tmp/basler-xml/basler external-review/*musicxml 2>&1 | head -40; cd /tmp/basler-xml; lilypond -dno-point-and-click basler.ly >/tmp/basler-engrave.log 2>&1; head -40 /tmp/basler-engrave.log; ls -lh *.pdf" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ exited 2 in 4197ms:
+XSD return: 0
+musicxml2ly: Reading MusicXML from external-review/over-the-fence-is-out-waltz-combined.musicxml ...
+musicxml2ly: Converting to LilyPond expressions...
+musicxml2ly: warning: Cannot have two simultaneous slurs
+  In: <slur number=1 type=start placement=above>
+
+  In: <notations >
+
+  In: <note >
+
+  In: <measure number=27>
+
+  In: <part id=P1>
+
+  In: <score-partwise version=4.0>
+
+musicxml2ly: warning: Encountered closing slur, but no slur is open
+  In: <slur number=1 type=stop>
+
+  In: <notations >
+
+  In: <note >
+
+  In: <measure number=27>
+
+  In: <part id=P1>
+
+  In: <score-partwise version=4.0>
+
+musicxml2ly: warning: Cannot have two simultaneous slurs
+  In: <slur number=1 type=start placement=above>
+
+  In: <notations >
+
+  In: <note >
+
+  In: <measure number=31>
+
+  In: <part id=P1>
+
+  In: <score-partwise version=4.0>
+warning: cannot find file: `basler.ly'
+fatal error: failed files: "basler.ly"
+ls: cannot access '*.pdf': No such file or directory
+
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=288:220:2498:2980,scale=iw*2.9154518950437316:ih*2.9154518950437316' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 157ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=264:220:1618:3556,scale=iw*2.9154518950437316:ih*2.9154518950437316' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 136ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=252:234:2978:3570,scale=iw*2.9154518950437316:ih*2.9154518950437316' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 90ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from pathlib import Path
+p=Path('external-review/run.py')
+s=p.read_text().replace('        # Grace to C below, grace through B-natural above.','        # Grace to C below, then C to B-natural above.').replace('            slurs.extend([(\"1\", \"start\", \"above\"), (\"2\", \"start\", \"below\")])','            slurs.append((\"2\", \"start\", \"below\"))\\n        elif ev.pitches == (\"C5\",):\\n            slurs.extend([(\"2\", \"stop\", None), (\"1\", \"start\", \"above\")])').replace('slurs.append((\"2\" if ev.pitches == (\"C5\",) else \"1\", \"stop\", None))','slurs.append((\"1\", \"stop\", None))')
+p.write_text(s)
+PY
+python external-review/run.py; python /tmp/basler-schema.py; musicxml2ly -o /tmp/basler-xml/basler external-review/*musicxml >/tmp/basler-convert.log 2>&1; cat /tmp/basler-convert.log | head -40; cd /tmp/basler-xml; ls -l; lilypond -dno-point-and-click basler.ly >/tmp/basler-engrave.log 2>&1; head -40 /tmp/basler-engrave.log; ls -lh *.pdf" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ exited 2 in 3603ms:
+95 written bars, 190 balanced nonempty staff measures, 122 played bars.
+MusicXML and MIDI written in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz/external-review
+XSD return: 0
+musicxml2ly: Reading MusicXML from external-review/over-the-fence-is-out-waltz-combined.musicxml ...
+musicxml2ly: Converting to LilyPond expressions...
+musicxml2ly: Converting to LilyPond expressions...
+musicxml2ly: warning: Encountered closing slur, but no slur is open
+  In: <slur number=1 type=stop>
+
+  In: <notations >
+
+  In: <note >
+
+  In: <measure number=12>
+
+  In: <part id=P1>
+
+  In: <score-partwise version=4.0>
+
+musicxml2ly: warning: Encountered closing slur, but no slur is open
+  In: <slur number=1 type=stop>
+
+  In: <notations >
+
+  In: <note >
+
+  In: <measure number=20>
+
+  In: <part id=P1>
+
+  In: <score-partwise version=4.0>
+
+musicxml2ly: warning: Encountered closing slur, but no slur is open
+  In: <slur number=1 type=stop>
+
+  In: <notations >
+
+  In: <note >
+
+  In: <measure number=45>
+
+  In: <part id=P1>
+
+total 396
+-rw-rw-r-- 1 ai ai   9072 Jan  1 20:23 basler.ly
+-rw-rw-r-- 1 ai ai 384331 Jan  1 20:23 musicxml.xsd
+-rw-rw-r-- 1 ai ai    382 Jan  1 20:23 xlink.xsd
+-rw-rw-r-- 1 ai ai    211 Jan  1 20:23 xml.xsd
+Processing `basler.ly'
+Parsing...
+Interpreting music...[8][16][24][32][40][48][56][64][72][80][88][96]
+Preprocessing graphical objects...
+Finding the ideal number of pages...
+Fitting music on 2 or 3 pages...
+Drawing systems...
+Converting to `basler.pdf'...
+warning: `(gs -q -dNODISPLAY -dNOSAFER -dNOPAUSE -dBATCH -dAutoRotatePages=/None -dPrinted=false /home/ai/.hermes/cache/scratch/lilypond-tmp-1165869)' failed (256)
+
+/usr/share/lilypond/2.24.4/ly/init.ly:65:2: error: Guile signaled an error for the expression beginning here
+#
+ (let ((book-handler (if (defined? 'default-toplevel-book-handler)
+Throw to key `ly-file-failed' with args `()'.
+ls: cannot access '*.pdf': No such file or directory
+
+exec
+/bin/bash -lc "sed -i 's/if lead and m in SLURS:/if lead and m in SLURS and note.findtext(\"staff\") == \"1\":/;s/if lead and m in GRACES:/if lead and m in GRACES and note.findtext(\"staff\") == \"1\":/' external-review/run.py
+python external-review/run.py; musicxml2ly -o /tmp/basler-xml/basler external-review/*musicxml 2>&1; cd /tmp/basler-xml; lilypond -dbackend=svg -dno-point-and-click basler.ly 2>&1 | head -25; ls -lh *.svg; which inkscape rsvg-convert; cat basler.ly | head -112" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+codex
+Both project checks passed for all 190 staff measures. I also expanded the MusicXML repeats independently with music21 and compared the result with the MIDI. All 122 played measures matched by pitch and note count in each hand. A separate engraving check caught extra bass slurs, which I’ve removed.
+exec
+/bin/bash -lc 'head -140 /tmp/basler-xml/basler.ly; ls -lh /tmp/basler-xml; which gs; which inkscape rsvg-convert; ps -o comm,etime,stat -C musicxml2ly -C lilypond -C convert-ly' in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ exited 1 in 0ms:
+\version "2.24.4"
+% automatically converted by musicxml2ly from external-review/over-the-fence-is-out-waltz-combined.musicxml
+\pointAndClickOff
+
+\header {
+    title =  "Over the Fence Is Out. — Waltz"
+    copyright =  "Copyright, 1896, by H. R. BASLER."
+    composer =  "Horace R. Basler"
+    source =  "1896 piano score, scans 0003.jpg, 0004.jpg, 0005.jpg"
+    }
+
+\layout {
+    \context { \Score
+        autoBeaming = ##f
+        }
+    }
+PartPOneVoiceOne =  \relative bes {
+    \clef "treble" \time 3/4 \key bes \major | % 1
+    bes4 _\f c4 d4 | % 2
+    c2 d4 | % 3
+    bes2 r4 | % 4
+    bes'2 -> r4 | % 5
+    <g bes cis g'>2. ~ ~ ~ ~ _\< | % 6
+    <g bes cis g'>2. _\! | % 7
+    <f bes d>4 r4 r4 \break | % 8
+    <es f a c>2. | % 9
+    <d f bes>4 _\p r4 r4 | \barNumberCheck #10
+    r4 r4 f4 \repeat volta 2 {
+        | % 11
+        f4 d'4. c8 | % 12
+        bes2 ( b4 ) | % 13
+        c4. <es g>8 <es g>4 | % 14
+        <es g>4 <es g>4 <es g>4 | % 15
+        <f a>4 r4 <f a>4 \break | % 16
+        <es g>4 r4 <es g>4 | % 17
+        <d f>4 r4 <cis e>4 | % 18
+        <d f>2 f,4 | % 19
+        f4 d'4. c8 | \barNumberCheck #20
+        bes2 ( b4 ) | % 21
+        c4. <es g>8 <es g>4 | % 22
+        <es g>4 <es g>4 <es a>4 \break | % 23
+        <d bes'>4 <bes f'>4 <f d'>4 | % 24
+        <es c'>4 <f d'>4 <es c'>4 | % 25
+        <d bes'>4 r4 r4 }
+    \alternative { {
+            | % 26
+            <bes' d bes'>4 r4 f4 }
+        {
+            | % 27
+            <bes d bes'>4 r4 \acciaccatura { \stemUp d8 ( } c8 ) ( [ b8
+            ) ] }
+        } \bar "||"
+    \key f \major c4 <d bes'>4 <d bes'>4 \break | % 29
+    <d bes'>4 <d bes'>4 <d bes'>4 | \barNumberCheck #30
+    <d bes'>4 <c a'>4. <b gis'>8 | % 31
+    <c a'>2 \acciaccatura { \stemUp d8 ( } c8 ) ( [ b8 ) ] | % 32
+    c4 <bes g'>4 <bes g'>4 | % 33
+    <bes g'>4 <c a'>4 <bes g'>4 | % 34
+    <a g'>4 <a f'>4. <a d>8 | % 35
+    <a c>2 \acciaccatura { \stemUp d8 ( } c8 ) ( [ b8 ) ] \pageBreak | % 36
+    c4 <d bes'>4 <d bes'>4 | % 37
+    <d bes'>4 <d bes'>4 <d bes'>4 | % 38
+    <d bes'>4 <c a'>4. <b gis'>8 | % 39
+    <c a'>2 <c c'>4 | \barNumberCheck #40
+    <e e'>4 <d d'>4 <c c'>4 | % 41
+    <bes bes'>4 <a a'>4 <g g'>4 \break | % 42
+    <f f'>4 r4 r4 | % 43
+    <f a c es>2 -> f4 \bar "||"
+    \key bes \major f4 d'4. c8 | % 45
+    bes2 ( b4 ) | % 46
+    c4. <es g>8 <es g>4 | % 47
+    <es g>4 <es g>4 <es g>4 \break | % 48
+    <f a>4 r4 <f a>4 | % 49
+    <es g>4 r4 <es g>4 | \barNumberCheck #50
+    <d f>4 r4 <cis e>4 | % 51
+    <d f>2 f,4 | % 52
+    f4 d'4. c8 | % 53
+    bes2 ( b4 ) \break | % 54
+    c4. <es g>8 <es g>4 | % 55
+    <es g>4 <es g>4 <es a>4 | % 56
+    <d bes'>4 <bes f'>4 <f d'>4 | % 57
+    <es c'>4 <f d'>4 <es c'>4 | % 58
+    <d bes'>4 r4 r4 | % 59
+    <bes' d bes'>4 _> r4 r4 \bar "||"
+    \break \repeat volta 2 {
+        | \barNumberCheck #60
+        \key es \major es,4 -> f4 -> g4 -> | % 61
+        f2 -> g4 -. | % 62
+        es4 -> r4 r4 | % 63
+        es'4 -> r4 r4 | % 64
+        <es c' es>4 <d bes' d>2 | % 65
+        <d bes' d>4 <c as' c>2 \pageBreak | % 66
+        <c as' c>4 -. <bes g' bes>2 -> | % 67
+        <g bes g'>2. | % 68
+        <es es'>4 -. <f f'>4 -. <g g'>4 -. | % 69
+        <f f'>2 -> <g g'>4 -. | \barNumberCheck #70
+        <es es'>4 -. r4 r4 | % 71
+        <es' es'>4 -> r4 r4 \break }
+    \alternative { {
+            | % 72
+            <d d'>4 <f, f'>2 | % 73
+            <f d'>2 <es c'>4 | % 74
+            <d bes'>4 d'4 c4 | % 75
+            bes4 as4 f4 }
+        {
+            | % 76
+            <d' d'>4 as'4 <c, c'>4 | % 77
+            <bes bes'>2 d4 \break | % 78
+            <g, bes es>4. <g bes es>8 <g bes es>4 | % 79
+            <g bes es>4 r4 f4 }
+        } \bar "||"
+    \key bes \major f4 d'4. c8 | % 81
+    bes2 ( b4 ) | % 82
+    c4. <es g>8 <es g>4 | % 83
+    <es g>4 <es g>4 <es g>4 \break | % 84
+    <f a>4 r4 <f a>4 | % 85
+    <es g>4 r4 <es g>4 | % 86
+    <d f>4 r4 <cis e>4 | % 87
+    <d f>2 f,4 | % 88
+    f4 d'4. c8 | % 89
+    bes2 ( b4 ) \break | \barNumberCheck #90
+    c4. <es g>8 <es g>4 | % 91
+    <es g>4 <es g>4 <es a>4 | % 92
+    <d bes'>4 <bes f'>4 <f d'>4 | % 93
+    <es c'>4 <f d'>4 <es c'>4 | % 94
+    <d bes'>4 r4 r4 | % 95
+    <bes' d bes'>4 -> r4 r4 \bar "|."
+    }
+
+PartPOneVoiceTwo =  \relative bes, {
+    \clef "bass" \time 3/4 \key bes \major | % 1
+    bes4 c4 d4 | % 2
+    c2 d4 | % 3
+    bes2 r4 | % 4
+    bes'2 r4 | % 5
+    <e,, e'>4 <g g'>4 <bes bes'>4 | % 6
+    <cis cis'>4 <bes bes'>4 <g g'>4 | % 7
+    <f f'>4 r4 r4 \break | % 8
+    <f f'>2. | % 9
+    <bes, bes'>4 <f'' bes d>4 <f bes d>4 | \barNumberCheck #10
+total 824K
+-rw-rw-r-- 1 ai ai 198K Jan  1 20:24 basler-1.svg
+-rw-rw-r-- 1 ai ai 172K Jan  1 20:24 basler-2.svg
+-rw-rw-r-- 1 ai ai  55K Jan  1 20:24 basler-3.svg
+-rw-rw-r-- 1 ai ai 8.9K Jan  1 20:23 basler.ly
+-rw-rw-r-- 1 ai ai 376K Jan  1 20:23 musicxml.xsd
+-rw-rw-r-- 1 ai ai  382 Jan  1 20:23 xlink.xsd
+-rw-rw-r-- 1 ai ai  211 Jan  1 20:23 xml.xsd
+/usr/bin/gs
+/usr/bin/rsvg-convert
+COMMAND             ELAPSED STAT
+
+ succeeded in 30205ms:
+95 written bars, 190 balanced nonempty staff measures, 122 played bars.
+MusicXML and MIDI written in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz/external-review
+musicxml2ly: Reading MusicXML from external-review/over-the-fence-is-out-waltz-combined.musicxml ...
+musicxml2ly: Converting to LilyPond expressions...
+musicxml2ly: Converting to LilyPond expressions...
+musicxml2ly: Output to `/tmp/basler-xml/basler.ly'
+musicxml2ly: warning: Encountered unprocessed marker <musicxml2ly_conversion.RepeatMarker object at 0x7cf55f08a990>
+
+musicxml2ly: warning: Encountered unprocessed marker <musicxml2ly_conversion.RepeatMarker object at 0x7cf55ee86ea0>
+
+musicxml2ly: warning: Encountered unprocessed marker <musicxml2ly_conversion.RepeatMarker object at 0x7cf55fddb2f0>
+
+musicxml2ly: warning: Encountered unprocessed marker <musicxml2ly_conversion.RepeatMarker object at 0x7cf55eb5c270>
+
+musicxml2ly: Converting to current version (2.24.4) notations ...
+Processing `basler.ly'
+Parsing...
+Interpreting music...[8][16][24][32][40][48][56][64][72][80][88][96]
+Preprocessing graphical objects...
+Finding the ideal number of pages...
+Fitting music on 2 or 3 pages...
+Drawing systems...
+warning: ignoring unsupported formats (pdf)
+Success: compilation successfully completed
+-rw-rw-r-- 1 ai ai 198K Jan  1 20:24 basler-1.svg
+-rw-rw-r-- 1 ai ai 172K Jan  1 20:24 basler-2.svg
+-rw-rw-r-- 1 ai ai 172K Jan  1 20:24 basler-3.svg
+/usr/bin/rsvg-convert
+\version "2.24.4"
+% automatically converted by musicxml2ly from external-review/over-the-fence-is-out-waltz-combined.musicxml
+\pointAndClickOff
+
+\header {
+    title =  "Over the Fence Is Out. — Waltz"
+    copyright =  "Copyright, 1896, by H. R. BASLER."
+    composer =  "Horace R. Basler"
+    source =  "1896 piano score, scans 0003.jpg, 0004.jpg, 0005.jpg"
+    }
+
+\layout {
+    \context { \Score
+        autoBeaming = ##f
+        }
+    }
+PartPOneVoiceOne =  \relative bes {
+    \clef "treble" \time 3/4 \key bes \major | % 1
+    bes4 _\f c4 d4 | % 2
+    c2 d4 | % 3
+    bes2 r4 | % 4
+    bes'2 -> r4 | % 5
+    <g bes cis g'>2. ~ ~ ~ ~ _\< | % 6
+    <g bes cis g'>2. _\! | % 7
+    <f bes d>4 r4 r4 \break | % 8
+    <es f a c>2. | % 9
+    <d f bes>4 _\p r4 r4 | \barNumberCheck #10
+    r4 r4 f4 \repeat volta 2 {
+        | % 11
+        f4 d'4. c8 | % 12
+        bes2 ( b4 ) | % 13
+        c4. <es g>8 <es g>4 | % 14
+        <es g>4 <es g>4 <es g>4 | % 15
+        <f a>4 r4 <f a>4 \break | % 16
+        <es g>4 r4 <es g>4 | % 17
+        <d f>4 r4 <cis e>4 | % 18
+        <d f>2 f,4 | % 19
+        f4 d'4. c8 | \barNumberCheck #20
+        bes2 ( b4 ) | % 21
+        c4. <es g>8 <es g>4 | % 22
+        <es g>4 <es g>4 <es a>4 \break | % 23
+        <d bes'>4 <bes f'>4 <f d'>4 | % 24
+        <es c'>4 <f d'>4 <es c'>4 | % 25
+        <d bes'>4 r4 r4 }
+    \alternative { {
+            | % 26
+            <bes' d bes'>4 r4 f4 }
+        {
+            | % 27
+            <bes d bes'>4 r4 \acciaccatura { \stemUp d8 ( } c8 ) ( [ b8
+            ) ] }
+        } \bar "||"
+    \key f \major c4 <d bes'>4 <d bes'>4 \break | % 29
+    <d bes'>4 <d bes'>4 <d bes'>4 | \barNumberCheck #30
+    <d bes'>4 <c a'>4. <b gis'>8 | % 31
+    <c a'>2 \acciaccatura { \stemUp d8 ( } c8 ) ( [ b8 ) ] | % 32
+    c4 <bes g'>4 <bes g'>4 | % 33
+    <bes g'>4 <c a'>4 <bes g'>4 | % 34
+    <a g'>4 <a f'>4. <a d>8 | % 35
+    <a c>2 \acciaccatura { \stemUp d8 ( } c8 ) ( [ b8 ) ] \pageBreak | % 36
+    c4 <d bes'>4 <d bes'>4 | % 37
+    <d bes'>4 <d bes'>4 <d bes'>4 | % 38
+    <d bes'>4 <c a'>4. <b gis'>8 | % 39
+    <c a'>2 <c c'>4 | \barNumberCheck #40
+    <e e'>4 <d d'>4 <c c'>4 | % 41
+    <bes bes'>4 <a a'>4 <g g'>4 \break | % 42
+    <f f'>4 r4 r4 | % 43
+    <f a c es>2 -> f4 \bar "||"
+    \key bes \major f4 d'4. c8 | % 45
+    bes2 ( b4 ) | % 46
+    c4. <es g>8 <es g>4 | % 47
+    <es g>4 <es g>4 <es g>4 \break | % 48
+    <f a>4 r4 <f a>4 | % 49
+    <es g>4 r4 <es g>4 | \barNumberCheck #50
+    <d f>4 r4 <cis e>4 | % 51
+    <d f>2 f,4 | % 52
+    f4 d'4. c8 | % 53
+    bes2 ( b4 ) \break | % 54
+    c4. <es g>8 <es g>4 | % 55
+    <es g>4 <es g>4 <es a>4 | % 56
+    <d bes'>4 <bes f'>4 <f d'>4 | % 57
+    <es c'>4 <f d'>4 <es c'>4 | % 58
+    <d bes'>4 r4 r4 | % 59
+    <bes' d bes'>4 _> r4 r4 \bar "||"
+    \break \repeat volta 2 {
+        | \barNumberCheck #60
+        \key es \major es,4 -> f4 -> g4 -> | % 61
+        f2 -> g4 -. | % 62
+        es4 -> r4 r4 | % 63
+        es'4 -> r4 r4 | % 64
+        <es c' es>4 <d bes' d>2 | % 65
+        <d bes' d>4 <c as' c>2 \pageBreak | % 66
+        <c as' c>4 -. <bes g' bes>2 -> | % 67
+        <g bes g'>2. | % 68
+        <es es'>4 -. <f f'>4 -. <g g'>4 -. | % 69
+        <f f'>2 -> <g g'>4 -. | \barNumberCheck #70
+        <es es'>4 -. r4 r4 | % 71
+        <es' es'>4 -> r4 r4 \break }
+    \alternative { {
+            | % 72
+            <d d'>4 <f, f'>2 | % 73
+            <f d'>2 <es c'>4 | % 74
+            <d bes'>4 d'4 c4 | % 75
+            bes4 as4 f4 }
+        {
+            | % 76
+            <d' d'>4 as'4 <c, c'>4 | % 77
+            <bes bes'>2 d4 \break | % 78
+            <g, bes es>4. <g bes es>8 <g bes es>4 | % 79
+            <g bes es>4 r4 f4 }
+        } \bar "||"
+    \key bes \major f4 d'4. c8 | % 81
+
+exec
+/bin/bash -lc 'cd /tmp/basler-xml; for i in 1 2 3; do rsvg-convert -w 900 basler-$i.svg -b white -o b$i.png; done' in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 323ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from pathlib import Path
+p=Path(\"external-review/run.py\")
+s=p.read_text()
+s=s.replace('def staff_notes(measure, m, staff, events):','''def stem(m, staff, ev):
+    \"\"\"Keep the original choice of stem on wide intervals and mid-staff notes.\"\"\"
+    if not ev.length:
+        return \"up\"
+    if staff == 1:
+        up = (m in {1, 2, 3, 8, 9, 10, 24, 25, 57, 58, 60, 61, 62,
+                    70, 73, 75, 93, 94}
+              or ev.pitches in {(\"F4\",), (\"F4\", \"D5\"), (\"D4\", \"Bb4\"), (\"Eb4\", \"Eb5\")})
+    else:
+        up = (m in {1, 2, 3, 7, 8}
+              or ev.pitches[0] in {\"Bb1\", \"C2\", \"En2\", \"Eb2\", \"F2\"}
+              or ev.pitches in {(\"Bb2\",), (\"C3\",), (\"D3\",)}
+              or (m == 5 and ev.pitches[0] == \"G2\"))
+    return \"up\" if up else \"down\"
+
+def staff_notes(measure, m, staff, events):''')
+s=s.replace('                if not ev.length:\\n                    add(n, \"stem\", \"up\")','                add(n, \"stem\", stem(m, staff, ev))')
+s=s.replace('        for staff in (\"1\", \"2\"):', '''        for staff in (\"1\", \"2\"):''')
+s=s.replace('    order, cursor = [], 1','''    open_slurs = set()
+    for n in measures:
+        for note in n.findall(\"note\"):
+            for s in note.findall(\"notations/slur\"):
+                key = (note.findtext(\"staff\"), s.get(\"number\"))
+                if key[0] "'!= "1" or (key in open_slurs) != (s.get("type") == "stop"):
+                    raise ValueError(f"Misplaced slur in {n.get('"'number')}\")
+                open_slurs.symmetric_difference_update([key])
+    if open_slurs:
+        raise ValueError(\"Unclosed slurs\")
+    order, cursor = [], 1''')
+p.write_text(s)
+PY
+python external-review/run.py; python /tmp/basler-schema.py; ~/.venvs/forgotten-staves/bin/python /tmp/basler-check.py; python /tmp/basler-geometry.py" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 2221ms:
+95 written bars, 190 balanced nonempty staff measures, 122 played bars.
+MusicXML and MIDI written in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz/external-review
+XSD return: 0
+parsed 2 285.0
+[(1, -2), (28, -1), (44, -2), (60, -3), (80, -2)]
+[(11, 'start'), (26, 'end'), (60, 'start'), (75, 'end')]
+[('1', [26]), ('2', [27]), ('1', [72, 75]), ('2', [76, 79])]
+[(1, -2), (28, -1), (44, -2), (60, -3), (80, -2)]
+[(11, 'start'), (26, 'end'), (60, 'start'), (75, 'end')]
+[('1', [26]), ('2', [27]), ('1', [72, 75]), ('2', [76, 79])]
+366.0
+midi 1 480 152.50012199999998
+Over the Fence Is Out - Waltz / Horace R. Basler 9 175680
+Piano - treble 975 175680
+Piano - bass 1523 175680
+0 122 486 486
+mismatch [] []
+1 122 760 760
+mismatch [] []
+
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0005.jpg -vf 'crop=836:464:2442:2086,scale=iw*1.530612244897959:ih*1.530612244897959' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 642ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -y -i scans/0003.jpg -vf 'crop=780:496:2208:1232,scale=iw*1.530612244897959:ih*1.530612244897959' -frames:v 1 /tmp/basler-detail.png" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 575ms:
+exec
+/bin/bash -lc "git status -uall --short -- external-review; cat ../../.gitignore | head -100; ls -la external-review; ls ../../ocr | grep -E 'score_check|timing_check'" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 0ms:
+?? external-review/over-the-fence-is-out-waltz-combined.musicxml
+?? external-review/over-the-fence-is-out-waltz.mid
+?? external-review/requirements.txt
+?? external-review/run.py
+node_modules/
+interpretations/*/scans/
+interpretations/*/scans_prep/
+interpretations/*/scans_resized/
+interpretations/*/omr/*.omr
+interpretations/*/omr/*.log
+__pycache__/
+total 332
+drwxrwxr-x  2 ai ai   4096 Jan  1 20:23 .
+drwxrwxr-x 10 ai ai   4096 Jan  1 20:25 ..
+-rw-rw-r--  1 ai ai 292376 Jan  1 20:24 over-the-fence-is-out-waltz-combined.musicxml
+-rw-rw-r--  1 ai ai  10830 Jan  1 20:24 over-the-fence-is-out-waltz.mid
+-rw-rw-r--  1 ai ai     62 Jan  1 20:21 requirements.txt
+-rw-rw-r--  1 ai ai  17967 Jan  1 20:24 run.py
+score_check.py
+test_score_check.py
+timing_check.py
+
+exec
+/bin/bash -lc "python ../../ocr/score_check.py --help | head -65; python ../../ocr/timing_check.py --help | head -50; grep -A2 -B3 '<cancel' external-review/*musicxml" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 242ms:
+usage: score_check.py [-h] [--plan PLAN] [--out OUT] [--strict] score
+
+Preflight a partwise piano score before merging pages or producing MIDI.
+
+positional arguments:
+  score
+
+options:
+  -h, --help   show this help message and exit
+  --plan PLAN
+  --out OUT
+  --strict
+usage: timing_check.py [-h] score
+
+Report exact note endpoints in quarter beats for partwise MusicXML.
+
+positional arguments:
+  score
+
+options:
+  -h, --help  show this help message and exit
+    <measure number="28">
+      <attributes>
+        <key>
+          <cancel location="right">-2</cancel>
+          <fifths>-1</fifths>
+          <mode>major</mode>
+--
+    <measure number="80">
+      <attributes>
+        <key>
+          <cancel location="right">-3</cancel>
+          <fifths>-2</fifths>
+          <mode>major</mode>
+
+exec
+/bin/bash -lc 'python ../../ocr/score_check.py external-review/*musicxml --strict --out /tmp/basler-preflight; python ../../ocr/timing_check.py external-review/*musicxml | tail -15; head -15 /tmp/basler-preflight/issues.csv' in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 338ms:
+{}
+P1,81,3,3,full,staff 1 voice 1 = 3 | staff 2 voice 2 = 3
+P1,82,3,3,full,staff 1 voice 1 = 3 | staff 2 voice 2 = 3
+P1,83,3,3,full,staff 1 voice 1 = 3 | staff 2 voice 2 = 3
+P1,84,3,3,full,staff 1 voice 1 = 3 | staff 2 voice 2 = 3
+P1,85,3,3,full,staff 1 voice 1 = 3 | staff 2 voice 2 = 3
+P1,86,3,3,full,staff 1 voice 1 = 3 | staff 2 voice 2 = 3
+P1,87,3,3,full,staff 1 voice 1 = 3 | staff 2 voice 2 = 3
+P1,88,3,3,full,staff 1 voice 1 = 3 | staff 2 voice 2 = 3
+P1,89,3,3,full,staff 1 voice 1 = 3 | staff 2 voice 2 = 3
+P1,90,3,3,full,staff 1 voice 1 = 3 | staff 2 voice 2 = 3
+P1,91,3,3,full,staff 1 voice 1 = 3 | staff 2 voice 2 = 3
+P1,92,3,3,full,staff 1 voice 1 = 3 | staff 2 voice 2 = 3
+P1,93,3,3,full,staff 1 voice 1 = 3 | staff 2 voice 2 = 3
+P1,94,3,3,full,staff 1 voice 1 = 3 | staff 2 voice 2 = 3
+P1,95,3,3,full,staff 1 voice 1 = 3 | staff 2 voice 2 = 3
+severity,code,number,part,detail
+
+codex
+The project’s strict score check also returned no issues. I’m finishing the README with the measure ranges for all 15 systems and a short list of places to spot-check, including the opening ties, the grace-note slurs, and the inferred repeat at measure 60.
+exec
+/bin/bash -lc "sed -i 's/TITLE = \"Over the Fence Is Out\\. — Waltz\"/TITLE = \"Over the Fence Is Out — Waltz\"/' external-review/run.py
+cat > external-review/README.md <<'EOF'
+# Over the Fence Is Out — Waltz
+
+Horace R. Basler, 1896 · Forgotten Staves · Independent piano transcription
+
+The source is the printed music in "'`../scans/0003.jpg`, `0004.jpg` and `0005.jpg`, in that order. I read the staves from the scans and entered the notes by hand. The per-page OMR exports, combined score and earlier MIDI supplied no musical data. The cover, unrelated pages and advertisements in the footers are excluded.
+
+## Rebuild
+
+From the piece directory, run `python3 external-review/run.py` with Python 3.10 or later. From this folder, run `python3 run.py`. The script uses the standard library alone, requires no network or input files, and overwrites only these two files beside itself.
+
+- `over-the-fence-is-out-waltz-combined.musicxml` contains one MusicXML 4.0 piano part, treble and bass, with 95 written measures.
+- `over-the-fence-is-out-waltz.mid` is a format 1 MIDI with a conductor track and one piano track per hand. Both repeats are played, giving 122 measures and approximately 2 min 32.5 s.
+
+The editable source is in `run.py`. Each pair of strings gives the upper and lower staff of a bar. Spaces separate attacks and commas stack pitches. All pitches include their sounding accidentals and octaves, with C4 as middle C. A bare event lasts a quarter. A slash gives the duration in eighths, with zero reserved for a grace note. The shared `theme` supplies mm. 11–25, 44–58 and 80–94. The endings and the m. 83 bass variant are entered separately.
+
+## Reading the print
+
+**The signature changes four times.** I read both clefs at each system opening and checked the internal double bars. The major-key names are inferred from the signatures, harmonies and cadences. Measure numbers below count each written bar once, including all numbered endings. There is no pickup bar. The pages contain 35, 30 and 30 measures.
+
+| Scan | System | Measures | Printed signature on both staves |
+|---|---:|---:|---|
+| 0003 | 1 | 1–7 | 2 flats, B♭ major |
+| 0003 | 2 | 8–15 | 2 flats |
+| 0003 | 3 | 16–22 | 2 flats |
+| 0003 | 4 | 23–28 | 2 flats through 27. At 28, B♭ and an E♮ cancellation give F major. |
+| 0003 | 5 | 29–35 | 1 flat |
+| 0004 | 1 | 36–41 | 1 flat |
+| 0004 | 2 | 42–47 | 1 flat through 43. The E♭s in 43 are local accidentals. Two flats return at 44. |
+| 0004 | 3 | 48–53 | 2 flats |
+| 0004 | 4 | 54–59 | 2 flats, ending with a double bar |
+| 0004 | 5 | 60–65 | 3 flats, E♭ major, from the system opening |
+| 0005 | 1 | 66–71 | 3 flats |
+| 0005 | 2 | 72–77 | 3 flats |
+| 0005 | 3 | 78–83 | 3 flats through 79. At 80, B♭ and E♭ with an A♮ cancellation restore B♭ major. |
+| 0005 | 4 | 84–89 | 2 flats |
+| 0005 | 5 | 90–95 | 2 flats |
+
+The **3/4** appears on both staves at m. 1 only. Neither later page restates or changes it. The heading “WALTZ.” names the dance. I found no separate verbal tempo instruction or metronome mark. The MusicXML has no supplied tempo.
+
+### Repeats and endings
+
+- The first forward dots come **after m. 10**. Its treble F4 on beat three leads into the repeated strain. Play mm. 11–25, take ending 1 at 26, return to 11, then take ending 2 at 27. The fresh key in m. 28 falls outside the bracket.
+- On 0005, the first bracket covers **72–75**, with backward dots at the end of 75. The second covers **76–79**, continuing over the system break and closing before the change in m. 80.
+- **Editorial return point, medium confidence.** I see a plain double bar after 59 and no matching forward dots at 60. The new three-flat signature, fresh motif, 12 common bars and two four-bar endings support a return to 60. I kept the double bar and supplied a forward repeat at 60 in the XML, flagged with a comment. Readers may display these additional dots. MIDI uses the same return. The printed backward repeat and bracket limits are clear.
+- The last bar, 95, ends with a heavy final barline without dots. I found no D.C., D.S., Fine, segno, coda or subsequent repeat instruction.
+
+The complete playback order is **1–26 → 11–25 → 27–75 → 60–71 → 76–95**. The returns to the B♭ theme at 44 and 80 are written out in the print.
+
+## Editorial readings and places to check
+
+These are the main sources of uncertainty and the details most likely to change the sound. I found no whole measure that required filling by conjecture.
+
+| Measures | Reading and confidence |
+|---|---|
+| 5–6 | **Medium for the ties.** Both treble stacks read G4–B♭4–C♯5–G5. Three long curves are clear for four noteheads. I treated them as a whole-chord tie, holding all four pitches for six beats. The print does not settle the inner tie allocation. I retained the sharp at 6. The bass moves in octaves from E♮ through G and B♭ to C♯, B♭ and G. |
+| 8–10 | **High.** The displaced F4 in 8 belongs to the dotted-half E♭4–F4–A4–C5 chord. The rests in 9 and 10 are real. The left hand continues playing. |
+| 12, 20, 45, 53, 81, 89 | **High.** The treble half-note B♭4 moves to quarter-note B♮4 under a slur. These have separate attacks. |
+| 17, 50, 86 | **High.** The final treble dyad has C♯5 below E♮5. The following bar restores the signature. |
+| 27, 31, 35 | **High for notes, medium for slur endpoints.** Each small slashed D5 leads to beamed C5 and B♮4 eighths. I read the lower curve as D–C and the upper one as C–B. The grace has no metrical duration in the XML. |
+| 28–41 | **High for the close-spaced chords.** The displaced B♭3 beside C4 in the dominant accompaniment belongs to G3–B♭3–C4–E4. I preserved the extra E♮ on beat two of 28. The contrasting chord is A3–C4–F4. At 30 and 38 the final eighth is B♮4–G♯5. |
+| 34, 57, 64 | **Lower confidence for isolated ink spots.** I omitted a speck beside the last bass chord in 34, a small mark above the middle treble stem in 57 and a faint speck near the first treble chord in 64. I see no consistent augmentation or articulation pattern there. |
+| 60–71 | The repeat target is the principal structural uncertainty, discussed above. I retained the clear accents and staccatos, including the change from single notes in 60–63 to octaves in 68–71. The three-note high chords in 64–67 are single attacks within each hand. |
+| 73, 75–77 | **Medium to high.** In 73 the natural applies to A3 in the bass and carries through beat three. The dotted-half bass in 75 has four notes, F3–A♭3–B♭3–D4. The offset A♭3s in 76–77 belong to the accompaniment chords. I read beat two of 76 as a single treble A♭5 between octaves. |
+| 83 | **High for the printed pitch, uncertain intent.** The first bass head is on the F3 line. In 14 and 47 it is in the E♭3 space. I kept the printed F3 even though the treble phrase repeats. |
+
+### Notation and playback choices
+
+- System and page breaks follow the scans. The title and genre share a normalized heading. The composer and original copyright line are retained as metadata. Line spacing, fonts, stem lengths, beam angles, exact mark positions and the historical four-dot repeat glyphs are left to the reader. Software may add courtesy key signatures or move cancellation signs.
+- The score retains opening **f**, the crescendo in 5, and **p** at 9. The hairpin is anchored to the boundaries of 5. I read the short wedges in 4, 43, 59–63, 66, 69, 71 and 95 as accents on individual events. The two hands have separate accents at 43 and 59. The final accent in 95 is in the treble alone.
+- MIDI uses an editorial **quarter note = 144** at 480 ticks per quarter. To change the speed, edit `BPM` and rebuild. The grace takes 60 ticks from the ensuing C5. Staccatos sound for half their written lengths. Other notes retain their values, with the tied chord sustained. No pedal, rubato or added notes.
+- MIDI velocities are 86 at forte and 58 at piano, with the bass eight units softer. Accents add 12. The bass rises by six units per beat through 5 and keeps that increase in 6. These values are playback choices. No new dynamic is printed at the later key changes.
+
+## Verification
+
+The builder checks both input lines and serialized staff durations, nonempty staves, paired slurs, repeat order and MIDI bar timing. Each of the 190 staff measures totals six eighths. Stacked notes and grace notes add no extra beats.
+
+During review I also ran the repository'"'s "'`check_measure_durations.py`, `zero_note_scan.py`, `score_check.py --strict` and `timing_check.py`. There were no duration mismatches, empty staves or preflight issues. With music21 10.5.3 I independently expanded the XML to 366 quarter beats. With mido 1.3.3 I compared pitches and attack counts by hand and played measure, including the grace notes and suppressing tied reattacks. All 486 treble and 760 bass attacks matched. These tools are optional for review and are not rebuild dependencies.
+
+The checks establish timing and agreement between outputs. They cannot establish that every pitch, tie or faint mark was read correctly.
+EOF
+set -e
+python external-review/run.py
+sha256sum external-review/*musicxml external-review/*mid >/tmp/basler-sha.txt
+(cd external-review && python run.py)
+sha256sum -c /tmp/basler-sha.txt
+for test in check_measure_durations zero_note_scan; do ~/.venvs/forgotten-staves/bin/python ../../ocr/$test.py external-review/*musicxml; done
+python ../../ocr/score_check.py external-review/*musicxml --strict --out /tmp/basler-preflight
+python ../../ocr/timing_check.py external-review/*musicxml | cut -d, -f5 | sort | uniq -c
+python /tmp/basler-schema.py; ~/.venvs/forgotten-staves/bin/python /tmp/basler-check.py
+git status -uall --short -- external-review' in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 3191ms:
+95 written bars, 190 balanced nonempty staff measures, 122 played bars.
+MusicXML and MIDI written in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz/external-review
+95 written bars, 190 balanced nonempty staff measures, 122 played bars.
+MusicXML and MIDI written in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz/external-review
+external-review/over-the-fence-is-out-waltz-combined.musicxml: OK
+external-review/over-the-fence-is-out-waltz.mid: OK
+
+=== external-review/over-the-fence-is-out-waltz-combined.musicxml ===
+  Piano: all measures balance against their time signature. OK.
+  Piano: all measures balance against their time signature. OK.
+
+All checked measures balance against their own time signature.
+=== Piano ===
+=== Piano ===
+
+No zero-note-measure dropout candidates found.
+{}
+     95 full
+      1 status
+XSD return: 0
+parsed 2 285.0
+[(1, -2), (28, -1), (44, -2), (60, -3), (80, -2)]
+[(11, 'start'), (26, 'end'), (60, 'start'), (75, 'end')]
+[('1', [26]), ('2', [27]), ('1', [72, 75]), ('2', [76, 79])]
+[(1, -2), (28, -1), (44, -2), (60, -3), (80, -2)]
+[(11, 'start'), (26, 'end'), (60, 'start'), (75, 'end')]
+[('1', [26]), ('2', [27]), ('1', [72, 75]), ('2', [76, 79])]
+366.0
+midi 1 480 152.50012199999998
+Over the Fence Is Out - Waltz / Horace R. Basler 9 175680
+Piano - treble 975 175680
+Piano - bass 1523 175680
+0 122 486 486
+mismatch [] []
+1 122 760 760
+mismatch [] []
+?? external-review/README.md
+?? external-review/over-the-fence-is-out-waltz-combined.musicxml
+?? external-review/over-the-fence-is-out-waltz.mid
+?? external-review/requirements.txt
+?? external-review/run.py
+
+exec
+/bin/bash -lc "python - <<'PY'
+from pathlib import Path
+p=Path('external-review/README.md')
+s=p.read_text().replace('The three-note high chords in 64–67 are single attacks within each hand.', 'In 64–67 the wide three-note treble chords share one stem per chord. I kept the single treble voice.').replace('The checks establish timing and agreement between outputs.', 'A secondary conversion with musicxml2ly 2.24.4 warned about repeat markers. Both sets of endings appeared, but the LilyPond preview omitted the supplied forward dots at 60. For playback in software that handles that boundary differently, the included MIDI has the repeats written out.\\n\\nThe checks establish timing and agreement between outputs.')
+p.write_text(s)
+PY
+ls -l external-review" in /home/ai/dev/fs-worktrees/over-the-fence-waltz/interpretations/over-the-fence-is-out-waltz
+ succeeded in 0ms:
+total 336
+-rw-rw-r-- 1 ai ai   9297 Jan  1 20:26 README.md
+-rw-rw-r-- 1 ai ai 292375 Jan  1 20:26 over-the-fence-is-out-waltz-combined.musicxml
+-rw-rw-r-- 1 ai ai  10830 Jan  1 20:26 over-the-fence-is-out-waltz.mid
+-rw-rw-r-- 1 ai ai     62 Jan  1 20:21 requirements.txt
+-rw-rw-r-- 1 ai ai  17966 Jan  1 20:26 run.py
+
+codex
+Completed the independent transcription directly from scans 0003–0005. All five requested files are in `external-review/`.
+
+- [run.py](external-review/run.py)
+- [requirements.txt](external-review/requirements.txt)
+- [README.md](external-review/README.md)
+- [Combined MusicXML](external-review/over-the-fence-is-out-waltz-combined.musicxml)
+- [MIDI](external-review/over-the-fence-is-out-waltz.mid)
+
+### Findings
+
+**The key signature genuinely changes four times.**
+
+| Measures | Key |
+|---|---|
+| 1–27 | B♭ major |
+| 28–43 | F major |
+| 44–59 | B♭ major |
+| 60–79 | E♭ major |
+| 80–95 | B♭ major |
+
+The meter remains 3/4 throughout. No printed tempo, D.C., Fine or segno was found. Both sets of numbered endings and the final double bar are preserved.
+
+### Validation
+
+| Check | Result |
+|---|---:|
+| Written measures | 95 |
+| Duration imbalances | **0** |
+| Empty staff measures | **0** |
+| Strict preflight issues | **0** |
+| MIDI measures with repeats | 122 |
+
+The project's own validation scripts passed. MIDI pitches and attack counts also matched the independently expanded MusicXML.
+
+**Editorial uncertainties:** the second repeat's return to measure 60 is inferred, the opening chord ties require interpretation, and the MIDI tempo of 144 BPM is editorial. The README documents these and other measure-specific spot checks.
+
+Rebuild with `python3 external-review/run.py`. No third-party dependencies are required.
+tokens used
+136,692
+Completed the independent transcription directly from scans 0003–0005. All five requested files are in `external-review/`.
+
+- [run.py](external-review/run.py)
+- [requirements.txt](external-review/requirements.txt)
+- [README.md](external-review/README.md)
+- [Combined MusicXML](external-review/over-the-fence-is-out-waltz-combined.musicxml)
+- [MIDI](external-review/over-the-fence-is-out-waltz.mid)
+
+### Findings
+
+**The key signature genuinely changes four times.**
+
+| Measures | Key |
+|---|---|
+| 1–27 | B♭ major |
+| 28–43 | F major |
+| 44–59 | B♭ major |
+| 60–79 | E♭ major |
+| 80–95 | B♭ major |
+
+The meter remains 3/4 throughout. No printed tempo, D.C., Fine or segno was found. Both sets of numbered endings and the final double bar are preserved.
+
+### Validation
+
+| Check | Result |
+|---|---:|
+| Written measures | 95 |
+| Duration imbalances | **0** |
+| Empty staff measures | **0** |
+| Strict preflight issues | **0** |
+| MIDI measures with repeats | 122 |
+
+The project's own validation scripts passed. MIDI pitches and attack counts also matched the independently expanded MusicXML.
+
+**Editorial uncertainties:** the second repeat's return to measure 60 is inferred, the opening chord ties require interpretation, and the MIDI tempo of 144 BPM is editorial. The README documents these and other measure-specific spot checks.
+
+Rebuild with `python3 external-review/run.py`. No third-party dependencies are required.
