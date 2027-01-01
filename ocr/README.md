@@ -147,6 +147,22 @@ write anything, they only report.
   numbers in a part, for close manual inspection of whatever
   `check_measure_durations.py` flagged. Needs music21.
 
+## Catalog integrity
+
+- `validate_catalog.py` (stdlib-only) -- run this AFTER every commit that
+  touches `catalog.json` (a new piece, a rebase/union-merge resolution,
+  a homepage rewrite). Checks catalog.json is valid JSON, every entry has
+  a unique non-empty slug and its required fields (title/composer/year),
+  every slug has a matching `player/<slug>.html` and
+  `interpretations/<slug>/provenance.json` on disk, and conversely every
+  `player/<slug>.html` has a catalog entry. Exists specifically because a
+  missing closing brace in one piece's JSON entry silently merged it into
+  the next piece and dropped it from the live site with zero error
+  anywhere else in the pipeline (found 2027-01-01 on 'vim-galop' /
+  'off-for-school-galop', caught by a subagent eyeballing the file, not
+  by any script). `python3 ocr/validate_catalog.py` -- no arguments
+  needed from the repo root.
+
 ## Site-adjacent tooling
 
 - `make_cover_thumbnails.py` (Pillow) -- generates the small,
