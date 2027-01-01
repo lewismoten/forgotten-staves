@@ -175,6 +175,54 @@ def crop_to_page(im):
     return im, bounds
 
 
+def strip_hairlines(im):
+    """Erase (paint over with a local paper-tone fill) any column or row
+    whose dark-pixel fraction crosses EXCLUDE_LINE_DARK_FRACTION -- a
+    persistent near-solid border/gutter/adjacent-page-sliver line, using
+    the exact same density signature `content_crop` already uses to
+    EXCLUDE such a line from counting as content.
+
+    This must run BEFORE deskew rotation, not just rely on content_crop's
+    post-rotation exclusion. Found directly on Chilperic Galop: a hairline
+    sliver that reads as ~95% dark-pixel-fraction in a single column
+    *before* rotation (an easy, confident exclusion) gets smeared across
+    dozens of columns by even a small (~1.6 degree) deskew rotation --
+    each individual post-rotation column's dark fraction drops well below
+    the exclusion threshold (diluted to ~10-15%), so content_crop's
+    column-density check alone no longer recognizes it as a border line
+    at all and happily includes it (and the white sliver beyond it) as if
+    it were real content. Erasing the defect here, while it is still
+    reliably a clean near-vertical/near-horizontal line in the
+    pre-rotation scanner-bed coordinate frame, removes it before rotation
+    can ever smear it -- content_crop's own exclusion (and the
+    pad-clamping in _clamp_pad_outward) still run afterwards as a second,
+    independent line of defense for anything this pass doesn't catch.
+    """
+    gray_im = im.convert("L")
+    arr_gray = np.asarray(gray_im, dtype=np.float64)
+    hairline = arr_gray < HAIRLINE_DARK_THRESHOLD
+    col_dark_frac = hairline.mean(axis=0)
+    row_dark_frac = hairline.mean(axis=1)
+    bad_cols = np.where(col_dark_frac >= EXCLUDE_LINE_DARK_FRACTION)[0]
+    bad_rows = np.where(row_dark_frac >= EXCLUDE_LINE_DARK_FRACTION)[0]
+    if bad_cols.size == 0 and bad_rows.size == 0:
+        return im, False
+
+    fill = estimate_paper_fill(gray_im)
+    arr = np.asarray(im).copy()
+    if arr.ndim == 2:
+        if bad_cols.size:
+            arr[:, bad_cols] = fill
+        if bad_rows.size:
+            arr[bad_rows, :] = fill
+    else:
+        if bad_cols.size:
+            arr[:, bad_cols, :] = fill
+        if bad_rows.size:
+            arr[bad_rows, :, :] = fill
+    return Image.fromarray(arr, mode=im.mode), True
+
+
 def deskew_angle(gray_im):
     """Find the rotation angle (degrees, PIL convention) that best aligns
     this page's horizontal lines, via a projection-profile search: rotate
@@ -207,6 +255,31 @@ def deskew_angle(gray_im):
             best_score = score
             best_angle = angle
     return best_angle
+
+
+def _clamp_pad_outward(bound_idx, pad_target, dark_frac_1d, step):
+    """Walk outward from a found content bound (`bound_idx`) towards the
+    padded target (`pad_target`), one row/col at a time in the given
+    `step` direction (+1 growing right/down, -1 growing left/up), and
+    stop BEFORE the first row/col whose own dark-pixel fraction crosses
+    EXCLUDE_LINE_DARK_FRACTION.
+
+    This exists because plain outward padding (see CONTENT_PAD_FRACTION)
+    is otherwise blind to the same hairline/border exclusion content_crop
+    just applied to find `bound_idx` in the first place: if a hard
+    border/sliver line sits just outside the detected content edge (well
+    within the padding distance), a flat pad re-admits exactly the pixels
+    the dark-fraction check was meant to keep out, instead of padding with
+    plain page background. Found directly on Chilperic Galop: the
+    excluded border line sat ~50px past the detected right content edge,
+    inside a ~160px pad -- padding alone put it right back in the crop."""
+    i = bound_idx
+    while i != pad_target:
+        nxt = i + step
+        if dark_frac_1d[nxt] >= EXCLUDE_LINE_DARK_FRACTION:
+            return i
+        i = nxt
+    return pad_target
 
 
 def content_crop(im):
@@ -243,10 +316,20 @@ def content_crop(im):
 
     pad_h = int((bottom - top) * CONTENT_PAD_FRACTION) + 2
     pad_w = int((right - left) * CONTENT_PAD_FRACTION) + 2
-    top = max(0, top - pad_h)
-    bottom = min(h, bottom + pad_h)
-    left = max(0, left - pad_w)
-    right = min(w, right + pad_w)
+    top_target = max(0, top - pad_h)
+    bottom_target = min(h - 1, bottom + pad_h)
+    left_target = max(0, left - pad_w)
+    right_target = min(w - 1, right + pad_w)
+
+    # Pad outward, but never let the pad cross back into a hairline/border
+    # band that the exclusion masks above already flagged as not-content --
+    # see _clamp_pad_outward's own docstring for why this is necessary.
+    top = _clamp_pad_outward(top, top_target, row_dark_frac, -1)
+    bottom = _clamp_pad_outward(bottom, bottom_target, row_dark_frac, +1)
+    left = _clamp_pad_outward(left, left_target, col_dark_frac, -1)
+    right = _clamp_pad_outward(right, right_target, col_dark_frac, +1)
+    bottom = min(h, bottom + 1)
+    right = min(w, right + 1)
 
     if right <= left or bottom <= top:
         return im, None
@@ -300,6 +383,22 @@ def clean_thumbnail(src_path, out_path, review_dir=None, slug=""):
     im, page_bounds1 = crop_to_page(orig)
     if page_bounds1 is None:
         flags.append("page-boundary detection found no confident bounds (fully dark/blank scan?)")
+
+    # Erase any hairline border/gutter/adjacent-page-sliver line HERE, while
+    # it is still a clean, reliably-detectable near-solid line in the
+    # pre-rotation scanner-bed coordinate frame -- deskew rotation below
+    # smears a thin straight line across many columns/rows, diluting its
+    # per-column/row dark-pixel density below EXCLUDE_LINE_DARK_FRACTION
+    # and letting it slip past content_crop's own (post-rotation) exclusion
+    # check. See strip_hairlines' docstring (found directly on Chilperic
+    # Galop's residual right-edge sliver).
+    im, hairline_removed = strip_hairlines(im)
+    if hairline_removed:
+        flags.append(
+            "removed a persistent hairline border/sliver line before deskew "
+            "(pre-rotation dark-fraction exclusion) -- verify by eye the real "
+            "page content wasn't clipped"
+        )
 
     gray_for_angle = im.convert("L")
     angle = deskew_angle(gray_for_angle)
