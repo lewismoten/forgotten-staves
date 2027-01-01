@@ -1,0 +1,121 @@
+{
+  "title": "Devil's Blast Galop",
+  "composer": "H. B. Hart",
+  "publisher": "R. A. Saalfield, 839 Broadway, New York (opp. Wallack's Theatre)",
+  "publication_year": 1880,
+  "dedication": "To Miss Mamie Peck",
+  "instrumentation": "piano solo",
+  "form": "Tempo di Galop, continuous single-movement galop (no Trio, Fine, or D.C. markings found anywhere on the scan) -- G major (1 sharp), modulating to A major (3 sharps) partway through page 2 of the music, then back to G major (1 sharp) before the end of page 2 of the music.",
+
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2023836585-devil-s-blast-galop",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2023836585-devil-s-blast-galop",
+    "loc_item_url": "http://www.loc.gov/item/2023836585/",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music, ca. 1870-1885 (mirrored to Internet Archive)",
+    "pages_used": [
+      "002.jpg (printed page 3 -- the piece's own first music page, titled 'Devil's Blast. Galop.' by H. B. Hart, Tempo di Galop, 2/4, 1 sharp)",
+      "003.jpg (printed page 4 -- continuation)",
+      "004.jpg (printed page 5 -- conclusion, ends with a normal final barline; the small 'C' mark below it is a printer's gathering/signature mark, not a musical Coda indication)"
+    ],
+    "pages_not_music": [
+      "001.jpg: the collection/title cover page ('To Miss Mamie Peck', the devil-with-trumpet illustration, 'Copyright 1880 by R.A.Saalfield') -- no music notation.",
+      "005.jpg: an unrelated R. A. Saalfield 'Selected List of the Choicest and Most Popular New Music' advertisement/catalog page bound at the back of this scanned pamphlet -- confirmed by direct visual inspection, not part of the piece, not OMR'd."
+    ],
+    "page_scans": "NOT stored in this repo (each original page scan is ~2-5MB, too large to commit at scale) -- linked to source instead, per https://archive.org/download/loc-american-sheet-mus-2023836585-devil-s-blast-galop/<filename>. A local working copy is kept outside git at interpretations/devils-blast-galop/scans/ (gitignored)."
+  },
+
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1880,
+    "confirmation": "'Copyright 1880 by R.A.Saalfield.' printed directly on the cover scan (001.jpg). Archive.org / LOC's own rights statement for this collection: 'No known copyright restrictions. Public domain: copyright not renewed or term expired (works published before 1930; 17 U.S.C. sec. 304/302 schedule).'",
+    "confidence": "high -- both the piece's own printed copyright notice and the hosting institution's rights statement agree on 1880 publication, decades before the 1929 cutoff."
+  },
+
+  "obscurity_check": {
+    "searched": [
+      "archive.org view-count API for this item: 0 all-time views recorded at the time candidate-pieces.md was written (2027-01-01).",
+      "General web search for 'Devil's Blast Galop' H. B. Hart 1880 Saalfield: no recordings, re-engravings, or discussion found -- only LOC/PICRYL public-domain-image reuse listings of the cover illustration itself, not the music.",
+      "IMSLP / Mutopia: no page found for 'H. B. Hart' or this specific title."
+    ],
+    "conclusion": "No evidence found of any existing transcription, modern engraving, recording, or performance of this specific piece. Absence/negative finding, not a certainty that no recording has ever existed anywhere -- same honesty caveat used throughout this project."
+  },
+
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0",
+    "tool_url": "https://github.com/Audiveris/audiveris",
+    "invocation": "Audiveris -batch -export -output omr -- scans/002.jpg scans/003.jpg scans/004.jpg",
+    "preprocessing_note": "All 3 source JPEGs (roughly 4.6k x 5.9-6.1k pixels, ~27-28M pixels each) exceeded Audiveris's 20,000,000-pixel-per-image limit. Downscaled with PIL/Lanczos to just under 19M pixels each before running OMR (same workaround as Circus Galop).",
+    "output_format": "MusicXML (.mxl), one file per input page. Each of the 3 pages produced exactly one Score with one part (2 staves, P1-Staff1 treble / P1-Staff2 bass) -- confirmed directly by parsing all 3 .mxl files with music21 and checking part count/clef before combining, per the project's standing rule to merge by clef (not part id) and rule out Audiveris's known garbage-dummy-part failure mode. No extra dummy/all-rest parts were produced this time.",
+    "audiveris_own_warnings": {
+      "page_002": "No 'Time inconsistency' or 'No target duration' warnings logged at all -- the cleanest of the 3 pages by Audiveris's own confidence signal.",
+      "page_003": "'Time inconsistency' conflicts logged in local measures #14, #19 (x2), #21; 'No target duration for measures, please check time signatures' logged for EVERY system (local measures 1-4, 5-9, 10-14, 15-19, 20-24) -- Audiveris itself was not confident in its rhythm reconstruction anywhere on this page.",
+      "page_004": "'Time inconsistency' conflicts logged in local measures #1 (x3), #20 (x3), #21 (x3); 'No target duration for measures' logged for EVERY system (local measures 1-5, 6-8, 9-13, 14-18, 19-23) -- same blanket low-confidence signal as page 003."
+    }
+  },
+
+  "human_review": {
+    "reviewer": "this pipeline run (2027-01-01)",
+    "method": "Parsed all 3 per-page MusicXML exports with music21, checked part/staff structure (2 staves per page, no garbage parts) and measure counts (20 on page 002, 24 on page 003, 23 on page 004 = 67 total) against Audiveris's own per-system measure-count log and the visible system layout on the scans (4 systems of 5 on page 002; 5 systems of 5,5,5,5(+1 internal barline merge),4(+1) on page 003; 5 systems of 5,3,5,5,5 on page 004). Combined the 3 pages into one continuous score with ocr/combine-musicxml-devils-blast-galop.py. Verified the combined MIDI's first note-on event is at tick 0 in BOTH tracks by loading the raw MIDI with mido and reading the first note_on event directly: treble track 217 note-ons, bass track 398 note-ons, both starting at absolute tick 0 -- no spurious silent lead-in, same rigor standard used on Argus Galop and Circus Galop.",
+    "voice_handling_note": "Unlike Circus Galop and Argus Galop, Audiveris split some measures on all 3 pages of THIS piece into multiple numbered 'Voice' streams within a single staff (e.g. ids '5','6','7' on one measure, '1','5' on the next) -- these ids are NOT consistent from one measure to its neighbor, which crashed music21's cross-measure tie-matching during export. Fixed in the combine script by (1) renumbering each measure's own voices to plain sequential ids, (2) stripping all OMR-assigned Tie markings (a tied pair now plays as two separate note attacks instead of one sustained note -- a minor, documented playback simplification, not a pitch or gross-rhythm change), and (3) padding any measure that's missing a voice id present in its immediate neighbor with an empty placeholder rest-voice, so no cross-measure tie target is ever missing. This is new information for this pipeline, not previously encountered on Argus/Circus Galop, and is recorded here for future pieces that show the same Audiveris voice-splitting behavior.",
+    "zero_note_measure_check": {
+      "method": "Ran the mandatory zero-note-measure scan (any measure where one hand's note count drops to zero while the measures immediately before and after it, same hand, are non-empty) on the combined score per the project's standing QA requirement. Found 3 genuine dropouts, ALL on page 002 (the page Audiveris logged zero rhythm warnings on, i.e. its own confidence signal did NOT predict these): combined-score measure 9 (treble), measure 11 (treble), and measure 15 (bass).",
+      "vision_verification": "Cropped each flagged measure directly from scans/002.jpg and inspected it with vision. All 3 are confirmed GENUINE Audiveris dropouts, not real printed rests: measure 9 treble visibly has 2 real noteheads interleaved with 2 eighth rests (Audiveris's export had replaced the noteheads with rests too, 0 real notes); measure 11 treble visibly has a full 4-note ascending melodic run with an accidental (Audiveris's export had 0 notes, rests only); measure 15 bass visibly has a 1-note-plus-3-chord 'oom-pah' bass figure matching every neighboring measure on that system (Audiveris's export had dropped the measure's content ENTIRELY -- not even a rest element was present).",
+      "fixes_made": "All 3 measures were hand-transcribed from the zoomed scan crops and inserted directly into the combine script (ocr/combine-musicxml-devils-blast-galop.py's apply_manual_dropout_fixes function), replacing the OMR's empty/rest-only content: measure 9 treble = G5 eighth, rest eighth, D5 eighth, rest eighth (descending staccato figure); measure 11 treble = F#5-G5-A5-B5 ascending eighth-note run (diatonic G major); measure 15 bass = G2 eighth + 3x (G3+B3) chord eighths (oom-pah pattern matching the surrounding measures). These are a best-effort manual pitch read at the available scan resolution -- confidence is medium for rhythm/contour (directly confirmed by eye) and medium-low for the exact pitch letters (especially measure 11's accidental placement), NOT a claim of note-perfect accuracy. This is exactly the failure mode the zero-note check exists to catch per docs/research/omr-tool-choice.md's Maple Leaf Rag calibration finding -- and notably, measure 15's all-rest replacement had coincidentally summed to exactly the expected 2/4 duration, so check_measure_durations.py alone would NOT have flagged it; only the zero-note scan caught it."
+    },
+    "known_uncertain_spots": {
+      "key_signature_page002_end": "Both staves' own per-page exports agree on a courtesy key-signature change from 1 sharp to 3 sharps at page 002's very last measure (combined m20), anticipating page 003's key -- this agreement between staves is reassuring, but the exact transition point was not independently re-verified beyond the staff-agreement and one direct visual check of the scan's final system.",
+      "key_signature_page003_disagreements": "Audiveris's own per-staff exports for page 003 logged SEVERAL additional, MUTUALLY DISAGREEING key-signature-change candidates beyond the 2 points both staves agreed on (3 sharps at local m1, 1 sharp at local m15) -- staff1 suggested a change at local m10, staff2 suggested changes at local m5 AND m10 with different sharp counts at each. These disagreeing signals were discarded (treated as probable false-positive detections from dense chromatic/accidental passages), not acted on. If a passage in the middle of page 3 (combined measures ~26-34) sounds like it's in the wrong key, this is the most likely place to check first.",
+      "key_signature_page004_override": "Audiveris's own exports for page 004 detected a mid-page change to 0 sharps at local measure 6 in BOTH staves (which would normally be a real, agreed signal) -- but direct visual inspection of every system on this page's scan shows a CONSTANT 1-sharp key signature throughout (no naturals cancelling the F#). This script overrides Audiveris's detection and keeps 1 sharp for the whole page, on the strength of the visual check outweighing a same-value staff agreement that could itself stem from both staves misreading the same dense passage the same way. Flagged here as a real judgment call, not a certainty.",
+      "rhythm_confidence_pages_003_004": "check_measure_durations.py flags 54 of this piece's 67 measures (81%) as not summing to their own 2/4 time signature -- overwhelmingly concentrated on pages 003 and 004 (measures 21-67), matching Audiveris's own blanket 'No target duration for measures' warnings on literally every system of both pages (see omr.audiveris_own_warnings above). This is a substantially larger flagged fraction than Circus Galop or Argus Galop had, and was NOT individually hand-corrected measure-by-measure in this pass (that would mean re-transcribing most of 2 pages by ear/eye from scratch) -- it is carried forward honestly as this transcription's single biggest weakness. Inspection of specific flagged measures (e.g. combined m43 treble: 4 quarter-note-length events in a 2/4 bar, clearly 2x too long) shows these are genuine Audiveris rhythm-reconstruction errors (most look like eighth notes misread as quarter notes, or similar), not false positives from unmodeled triplets -- see duration-check.json for the full flagged list, which the player renders as highlighted measures with a legend."
+    },
+    "corrections_made": [
+      "Downscaled all 3 source JPEGs below Audiveris's 20,000,000-pixel limit before OMR.",
+      "Renumbered Audiveris's inconsistent per-measure voice ids and stripped all Tie markings to prevent a music21 export crash (see voice_handling_note above) -- a structural fix, not a pitch/rhythm correction.",
+      "Padded measures missing a voice id present in an immediate neighbor with an empty placeholder rest-voice, to make every potential tie target resolvable -- also structural, adds only rests (0 real notes), does not affect the zero-note-measure check's note counts.",
+      "Normalized page 002's end-of-page key signature (1 sharp -> 3 sharps at combined m20) and page 003's internal key change (3 sharps -> 1 sharp at combined m35), where both staves' exports agreed.",
+      "Overrode Audiveris's page 004 mid-page key-signature detection (kept 1 sharp throughout) based on direct visual inspection, per known_uncertain_spots.key_signature_page004_override above.",
+      "Hand-transcribed 3 genuine zero-note-measure dropouts (combined m9 treble, m11 treble, m15 bass) directly from zoomed scan crops, per zero_note_measure_check.fixes_made above.",
+      "Inserted an explicit 2/4 time signature at the very start of the combined score (only page 002's export carried one; confirmed 2/4 by direct visual inspection of every system on all 3 pages)."
+    ],
+    "not_done": [
+      "The 54 duration-imbalanced measures on pages 003-004 (see known_uncertain_spots.rhythm_confidence_pages_003_004) were NOT individually hand-corrected -- flagged in duration-check.json for the player to highlight, and documented here as the transcription's single biggest area of uncertainty.",
+      "No Trio / Fine / D.C. repeat structure exists on this piece as far as this pass found (unlike Argus Galop and Circus Galop) -- it appears to be a single continuous galop, so no da-capo-expansion decision was needed. This was not independently cross-checked against a second source (e.g. a contemporaneous review or catalog description confirming the piece has no internal repeat).",
+      "Dynamics (f, mf, ff, p visible on the scan), slur markings, triplet brackets, and fingering/articulation marks were not carried into the MusicXML/MIDI beyond whatever Audiveris's own export happened to preserve structurally -- not separately investigated or hand-added.",
+      "No independent cross-check against a second OMR tool (e.g. homr, per docs/research/omr-tool-choice.md) was performed on this piece."
+    ]
+  },
+
+  "spot_check_2027_01_01": {
+    "method": "Direct visual comparison: loaded scans/002.jpg with vision, examined the first system (combined-score measures 1-5) and a zoomed crop of systems 2-3 (measures 6-15, where the zero-note-measure scan flagged 3 dropouts), comparing against the programmatically-extracted note list from devils-blast-galop-combined.musicxml for the same measures.",
+    "measures_checked": "Page 002 (combined measures 1-20) -- systems 1 through 3 in detail (measures 1-15), not the full piece. Pages 003-004 were checked only structurally (measure counts, system layout) and via Audiveris's own extensive rhythm-confidence warnings, not note-by-note.",
+    "matched": [
+      "Time/key signature: scan clearly shows 'Tempo di Galop', 2/4 time, 1-sharp key signature at the opening -- matches the combined score's first measure.",
+      "Measures 9, 11, and 15's real note content (confirmed present on the scan via zoomed crops) versus Audiveris's empty/rest-only export for those same measures -- this is what triggered the zero-note-measure fixes documented above.",
+      "Overall rhythmic density and register: page 002's busy eighth-note figuration in the treble with alternating bass chords ('oom-pah' style accompaniment) is visually consistent with the extracted data's pattern throughout measures 1-15."
+    ],
+    "did_not_match_or_uncertain": [
+      "Exact letter-name pitch identification for every individual notehead (vs. overall contour/rhythm/register) was not achieved with full confidence at the available scan resolution, same limitation documented on Circus Galop and Argus Galop.",
+      "The 3 manually-fixed measures' exact pitches (see zero_note_measure_check.fixes_made) are a best-effort read, medium-low confidence on letter-for-letter accuracy -- documented, not rounded up."
+    ],
+    "confidence": "Medium for page 002's overall rhythmic shape and register (directly confirmed by eye against the scan, including the 3 manual dropout fixes). Lower confidence on exact letter-for-letter pitch identification within that shape. Pages 003-004 were not spot-checked note-by-note -- their rhythm-reconstruction uncertainty is carried forward via Audiveris's own extensive warnings and the duration-check findings instead, per known_uncertain_spots.rhythm_confidence_pages_003_004 above."
+  },
+
+  "confidence": {
+    "structure_and_form": "high -- measure counts per system match Audiveris's own per-system logs, which in turn match the visible system layout on all 3 scans; no Trio/Fine/D.C. markings were found anywhere, consistent with a single continuous galop form.",
+    "key_signature_and_modulation": "medium -- 3 key-signature normalization judgment calls were made (page 002 end, page 003 internal change both agreed by staves; page 004 override against Audiveris's own mid-page detection), all documented in known_uncertain_spots.",
+    "pitches_simple_passages_page_002": "medium -- page 002's rhythmic shape, register, and the 3 manually-fixed dropout measures were spot-checked and matched the scan's visual pattern; exact pitch-letter confirmation for every note was not achieved.",
+    "pitches_and_rhythm_pages_003_004": "low-medium -- Audiveris logged blanket low-confidence warnings ('No target duration for measures') on literally every system of both pages, and the measure-duration-balance check independently confirms this: 54 of 67 measures total (81%) don't sum to their own time signature, heavily concentrated here. This is a real, substantial, honestly-flagged weakness, not individually hand-corrected in this pass.",
+    "overall": "A genuine, reviewed, best-effort OMR transcription. Page 002 (the opening) is solidly reviewed, including 3 hand-fixed zero-note dropouts caught by the mandatory scan. Pages 003-004 (roughly 2/3 of the piece) carry substantially more rhythm-reconstruction uncertainty than any piece shipped so far on this project, by both Audiveris's own warnings and this project's independent duration-balance check -- treat duration-check.json's flagged measures as the priority spot-check list if something in playback sounds off, especially anywhere past combined measure ~21."
+  },
+
+  "files": {
+    "transcription.mid": "Combined, reviewed MIDI export of all 3 music pages, 2 tracks (treble/bass), 2/4 time, G major opening, modulating to A major then back to G major per the key-signature normalizations above, tempo 120bpm (not printed on the original -- no tempo marking appears on the scan beyond 'Tempo di Galop'; chosen as a reasonable galop tempo, same convention as Argus/Circus Galop). Plays through once, start to finish (no repeat structure found). First note-on confirmed at tick 0 in both tracks. Duration ~42 seconds at this tempo.",
+    "devils-blast-galop-combined.musicxml": "The single continuous MusicXML document for the whole piece (67 measures, 2 parts: treble/bass), produced by ocr/combine-musicxml-devils-blast-galop.py from the 3 per-page omr/*.mxl exports, including the 3 hand-fixed dropout measures.",
+    "omr/002.mxl, omr/003.mxl, omr/004.mxl": "Audiveris's own raw per-page MusicXML exports, saved so the pipeline is reproducible -- re-running ocr/combine-musicxml-devils-blast-galop.py against these files (after re-installing Audiveris 5.7.0, downscaling scans/002-004.jpg below 20M pixels, and re-running OMR) reproduces devils-blast-galop-combined.musicxml and transcription.mid exactly (the 3 manual dropout fixes are baked into the combine script itself, so they survive a re-run).",
+    "duration-check.json": "Output of ocr/check_measure_durations.py --json-out, listing all 54 measures (of 67) whose note+rest content doesn't sum to their own 2/4 time signature. Rendered by the player as highlighted measures with a legend -- 'look here first,' not 'confirmed wrong.'",
+    "notes.md": "Prose version of this provenance record plus anything about the piece itself."
+  },
+
+  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (H. B. Hart, 1880) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, the key-signature normalization judgment calls, the 3 hand-fixed dropout measures) are original work by this project, released MIT."
+}

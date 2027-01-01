@@ -54,5 +54,19 @@
     "transcription_status": "reviewed, known issues",
     "known_issues": "Audiveris's own per-page exports hallucinated mid-piece clef and key-signature changes not present on the scan, normalized explicitly in the combine script (see provenance.json); a zero-note-measure scan found NO genuine whole-measure dropouts (after fixing a real bug in that scan script itself, also documented in provenance.json); an automated duration-balance check flags 12 of 64 measures as not summing to their time signature (see duration-check.json); a handful of bass-clef measures contain unusually high-register content that was not resolved as either an OMR misassignment or an intentional hand-crossing flourish; printed D.C. al Fine repeat is not expanded.",
     "player_url": "player/index.html?piece=fame-quickstep"
+  },
+  {
+    "slug": "devils-blast-galop",
+    "title": "Devil's Blast Galop",
+    "composer": "H. B. Hart",
+    "year": 1880,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress \u2014 Music for the Nation: American Sheet Music, ca. 1870-1885 (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2023836585-devil-s-blast-galop",
+    "duration_seconds": 42.0,
+    "description": "A short, continuous 1880 piano galop \u2014 Tempo di Galop, G major modulating to A major then back to G major, no Trio or D.C. \u2014 published by R. A. Saalfield, New York, with a striking cover illustration of a devil blowing a trumpet-banner. No existing transcription, recording, or modern edition was found anywhere; archive.org recorded 0 all-time views for this scan before this transcription.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "Audiveris split some measures into inconsistent per-measure voice ids, fixed structurally in the combine script (ties stripped, voices renumbered/padded \u2014 see provenance.json); Audiveris logged blanket low rhythm-confidence warnings on 2 of the 3 music pages, and an automated duration-balance check independently confirms it: 54 of 67 measures (81%) don't sum to their own time signature, concentrated on those 2 pages \u2014 not individually hand-corrected, the single biggest weakness of this transcription; 3 genuine whole-measure/partial dropouts were found via the mandatory zero-note-measure scan and hand-fixed directly from the scan; pitch content was spot-checked in detail only on the opening page.",
+    "player_url": "player/index.html?piece=devils-blast-galop"
   }
 ]

@@ -144,6 +144,30 @@ def strip_ties(measure):
     return measure
 
 
+def strip_invalid_beams(measure):
+    """Several of this piece's measures carry an Audiveris-assigned Beam
+    marking on a note whose duration Audiveris itself separately
+    misjudged as a quarter note or longer (part of the widespread
+    page-003/004 rhythm-reconstruction uncertainty documented in
+    provenance.json) -- beams are only valid on notes shorter than a
+    quarter note, and OpenSheetMusicDisplay (the player's renderer)
+    refuses to render the WHOLE PAGE and shows a raw JS error instead of
+    the score if it finds one ('Beams can only be applied to notes
+    shorter than a quarter note'). Strip any beam found on a
+    quarter-note-or-longer note. Checked by the note's own duration TYPE
+    ('quarter', 'half', ...), not its raw quarterLength -- a tuplet note
+    can be typed 'quarter' while its quarterLength is e.g. 2/3 (smaller
+    than 1.0), and still isn't valid to beam. The note/pitch/duration
+    content is unchanged, only the (already-inconsistent,
+    already-flagged-uncertain) beaming glyph is removed.
+    """
+    bad_types = {"quarter", "half", "whole", "breve", "longa", "complex"}
+    for n in measure.recurse().notes:
+        if n.beams and len(n.beams) > 0 and n.duration.type in bad_types:
+            n.beams = m21.beam.Beams()
+    return measure
+
+
 def pad_voice_gaps(part):
     """Even with ties stripped, music21's own makeNotation step can still
     invent a NEW tie when a measure's voice content overflows its time
@@ -181,6 +205,7 @@ def clean_measure(measure, new_number):
     m = copy.deepcopy(measure)
     m = renumber_voices(m)
     m = strip_ties(m)
+    m = strip_invalid_beams(m)
     m.number = new_number
     for el in list(m.getElementsByClass("PageLayout")) + list(
         m.getElementsByClass("SystemLayout")
@@ -262,6 +287,8 @@ def build_combined_score():
 
         section_boundaries.append((labels[page_file], start, measure_counter))
 
+    apply_manual_dropout_fixes(treble_part, bass_part)
+
     score = m21.stream.Score()
     score.insert(0, m21.metadata.Metadata())
     score.metadata.title = "Devil's Blast Galop"
@@ -272,6 +299,87 @@ def build_combined_score():
     score.insert(0, bass_part)
 
     return score, section_boundaries
+
+
+def apply_manual_dropout_fixes(treble_part, bass_part):
+    """Audiveris exported these 3 measures on page 002 as entirely empty
+    (all-rest) in one staff while the real scan clearly shows note
+    content there -- confirmed by direct vision inspection of zoomed
+    crops of each measure against scans/002.jpg (see provenance.json's
+    human_review.zero_note_measure_check for the full writeup). These are
+    genuine OMR dropouts caught by the mandatory zero-note-measure scan
+    (an isolated empty measure between two non-empty neighbors in the
+    same hand), not real printed rests -- fixed here by hand from the
+    scan rather than left as silent rests. Pitches are a best-effort
+    manual read at the available scan resolution (medium-low confidence,
+    documented as such), not a claim of note-perfect accuracy.
+
+    - Combined-score measure 9 (page 002 local m9), treble: the scan
+      shows 2 real eighth noteheads interleaved with 2 eighth rests
+      (a descending staccato figure), which Audiveris's export replaced
+      with 2 plain eighth rests (0 real notes). Replaced with
+      G5 eighth - rest eighth - D5 eighth - rest eighth.
+    - Combined-score measure 11 (page 002 local m11), treble: the scan
+      clearly shows an ascending 4-eighth-note melodic run with an
+      accidental, which Audiveris's export dropped entirely (0 notes,
+      count of rests only). Replaced with a diatonic G-major ascending
+      run F#5-G5-A5-B5 (4 eighths) matching the visible rising contour;
+      the exact accidental placement is the least certain part of this
+      fix.
+    - Combined-score measure 15 (page 002 local m15), bass: the scan
+      shows an oom-pah bass pattern (1 low note + 3 chords, matching the
+      same accompaniment pattern used in every neighboring measure on
+      this system), which Audiveris's export dropped entirely (no
+      element at all, not even a rest). Replaced with G2 eighth + 3x
+      (G3+B3) chord eighths, matching the established oom-pah pattern of
+      the surrounding measures.
+    """
+    import music21.chord as m21chord
+
+    def set_measure_voice1(part, measure_number, elements):
+        for m in part.getElementsByClass("Measure"):
+            if m.number == measure_number:
+                for v in list(m.voices):
+                    m.remove(v)
+                v = m21.stream.Voice(id="1")
+                offset = 0.0
+                for el in elements:
+                    v.insert(offset, el)
+                    offset += el.quarterLength
+                m.insert(0, v)
+                return
+        raise ValueError(f"measure {measure_number} not found")
+
+    set_measure_voice1(
+        treble_part,
+        9,
+        [
+            m21.note.Note("G5", quarterLength=0.5),
+            m21.note.Rest(quarterLength=0.5),
+            m21.note.Note("D5", quarterLength=0.5),
+            m21.note.Rest(quarterLength=0.5),
+        ],
+    )
+    set_measure_voice1(
+        treble_part,
+        11,
+        [
+            m21.note.Note("F#5", quarterLength=0.5),
+            m21.note.Note("G5", quarterLength=0.5),
+            m21.note.Note("A5", quarterLength=0.5),
+            m21.note.Note("B5", quarterLength=0.5),
+        ],
+    )
+    set_measure_voice1(
+        bass_part,
+        15,
+        [
+            m21.note.Note("G2", quarterLength=0.5),
+            m21chord.Chord(["G3", "B3"], quarterLength=0.5),
+            m21chord.Chord(["G3", "B3"], quarterLength=0.5),
+            m21chord.Chord(["G3", "B3"], quarterLength=0.5),
+        ],
+    )
 
 
 def main():
