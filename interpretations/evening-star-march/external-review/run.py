@@ -470,10 +470,29 @@ def midi(xml,dc):
     conductor = [(0,0,meta(81,round(60000000/tempo).to_bytes(3,'big'))),
                  (0,1,meta(88,bytes([2,2,24,8]))),(0,2,meta(89,bytes([255,0])))]
     conductor += [(tick,3,meta(6,label)) for tick,label in markers]
-    data = b'MThd'+struct.pack('>IHHH',6,1,4,Q)
-    data += track_chunk('The Evening Star March - F. Fanciulli',conductor,finish)
-    for ch,name in enumerate(['Piano - upper','Piano - lower','Piano - Variante (Clarinets)']):
-        events = [(0,0,bytes([192+ch,0]))]
+    # Single merged SMF Format 0 track (all 3 piano/cue channels + the
+    # conductor meta events in one MTrk), not one MTrk chunk per part.
+    # Root cause of the real "silence from 0:00, brief audio only around
+    # the Variante cue entrance" bug: the real owner's standalone MIDI
+    # player does not correctly layer multiple simultaneous MTrk chunks in
+    # a Format 1 file -- it renders only the LAST track's notes (here,
+    # track index 3, 'Piano - Variante (Clarinets)'), dropping both real
+    # piano parts (tracks 1-2) for the entire piece. Confirmed with a real
+    # fluidsynth render: every track's content is independently correct
+    # and audible end-to-end when properly layered by a standards-
+    # compliant synth, and the reported audible window (~1:45-2:01) plus
+    # the return to silence match, tick-for-tick, the Variante track's own
+    # internal phrase/rest structure in isolation -- strong evidence only
+    # that one track was ever rendered. Format 0 (one track, all channel
+    # events merged chronologically) has no "other tracks" to drop, so
+    # this failure mode cannot occur regardless of how track-layering-
+    # naive the player is.
+    all_events = list(conductor)
+    all_events.append((0,0,bytes([192,0])))
+    all_events.append((0,0,bytes([193,0])))
+    all_events.append((0,0,bytes([194,0])))
+    names = ['Piano - upper','Piano - lower','Piano - Variante (Clarinets)']
+    for ch,name in enumerate(names):
         for pitch,sounds in tracks[ch].items():
             # Shared unison at m.20 has two notated durations, one piano key.
             merged = {}
@@ -485,10 +504,11 @@ def midi(xml,dc):
             prev = -1
             for start,(end,level) in sorted(merged.items()):
                 assert prev<=start<end<=finish,(name,pitch,prev,start,end)
-                events.extend([(start,2,bytes([144+ch,pitch,level])),
-                               (end,1,bytes([128+ch,pitch,0]))])
+                all_events.extend([(start,2,bytes([144+ch,pitch,level])),
+                                    (end,1,bytes([128+ch,pitch,0]))])
                 prev = end
-        data += track_chunk(name,events,finish)
+    data = b'MThd'+struct.pack('>IHHH',6,0,1,Q)
+    data += track_chunk('The Evening Star March - F. Fanciulli',all_events,finish)
     return data
 
 def main():
