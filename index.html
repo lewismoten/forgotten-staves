@@ -10,8 +10,11 @@
   h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
   .tagline { color: #555; margin-top: 0; }
   #search { width: 100%; box-sizing: border-box; font-size: 1.05rem; padding: 0.6rem 0.8rem; margin: 1.2rem 0; border: 1px solid #ccc; border-radius: 4px; font-family: inherit; }
-  .card { display: block; border: 1px solid #ddd; border-radius: 6px; padding: 1rem 1.2rem; margin-bottom: 1rem; background: #fff; }
+  .card { display: flex; gap: 1rem; border: 1px solid #ddd; border-radius: 6px; padding: 1rem 1.2rem; margin-bottom: 1rem; background: #fff; }
   .card:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+  .card .card-body { flex: 1; min-width: 0; }
+  .card .cover-thumb-link { flex: 0 0 auto; }
+  .card .cover-thumb { width: 84px; height: auto; display: block; border: 1px solid #ccc; border-radius: 3px; background: #f3f1ea; }
   .card h2 { margin: 0 0 0.2rem; font-size: 1.25rem; }
   .card h2 a { color: #1a1a1a; text-decoration: none; }
   .card h2 a:hover { text-decoration: underline; }
@@ -81,22 +84,44 @@
         const card = document.createElement('div');
         card.className = 'card';
 
+        if (piece.cover_thumbnail) {
+          const thumbLink = document.createElement('a');
+          thumbLink.className = 'cover-thumb-link';
+          thumbLink.href = piece.player_url;
+          thumbLink.setAttribute('aria-hidden', 'true');
+          thumbLink.tabIndex = -1;
+          const thumbImg = document.createElement('img');
+          thumbImg.className = 'cover-thumb';
+          thumbImg.src = piece.cover_thumbnail;
+          thumbImg.alt = '';
+          thumbImg.loading = 'lazy';
+          // Missing/broken thumbnail shouldn't leave an ugly broken-image
+          // icon in the card -- just collapse it.
+          thumbImg.onerror = () => { thumbLink.style.display = 'none'; };
+          thumbLink.appendChild(thumbImg);
+          card.appendChild(thumbLink);
+        }
+
+        const body = document.createElement('div');
+        body.className = 'card-body';
+        card.appendChild(body);
+
         const h2 = document.createElement('h2');
         const titleLink = document.createElement('a');
         titleLink.href = piece.player_url;
         titleLink.textContent = piece.title;
         h2.appendChild(titleLink);
-        card.appendChild(h2);
+        body.appendChild(h2);
 
         const byline = document.createElement('div');
         byline.className = 'byline';
         byline.textContent = `${piece.composer} · ${piece.year} · ${piece.instrumentation}`;
-        card.appendChild(byline);
+        body.appendChild(byline);
 
         const desc = document.createElement('div');
         desc.className = 'desc';
         desc.textContent = piece.description;
-        card.appendChild(desc);
+        body.appendChild(desc);
 
         const metaRow = document.createElement('div');
         metaRow.className = 'meta-row';
@@ -107,7 +132,7 @@
         statusSpan.className = statusClass;
         statusSpan.textContent = piece.transcription_status;
         metaRow.append('Transcription: ', statusSpan);
-        card.appendChild(metaRow);
+        body.appendChild(metaRow);
 
         // Explicit links, not embedded in the title anchor -- anchors can't
         // nest, and the user specifically asked to surface where each piece
@@ -126,7 +151,7 @@
         provLink.href = `interpretations/${piece.slug}/provenance.json`;
         provLink.textContent = 'Provenance';
         linksRow.append(playLink, sourceLink, provLink);
-        card.appendChild(linksRow);
+        body.appendChild(linksRow);
 
         list.appendChild(card);
       }

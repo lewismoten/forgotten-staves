@@ -112,6 +112,15 @@ async function loadAndRender() {
   document.getElementById('title').textContent = piece.title;
   document.getElementById('subtitle').textContent =
     `${piece.composer}, ${piece.year} — ${piece.instrumentation}. ${piece.description}`;
+  const coverThumbEl = document.getElementById('cover-thumb');
+  if (piece.cover_thumbnail) {
+    coverThumbEl.src = `../${piece.cover_thumbnail}`;
+    coverThumbEl.alt = `${piece.title} — sheet music cover`;
+    coverThumbEl.hidden = false;
+    // A missing/broken thumbnail shouldn't leave a broken-image icon next
+    // to the title -- just hide the element again.
+    coverThumbEl.onerror = () => { coverThumbEl.hidden = true; };
+  }
   const provEl = document.getElementById('provenance');
   const sourceP = document.createElement('p');
   // Built with textContent/createElement, not innerHTML -- catalog.json is

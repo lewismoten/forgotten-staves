@@ -21,6 +21,10 @@
   .back-link { display: inline-block; margin-bottom: 1rem; font-size: 0.9rem; }
   .disclaimer { background: #fff7e6; border: 1px solid #e0c98a; border-radius: 6px; padding: 0.7rem 0.9rem; margin: 0.8rem 0; font-size: 0.85rem; color: #5a4a20; }
   .disclaimer strong { color: #7a3b2e; }
+  .title-row { display: flex; gap: 1.1rem; align-items: flex-start; }
+  .title-row .title-text { flex: 1; min-width: 0; }
+  .title-row h1 { margin: 0 0 0.2rem; }
+  #cover-thumb { flex: 0 0 auto; width: 120px; height: auto; border: 1px solid #ccc; border-radius: 3px; background: #f3f1ea; }
   .duration-mismatch-highlight { fill: #ffd9d9; fill-opacity: 0.55; stroke: #c0392b; stroke-width: 1; stroke-opacity: 0.4; }
   #duration-legend { margin-top: 1.5rem; font-size: 0.85rem; color: #444; border-top: 1px solid #ddd; padding-top: 0.8rem; }
   #duration-legend .swatch { display: inline-block; width: 1.1em; height: 1.1em; vertical-align: middle; margin-right: 0.4em; background: #ffd9d9; border: 1px solid #c0392b; border-radius: 2px; }
@@ -35,8 +39,13 @@
     window.addEventListener('unhandledrejection', (e) => window.__errors.push('unhandledrejection: ' + String(e.reason)));
   </script>
   <a class="back-link" href="../index.html">&larr; All pieces</a>
-  <h1 id="title">Loading…</h1>
-  <p class="subtitle" id="subtitle"></p>
+  <div class="title-row">
+    <img id="cover-thumb" class="cover-thumb" alt="" hidden>
+    <div class="title-text">
+      <h1 id="title">Loading…</h1>
+      <p class="subtitle" id="subtitle"></p>
+    </div>
+  </div>
 
   <div class="disclaimer">
     <strong>Automated transcription — known to have errors.</strong> This was read by OMR software from
