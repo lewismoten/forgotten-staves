@@ -3049,6 +3049,7 @@ recording.
 - **Scan quality:** Clean, ornate engraved border, legible throughout.
 - **Obscurity:** 0 all-time views. Web search found no recordings, IMSLP entry, or discussion of this specific piece (search noise only surfaced an unrelated 20th-century conjunto accordionist also named Jimenez/Jimenes).
 - **Why interesting:** A Confederate-published (New Orleans, 1863, before the city's 1862 occupation complicates the usual reading -- worth noting Grunewald continued operating under Union occupation) waltz explicitly titled for the Confederacy as a whole, a second Confederate-side candidate alongside #259.
+- **ATTEMPTED 2027-01-02, NOT SHIPPED (see search-log.csv for full detail):** Vision-confirmed real structure is 3 printed music pages (002-004.jpg), Moderato Introduction (D major, 2 sharps, 3/4) then Allegro Valse, a multi-strain form with THREE separate 1st/2nd-ending repeat pairs (end of page 002, partway down page 003, partway down page 004), ending in a plain double barline with a fermata chord and NO repeat dots. Audiveris logged blanket "No target duration" warnings on every system of every page; a combine attempt found 20 of 73 measures (27.4%) completely silent in the raw OMR export where the scan clearly shows continuous music -- a measure-dropout defect (Circus Galop/Argus Galop class), not a disclosable duration-imbalance backlog like Over the Fence Is Out Waltz. Needs full hand/vision re-transcription or Astra escalation, not an OMR-first pass.
 
 ---
 
