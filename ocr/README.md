@@ -150,6 +150,17 @@ write anything, they only report.
   numbers in a part, for close manual inspection of whatever
   `check_measure_durations.py` flagged. Needs music21.
 
+- `staff_pitch_ruler.py` (Pillow + numpy) -- for hand-transcribing a page
+  that's too hard for OMR (e.g. Signal Corps Schottische page 003, dense
+  fast 16th-note chordal writing): detects the real staff-line pixel rows
+  from the scan and renders a labelled pitch ruler (every line AND space)
+  attached to a measure crop, so a vision pass can read a notehead's pitch
+  by eye-line instead of counting lines/spaces on a noisy scan. Meaningfully
+  reduces line/space ambiguity but does NOT solve chord-stack or grace-note/
+  ornament reading by itself -- see its own module docstring for the full
+  write-up and limits (confirmed x-bands, 5-line assumption, no clef-change
+  handling).
+
 ## Catalog integrity
 
 - `validate_catalog.py` (stdlib-only) -- run this AFTER every commit that
