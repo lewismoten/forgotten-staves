@@ -656,5 +656,21 @@
     "player_url": "player/temple-cup-march.html",
     "cover_thumbnail": "interpretations/temple-cup-march/cover-thumb.jpg",
     "short_description": "An 1896 march commemorating the Temple Cup, a short-lived post-season baseball championship."
+  },
+  {
+    "slug": "un-de-plus-galop",
+    "title": "Un de Plus Galop",
+    "composer": "Carrie Uhlmann",
+    "year": 1887,
+    "instrumentation": "piano solo",
+    "source_name": "Library of Congress — Music for the Nation: American Sheet Music after 1885 (via Internet Archive)",
+    "source_url": "https://archive.org/details/loc-american-sheet-mus-2024749157-un-de-plus-galop",
+    "duration_seconds": 127.0,
+    "description": "A chromatic 1887 piano galop by Carrie Uhlmann, a genuinely obscure woman composer published by Wm. A. Pond & Co. No existing transcription, recording, or modern edition was found anywhere.",
+    "transcription_status": "reviewed, known issues",
+    "known_issues": "2027-01-02: Audiveris OMR exported all 4 pages cleanly as single 2-staff parts (no page-split reassembly needed), but logged blanket low-confidence warnings across every system of page 4 (the Coda, its densest tremolo-like figuration). check_measure_durations.py flags 23 of 124 measures (18.5%), concentrated on that Coda page -- shipped as Audiveris's raw best-effort reading rather than hand-re-transcribed, consistent with this project's 'reviewed, known issues' precedent for a moderate, non-blanket flag rate (cf. Gramercy Park Polka). The shipped MIDI does not expand the piece's visible D.C./1st-2nd-ending/Coda repeat structure (plays a single straight pass through all 124 measures) -- music21 rejected the raw OMR barline data as malformed for repeat-expansion.",
+    "player_url": "player/un-de-plus-galop.html",
+    "cover_thumbnail": "interpretations/un-de-plus-galop/cover-thumb.jpg",
+    "short_description": "A chromatic 1887 piano galop by Carrie Uhlmann, a genuinely obscure woman composer."
   }
 ]

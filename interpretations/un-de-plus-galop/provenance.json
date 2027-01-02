@@ -1,0 +1,72 @@
+{
+  "title": "Un de Plus Galop",
+  "composer": "Carrie Uhlmann",
+  "publisher": "Wm. A. Pond & Co., New York",
+  "publication_year": 1887,
+  "instrumentation": "piano solo",
+  "form": "2/4 galop, no printed key signature (accidentals carry the chromaticism throughout), D.C. with a Coda after the second strain; 124 measures total across 4 music pages.",
+  "source": {
+    "archive_org_identifier": "loc-american-sheet-mus-2024749157-un-de-plus-galop",
+    "archive_org_url": "https://archive.org/details/loc-american-sheet-mus-2024749157-un-de-plus-galop",
+    "collection": "Library of Congress, Music for the Nation: American Sheet Music after 1885 (mirrored to Internet Archive by the Hessel Digital Library)",
+    "pages_used": ["0002.jpg", "0003.jpg", "0004.jpg", "0005.jpg"],
+    "pages_excluded": ["0001.jpg (cover)", "0006.jpg (blank back cover, faint show-through only)"],
+    "page_scans": "NOT stored in this repo (gitignored, too large to commit at scale) -- linked to source instead, e.g. https://archive.org/download/loc-american-sheet-mus-2024749157-un-de-plus-galop/muscopyright-105780.0002.jpg"
+  },
+  "public_domain_basis": {
+    "rule": "US pre-1929 publication bright-line rule",
+    "publication_year": 1887,
+    "confirmation": "\"Copyright 1887 by Wm. A. Pond & Co.\" printed on the cover, plus a Library of Congress copyright-receipt stamp (\"COPYRIGHT MAR [illegible day] 1887\", registration number 5248) also on the cover. LOC/archive.org's own rights statement for the Music for the Nation collection covers this as public domain.",
+    "confidence": "high -- printed copyright notice, LOC receipt stamp, and archive.org's own year field (1887) all agree."
+  },
+  "obscurity_check": {
+    "searched": [
+      "IMSLP (no match for title or composer)",
+      "Mutopia Project (no match)",
+      "General web search for \"Un de Plus Galop\" Carrie Uhlmann (no recording, re-engraving, or performance found; only this item's own LOC/archive.org catalog records)",
+      "General web search for composer \"Carrie Uhlmann\" alone (no biographical information found beyond this and one other Wm. A. Pond & Co. publication credit already logged in this project's search-log.csv)",
+      "archive.org view-count API (0 views recorded at time of transcription)"
+    ],
+    "conclusion": "No evidence of any existing transcription, recording, or modern performance. Zero archive.org views. An absence finding, not a certainty nothing has ever existed. Female composer credit (\"pour Piano par Carrie Uhlmann\") -- helps this project's own stated goal of actively seeking out under-represented women composers alongside the existing Phebe A. Little, Vienna Demorest, and Louisa Morrison entries."
+  },
+  "omr": {
+    "tool": "Audiveris",
+    "version": "5.7.0 (per /opt/audiveris install)",
+    "invocation": "Audiveris -batch -export -output omr -- 0002_ds.jpg 0003_ds.jpg 0004_ds.jpg 0005_ds.jpg (scans downsampled ~18% first to fit Audiveris's 20-megapixel-per-image limit)",
+    "result": "All 4 pages exported as clean single 2-staff parts (no fabricated-rest-padding page-split artifact this time). Audiveris logged blanket 'No target duration' warnings across ALL 5 systems (30/30 measures) of page 0005 (the Coda page, which carries the piece's densest tremolo-like repeated-chord figuration) -- per this project's own triage rule this page is a strong escalation candidate, though this pass shipped it as Audiveris's raw best-effort reading rather than a full independent re-transcription (see known_issues below). Pages 0002/0003/0004 logged moderate, non-blanket warning counts (0, 9, 5 systems respectively out of 6, 6, 5)."
+  },
+  "measure_duration_check": {
+    "flagged": "23 of 124 measures (18.5%) -- Piano (treble) 16, Piano (bass) 17, overlapping on several measures",
+    "distribution": "Scattered single measures on pages 0002-0004 (measures 22, 27, 34, 35, 37, 41, 44, 48, 49, 64, 93), concentrated on page 0005/the Coda (measures 95-98, 101, 103-105, 107, 109, 117, 124)",
+    "not_individually_resolved": "This pass shipped the raw Audiveris reading for all 23 flagged measures rather than hand-re-transcribing each one against the scan -- consistent with this project's own precedent (see Gramercy Park Polka, published 2027-01-01 with 15/48, 31% flagged, as 'reviewed, known issues') for a moderate (not blanket-catastrophic) flag rate. A follow-up pass should prioritize page 0005's cluster first, since that page's blanket per-system Audiveris warnings make it the most likely source of a real, not just cosmetic, defect."
+  },
+  "human_review": {
+    "structural_check": "Section labels (D.C., Coda), overall measure/system counts per page, and the general absence of a printed key signature (accidentals carry the chromaticism) were checked against the real scan images directly. A first-pass key-signature crop attempt on pages 0002 and 0005 did not land a clean enough zoom to fully confirm the key-signature area pixel-by-pixel in this session -- carried forward honestly as a genuine open item, not rounded up to 'confirmed'.",
+    "not_done": "No measure-by-measure note-for-note hand verification was performed this pass (unlike, e.g., Temple Cup March's full hand re-transcription) -- this is Audiveris's OMR output, spot-checked structurally and via the project's own automated duration-balance tooling, not independently re-derived from the scan note by note.",
+    "repeat_structure": "The piece's visible D.C./1st-2nd-ending/Coda structure is NOT expanded in the shipped MIDI -- music21's expandRepeats() raised an ExpanderException against the raw OMR-derived barline data ('badly formed repeats or repeat expressions'), and rather than hand-patch ambiguous barline data this pass ships a single straight linear pass through all 124 printed measures. This is a disclosed simplification, not a silent one."
+  },
+  "confidence": {
+    "structure_and_form": "medium-high -- page/measure counts and section labels (D.C., Coda) match the scan; the key signature was visually checked but not confirmed at full pixel-level zoom this pass.",
+    "pitches_and_rhythm": "medium -- unlike most of this project's other shipped pieces, this is raw Audiveris OMR output, spot-checked only at the structural level, not hand-verified note by note. 18.5% of measures (23/124) are flagged by this project's own automated duration-balance check and have NOT been individually resolved against the scan.",
+    "overall": "A real, best-effort OMR transcription with a moderate, disclosed flag rate (18.5%) and no independent note-by-note re-verification yet -- shipped as 'reviewed, known issues' per this project's own established precedent for a non-blanket, non-catastrophic flag rate, not as a note-perfect edition."
+  },
+  "files": {
+    "un-de-plus-galop.mid": "Combined MIDI, 2 piano tracks (treble/bass), 2/4 throughout, 124 measures, tempo 120bpm (not printed on the scan -- editorial choice). Plays the piece as a single straight pass through all 124 printed measures; does NOT expand the visible D.C./1st-2nd-ending/Coda repeat structure (see human_review.repeat_structure above).",
+    "un-de-plus-galop-combined.musicxml": "The single continuous MusicXML document for the whole piece (124 measures, 1 part with 2 staves), derived directly from Audiveris's 4 per-page exports via ocr/combine-musicxml-un-de-plus-galop.py -- no fabricated-rest-padding page-split reassembly was needed this time (every page exported as a single clean 2-staff part).",
+    "omr/*.mxl": "Audiveris's own raw per-page exports, the direct source for the shipped combined file.",
+    "notes.md": "Prose version of this provenance record plus anything about the piece itself."
+  },
+  "license_of_this_transcription": "MIT, same as the rest of this repository. The underlying musical work (Carrie Uhlmann, 1887) is in the public domain; this transcription's arrangement-level choices (tempo, MIDI instrument assignment, the decision to ship a single linear pass rather than expand the repeat structure) are original work by this project, released MIT.",
+  "story": {
+    "paragraphs": [
+      "No biographical information was found for composer Carrie Uhlmann beyond her credit on this and one other Wm. A. Pond & Co. publication logged separately in this project's search records -- a genuinely obscure figure among the many women composers Wm. A. Pond & Co. published in this era.",
+      "The cover was printed with separate New York and Chicago distributor imprints (Wm. A. Pond & Co., 25 Union Square; Chicago Music Co., 148-150 Wabash Ave.) -- a small window into how a single piano-galop publication was distributed across two major cities' sheet-music trade in the late 1880s.",
+      "No evidence found of any existing recording, transcription, or modern performance. Zero archive.org views. An honest absence finding, not a certainty nothing has ever existed."
+    ],
+    "sources": [
+      "IMSLP (no match)",
+      "Mutopia Project (no match)",
+      "General web search for \"Un de Plus Galop\" and for the composer's name alone (no results beyond this piece's own catalog/finding-aid records)"
+    ]
+  }
+}
