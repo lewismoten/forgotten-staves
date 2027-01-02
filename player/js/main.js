@@ -94,7 +94,7 @@ function extractTempoBpm(musicXmlText) {
 
 let audioCtx = null;
 let parsedSong = null;
-let scheduledVoices = null;
+let scheduler = null;
 let playbackStartCtxTime = null;
 let rafHandle = null;
 let osmd = null;
@@ -434,16 +434,9 @@ function play(seekSeconds = 0) {
   // Guard against overlapping playback: if Play is clicked again while a
   // previous playback is still running (e.g. a piece hasn't finished, a
   // double-click, or a click-to-seek during active playback), stop() the
-  // old scheduledVoices FIRST. Previously this just overwrote the
-  // scheduledVoices reference, orphaning the old oscillators -- they kept
-  // sounding with no way back to them, so the Stop button could only ever
-  // silence the LATEST playback, not earlier overlapping ones. That's what
-  // "the stop button isn't working" looks like from the outside: press
-  // Stop, some audio keeps playing anyway. Reusing this exact
-  // stop()-then-play() pattern is also how a click during active playback
-  // restarts cleanly from the new position instead of layering on top of
-  // whatever was already sounding.
-  if (scheduledVoices) {
+  // old scheduler FIRST, same reasoning as before -- now just a single
+  // scheduler.stop() call instead of walking a voice array by hand.
+  if (scheduler) {
     stop();
   }
 
@@ -452,14 +445,14 @@ function play(seekSeconds = 0) {
 
   const startTime = audioCtx.currentTime + 0.15;
   // seekSeconds > 0 means "start playback from partway through the piece"
-  // (click-to-seek). @avioweave/midi-player's scheduleSong() has no
-  // built-in seek/offset option -- it always schedules every event in
-  // song.events at `startAt + event.start` (see vendor-midi-player.bundle.js).
-  // To start from seekSeconds we (a) drop every event that starts before
-  // that point so earlier notes don't sound, (b) shift the remaining
-  // events' start times back by seekSeconds so the EARLIEST kept event now
-  // starts at offset 0 again, and (c) set playbackStartCtxTime to
-  // startTime - seekSeconds (NOT startTime) so tick()'s elapsed calculation
+  // (click-to-seek). @avioweave/midi-player's scheduler has no built-in
+  // seek/offset option -- it always schedules every event in song.events
+  // at `startAt + event.start`. To start from seekSeconds we (a) drop
+  // every event that starts before that point so earlier notes don't
+  // sound, (b) shift the remaining events' start times back by
+  // seekSeconds so the EARLIEST kept event now starts at offset 0 again,
+  // and (c) set playbackStartCtxTime to startTime - seekSeconds (NOT
+  // startTime) so tick()'s elapsed calculation
   // (audioCtx.currentTime - playbackStartCtxTime) still reports position on
   // the FULL piece's original timeline -- this is what
   // updateCursorForElapsed()/the "Finished" check in tick() both assume,
@@ -475,7 +468,19 @@ function play(seekSeconds = 0) {
         .map((event) => ({ ...event, start: event.start - seekSeconds })),
     }
     : parsedSong;
-  scheduledVoices = AvioweaveMidiPlayer.scheduleSong(audioCtx, songToSchedule, { startAt: startTime });
+  // BUG FIX (2027-01-02): scheduleSong() builds the whole song's audio
+  // graph up front -- fine for a short piece, but a real-time AudioContext
+  // visits every connected node on every render quantum whether it has
+  // started yet or not, so the cost follows the size of the song, not
+  // what's audible. Evening Star March (2655 notes, ~33,000 nodes) only
+  // rendered at about 0.09x real time this way: a blip, then silence,
+  // with no error anywhere -- worse now that the piano voice's hammer-
+  // transient/sustain-pedal fix (@avioweave/midi-player 0.3.0) makes notes
+  // ring longer, growing the live node count further. startSongScheduler()
+  // keeps only the next few seconds of notes in the graph at a time, so
+  // the graph size is bounded by how dense the music is, not how long the
+  // song is -- same notes, same timing, real-time-safe for any length.
+  scheduler = AvioweaveMidiPlayer.startSongScheduler(audioCtx, songToSchedule, { startAt: startTime });
   setStatus(seekSeconds > 0 ? 'Playing (from clicked position)…' : 'Playing…');
   if (osmd && cursorTimestamps.length) {
     cursorIndex = 0;
@@ -561,35 +566,19 @@ function tick() {
   } else {
     setStatus('Finished.');
     if (osmd) osmd.cursor.hide();
-    // Playback reached its natural end -- the oscillators have already
-    // stopped themselves (scheduled via source.stop(stopTime) at schedule
-    // time), so there's nothing left for stop() to silence. Clear the
-    // reference so a later play() doesn't call stop() on already-finished
-    // AudioBufferSourceNodes (calling .stop() twice on the same node
-    // throws InvalidStateError).
-    scheduledVoices = null;
+    // Playback reached its natural end -- startSongScheduler() has
+    // already finished and released its own voices, so there's nothing
+    // left for stop() to silence. Clear the reference so a later play()
+    // doesn't call scheduler.stop() needlessly (it's safe to call more
+    // than once, but there's nothing to do here).
+    scheduler = null;
   }
 }
 
 function stop() {
-  // scheduleSong() returns real oscillator ScheduledVoices already started;
-  // stop each one now instead of waiting for its natural stopTime.
-  if (scheduledVoices) {
-    const now = audioCtx.currentTime;
-    for (const voice of scheduledVoices) {
-      // A voice whose stopTime has already passed (or whose source was
-      // already stopped some other way) will throw InvalidStateError on a
-      // second .stop() call -- guard each one individually so one already-
-      // finished voice can't prevent the rest from being silenced.
-      if (voice.source) {
-        try {
-          voice.source.stop(now);
-        } catch (err) {
-          // Already stopped; nothing to do.
-        }
-      }
-    }
-    scheduledVoices = null;
+  if (scheduler) {
+    scheduler.stop();
+    scheduler = null;
   }
   if (rafHandle) cancelAnimationFrame(rafHandle);
   if (osmd) {

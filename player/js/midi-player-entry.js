@@ -8,4 +8,4 @@
 // result)` *after* the module body runs, which would silently clobber a
 // manual assignment back to undefined (this bit us once; verified in a
 // headless browser before shipping).
-export { parseMidiFile, scheduleSong } from '@avioweave/midi-player';
+export { parseMidiFile, scheduleSong, startSongScheduler } from '@avioweave/midi-player';

@@ -21,7 +21,8 @@ var AvioweaveMidiPlayer = (() => {
   var midi_player_entry_exports = {};
   __export(midi_player_entry_exports, {
     parseMidiFile: () => parseMidiFile,
-    scheduleSong: () => scheduleSong
+    scheduleSong: () => scheduleSong,
+    startSongScheduler: () => startSongScheduler
   });
 
   // node_modules/@avioweave/midi-player/src/midi-parser.ts
@@ -1066,6 +1067,137 @@ var AvioweaveMidiPlayer = (() => {
   function scheduleSong(audioContext, song, options = {}) {
     const { scheduleNote } = createSongNoteScheduler(audioContext, song, options);
     return song.events.map((event) => scheduleNote(event));
+  }
+
+  // node_modules/@avioweave/midi-player/src/song-scheduler.ts
+  var DEFAULT_LOOKAHEAD_SECONDS = 3;
+  var DEFAULT_TICK_INTERVAL_MS = 100;
+  var RELEASE_MARGIN_SECONDS = 0.1;
+  var STOP_FADE_SECONDS = 0.015;
+  function disconnect(node) {
+    try {
+      node?.disconnect?.();
+    } catch {
+    }
+  }
+  function voiceEndTime(voice) {
+    return voice.stopTime + RELEASE_MARGIN_SECONDS;
+  }
+  function releaseVoice(voice) {
+    disconnect(voice.gainNode);
+    if (voice.pianoVoice) {
+      disconnect(voice.pianoVoice.noteGain);
+      disconnect(voice.pianoVoice.hammerTransient?.gain);
+    }
+  }
+  function fadeOut(param, now, alreadySounding) {
+    try {
+      param.cancelScheduledValues?.(now);
+      if (alreadySounding) {
+        param.setValueAtTime(param.value, now);
+        param.linearRampToValueAtTime(1e-4, now + STOP_FADE_SECONDS);
+      } else {
+        param.setValueAtTime(0, now);
+      }
+    } catch {
+    }
+  }
+  function silenceVoice(voice, now) {
+    const alreadySounding = voice.startTime <= now;
+    const stopAt = now + STOP_FADE_SECONDS;
+    if (voice.gainNode) fadeOut(voice.gainNode.gain, now, alreadySounding);
+    try {
+      voice.source?.stop(stopAt);
+    } catch {
+    }
+    if (voice.pianoVoice) {
+      fadeOut(voice.pianoVoice.noteGain.gain, now, alreadySounding);
+      for (const partial of voice.pianoVoice.oscillators) {
+        try {
+          partial.oscillator.stop(stopAt);
+        } catch {
+        }
+      }
+      try {
+        voice.pianoVoice.hammerTransient?.noiseSource.stop(now);
+      } catch {
+      }
+    }
+  }
+  function startSongScheduler(audioContext, song, options = {}) {
+    const lookaheadSeconds = Math.max(0.05, options.lookaheadSeconds ?? DEFAULT_LOOKAHEAD_SECONDS);
+    const tickIntervalMs = Math.max(1, options.tickIntervalMs ?? DEFAULT_TICK_INTERVAL_MS);
+    const { startAt, scheduleNote } = createSongNoteScheduler(audioContext, song, options);
+    const pending = [...song.events].sort((left, right) => left.start - right.start);
+    let nextIndex = 0;
+    let activeVoices = [];
+    let peakActiveVoiceCount = 0;
+    let stopped = false;
+    let ended = false;
+    let timer = null;
+    function clearTimer() {
+      if (timer !== null) {
+        clearInterval(timer);
+        timer = null;
+      }
+    }
+    function pump() {
+      if (stopped || ended) return 0;
+      const now = audioContext.currentTime;
+      if (activeVoices.length > 0) {
+        const stillActive = [];
+        for (const voice of activeVoices) {
+          if (voiceEndTime(voice) < now) releaseVoice(voice);
+          else stillActive.push(voice);
+        }
+        activeVoices = stillActive;
+      }
+      const horizon = now + lookaheadSeconds;
+      let scheduledNow = 0;
+      while (nextIndex < pending.length && startAt + pending[nextIndex].start < horizon) {
+        const voice = scheduleNote(pending[nextIndex]);
+        nextIndex += 1;
+        scheduledNow += 1;
+        if (voice.assignment.mode !== "silent") activeVoices.push(voice);
+      }
+      if (activeVoices.length > peakActiveVoiceCount) peakActiveVoiceCount = activeVoices.length;
+      if (nextIndex >= pending.length && activeVoices.length === 0) {
+        ended = true;
+        clearTimer();
+        options.onEnded?.();
+      }
+      return scheduledNow;
+    }
+    function stop() {
+      if (stopped) return;
+      stopped = true;
+      clearTimer();
+      const now = audioContext.currentTime;
+      const silenced = activeVoices;
+      activeVoices = [];
+      for (const voice of silenced) silenceVoice(voice, now);
+      if (silenced.length === 0) return;
+      if (options.manual || typeof setTimeout !== "function") {
+        return;
+      }
+      setTimeout(() => {
+        for (const voice of silenced) releaseVoice(voice);
+      }, (STOP_FADE_SECONDS + RELEASE_MARGIN_SECONDS) * 1e3);
+    }
+    pump();
+    if (!options.manual && !ended) {
+      timer = setInterval(pump, tickIntervalMs);
+    }
+    return {
+      startAt,
+      totalNoteCount: pending.length,
+      getScheduledNoteCount: () => nextIndex,
+      getActiveVoices: () => activeVoices,
+      getPeakActiveVoiceCount: () => peakActiveVoiceCount,
+      pump,
+      stop,
+      isFinished: () => stopped || ended
+    };
   }
   return __toCommonJS(midi_player_entry_exports);
 })();

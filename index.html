@@ -760,7 +760,7 @@
     // whatever was already playing first, same overlapping-click guard
     // main.js's play() uses before calling stop().
     let cardAudioCtx = null;
-    let cardPlayback = null; // { slug, button, scheduledVoices, rafHandle }
+    let cardPlayback = null; // { slug, button, scheduler, rafHandle }
 
     function resetPlayButton(button) {
       button.disabled = false;
@@ -771,18 +771,8 @@
 
     function stopCardPlayback() {
       if (!cardPlayback) return;
-      const { scheduledVoices, rafHandle, button } = cardPlayback;
-      if (scheduledVoices && cardAudioCtx) {
-        const now = cardAudioCtx.currentTime;
-        for (const voice of scheduledVoices) {
-          // A voice whose stopTime already passed throws InvalidStateError
-          // on a second .stop() -- guard each one individually, same as
-          // player/js/main.js's stop().
-          if (voice.source) {
-            try { voice.source.stop(now); } catch (err) { /* already stopped */ }
-          }
-        }
-      }
+      const { scheduler, rafHandle, button } = cardPlayback;
+      if (scheduler) scheduler.stop();
       if (rafHandle) cancelAnimationFrame(rafHandle);
       resetPlayButton(button);
       cardPlayback = null;
@@ -810,14 +800,26 @@
         const parsedSong = AvioweaveMidiPlayer.parseMidiFile(buf);
 
         const startTime = cardAudioCtx.currentTime + 0.15;
-        const scheduledVoices = AvioweaveMidiPlayer.scheduleSong(cardAudioCtx, parsedSong, { startAt: startTime });
+        // BUG FIX (2027-01-02): scheduleSong() builds the whole song's
+        // audio graph up front, which a real-time AudioContext then visits
+        // every render quantum whether each note has started yet or not --
+        // cost follows song size, not what's audible. Long pieces (e.g.
+        // Evening Star March, ~33,000 nodes) only rendered at about 0.09x
+        // real time this way: a blip, then silence, no error. Worse now
+        // that the piano voice's hammer-transient/sustain-pedal fix
+        // (@avioweave/midi-player 0.3.0) makes notes ring longer, growing
+        // the live node count further. startSongScheduler() keeps only the
+        // next few seconds of notes in the graph, so it stays real-time-safe
+        // regardless of song length -- same player/js/main.js fix, applied
+        // here too since this inline card player duplicates that logic.
+        const scheduler = AvioweaveMidiPlayer.startSongScheduler(cardAudioCtx, parsedSong, { startAt: startTime });
 
         button.disabled = false;
         button.textContent = '⏹ Stop';
         button.classList.add('playing');
         button.setAttribute('aria-pressed', 'true');
 
-        cardPlayback = { slug: piece.slug, button, scheduledVoices, rafHandle: null };
+        cardPlayback = { slug: piece.slug, button, scheduler, rafHandle: null };
 
         const tick = () => {
           // Bail out if this playback was superseded or stopped between
