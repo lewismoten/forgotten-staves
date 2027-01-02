@@ -18,7 +18,7 @@
   },
   "homepage": "https://github.com/lewismoten/forgotten-staves#readme",
   "dependencies": {
-    "@avioweave/midi-player": "^0.2.0",
+    "@avioweave/midi-player": "^0.3.0",
     "opensheetmusicdisplay": "^3.0.0"
   },
   "devDependencies": {
