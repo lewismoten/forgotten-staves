@@ -19,15 +19,15 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="Pa58c7d921739716c436c35f502e2bbf8">
+    <score-part id="Pc25d530337d2b4357f574d579c1c9fcf">
       <part-name />
     </score-part>
-    <score-part id="P5677c5426e56a0774492ed514051fd31">
+    <score-part id="P4848eb2353e3a685d3c9aa2428e74753">
       <part-name />
     </score-part>
   </part-list>
   <!--=========================== Part 1 ===========================-->
-  <part id="Pa58c7d921739716c436c35f502e2bbf8">
+  <part id="Pc25d530337d2b4357f574d579c1c9fcf">
     <!--========================= Measure 1 ==========================-->
     <measure implicit="no" number="1" width="319">
       <print>
@@ -43,10 +43,10 @@
       <attributes>
         <divisions>10080</divisions>
         <key>
-          <fifths>-4</fifths>
+          <fifths>-3</fifths>
         </key>
         <time>
-          <beats>3</beats>
+          <beats>2</beats>
           <beat-type>4</beat-type>
         </time>
         <clef>
@@ -240,12 +240,9 @@
       <backup>
         <duration>30240</duration>
       </backup>
-      <note print-object="no" print-spacing="yes">
-        <rest />
+      <forward>
         <duration>10080</duration>
-        <voice>4</voice>
-        <type>quarter</type>
-      </note>
+      </forward>
       <note default-x="74">
         <pitch>
           <step>E</step>
@@ -308,11 +305,9 @@
           <tied type="stop" />
         </notations>
       </note>
-      <note print-object="no" print-spacing="yes">
-        <rest />
+      <forward>
         <duration>10080</duration>
-        <type>quarter</type>
-      </note>
+      </forward>
       <note default-x="79">
         <pitch>
           <step>B</step>
@@ -431,9 +426,6 @@
         <staff-layout />
       </print>
       <attributes>
-        <key>
-          <fifths>0</fifths>
-        </key>
         <clef>
           <sign>G</sign>
           <line>2</line>
@@ -560,12 +552,9 @@
       <backup>
         <duration>30240</duration>
       </backup>
-      <note print-object="no" print-spacing="yes">
-        <rest />
+      <forward>
         <duration>10080</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-      </note>
+      </forward>
       <note default-x="82">
         <pitch>
           <step>E</step>
@@ -601,12 +590,9 @@
       <backup>
         <duration>30240</duration>
       </backup>
-      <note print-object="no" print-spacing="yes">
-        <rest />
+      <forward>
         <duration>20160</duration>
-        <voice>4</voice>
-        <type>half</type>
-      </note>
+      </forward>
       <note default-x="183">
         <pitch>
           <step>C</step>
@@ -682,44 +668,31 @@
           <step>E</step>
           <octave>5</octave>
         </pitch>
-        <duration>2520</duration>
-        <tie type="start" />
+        <duration>20160</duration>
         <voice>1</voice>
-        <type>16th</type>
+        <type>half</type>
         <stem default-y="27">up</stem>
         <notations>
-          <tied type="start" />
+          <articulations>
+            <staccato default-y="-52" placement="below" />
+          </articulations>
         </notations>
       </note>
       <backup>
-        <duration>30240</duration>
+        <duration>47880</duration>
       </backup>
-      <note print-object="no" print-spacing="yes">
-        <rest />
-        <duration>20160</duration>
-        <voice>2</voice>
-        <type>half</type>
-      </note>
-      <note print-object="no" print-spacing="yes">
-        <rest />
-        <duration>7560</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <dot />
-      </note>
+      <forward>
+        <duration>27720</duration>
+      </forward>
       <note default-x="68">
         <pitch>
           <step>A</step>
           <octave>3</octave>
         </pitch>
-        <duration>2520</duration>
-        <tie type="start" />
+        <duration>10080</duration>
         <voice>2</voice>
-        <type>16th</type>
+        <type>quarter</type>
         <stem>down</stem>
-        <notations>
-          <tied type="start" />
-        </notations>
       </note>
       <note default-x="66">
         <chord />
@@ -727,14 +700,10 @@
           <step>C</step>
           <octave>4</octave>
         </pitch>
-        <duration>2520</duration>
-        <tie type="start" />
+        <duration>10080</duration>
         <voice>2</voice>
-        <type>16th</type>
+        <type>quarter</type>
         <stem>down</stem>
-        <notations>
-          <tied type="start" />
-        </notations>
       </note>
       <note default-x="66">
         <chord />
@@ -742,14 +711,10 @@
           <step>F</step>
           <octave>5</octave>
         </pitch>
-        <duration>2520</duration>
-        <tie type="start" />
+        <duration>10080</duration>
         <voice>2</voice>
-        <type>16th</type>
+        <type>quarter</type>
         <stem>down</stem>
-        <notations>
-          <tied type="start" />
-        </notations>
       </note>
     </measure>
     <!--========================= Measure 8 ==========================-->
@@ -762,68 +727,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <stem default-y="17">up</stem>
-      </note>
-      <note default-x="84">
-        <pitch>
-          <step>E</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>17640</duration>
-        <tie type="stop" />
-        <type>quarter</type>
-        <dot />
-        <dot />
-        <stem default-y="27">up</stem>
-        <notations>
-          <tied type="stop" />
-          <articulations>
-            <staccato default-y="-52" placement="below" />
-          </articulations>
-        </notations>
-      </note>
-      <note default-x="68">
-        <pitch>
-          <step>A</step>
-          <octave>3</octave>
-        </pitch>
-        <duration>7560</duration>
-        <tie type="stop" />
-        <type>eighth</type>
-        <dot />
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note default-x="66">
-        <chord />
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>7560</duration>
-        <tie type="stop" />
-        <type>eighth</type>
-        <dot />
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note default-x="66">
-        <chord />
-        <pitch>
-          <step>F</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>7560</duration>
-        <tie type="stop" />
-        <type>eighth</type>
-        <dot />
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-        </notations>
       </note>
       <note default-x="128">
         <rest />
@@ -847,9 +750,6 @@
         <staff-layout />
       </print>
       <attributes>
-        <key>
-          <fifths>-4</fifths>
-        </key>
         <staff-details print-object="yes" />
       </attributes>
       <note default-x="115">
@@ -1050,12 +950,9 @@
       <backup>
         <duration>30240</duration>
       </backup>
-      <note print-object="no" print-spacing="yes">
-        <rest />
+      <forward>
         <duration>10080</duration>
-        <voice>3</voice>
-        <type>quarter</type>
-      </note>
+      </forward>
       <note default-x="72">
         <pitch>
           <step>E</step>
@@ -1138,15 +1035,10 @@
           <step>C</step>
           <octave>4</octave>
         </pitch>
-        <duration>7560</duration>
-        <tie type="start" />
+        <duration>10080</duration>
         <voice>1</voice>
-        <type>eighth</type>
-        <dot />
+        <type>quarter</type>
         <stem>down</stem>
-        <notations>
-          <tied type="start" />
-        </notations>
       </note>
       <note default-x="104">
         <chord />
@@ -1154,15 +1046,10 @@
           <step>C</step>
           <octave>4</octave>
         </pitch>
-        <duration>7560</duration>
-        <tie type="start" />
+        <duration>10080</duration>
         <voice>1</voice>
-        <type>eighth</type>
-        <dot />
+        <type>quarter</type>
         <stem>down</stem>
-        <notations>
-          <tied type="start" />
-        </notations>
       </note>
       <note default-x="116">
         <chord />
@@ -1171,27 +1058,17 @@
           <alter>-1</alter>
           <octave>5</octave>
         </pitch>
-        <duration>7560</duration>
-        <tie type="start" />
+        <duration>10080</duration>
         <voice>1</voice>
-        <type>eighth</type>
-        <dot />
+        <type>quarter</type>
         <stem>down</stem>
-        <notations>
-          <tied type="start" />
-        </notations>
       </note>
       <backup>
-        <duration>30240</duration>
+        <duration>32760</duration>
       </backup>
-      <note print-object="no" print-spacing="yes">
-        <rest />
+      <forward>
         <duration>17640</duration>
-        <voice>5</voice>
-        <type>quarter</type>
-        <dot />
-        <dot />
-      </note>
+      </forward>
       <note default-x="70">
         <pitch>
           <step>B</step>
@@ -1250,12 +1127,6 @@
         <type>quarter</type>
         <stem>down</stem>
       </note>
-      <note print-object="no" print-spacing="yes">
-        <rest />
-        <duration>2520</duration>
-        <voice>5</voice>
-        <type>16th</type>
-      </note>
     </measure>
     <!--========================= Measure 12 =========================-->
     <measure implicit="no" number="12" width="273">
@@ -1267,48 +1138,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <stem default-y="42">up</stem>
-      </note>
-      <note default-x="116">
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2520</duration>
-        <tie type="stop" />
-        <type>16th</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note default-x="104">
-        <chord />
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>2520</duration>
-        <tie type="stop" />
-        <type>16th</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note default-x="116">
-        <chord />
-        <pitch>
-          <step>A</step>
-          <alter>-1</alter>
-          <octave>5</octave>
-        </pitch>
-        <duration>2520</duration>
-        <tie type="stop" />
-        <type>16th</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-        </notations>
       </note>
       <note default-x="40">
         <pitch>
@@ -1343,9 +1172,6 @@
         <staff-layout />
       </print>
       <attributes>
-        <key>
-          <fifths>0</fifths>
-        </key>
         <clef>
           <sign>F</sign>
           <line>4</line>
@@ -1360,11 +1186,6 @@
         <duration>20160</duration>
         <type>half</type>
         <stem default-y="1">up</stem>
-      </note>
-      <note print-object="no" print-spacing="yes">
-        <rest />
-        <duration>10080</duration>
-        <type>quarter</type>
       </note>
     </measure>
     <!--========================= Measure 14 =========================-->
@@ -1441,12 +1262,6 @@
         <type>quarter</type>
         <stem>down</stem>
       </note>
-      <note print-object="no" print-spacing="yes">
-        <rest />
-        <duration>20160</duration>
-        <voice>2</voice>
-        <type>half</type>
-      </note>
     </measure>
     <!--========================= Measure 15 =========================-->
     <measure implicit="no" number="15" width="323">
@@ -1505,11 +1320,9 @@
     </measure>
     <!--========================= Measure 16 =========================-->
     <measure implicit="no" number="16" width="145">
-      <note print-object="no" print-spacing="yes">
-        <rest />
+      <forward>
         <duration>20160</duration>
-        <type>half</type>
-      </note>
+      </forward>
       <note default-x="92">
         <pitch>
           <step>C</step>
@@ -1560,7 +1373,7 @@
     </measure>
   </part>
   <!--=========================== Part 2 ===========================-->
-  <part id="P5677c5426e56a0774492ed514051fd31">
+  <part id="P4848eb2353e3a685d3c9aa2428e74753">
     <!--========================= Measure 1 ==========================-->
     <measure implicit="no" number="1" width="319">
       <print>
@@ -1578,10 +1391,10 @@
       <attributes>
         <divisions>10080</divisions>
         <key>
-          <fifths>-4</fifths>
+          <fifths>-3</fifths>
         </key>
         <time>
-          <beats>3</beats>
+          <beats>2</beats>
           <beat-type>4</beat-type>
         </time>
         <clef>
@@ -1590,11 +1403,9 @@
         </clef>
         <staff-details print-object="yes" />
       </attributes>
-      <note print-object="no" print-spacing="yes">
-        <rest />
+      <forward>
         <duration>10080</duration>
-        <type>quarter</type>
-      </note>
+      </forward>
       <note default-x="234">
         <pitch>
           <step>F</step>
@@ -1627,11 +1438,6 @@
         <stem>down</stem>
       </note>
       <note default-x="266">
-        <rest />
-        <duration>5040</duration>
-        <type>eighth</type>
-      </note>
-      <note print-object="no" print-spacing="yes">
         <rest />
         <duration>5040</duration>
         <type>eighth</type>
@@ -1703,11 +1509,9 @@
     </measure>
     <!--========================= Measure 3 ==========================-->
     <measure implicit="no" number="3" width="296">
-      <note print-object="no" print-spacing="yes">
-        <rest />
+      <forward>
         <duration>10080</duration>
-        <type>quarter</type>
-      </note>
+      </forward>
       <note default-x="65">
         <pitch>
           <step>E</step>
@@ -1728,11 +1532,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <stem>down</stem>
-      </note>
-      <note print-object="no" print-spacing="yes">
-        <rest />
-        <duration>10080</duration>
-        <type>quarter</type>
       </note>
     </measure>
     <!--========================= Measure 4 ==========================-->
@@ -1763,11 +1562,6 @@
         <type>quarter</type>
         <stem>down</stem>
       </note>
-      <note print-object="no" print-spacing="yes">
-        <rest />
-        <duration>20160</duration>
-        <type>half</type>
-      </note>
     </measure>
     <!--========================= Measure 5 ==========================-->
     <measure implicit="no" number="5" width="354">
@@ -1784,9 +1578,6 @@
         </staff-layout>
       </print>
       <attributes>
-        <key>
-          <fifths>0</fifths>
-        </key>
         <staff-details print-object="yes" />
       </attributes>
       <note default-x="113">
@@ -2017,13 +1808,9 @@
           <step>A</step>
           <octave>5</octave>
         </pitch>
-        <duration>10080</duration>
-        <tie type="start" />
-        <type>quarter</type>
+        <duration>20160</duration>
+        <type>half</type>
         <stem>down</stem>
-        <notations>
-          <tied type="start" />
-        </notations>
       </note>
       <note default-x="176">
         <chord />
@@ -2031,13 +1818,9 @@
           <step>D</step>
           <octave>6</octave>
         </pitch>
-        <duration>10080</duration>
-        <tie type="start" />
-        <type>quarter</type>
+        <duration>20160</duration>
+        <type>half</type>
         <stem>down</stem>
-        <notations>
-          <tied type="start" />
-        </notations>
       </note>
       <note default-x="177">
         <chord />
@@ -2045,13 +1828,9 @@
           <step>G</step>
           <octave>6</octave>
         </pitch>
-        <duration>10080</duration>
-        <tie type="start" />
-        <type>quarter</type>
+        <duration>20160</duration>
+        <type>half</type>
         <stem>down</stem>
-        <notations>
-          <tied type="start" />
-        </notations>
       </note>
     </measure>
     <!--========================= Measure 8 ==========================-->
@@ -2079,47 +1858,6 @@
         <duration>10080</duration>
         <type>quarter</type>
         <stem>up</stem>
-      </note>
-      <note default-x="175">
-        <pitch>
-          <step>A</step>
-          <octave>5</octave>
-        </pitch>
-        <duration>10080</duration>
-        <tie type="stop" />
-        <type>quarter</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note default-x="176">
-        <chord />
-        <pitch>
-          <step>D</step>
-          <octave>6</octave>
-        </pitch>
-        <duration>10080</duration>
-        <tie type="stop" />
-        <type>quarter</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note default-x="177">
-        <chord />
-        <pitch>
-          <step>G</step>
-          <octave>6</octave>
-        </pitch>
-        <duration>10080</duration>
-        <tie type="stop" />
-        <type>quarter</type>
-        <stem>down</stem>
-        <notations>
-          <tied type="stop" />
-        </notations>
       </note>
       <note default-x="63">
         <pitch>
@@ -2210,16 +1948,11 @@
         </staff-layout>
       </print>
       <attributes>
-        <key>
-          <fifths>-2</fifths>
-        </key>
         <staff-details print-object="yes" />
       </attributes>
-      <note print-object="no" print-spacing="yes">
-        <rest />
+      <forward>
         <duration>20160</duration>
-        <type>half</type>
-      </note>
+      </forward>
       <note default-x="203">
         <pitch>
           <step>D</step>
@@ -2324,12 +2057,9 @@
     </measure>
     <!--========================= Measure 11 =========================-->
     <measure implicit="no" number="11" width="302">
-      <note print-object="no" print-spacing="yes">
-        <rest />
+      <forward>
         <duration>7560</duration>
-        <type>eighth</type>
-        <dot />
-      </note>
+      </forward>
       <note default-x="52">
         <pitch>
           <step>C</step>
@@ -2349,24 +2079,18 @@
         <type>quarter</type>
         <stem>down</stem>
       </note>
-      <note print-object="no" print-spacing="yes">
-        <rest />
+      <forward>
         <duration>10080</duration>
-        <type>quarter</type>
-      </note>
+      </forward>
       <note default-x="98">
         <pitch>
           <step>B</step>
           <alter>-1</alter>
           <octave>3</octave>
         </pitch>
-        <duration>2520</duration>
-        <tie type="start" />
-        <type>16th</type>
+        <duration>10080</duration>
+        <type>quarter</type>
         <stem>up</stem>
-        <notations>
-          <tied type="start" />
-        </notations>
       </note>
       <note default-x="111">
         <chord />
@@ -2374,13 +2098,9 @@
           <step>C</step>
           <octave>4</octave>
         </pitch>
-        <duration>2520</duration>
-        <tie type="start" />
-        <type>16th</type>
+        <duration>10080</duration>
+        <type>quarter</type>
         <stem>up</stem>
-        <notations>
-          <tied type="start" />
-        </notations>
       </note>
     </measure>
     <!--========================= Measure 12 =========================-->
@@ -2409,41 +2129,6 @@
         <type>quarter</type>
         <stem>down</stem>
       </note>
-      <note default-x="98">
-        <pitch>
-          <step>B</step>
-          <alter>-1</alter>
-          <octave>3</octave>
-        </pitch>
-        <duration>7560</duration>
-        <tie type="stop" />
-        <type>eighth</type>
-        <dot />
-        <stem>up</stem>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note default-x="111">
-        <chord />
-        <pitch>
-          <step>C</step>
-          <octave>4</octave>
-        </pitch>
-        <duration>7560</duration>
-        <tie type="stop" />
-        <type>eighth</type>
-        <dot />
-        <stem>up</stem>
-        <notations>
-          <tied type="stop" />
-        </notations>
-      </note>
-      <note print-object="no" print-spacing="yes">
-        <rest />
-        <duration>20160</duration>
-        <type>half</type>
-      </note>
     </measure>
     <!--========================= Measure 13 =========================-->
     <measure implicit="no" number="13" width="326">
@@ -2460,29 +2145,37 @@
         </staff-layout>
       </print>
       <attributes>
-        <key>
-          <fifths>0</fifths>
-        </key>
         <staff-details print-object="yes" />
       </attributes>
-      <note print-object="no" print-spacing="yes">
-        <rest />
+      <forward>
         <duration>20160</duration>
-        <type>half</type>
-      </note>
+      </forward>
       <note default-x="73">
         <pitch>
           <step>F</step>
           <alter>-1</alter>
           <octave>4</octave>
         </pitch>
-        <duration>10080</duration>
-        <tie type="start" />
-        <type>quarter</type>
+        <duration>13440</duration>
+        <type>half</type>
         <accidental>flat</accidental>
+        <time-modification>
+          <actual-notes>3</actual-notes>
+          <normal-notes>2</normal-notes>
+          <normal-type>quarter</normal-type>
+        </time-modification>
         <stem default-y="2">up</stem>
         <notations>
-          <tied type="start" />
+          <tuplet bracket="yes" number="1" placement="above" type="start">
+            <tuplet-actual>
+              <tuplet-number>3</tuplet-number>
+              <tuplet-type>quarter</tuplet-type>
+            </tuplet-actual>
+            <tuplet-normal>
+              <tuplet-number>2</tuplet-number>
+              <tuplet-type>quarter</tuplet-type>
+            </tuplet-normal>
+          </tuplet>
         </notations>
       </note>
     </measure>
@@ -2497,49 +2190,12 @@
         <type>quarter</type>
         <stem default-y="-81">down</stem>
       </note>
-      <note default-x="73">
-        <pitch>
-          <step>F</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-        </pitch>
-        <duration>3360</duration>
-        <tie type="stop" />
-        <type>eighth</type>
-        <time-modification>
-          <actual-notes>3</actual-notes>
-          <normal-notes>2</normal-notes>
-          <normal-type>eighth</normal-type>
-        </time-modification>
-        <stem default-y="2">up</stem>
-        <notations>
-          <tied type="stop" />
-          <tuplet bracket="no" number="1" placement="above" type="start">
-            <tuplet-actual>
-              <tuplet-number>3</tuplet-number>
-              <tuplet-type>eighth</tuplet-type>
-            </tuplet-actual>
-            <tuplet-normal>
-              <tuplet-number>2</tuplet-number>
-              <tuplet-type>eighth</tuplet-type>
-            </tuplet-normal>
-          </tuplet>
-          <tuplet number="1" type="stop" />
-        </notations>
-      </note>
-      <note print-object="no" print-spacing="yes">
-        <rest />
-        <duration>20160</duration>
-        <type>half</type>
-      </note>
     </measure>
     <!--========================= Measure 15 =========================-->
     <measure implicit="no" number="15" width="323">
-      <note print-object="no" print-spacing="yes">
-        <rest />
+      <forward>
         <duration>20160</duration>
-        <type>half</type>
-      </note>
+      </forward>
       <note default-x="62">
         <pitch>
           <step>C</step>

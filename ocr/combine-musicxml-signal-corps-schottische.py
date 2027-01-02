@@ -78,11 +78,41 @@ def reassemble_page_002():
     for mnum in measure_numbers:
         print(f"  m{mnum}: {chosen_from[mnum]}")
 
+    normalize_key_and_time(treble_out)
+    normalize_key_and_time(bass_out)
+
     out = m21.stream.Score()
     out.insert(0, treble_out)
     out.insert(0, bass_out)
-    out.write("musicxml", fp=OUT_PAGE002_ONLY)
+    out.write("musicxml", fp=OUT_PAGE002_ONLY, makeNotation=False)
     print(f"Wrote {OUT_PAGE002_ONLY}")
+
+
+def normalize_key_and_time(part):
+    """Force every measure's key/time to the real printed page-002 signature.
+
+    Vision-confirmed twice directly against the scan (see search-log.csv,
+    2027-01-02 rows): page 002's first system prints 3 flats (Eb major)
+    and a 2/4 time signature, with no further signature changes anywhere
+    on the page. Audiveris's raw per-part sub-streams carried bogus,
+    inconsistent key/time objects (measure 1 read 4 flats/3-4 time;
+    later measures spuriously jumped to 0 and -2 flats) left over from
+    its own internal 4-way page split -- those were never a real scan
+    reading, just artifacts of the split. Strip every existing KeySignature
+    and TimeSignature from each measure, then insert the single correct
+    pair only on measure 1 (so it's not visually repeated on every
+    measure) while ensuring every measure still has something to inherit
+    from in context.
+    """
+    measures = sorted(part.getElementsByClass("Measure"), key=lambda mm: mm.number)
+    for mm in measures:
+        for ks in list(mm.getElementsByClass(m21.key.KeySignature)):
+            mm.remove(ks)
+        for ts in list(mm.getElementsByClass(m21.meter.TimeSignature)):
+            mm.remove(ts)
+    if measures:
+        measures[0].insert(0, m21.key.KeySignature(-3))
+        measures[0].insert(0, m21.meter.TimeSignature("2/4"))
 
 
 if __name__ == "__main__":
